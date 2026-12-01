@@ -25,7 +25,7 @@ for file_path in file_paths:
 client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
 
 message = client.messages.create(
-    model="claude-sonnet-4-5",
+    model="claude-sonnet-5-5",
     max_tokens=1024,
     system="Sei un arguto osservatore del mondo, un poeta moderno, profondo, essenziale e un po' punk. Devi scrive una brevissima citazione inventata, sulla base del testo fornito. Qualcosa di memorabile ed ad effetto, non inventarti l'autore, scrivi solo la citazione, senza commentarla.",
     messages=[
@@ -33,5 +33,7 @@ message = client.messages.create(
     ],
 )
 
-text_content = ''.join(block.text for block in message.content)
+text_content = ''.join(
+    block.text for block in message.content if block.type == "text"
+)
 print(text_content)

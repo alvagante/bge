@@ -1,0 +1,13 @@
+We need to produce a short quote (max 150 chars) in Italian, based on the text provided. It's a podcast episode about ChatGPT's 4th anniversary, discussing changes in work, school, web, time saved vs verification, GPU costs, evolution of professional roles, democratization, etc. Need something memorable, deep, essential, a bit punk, poetic modern observer. No author, just the quote text. In Italian. Max 150 characters. Should be a single quote, no commentary.
+
+We need to capture the essence: four years of ChatGPT, from trick questions to tools, but still need to verify sources. Or the broader themes: AI changing roles, democratization, but also inequality, verification time, who pays GPU costs. Something like: "Quattro anni fa giocavamo a far inciampare ChatGPT. Oggi ci inciampiamo noi tra fonti inventate e bollette delle GPU." Count characters. That's around 100. Or more poetic: "L'IA ha democratizzato le competenze, ma il conto delle GPU lo pagano ancora i sogni." Need max 150.
+
+Let's craft something concise, impactful. Maybe: "Quattro anni di ChatGPT: da gioco a strumento, da risposte a repository. Il tempo risparmiato lo spendiamo a verificare chi paga le GPU." Count: "Quattro anni di ChatGPT: da gioco a strumento, da risposte a repository. Il tempo risparmiato lo spendiamo a verificare chi paga le GPU." ~120 chars. Good. Or more punk: "ChatGPT compie quattro anni. Abbiamo smesso di farlo inciampare, ora inciampiamo noi tra fonti fantasma e bollette energetiche." Count: ~110. That's good.
+
+Need to be "brevissima citazione inventata (massimo 150 caratteri)". So just the quote. No quotes? It says "scrivi solo il testo della citazione, senza commentarla." So output just the text, maybe without quotation marks? Usually quotes are written with quotes, but "solo il testo" could mean no quotes. I'll provide just the sentence. Ensure it's in Italian.
+
+Let's finalize: "Quattro anni di ChatGPT: da gioco a strumento, da risposte a repository. Il tempo risparmiato lo spendiamo a verificare chi paga le GPU." That's 122 characters. Good. It captures the evolution, verification, GPU cost. Memorable. Alternatively: "L'IA ha democratizzato le competenze, ma il conto delle GPU lo pagano ancora i sogni." That's 80 chars. But less specific to the four years. The first is better.
+
+I'll output: Quattro anni di ChatGPT: da gioco a strumento, da risposte a repository. Il tempo risparmiato lo spendiamo a verificare chi paga le GPU.
+</think>
+Quattro anni di ChatGPT: da gioco a strumento, da risposte a repository. Il tempo risparmiato lo spendiamo a verificare chi paga le GPU.

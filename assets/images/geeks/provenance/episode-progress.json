@@ -17,6 +17,24 @@
       "blockers": [],
       "retry": [],
       "processed_at": "2026-11-24T13:52:28Z"
+    },
+    "125": {
+      "status": "retry",
+      "video_url": "https://www.youtube.com/watch?v=yUQZRgeqtUE",
+      "portraits_added": [],
+      "existing_portraits_skipped": [
+        "Alessandro Franceschi",
+        "Federico Feroldi"
+      ],
+      "record_inconsistencies": [
+        "Alessandro Franceschi: geek record does not list episode 125"
+      ],
+      "blockers": [],
+      "retry": [
+        "Dario Ferrero: Command '['codex', 'exec', '--model', 'gpt-6.1-terra', '--enable', 'image_generation', '--sandbox', 'workspace-write', '--skip-git-repo-check', '--ephemeral', '-c', 'approval_policy=\"never\"', '-c', 'sandbox_workspace_write.network_access=true', '-c', 'web_search=\"live\"', '--json', '--output-schema', 'schema.json', '--output-last-message', 'result.json', '-']' returned non-zero exit status 1.",
+        "Michele Valentino: Command '['codex', 'exec', '--model', 'gpt-6.1-terra', '--enable', 'image_generation', '--sandbox', 'workspace-write', '--skip-git-repo-check', '--ephemeral', '-c', 'approval_policy=\"never\"', '-c', 'sandbox_workspace_write.network_access=true', '-c', 'web_search=\"live\"', '--json', '--output-schema', 'schema.json', '--output-last-message', 'result.json', '-']' returned non-zero exit status 1."
+      ],
+      "processed_at": "2026-12-01T05:44:57Z"
     }
   }
 }
