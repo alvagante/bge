@@ -1,0 +1,11 @@
+{
+  "geek_record": "_geeks/Michele Valentino.md",
+  "episode_number": "125",
+  "video_url": "https://www.youtube.com/watch?v=yUQZRgeqtUE",
+  "timestamp": "00:30:08",
+  "identity_evidence": "Episode 125 frame displays the name Michele Valentino on his video tile.",
+  "generation_prompt": "Create one square, full-bleed screen-printed hacker-zine portrait. Image 1: the only identity reference is the man in the top-right tile labeled Michele Valentino. Preserve his actual facial proportions, age, gray hair, glasses and visible facial hair. Image 2 is STYLE ONLY, never identity. Bold simplified ink shapes, slightly imperfect edges, selective coarse halftone and subtle distressed ink. Near-black background #100f0d, warm ivory highlights #f3ead8, golden amber midtones #ffb532, restrained violet offset accent #a878d8. Centered head and shoulders, fully visible scalp with comfortable top margin, shoulders extending beyond lower edge. Keep eyes, mouth and facial landmarks readable at 48px. No caricature, invented facial marks or accessories. Remove hand, other people, scenery and video interface. No text, initials, signatures, watermarks, circuitry, code, glitch or neon glow.",
+  "output_filename": "assets/images/geeks/profile/Michele Valentino.webp",
+  "style_reference": "/Users/al/Documents/Codex/2026-11-21/referenced-chatgpt-conversation-this-is-an/outputs/adam-jacob-screenprint.png",
+  "method": "Built-in image generation; lossless WebP conversion for the current profile directory."
+}
