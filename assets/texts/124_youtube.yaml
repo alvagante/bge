@@ -4,7 +4,7 @@ description: "Quando affidi un task complesso a un AI coding agent (come Claude 
   \ scansionando file con grep, glob e letture ripetute.\n\nIn questo episodio di\
   \ BGE scopriamo come risolvere il problema alla radice con i Semantic Code Knowledge\
   \ Graph 100% locali insieme ai creatori di TokenSave e KiroGraph. \n\nOspiti della\
-  \ puntata Enzo Lombardi (autore di TokenSave) e Davide Desio (autore di KiroGraph),\
+  \ puntata Enzo Lombardi (autore di TokenSave) e Davide De Sio (autore di KiroGraph),\
   \ due progetti open-source che trasformano una codebase in un grafo semantico pre-indicizzato\
   \ interrogabile tramite MCP (Model Context Protocol).\n\nInvece di esplorare alla\
   \ cieca il repository, l'agente interroga il grafo in locale e ottiene in una sola\
@@ -22,7 +22,7 @@ description: "Quando affidi un task complesso a un AI coding agent (come Claude 
   \ e best practice: Rust vs TypeScript, gestione dell'aggiornamento dell'indice e\
   \ come integrarli subito nel proprio workflow quotidiano.\n\nLink e Risorse:\nTokenSave\
   \ (GitHub): https://github.com/aovestdipaperino/tokensave\nKiroGraph (GitHub): https://github.com/davide-desio-eleva/kirograph\n\
-  \nOspiti: Enzo Lombardi (@aovestdipaperino) e Davide Desio (@davide-desio-eleva)"
+  \nOspiti: Enzo Lombardi (@aovestdipaperino) e Davide De Sio (@davide-desio-eleva)"
 duration: 6922
 title: BGE 124 - Risparmiare token con Semantic Code Graph (con gli autori di Kirograph
   e Tokensave)

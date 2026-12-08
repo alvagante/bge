@@ -2,7 +2,7 @@
 
 Viviamo in un'epoca in cui gli AI coding agent si comportano come turisti sprovveduti in una metropoli: girano a vuoto, chiedono indicazioni ripetute, consumano risorse con la grazia di un bulldozer in una cristalleria. Migliaia di token evaporati in grep casuali, glob esplorativi, letture ricorsive che farebbero impallidire Sisifo. L'episodio 124 di BGE non è una semplice conversazione tecnica—è un manifesto contro lo spreco computazionale, una dichiarazione di indipendenza dall'inefficienza sistemica.
 
-Enzo Lombardi e Davide Desio non si sono limitati a lamentarsi del problema: hanno costruito **TokenSave** e **KiroGraph**, due progetti open-source che trasformano radicalmente il paradigma dell'analisi del codice. Il concetto? Sostituire l'esplorazione cieca con un *Semantic Code Knowledge Graph* locale, pre-indicizzato, interrogabile. Niente più sub-agent che scandagliano repository come cercatori d'oro ubriachi. Una singola chiamata, un grafo strutturato, e l'agente ottiene simboli, call graph, gerarchie dei tipi, dipendenze, blast-radius delle modifiche. Chirurgico. Deterministico. Locale.
+Enzo Lombardi e Davide De Sio non si sono limitati a lamentarsi del problema: hanno costruito **TokenSave** e **KiroGraph**, due progetti open-source che trasformano radicalmente il paradigma dell'analisi del codice. Il concetto? Sostituire l'esplorazione cieca con un *Semantic Code Knowledge Graph* locale, pre-indicizzato, interrogabile. Niente più sub-agent che scandagliano repository come cercatori d'oro ubriachi. Una singola chiamata, un grafo strutturato, e l'agente ottiene simboli, call graph, gerarchie dei tipi, dipendenze, blast-radius delle modifiche. Chirurgico. Deterministico. Locale.
 
 ## L'architettura della parsimonia
 
