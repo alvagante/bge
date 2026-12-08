@@ -37,9 +37,11 @@
       "processed_at": "2026-12-07T22:03:35Z"
     },
     "126": {
-      "status": "retry",
+      "status": "processed",
       "video_url": "https://www.youtube.com/watch?v=6kz81wXwKuo",
-      "portraits_added": [],
+      "portraits_added": [
+        "Paolo Caressa"
+      ],
       "existing_portraits_skipped": [
         "Alessandro Franceschi"
       ],
@@ -47,10 +49,8 @@
         "Alessandro Franceschi: geek record does not list episode 126"
       ],
       "blockers": [],
-      "retry": [
-        "Paolo Caressa: Command '['codex', 'exec', '--model', 'gpt-6.1-terra', '--enable', 'image_generation', '--sandbox', 'workspace-write', '--skip-git-repo-check', '--ephemeral', '-c', 'approval_policy=\"never\"', '-c', 'sandbox_workspace_write.network_access=true', '-c', 'web_search=\"live\"', '--json', '--output-schema', 'schema.json', '--output-last-message', 'result.json', '-']' returned non-zero exit status 1."
-      ],
-      "processed_at": "2026-12-07T23:24:15Z"
+      "retry": [],
+      "processed_at": "2026-12-08T09:14:19Z"
     }
   }
 }
