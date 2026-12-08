@@ -7,5 +7,9 @@
   "generation_prompt": "One square full-bleed screen-printed hacker-zine portrait. Image 1 is the only identity reference (one man), image 2 is style only, never identity. Near-black background #100f0d, warm ivory highlights #f3ead8, golden amber midtones #ffb532, restrained violet offset accent #a878d8. Bold simplified ink shapes, slightly imperfect edges, selective coarse halftone, subtle distressed ink. Eyes, mouth and landmarks readable at 48 px. Preserve real proportions, age, receding short hair, dark eyebrows, full long grey beard and moustache, no glasses. No caricature, invented accessories or facial marks. Centered head and shoulders, full scalp, comfortable top margin, shoulders past the lower edge. No rounded corners, microphones, scenery, video interface, other people, text, initials, signatures, watermarks, circuitry, code, glitch or neon glow.",
   "output_filename": "assets/images/geeks/profile/Paolo Caressa.webp",
   "style_reference": "assets/images/geeks/profile/Adam Jacob.webp",
-  "method": "Codex built-in image generation from a cropped tile; lossless 512x512 WebP conversion."
+  "method": "Codex built-in image generation from a cropped tile; lossless 512x512 WebP conversion.",
+  "output_filenames": [
+    "assets/images/geeks/profile/Paolo Caressa.webp",
+    "assets/images/geeks/icons/Paolo Caressa.webp"
+  ]
 }
