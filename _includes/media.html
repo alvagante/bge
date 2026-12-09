@@ -9,46 +9,27 @@
     <div class="media-block">
       <div class="media-head">
         <h2>Video</h2>
-        <h3>Video e intro</h3>
       </div>
-      <div class="video-carousel">
-        <div id="video" class="carousel slide">
-          <div class="carousel-inner">
-
-            <div class="carousel-item active">
-              <div class="video-container">
-                <iframe src="https://www.youtube.com/embed/BfVoU2hftv8" class="video" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-              </div>
+      <div class="playlist-grid">
+        {% for playlist in page.featured_playlists %}
+          <div class="playlist-card">
+            <h3>{{ playlist.title | escape }}</h3>
+            <div class="video-container">
+              <iframe
+                src="https://www.youtube.com/embed/{{ playlist.video_id }}?list={{ playlist.playlist_id }}"
+                class="video"
+                title="{{ playlist.title | escape }}"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
             </div>
-
-            <div class="carousel-item">
-              <div class="video-container">
-                <iframe src="https://www.youtube.com/embed/B5yKfNnY1yQ" class="video" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-              </div>
-            </div>
-
-            <div class="carousel-item">
-              <div class="video-container">
-                <iframe src="https://www.youtube.com/embed/NC_O5vSHUto" class="video" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-              </div>
-            </div>
-
-            <div class="carousel-item">
-              <div class="video-container">
-                <iframe src="https://www.youtube.com/embed/V3woI-FruyA" class="video" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-              </div>
-            </div>
-
+            <a class="btn-yt btn-sm mt-3"
+               href="https://www.youtube.com/watch?v={{ playlist.video_id }}&amp;list={{ playlist.playlist_id }}">
+              Guarda su YouTube
+            </a>
           </div>
-          <button class="carousel-control-prev" type="button" data-bs-target="#video" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Previous</span>
-          </button>
-          <button class="carousel-control-next" type="button" data-bs-target="#video" data-bs-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Next</span>
-          </button>
-        </div>
+        {% endfor %}
       </div>
     </div>
 

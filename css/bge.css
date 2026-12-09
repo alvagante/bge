@@ -2566,55 +2566,11 @@ main {
   background: linear-gradient(90deg, var(--line-strong), transparent);
 }
 
-.media-head h3,
 .media-head p {
   font-size: 1rem;
   font-weight: 500;
   color: var(--muted);
   margin: .5rem 0 0;
-}
-
-.video-carousel {
-  position: relative;
-  max-width: 1000px;
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  box-shadow: 0 0 0 1px var(--line-strong), var(--shadow);
-}
-
-.carousel-control-prev,
-.carousel-control-next {
-  width: 48px;
-  height: 48px;
-  top: 50%;
-  transform: translateY(-50%);
-  background: rgba(11, 10, 9, .75);
-  border: 1px solid var(--line-strong);
-  border-radius: 50%;
-  backdrop-filter: blur(6px);
-  opacity: 1;
-  transition: background .2s ease, border-color .2s ease;
-}
-
-.carousel-control-prev { left: 14px; }
-.carousel-control-next { right: 14px; }
-
-.carousel-control-prev:hover,
-.carousel-control-next:hover {
-  background: var(--accent);
-  border-color: var(--accent);
-}
-
-.carousel-control-prev:hover span,
-.carousel-control-next:hover span {
-  filter: invert(1);
-}
-
-.carousel-control-prev-icon,
-.carousel-control-next-icon {
-  width: 18px;
-  height: 18px;
-  background-size: 18px 18px;
 }
 
 .playlist-grid {
