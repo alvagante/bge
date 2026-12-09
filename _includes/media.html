@@ -6,52 +6,34 @@
       {% if page.tagline %}<p class="page-lede">{{ page.tagline }}</p>{% endif %}
     </div>
 
-    <div class="media-block">
-      <div class="media-head">
-        <h2>Video</h2>
-      </div>
-      <div class="playlist-grid">
-        {% for playlist in page.featured_playlists %}
-          <div class="playlist-card">
-            <h3>{{ playlist.title | escape }}</h3>
-            <div class="video-container">
-              <iframe
-                src="https://www.youtube.com/embed/{{ playlist.video_id }}?list={{ playlist.playlist_id }}"
-                class="video"
-                title="{{ playlist.title | escape }}"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen></iframe>
+    {% for group in page.playlist_groups %}
+      <div class="media-block">
+        <div class="media-head">
+          <h2>{{ group.title | escape }}</h2>
+        </div>
+        <div class="playlist-grid">
+          {% for playlist in group.playlists %}
+            <div class="playlist-card">
+              <h3>{{ playlist.title | escape }}</h3>
+              <div class="video-container">
+                <iframe
+                  src="https://www.youtube.com/embed/{{ playlist.video_id }}?list={{ playlist.playlist_id }}"
+                  class="video"
+                  title="{{ playlist.title | escape }}"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen></iframe>
+              </div>
+              <a class="btn-yt btn-sm mt-3"
+                 href="https://www.youtube.com/watch?v={{ playlist.video_id }}&amp;list={{ playlist.playlist_id }}">
+                Guarda su YouTube
+              </a>
             </div>
-            <a class="btn-yt btn-sm mt-3"
-               href="https://www.youtube.com/watch?v={{ playlist.video_id }}&amp;list={{ playlist.playlist_id }}">
-              Guarda su YouTube
-            </a>
-          </div>
-        {% endfor %}
-      </div>
-    </div>
-
-    <div class="media-block">
-      <div class="media-head">
-        <h2>Playlist</h2>
-      </div>
-      <div class="playlist-grid">
-        <div class="playlist-card">
-          <h3>BGV: La Brigata dei Geek Vaganti</h3>
-          <div class="video-container">
-            <iframe src="https://www.youtube.com/embed/videoseries?si=12KX4UPE4qGcmBe3&amp;list=PLnEyHqL3Zgg-5bUfhyyMustFnOhjmSTjL" class="video" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-          </div>
-        </div>
-        <div class="playlist-card">
-          <h3>AGE: L'Accademia dei Geek Esperti</h3>
-          <div class="video-container">
-            <iframe src="https://www.youtube.com/embed/videoseries?si=pshbkIh1tUEDaYWT&amp;list=PLnEyHqL3Zgg_ZCXwO0m3n1y0jlWm3dALR" class="video" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-          </div>
+          {% endfor %}
         </div>
       </div>
-    </div>
+    {% endfor %}
 
     <div class="media-block">
       <div class="media-head">
