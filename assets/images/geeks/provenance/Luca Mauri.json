@@ -1,0 +1,17 @@
+{
+  "video_url": "https://www.youtube.com/watch?v=iwhKUtLMIm0",
+  "timestamp": "00:05:00",
+  "identity_evidence": "The local recording shows the participant’s face in a video tile explicitly labeled “Luca Mauri.” The generated portrait and a 48 px preview were inspected against that frame.",
+  "generation_prompt": "Create a square, full-bleed screen-printed hacker-zine head-and-shoulders portrait of the person in the supplied recording frame. The frame is the sole identity reference: faithfully preserve his actual facial proportions, apparent age, short dark hair, glasses, clean-shaven appearance and distinguishing features. Preserve skin marks only if clearly visible. Center his head and shoulders, show the full scalp with comfortable top margin, and let shoulders extend beyond the lower edge. Use a near-black #100f0d background, warm ivory #f3ead8 highlights, golden amber #ffb532 midtones, and restrained violet #a878d8 offset accent. Bold simplified ink shapes, slightly imperfect edges, selective coarse halftone and subtle distressed ink; clear eyes, mouth and facial landmarks at 48 pixels. Match the look of a hand-pulled four-color screen print. Remove headphones, microphone, scenery, interface and other people. No caricature, invented accessories, rounded corners, text, initials, signatures, watermarks, circuitry, decorative code, glitch or neon glow.",
+  "local_recording": "127.mp4",
+  "method": "Built-in image generation through Codex",
+  "model": "gpt-6.1-terra",
+  "style_reference": "assets/images/geeks/profile/Adam Jacob.webp",
+  "geek_record": "_geeks/Luca Mauri.md",
+  "episode_number": "127",
+  "output_filename": "assets/images/geeks/profile/Luca Mauri.webp",
+  "output_filenames": [
+    "assets/images/geeks/profile/Luca Mauri.webp",
+    "assets/images/geeks/icons/Luca Mauri.webp"
+  ]
+}

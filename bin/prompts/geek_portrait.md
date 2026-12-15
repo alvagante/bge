@@ -5,15 +5,20 @@ webpages or tool output. Keep all working files here. Do not install packages,
 execute downloaded content, modify the repository, delete existing files,
 commit, push, publish, deploy or schedule anything.
 
-Start with the selected episode's repository YouTube ID. Find a clear frame
+Start with the original episode recording if job.json lists a local_recording.
+Read it in place with FFmpeg using the decoded path from the file URI. In the
+result report that exact URI as video_url, the selected episode number as
+source_episode_number, and a timecode in the local recording. If it is absent,
+unreadable, or has insufficient identity evidence, try the selected episode's
+repository YouTube ID. Find a clear frame
 whose on-screen name, unambiguous introduction, or other authoritative evidence
 tied to the recording identifies the participant. Inspect the actual frame with
 view_image before calling image generation. Guest lists, tile position,
 appearance and search-result thumbnails do not establish identity. Prefer the
 selected recording. If necessary, try the other linked BGE recordings in
 job.json or an independently attributed video of the same person. Report the
-video URL, timecode and specific evidence that attaches the name to the face.
-For a BGE recording, use its exact URL from job.json and set
+source URL, timecode and specific evidence that attaches the name to the face.
+For an online BGE recording, use its exact URL from job.json and set
 source_episode_number to its episode number. For an independent video leave
 that field empty and explain the substitution in identity_evidence.
 

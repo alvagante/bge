@@ -51,6 +51,24 @@
       "blockers": [],
       "retry": [],
       "processed_at": "2026-12-08T09:14:19Z"
+    },
+    "127": {
+      "status": "processed",
+      "video_url": "https://www.youtube.com/watch?v=iwhKUtLMIm0",
+      "portraits_added": [
+        "Luca Mauri"
+      ],
+      "existing_portraits_skipped": [
+        "Alessandro Franceschi",
+        "Federico Cito",
+        "Fabio Massa"
+      ],
+      "record_inconsistencies": [
+        "Alessandro Franceschi: geek record does not list episode 127"
+      ],
+      "blockers": [],
+      "retry": [],
+      "processed_at": "2026-12-15T15:04:57Z"
     }
   }
 }

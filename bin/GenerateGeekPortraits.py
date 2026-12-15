@@ -2,7 +2,8 @@
 """Process one BGE episode's missing geek portraits.
 
 Run with PyYAML and cwebp installed. New portraits also need an authenticated
-Codex CLI with image generation, yt-dlp, FFmpeg, and ClamAV with signatures.
+Codex CLI 0.159.0 or later with image generation, yt-dlp, FFmpeg, and ClamAV
+with signatures.
 """
 
 import argparse
@@ -113,12 +114,14 @@ def encode(source, target, side, quality, scratch):
     return target, encoded.read_bytes()
 
 
-def generate(name, geek_path, episode_path, sources, style, scratch):
+def generate(name, geek_path, episode_path, sources, style, scratch, *, local_recording=None):
     shutil.copyfile(geek_path, scratch / "geek.md")
     shutil.copyfile(episode_path, scratch / "episode.md")
     if style:
         shutil.copyfile(style, scratch / f"style{style.suffix}")
+    local_url = local_recording.as_uri() if local_recording else None
     job = dict(name=name, episode_number=episode_path.stem, recordings=sources,
+               local_recording=local_url,
                style_reference=f"style{style.suffix}" if style else None)
     (scratch / "job.json").write_text(json_text(job), encoding="utf-8")
     schema = dict(type="object", required=RESULT_FIELDS, additionalProperties=False,
@@ -134,12 +137,25 @@ def generate(name, geek_path, episode_path, sources, style, scratch):
         "-c", 'web_search="live"', "--json", "--output-schema", "schema.json",
         "--output-last-message", "result.json", "-",
     ], scratch, "Verify identity and generate a portrait with Terra.", timeout=1800, prompt=prompt)
+    errors = []
     for line in process.stdout.splitlines():
-        event = json.loads(line)
+        try:
+            event = json.loads(line)
+        except json.JSONDecodeError:
+            if process.returncode:
+                continue
+            raise
+        event_type = event.get("type")
+        if event_type == "error" and event.get("message"):
+            errors.append(event["message"])
+        elif event_type == "turn.failed" and event.get("error", {}).get("message"):
+            errors.append(event["error"]["message"])
         item = event.get("item", {})
-        if event.get("type") == "item.completed" and item.get("type") == "command_execution":
+        if event_type == "item.completed" and item.get("type") == "command_execution":
             outcome = "ok" if item.get("exit_code") == 0 else "fail"
             command_log(item["command"], scratch, "Run a portrait worker command.", outcome)
+    if process.returncode and errors:
+        raise ValueError(f"Codex exited with status {process.returncode}. {errors[-1]}")
     process.check_returncode()
 
     result = read_json(scratch / "result.json", {})
@@ -151,9 +167,11 @@ def generate(name, geek_path, episode_path, sources, style, scratch):
         if not result["reason"].strip():
             raise ValueError("Portrait worker did not explain the blocker")
         return result
-    if (not result["video_url"].startswith("https://")
+    from_local = local_url is not None and result["video_url"] == local_url
+    if ((not from_local and not result["video_url"].startswith("https://"))
             or not all(result[key].strip() for key in ("timestamp", "identity_evidence", "generation_prompt"))
-            or (result["source_episode_number"]
+            or (from_local and result["source_episode_number"] != episode_path.stem)
+            or (not from_local and result["source_episode_number"]
                 and sources.get(result["source_episode_number"]) != result["video_url"])):
         raise ValueError("Portrait worker did not provide verifiable source details")
 
@@ -167,10 +185,13 @@ def generate(name, geek_path, episode_path, sources, style, scratch):
     width, height = (int(n) for n in dimensions.stdout.strip().split(","))
     if width != height or width < 512:
         raise ValueError("Generated portrait must be square and at least 512 pixels")
+    if from_local:
+        result["video_url"] = sources.get(episode_path.stem)
+        result["local_recording"] = local_recording.name
     return result
 
 
-def process_geek(name, geek_path, episode_path, sources, style, known_blockers):
+def process_geek(name, geek_path, episode_path, sources, style, known_blockers, *, local_recording=None):
     stem = geek_path.stem
     profile = IMAGES / "profile" / f"{stem}.webp"
     icon = IMAGES / "icons" / f"{stem}.webp"
@@ -185,12 +206,15 @@ def process_geek(name, geek_path, episode_path, sources, style, known_blockers):
         reason = "Only the icon exists" if icon.exists() else "Approved Adam Jacob portrait unavailable"
         return "record", reason
 
+    source_identity = dict(sorted(sources.items()))
+    if local_recording:
+        source_identity["local_recording"] = local_recording.as_uri()
     fingerprint = hashlib.sha256(
-        geek_path.read_bytes() + json_text(dict(sorted(sources.items()))).encode()
+        geek_path.read_bytes() + json_text(source_identity).encode()
     ).hexdigest()
     if not legacy:
         for blocker in reversed(known_blockers):
-            same_legacy_source = (not blocker.get("fingerprint")
+            same_legacy_source = (not local_recording and not blocker.get("fingerprint")
                                   and str(blocker.get("episode_number")) == episode_path.stem
                                   and blocker.get("video_url") == sources.get(episode_path.stem))
             if (blocker.get("geek_record") == geek_path.as_posix()
@@ -216,7 +240,8 @@ def process_geek(name, geek_path, episode_path, sources, style, known_blockers):
                      if not shutil.which(tool)]
             if tools:
                 raise ValueError(f"Missing runtime commands: {', '.join(tools)}")
-            result = generate(name, geek_path, episode_path, sources, style, scratch)
+            result = generate(name, geek_path, episode_path, sources, style, scratch,
+                              local_recording=local_recording)
             if result["status"] == "retry":
                 return "retry", result["reason"]
             if result["status"] == "identity_blocked":
@@ -240,7 +265,7 @@ def process_geek(name, geek_path, episode_path, sources, style, known_blockers):
     return "added", None
 
 
-def process_episode(*, latest=False):
+def process_episode(*, latest=False, recordings_dir=None):
     episode_paths = {path.stem: path for path in Path("_episodes").glob("*.md")
                      if re.fullmatch(r"[0-9]+", path.stem)}
     progress_path = PROVENANCE / "episode-progress.json"
@@ -264,6 +289,9 @@ def process_episode(*, latest=False):
     episode_path = episode_paths[number]
     record = read_frontmatter(episode_path)
     url = video_url(record)
+    local_recording = recordings_dir / f"{number}.mp4" if recordings_dir else None
+    if local_recording and not local_recording.is_file():
+        local_recording = None
     added, skipped, issues, blocked, retry = [], [], [], [], []
     guests = record.get("guests", [])
     if not isinstance(guests, list):
@@ -313,7 +341,8 @@ def process_episode(*, latest=False):
                 if linked_url:
                     sources[other] = linked_url
         try:
-            status, detail = process_geek(name, path, episode_path, sources, style, blockers["blockers"])
+            status, detail = process_geek(name, path, episode_path, sources, style, blockers["blockers"],
+                                          local_recording=local_recording)
         except (OSError, ValueError, subprocess.SubprocessError) as exc:
             status, detail = "retry", str(exc)
 
@@ -353,7 +382,10 @@ def main():
         "--latest", action="store_true",
         help="process only the highest-numbered episode instead of the portrait backlog",
     )
+    parser.add_argument("--recordings-dir", type=Path,
+                        help="opt in to using frames from original <episode>.mp4 recordings with Codex")
     args = parser.parse_args()
+    recordings_dir = args.recordings_dir.resolve() if args.recordings_dir else None
 
     root = Path(__file__).resolve().parents[1]
     os.chdir(root)
@@ -362,7 +394,7 @@ def main():
     key = hashlib.sha256(os.fsencode(root)).hexdigest()[:16]
     with (lock_dir / f"geek-portraits-{key}.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
-        return process_episode(latest=args.latest)
+        return process_episode(latest=args.latest, recordings_dir=recordings_dir)
 
 
 if __name__ == "__main__":

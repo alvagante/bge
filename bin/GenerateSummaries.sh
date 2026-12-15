@@ -11,11 +11,13 @@ DIR=$1
 SCRIPT_DIR=$(dirname "$(realpath "$BASH_SOURCE")")
 
 # Loop through each file in the directory
-for FILE in "$DIR"/*_timebolted.txt; do
+for FILE in "$DIR"/*_timebolted.txt "$DIR"/*_transcript.txt; do
     # Check if the file is a regular file
     if [ -f "$FILE" ]; then
         # Construct the name of the txt file
-        TXT_FILE="${FILE%_timebolted.txt}_points.txt"
+        EPISODE="${FILE%_timebolted.txt}"
+        EPISODE="${EPISODE%_transcript.txt}"
+        TXT_FILE="${EPISODE}_points.txt"
 
         # Check if the txt file already exists
         if [ ! -e "$TXT_FILE" ]; then

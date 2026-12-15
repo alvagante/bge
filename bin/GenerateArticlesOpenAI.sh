@@ -18,13 +18,16 @@ for FILE in "$DIR"/*_points.txt; do
         TXT_FILE="${FILE%_points.txt}_article.txt"
         EPISODE=$(basename "$FILE" | grep -oE '[0-9]+')
 
-        # Check if the txt file already exists
-        if [ ! -e "$TXT_FILE" ]; then
-            # Run the summarise script
+        # Retry articles left empty by a previous failed run.
+        if [ ! -s "$TXT_FILE" ]; then
             echo "Writing article for episode $EPISODE to $TXT_FILE"
-            $SCRIPT_DIR/GenerateArticleOpenAI.py "$DIR" "$EPISODE" > "$TXT_FILE"
-#        else
-#            echo "Skipping, $TXT_FILE already exists."
+            TEMP_FILE=$(mktemp "${TXT_FILE}.XXXXXX") || exit "$?"
+            if "$SCRIPT_DIR/GenerateArticleOpenAI.py" "$DIR" "$EPISODE" > "$TEMP_FILE" &&
+                mv -f -- "$TEMP_FILE" "$TXT_FILE"; then
+                continue
+            fi
+            rm -f -- "$TEMP_FILE"
+            exit 1
         fi
     fi
 done

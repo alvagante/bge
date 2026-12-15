@@ -19,26 +19,25 @@ fi
 
 #BGE_DIR="/Users/al/Library/CloudStorage/OneDrive-Personal/BGE"
 BGE_DIR="/home/al/rclone/onedrive/BGE"
-GIT_DIR=$(git rev-parse --show-toplevel)
+GIT_DIR=$(git rev-parse --show-toplevel) || exit "$?"
 EPISODES_DIR="${BGE_DIR}/Episodes"
 SCRIPT_DIR="${GIT_DIR}/bin"
+
+if [[ -z "${VIRTUAL_ENV:-}" && -x "$GIT_DIR/.venv/bin/python3" ]]; then
+    export PATH="$GIT_DIR/.venv/bin:$PATH"
+fi
 
 # Function to highlight text in bold
 bold() {
     echo -e "\033[1m$1\033[0m"
 }
 
-bold "Converting MP4 files to timebolted MP4 files in $EPISODES_DIR"
-$SCRIPT_DIR/ConvertMP4toMP4Timebolted.sh "$EPISODES_DIR"
-
-bold "Converting timebolted MP4 files to MP3 files in $EPISODES_DIR"
-$SCRIPT_DIR/ConvertTimeboltedfromMP4toMP3.sh "$EPISODES_DIR"
-
-#bold "Converting MP4 files to MP3 files in $EPISODES_DIR"
-#$SCRIPT_DIR/ConvertfromMP4toMP3.sh "$EPISODES_DIR"
+bold "Converting episode MP4 files to MP3 files in $EPISODES_DIR"
+bash "$SCRIPT_DIR/ConvertfromMP4toMP3.sh" "$EPISODES_DIR" "$GIT_DIR/assets/texts" || exit "$?"
 
 bold "Converting MP3 files to TXT files in $EPISODES_DIR"
-$SCRIPT_DIR/ConvertTimeboltedfromMP3toTXT.sh "$EPISODES_DIR" "$GIT_DIR/assets/texts"
+"$SCRIPT_DIR/ConvertTimeboltedfromMP3toTXT.sh" "$EPISODES_DIR" "$GIT_DIR/assets/texts" || exit "$?"
+bash "$SCRIPT_DIR/ConvertfromMP3toTXT.sh" "$EPISODES_DIR" "$GIT_DIR/assets/texts" || exit "$?"
 
 bold "Get YouTube data in $EPISODES_DIR"
 $SCRIPT_DIR/GenerateYouTubeData.sh "$EPISODES_DIR" "$GIT_DIR/assets/texts"
@@ -50,7 +49,7 @@ bold "Extracting hashtags from summary TXT files in ${GIT_DIR}/assets/texts"
 $SCRIPT_DIR/GenerateHashtags.sh "${GIT_DIR}/assets/texts"
 
 bold "Generating OpenAI articles in $GIT_DIR/assets/texts/"
-$SCRIPT_DIR/GenerateArticlesOpenAI.sh "$GIT_DIR/assets/texts"
+"$SCRIPT_DIR/GenerateArticlesOpenAI.sh" "$GIT_DIR/assets/texts" || exit "$?"
 
 bold "Generating Claude articles in $GIT_DIR/assets/texts/"
 $SCRIPT_DIR/GenerateArticlesClaude.sh "$GIT_DIR/assets/texts"
