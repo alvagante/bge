@@ -1,0 +1,13 @@
+# Non fidarti di chi ti dà ragione: Zero Trust Cognitivo
+
+Il tuo assistente AI è gentile. Troppo.
+
+Ti risponde senza esitare, ti dà ragione con grazia e non ti contraddice mai davvero. Sembra un collega brillante, ma è uno specchio con un buon ufficio stampa. Narciso, almeno, doveva chinarsi sullo stagno. A noi lo stagno risponde in prosa impeccabile.
+
+Nella puntata 128 della Brigata dei Geek Estinti, **Alessandro Franceschi** guida **Max Guadagnoli** e gli altri ospiti (**Simone Vigevano**, **Francesco Fullone** e **Marco Guardigli** compaiono tra i nomi della puntata) dentro una domanda scomoda: che cosa succede quando la fluenza diventa il nostro unico criterio di verità?
+
+## Dai server alla corteccia prefrontale
+
+Lo Zero Trust nasce nella sicurezza informatica con un principio brutale: *never trust, always verify*. Nessun dispositivo è innocente per default, nessuna rete è "interna" per diritto divino. Reagan lo diceva con più stile, citando un proverbio russo: *fidati, ma verifica*.
+
+La puntata porta questo principio fuori dai data center e dentro la testa. Il perimetro da proteggere non è più la rete aziendale ma il n

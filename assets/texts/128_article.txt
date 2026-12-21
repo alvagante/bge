@@ -1,0 +1,15 @@
+# Zero Trust Cognitivo: non fidarti della risposta solo perché suona bene
+
+Un tempo il computer aveva il buon gusto di rispondere con un errore incomprensibile. Oggi ci parla con sicurezza, organizza il caos in elenchi impeccabili e, quando sbaglia, spesso lo fa con la stessa eleganza con cui ci dà ragione. La fluenza è diventata un’interfaccia. L’affidabilità, invece, resta da verificare.
+
+Nell’episodio 128 della **Brigata dei Geek Estinti**, Alessandro Franceschi esplora con Max Guadagnoli, Simone Vigevano, Francesco Fullone e Marco Guardigli un’idea tanto semplice quanto scomoda: portare lo **Zero Trust** fuori dall’infrastruttura e dentro la conversazione con l’intelligenza artificiale.
+
+Nella sicurezza informatica, il principio invita a non concedere fiducia implicita e a verificare continuamente. Applicato alla cognizione, diventa una disciplina: mettere in discussione tanto le risposte della macchina quanto le domande e le convinzioni di chi la interroga. Non per trasformare ogni prompt in un interrogatorio parlamentare, ma per evitare che una risposta plausibile venga promossa automaticamente a conoscenza.
+
+Qui entra in scena la **frizione**. Parola impopolare in un’industria ossessionata dall’esperienza senza attriti. Eppure una buona resistenza può costringerci a esplicitare le ipotesi, cercare fonti, considerare alternative. Un assistente che annuisce sempre è piacevole come un collega che approva ogni idea: fino al giorno in cui bisogna farla funzionare.
+
+La puntata affronta anche la metacognizione: come usare l’AI per esaminare passaggi, incertezze e possibili errori. Senza confondere una spiegazione ben formulata con una finestra trasparente sul funzionamento interno del modello. Anche l’autocritica automatica può essere convincente. E, naturalmente, sbagliata.
+
+La questione non riguarda solo la produttività individuale. Progettazione responsabile, apprendimento, relazioni sociali e sostenibilità entrano nello stesso circuito: le scelte degli sviluppatori influenzano il comportamento dei sistemi, quelle degli utenti determinano come vengono adottati e verificati. L’AI può aiutarci ad affrontare problemi complessi e a imparare meglio; può anche rendere più rapida la delega del giudizio, proprio mentre ci illude di averlo esercitato.
+
+Il futuro della collaborazione uomo-macchina non dipende soltanto da risposte più veloci. Dipende dalla nostra capacità di conservare una domanda in più, soprattutto quando tutto sembra già perfettamente chiaro.

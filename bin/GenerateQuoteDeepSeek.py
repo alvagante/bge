@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 import sys
 import os
-from openai import OpenAI
+import httpx
+from openai import APIConnectionError, APIStatusError, OpenAI
 
 source_dir = sys.argv[1]
 episode = sys.argv[2]
@@ -24,51 +25,64 @@ messages = [
 ]
 
 
-# Local Inference lmstudio
-# base_url = "http://localhost:1234/v1"
-# api_key = "lm-studio"
-# model = "unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF"
-
-# Local Inference Ollama
-#base_url = "http://localhost:11434/v1"
-#api_key = os.environ['HUGGINGFACE_API_KEY']
-#model = "deepseek-r1:latest"
-
-# Nvidia Build Inference
-#base_url = "https://integrate.api.nvidia.com/v1"
-#api_key = os.environ['NVIDIA_API_KEY']
-#model = "deepseek-ai/DeepSeek-R1"
-
-# HuggingFace Inference
-#base_url = "https://huggingface.co/api/inference-proxy/together"
-#api_key = os.environ['HUGGINGFACE_API_KEY']
-#model = "deepseek-ai/DeepSeek-R1"
-
-# DeepSeek Inference
-base_url = "https://api.deepseek.com"
-api_key = os.environ['DEEPSEEK_API_KEY']
-model = "deepseek-reasoner"
-
-client = OpenAI(
-  	base_url=base_url,
-    api_key=api_key,
-)
+timeout = httpx.Timeout(120, connect=5)
 
 
-completion = client.chat.completions.create(
-  model=model,
-  messages=messages,
-  temperature=0.6,
-  top_p=0.7,
-  max_tokens=4096,
-)
+def deepseek(key):
+    with OpenAI(base_url="https://api.deepseek.com", api_key=key,
+                timeout=timeout, max_retries=0) as client:
+        completion = client.chat.completions.create(
+            model="deepseek-reasoner", messages=messages,
+            temperature=0.6, top_p=0.7, max_tokens=4096,
+        )
+    choice = completion.choices[0] if completion.choices else None
+    if not choice or choice.finish_reason != "stop":
+        raise ValueError("incomplete response")
+    return getattr(choice.message, "reasoning_content", None), choice.message.content
 
-reasoning_content = completion.choices[0].message.reasoning_content
-content = completion.choices[0].message.content
-print(reasoning_content)
-print('</think>')
-print(content)
 
-#for chunk in completion:
-#  if chunk.choices[0].delta.content is not None:
-#    print(chunk.choices[0].delta.content, end="")
+def ollama(key):
+    response = httpx.post(
+        "https://ollama.com/api/chat",
+        headers={"Authorization": f"Bearer {key}"},
+        json={
+            "model": "deepseek-v4.1-flash", "messages": messages,
+            "stream": False, "think": True,
+            "options": {"temperature": 0.6, "top_p": 0.7, "num_predict": 4096},
+        },
+        timeout=timeout,
+    )
+    response.raise_for_status()
+    data = response.json()
+    if not data.get("done") or data.get("done_reason") != "stop":
+        raise ValueError("incomplete response")
+    message = data.get("message") or {}
+    return message.get("thinking"), message.get("content")
+
+
+for provider, variable, generate in (
+    ("DeepSeek", "DEEPSEEK_API_KEY", deepseek),
+    ("Ollama Cloud", "OLLAMA_API_KEY", ollama),
+):
+    key = os.getenv(variable)
+    if not key:
+        print(f"Skipping {provider}: {variable} is unset.", file=sys.stderr)
+        continue
+    print(f"Episode {episode}: trying {provider}.", file=sys.stderr)
+    try:
+        reasoning, quote = generate(key)
+        if not isinstance(quote, str) or not quote.strip():
+            raise ValueError("empty quote")
+    except (APIStatusError, httpx.HTTPStatusError) as exc:
+        print(f"{provider} returned HTTP {exc.response.status_code}.", file=sys.stderr)
+    except (APIConnectionError, httpx.RequestError) as exc:
+        print(f"{provider} connection failed ({type(exc).__name__}).", file=sys.stderr)
+    except ValueError:
+        print(f"{provider} returned no complete quote.", file=sys.stderr)
+    else:
+        print(reasoning or "")
+        print("</think>")
+        print(quote.strip())
+        break
+else:
+    sys.exit(f"Episode {episode}: no quote generated. Check API keys and connectivity.")

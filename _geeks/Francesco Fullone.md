@@ -6,6 +6,7 @@ episodi:
 - 116
 - 117
 - 120
+- 128
 layout: geek
 links:
   LinkedIn: https://www.linkedin.com/in/fullo/

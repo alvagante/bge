@@ -8,6 +8,7 @@ fi
 
 # Assign the directory to a variable
 DIR=$1
+status=0
 SCRIPT_DIR=$(dirname "$(realpath "$BASH_SOURCE")")
 
 # Loop through each file in the directory
@@ -48,24 +49,27 @@ for FILE in "$DIR"/*_points.txt; do
         DEEPSEEK_TXT_FILE="${FILE%_points.txt}_quote_deepseek_reasoning.txt"
         EPISODE=$(basename "$FILE" | grep -oE '[0-9]+')
 
-        # Check if the txt file already exists
-        if [ ! -e "$DEEPSEEK_TXT_FILE" ]; then
-            # Run the summarise script
+        # A failed request can leave an empty file from an earlier run.
+        if [ ! -s "$DEEPSEEK_TXT_FILE" ]; then
             echo "Generating a quote with reasoning for episode $EPISODE to $DEEPSEEK_TXT_FILE"
-            $SCRIPT_DIR/GenerateQuoteDeepSeek.py "$DIR" "$EPISODE" > "$DEEPSEEK_TXT_FILE"
-#        else
-#            echo "Skipping, $DEEPSEEK_TXT_FILE already exists."
+            if ! tmp=$(mktemp "$DEEPSEEK_TXT_FILE.XXXXXX") ||
+               ! "$SCRIPT_DIR/GenerateQuoteDeepSeek.py" "$DIR" "$EPISODE" > "$tmp" ||
+               [ ! -s "$tmp" ] || ! mv -- "$tmp" "$DEEPSEEK_TXT_FILE"; then
+                [ -z "$tmp" ] || rm -f -- "$tmp"
+                status=1
+            fi
         fi
 
-        # Generate the file with just the quote
         DEEPSEEK_QUOTE_FILE="${FILE%_points.txt}_quote_deepseek.txt"
-        # Check if the txt file already exists and if DEEPSEEK_TXT_FILE exists and is not empty
-        if [ ! -e "$DEEPSEEK_QUOTE_FILE" ] && [ -s "$DEEPSEEK_TXT_FILE" ]; then
-          # Extract from $DEEPSEEK_TXT_FILE only the text after the string </reason>
-          echo "Generating quote only file for episode $EPISODE to $DEEPSEEK_QUOTE_FILE"
-          sed -n '/<\/think>/,$p' "$DEEPSEEK_TXT_FILE" | sed '1d' > "$DEEPSEEK_QUOTE_FILE"
+        if [ ! -s "$DEEPSEEK_QUOTE_FILE" ] && [ -s "$DEEPSEEK_TXT_FILE" ]; then
+            echo "Generating quote only file for episode $EPISODE to $DEEPSEEK_QUOTE_FILE"
+            if quote=$(sed '1,/^<\/think>$/d' "$DEEPSEEK_TXT_FILE") && [[ "$quote" =~ [^[:space:]] ]]; then
+                printf '%s\n' "$quote" > "$DEEPSEEK_QUOTE_FILE" || status=1
+            else
+                echo "No quote found in $DEEPSEEK_TXT_FILE" >&2
+                status=1
+            fi
         fi
-
 
         ## LLAMA
         # Construct the name of the llama txt file
@@ -85,3 +89,4 @@ for FILE in "$DIR"/*_points.txt; do
 
     fi
 done
+exit "$status"
