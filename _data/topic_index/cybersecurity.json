@@ -695,16 +695,16 @@
    "mentions": 8,
    "moments": [
     {
-     "t": 184,
-     "time": "0:03:04",
-     "chapter": "Sigla: Hai perfettamente ragione",
+     "t": 188,
+     "time": "0:03:08",
+     "chapter": "Che cos'è lo Zero Trust Cognitivo",
      "before": "…perché? E quindi puntata 128 della Brigata de Gek Estti. Parliamo di ",
      "match": "zero trust",
      "after": " cognitivo e per chi non lo sapesse Max, che cazzo è il zero trust cognitivo? Ma io…"
     },
     {
-     "t": 1338,
-     "time": "0:22:18",
+     "t": 1337,
+     "time": "0:22:17",
      "chapter": "L'AI come venditore perfetto e l'isolamento",
      "before": "…missile. Punto. Ok. Ora, perché in questa relazione, tornando allo ",
      "match": "zero trust",
@@ -727,16 +727,16 @@
      "after": " cognitivo io ce ne metto un altro a scatola cinese che però ne ho parlato pure al…"
     },
     {
-     "t": 4971,
-     "time": "1:22:51",
+     "t": 4970,
+     "time": "1:22:50",
      "chapter": "Metacognizione e il modello che si sente in colpa",
      "before": "…processo. Quindi quella frizione di cui parlavo nel concetto di ",
      "match": "zero trust",
      "after": " cognitivo sta proprio nel generare questo meccanismo, ossia un reciproco meccanismo di…"
     },
     {
-     "t": 7412,
-     "time": "2:03:32",
+     "t": 7411,
+     "time": "2:03:31",
      "chapter": "Giro finale: consigli pratici e saluti",
      "before": "…una sua chiusa, una sua considerazione, magari anche in ottica del ",
      "match": "zero trust",

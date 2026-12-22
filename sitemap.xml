@@ -32,6 +32,12 @@ layout: null
 <priority>0.6</priority>
 </url>
 {% endfor %}
+{% assign bot_pages = site.pages | where_exp: "page", "page.url contains '/bot/'" %}{% for bot in bot_pages %}
+<url>
+<loc>{{ site.url }}{{ bot.url }}</loc>
+<priority>0.6</priority>
+</url>
+{% endfor %}
 {% for episode in site.episodes %}
 <url>
 <loc>{{ site.url }}{{ episode.url }}</loc>
