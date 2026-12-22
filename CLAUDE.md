@@ -5,7 +5,7 @@
 This is the Italian-language website and content pipeline for the **La Brigata dei
 Geek Estinti** podcast.
 
-- The main application is a Jekyll 4.3 site. `_episodes/` and `_geeks/` are the
+- The main application is a Jekyll 4.4 site. `_episodes/` and `_geeks/` are the
   two output collections; `_layouts/`, `_includes/`, `css/`, and `assets/`
   implement the site.
 - `bin/` contains Python and shell utilities for turning recordings and YouTube
