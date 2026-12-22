@@ -1,0 +1,36 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazioni"
+- t: 253
+  time: "0:04:13"
+  title: "IT nel mondo finanziario: come è evoluto nel tempo"
+- t: 619
+  time: "0:10:19"
+  title: "CDC Kafka per l'offload dal mainframe"
+- t: 1355
+  time: "0:22:35"
+  title: "Risorse computazionali e professionalità IT"
+- t: 1588
+  time: "0:26:28"
+  title: "Direttive di Banca d'Italia e BCE e cambiamento"
+- t: 1905
+  time: "0:31:45"
+  title: "Dalle banche al metaverso"
+- t: 2459
+  time: "0:40:59"
+  title: "Neuralink, interfacce, nuove tecnologie e smart working"
+- t: 3171
+  time: "0:52:51"
+  title: "Public cloud e SaaS in ambito bancario"
+- t: 4050
+  time: "1:07:30"
+  title: "DevOps, CI/CD, continuous compliance e tempi dei change"
+- t: 4867
+  time: "1:21:07"
+  title: "Platform engineering e stato delle infrastrutture"
+- t: 5260
+  time: "1:27:40"
+  title: "Configuration management e anticipazione Puppet vs Ansible"
+- t: 6266
+  time: "1:44:26"
+  title: "Temi per le prossime puntate e saluti"

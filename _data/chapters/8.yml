@@ -1,0 +1,42 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro: la demo Elevated in 4 KB e le presentazioni"
+- t: 390
+  time: "0:06:30"
+  title: "Cosa si intende per architettura del software"
+- t: 865
+  time: "0:14:25"
+  title: "L'architettura è un costrutto sociale"
+- t: 1110
+  time: "0:18:30"
+  title: "Stratificazioni geologiche e riscritture da zero"
+- t: 1662
+  time: "0:27:42"
+  title: "La legge di Conway e la sua inversione"
+- t: 2014
+  time: "0:33:34"
+  title: "La storia di Multiplan e la telemetria Ferrari"
+- t: 2455
+  time: "0:40:55"
+  title: "Evoluzione delle architetture software"
+- t: 3155
+  time: "0:52:35"
+  title: "Java, JVM e linguaggi di scripting"
+- t: 3908
+  time: "1:05:08"
+  title: "Persistenza dei dati, come è cambiata"
+- t: 4077
+  time: "1:07:57"
+  title: "Carriera da programmatore: da dove iniziare"
+- t: 4540
+  time: "1:15:40"
+  title: "No Code, Prompt Engineer e ChatGPT"
+- t: 5059
+  time: "1:24:19"
+  title: "No code: nulla di nuovo?"
+- t: 5644
+  time: "1:34:04"
+  title: "Il futuro delle architetture"
+- t: 6315
+  time: "1:45:15"
+  title: "Considerazioni finali e saluti"

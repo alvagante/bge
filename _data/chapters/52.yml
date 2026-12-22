@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazione degli ospiti"
+- t: 280
+  time: "0:04:40"
+  title: "I bias nelle IA: le prime esperienze"
+- t: 925
+  time: "0:15:25"
+  title: "Dati, riconoscimento facciale e immagini"
+- t: 1680
+  time: "0:28:00"
+  title: "Non solo dati: obiettivi, algoritmi e testing"
+- t: 2407
+  time: "0:40:07"
+  title: "Conseguenze: lavoro, deepfake, algoritmi e leggi"
+- t: 3175
+  time: "0:52:55"
+  title: "Dual use, fine della verità e formazione"
+- t: 3661
+  time: "1:01:01"
+  title: "Cosa può cambiare le cose: educazione, costi e società"
+- t: 4728
+  time: "1:18:48"
+  title: "Esempi di immagini generate: rampe e disabilità"
+- t: 5157
+  time: "1:25:57"
+  title: "Dataset, prompt, limiti e trasparenza dei modelli"
+- t: 6355
+  time: "1:45:55"
+  title: "Black box e modelli surrogati"
+- t: 6589
+  time: "1:49:49"
+  title: "Rilasciare in fretta o testare di più?"
+- t: 6910
+  time: "1:55:10"
+  title: "L'umano nel loop e i sistemi critici"
+- t: 7415
+  time: "2:03:35"
+  title: "Guida autonoma e dilemmi etici"
+- t: 7738
+  time: "2:08:58"
+  title: "Gruppi minorizzati, disabilità e normalità"
+- t: 8707
+  time: "2:25:07"
+  title: "Considerazioni finali e saluti"

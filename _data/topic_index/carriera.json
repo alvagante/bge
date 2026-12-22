@@ -1,0 +1,281 @@
+{
+ "name": "Lavoro e carriera nell'IT",
+ "area": "Lavoro e società",
+ "dedicated": 3,
+ "others": 4,
+ "episodes": {
+  "2": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 3019,
+     "time": "0:50:19",
+     "chapter": "Neuralink, interfacce, nuove tecnologie e smart working",
+     "before": "…no il discorso era per esempio io avevo fatto un'esperienza di ",
+     "match": "Smart Working",
+     "after": " anni fa tipo la Giornata Nazionale dello Smart Working cose del genere ed è stata una…"
+    }
+   ]
+  },
+  "30": {
+   "dedicated": true,
+   "mentions": 69,
+   "moments": [
+    {
+     "t": 244,
+     "time": "0:04:04",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…e Professional Joker perché sono tra quelli che pensano che fare ",
+     "match": "job hopping",
+     "after": " sia dovuto e doveroso della it in generale perché comunque è un modo di affrontare…"
+    },
+    {
+     "t": 1316,
+     "time": "0:21:56",
+     "chapter": "Com'è cambiato il recruiting e il lavoro del recruiter",
+     "before": "…assunto per cercare lavoro per accettare tutto quello che è un ",
+     "match": "recruiter",
+     "after": " ti possa offrire perché le tecniche che stanno utilizzando Adesso sono le tecniche anni…"
+    },
+    {
+     "t": 1998,
+     "time": "0:33:18",
+     "chapter": "Com'è cambiato il recruiting e il lavoro del recruiter",
+     "before": "…corso per i tecnici quindi un corso di formazione tecnico per i Tech ",
+     "match": "recruiter",
+     "after": " poi oggi pomeriggio Spagna Sarà ridevano però vorremmo fare una roba del genere infatti…"
+    },
+    {
+     "t": 2935,
+     "time": "0:48:55",
+     "chapter": "Freelance, flessibilità e partite IVA",
+     "before": "…del lavoro cioè sul LinkedIn quanti annunci ci sono per finte ",
+     "match": "partita IVA",
+     "after": " che non sono partite IVA Ma tu schiavo ti pago a partita IVA Perché così non ci pago le…"
+    },
+    {
+     "t": 3520,
+     "time": "0:58:40",
+     "chapter": "Freelance, flessibilità e partite IVA",
+     "before": "…ma da neanche sviluppatore worker che non si cercano tantissime ",
+     "match": "partite IVA",
+     "after": " se non per specifici casi si cerca tantissimo Un po' di vento un po' di ventole per…"
+    },
+    {
+     "t": 5401,
+     "time": "1:30:01",
+     "chapter": "Uscire dalla comfort zone e fare rete nelle community",
+     "before": "…tutti i giorni arriva una persona e dice Ragazzi mi ha contattato il ",
+     "match": "recruiter",
+     "after": " dell'azienda x oppure sto facendo l'iter di colloquio nell'azienda X te fine di questa…"
+    },
+    {
+     "t": 6243,
+     "time": "1:44:03",
+     "chapter": "Lavorare per l'estero e da remoto",
+     "before": "…in Germania e della stessa cosa nell'Italia Tu oggi lavori con la ",
+     "match": "partita IVA",
+     "after": " oppure passi tramite Rimet del quello sbagliato ho lavorato con aziende del paese in cui…"
+    },
+    {
+     "t": 6969,
+     "time": "1:56:09",
+     "chapter": "Trasferte e presenza dal cliente",
+     "before": "…10 15 anni 20 anni per cui questo rapporto un po' più vicino col ",
+     "match": "recruiter",
+     "after": " è servito poi sono cioè i suoi quattro risata ti ripeto sei un giorno io avrò la mia…"
+    }
+   ]
+  },
+  "32": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 365,
+     "time": "0:06:05",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…un freelancer a tempo pieno ormai da 6 anni ehm quindi sono ",
+     "match": "lavoro da remoto",
+     "after": " prima del covid questo è diventato un po' il mio beige che così che fa colore ehm ho…"
+    },
+    {
+     "t": 6105,
+     "time": "1:41:45",
+     "chapter": "Stipendi: Italia, Germania e Svizzera",
+     "before": "…è un po' più alto parlare di un remoto in casa Per non parlare di un ",
+     "match": "full remote",
+     "after": " in casa esatto questo vai tu sei un Digital Nomad No no io non lavoro ancora purtroppo…"
+    },
+    {
+     "t": 6260,
+     "time": "1:44:20",
+     "chapter": "Stipendi: Italia, Germania e Svizzera",
+     "before": "…nazionale deve tener conto anche di questo ovviamente però il il ",
+     "match": "lavoro da remoto",
+     "after": " lo lo si vede lo si sente già solo cambiando regione a Milano non vado a fare la…"
+    },
+    {
+     "t": 6422,
+     "time": "1:47:02",
+     "chapter": "Lavoro remoto e vita da nomade digitale",
+     "before": "…Appunto eh si occupano solo di datori di lavoro che permettono il ",
+     "match": "Full remote",
+     "after": " quindi non è più necessario come prima essere per forza un freelance con la partita IVA…"
+    },
+    {
+     "t": 6724,
+     "time": "1:52:04",
+     "chapter": "Lavoro remoto e vita da nomade digitale",
+     "before": "…quello che conta di più è poter scegliere quindi l'essere ",
+     "match": "full remote",
+     "after": " mi permette di dire Magari adesso andiamo a farci un mese in montagna troviamo la…"
+    }
+   ]
+  },
+  "38": {
+   "dedicated": true,
+   "mentions": 0,
+   "moments": []
+  },
+  "43": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1158,
+     "time": "0:19:18",
+     "chapter": "Layoff, mercato del lavoro IT e stipendi",
+     "before": "…la serenità e ci si allontana quanto più possibile anche dal minimo ",
+     "match": "Burnout",
+     "after": " nei confronti di qualsiasi cosa che possa accadere al loro e quindi leof eh…"
+    },
+    {
+     "t": 1339,
+     "time": "0:22:19",
+     "chapter": "Layoff, mercato del lavoro IT e stipendi",
+     "before": "…Rientro fra quelli che hanno colto l'occasione del che offre il ",
+     "match": "lavoro da remoto",
+     "after": " chiaramente di di fare questo passaggio iniziare a lavorare per aziende estere e come me…"
+    },
+    {
+     "t": 6800,
+     "time": "1:53:20",
+     "chapter": "Burnout, stress e lavoro non pagato",
+     "before": "…magari in azienda o avete sentito di persone che hanno sofferto di ",
+     "match": "Burnout",
+     "after": " soprattutto nel periodo post covid O magari anche all'interno del periodo di covid e…"
+    }
+   ]
+  },
+  "59": {
+   "dedicated": true,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 492,
+     "time": "0:08:12",
+     "chapter": "Tornereste in Italia? Stipendi, tasse e motivazioni",
+     "before": "…la chiamano edman Sack zzp comunque qualcosa che è una un una ",
+     "match": "partita IVA",
+     "after": " tutto sommato quindi per motivi economici principalmente Sì sarebbe stupido a livello…"
+    },
+    {
+     "t": 1063,
+     "time": "0:17:43",
+     "chapter": "Difficoltà e consigli: casa, burocrazia e lingua",
+     "before": "…a livello di burocrazia è molto semplice Molto lineare anche alla ",
+     "match": "partita IVA",
+     "after": " ad esempio non ho un commercialista faccio tutto da solo senza problemi non Non è…"
+    },
+    {
+     "t": 4021,
+     "time": "1:07:01",
+     "chapter": "Titubanze prima di partire, lavoro e inglese",
+     "before": "…domani dipende un poco più che altro come al solito da Come si fa il ",
+     "match": "recruiting",
+     "after": " se inizi Come qualsiasi che viene qua con LinkedIn o con le varie agenzie grosse Non…"
+    },
+    {
+     "t": 6288,
+     "time": "1:44:48",
+     "chapter": "Il lavoro IT all'estero: straordinari, orari e on call",
+     "before": "…per la gente dire No io lavoro da qua a qua con il lavoro con il ",
+     "match": "lavoro da remoto",
+     "after": " Smart Working Più che altro è diventato che ognuno si gestisce il suo tempo ma c'è molta…"
+    },
+    {
+     "t": 6893,
+     "time": "1:54:53",
+     "chapter": "Il lavoro IT all'estero: straordinari, orari e on call",
+     "before": "…in ufficio da noi del gruppo storico perché poi avendo iniziato a ",
+     "match": "lavorare da remoto",
+     "after": " non non sono più in contatto con quello che è diventata la mia azienda Adesso sono 200…"
+    },
+    {
+     "t": 8732,
+     "time": "2:25:32",
+     "chapter": "Cosa si impara all'estero, doppia imposizione e SPID",
+     "before": "…magari ha dei pezzi di cose da pagare in Italia Assolutamente sì ",
+     "match": "partita IVA",
+     "after": " da chiudere in Italia e partita IVA aperta poi qui però pagata a metà perché comunque…"
+    }
+   ]
+  },
+  "121": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4465,
+     "time": "1:14:25",
+     "chapter": "Come farsi assumere: progetti, filtri ATS e networking",
+     "before": "…Sì, però cioè se si fa fatica comunque arrivare a quel confronto con ",
+     "match": "Recruiter",
+     "after": " perché ormai cioè Figure Junior ne stan chiedendo sempre meno o perlomeno ne chiedono,…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Marco Foco",
+   "count": 3
+  },
+  {
+   "name": "Ervis Jace",
+   "count": 2
+  },
+  {
+   "name": "Luciano Fiandesio",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "criptovalute",
+   "name": "Criptovalute e blockchain"
+  },
+  {
+   "slug": "formazione-junior",
+   "name": "Formazione e junior"
+  },
+  {
+   "slug": "configuration-management",
+   "name": "Configuration management"
+  },
+  {
+   "slug": "supply-chain",
+   "name": "Supply chain, SBOM e vulnerabilità"
+  },
+  {
+   "slug": "java",
+   "name": "Java e JVM"
+  },
+  {
+   "slug": "devops",
+   "name": "DevOps"
+  }
+ ]
+}

@@ -1,0 +1,808 @@
+{
+ "name": "Cybersecurity",
+ "area": "Sicurezza",
+ "dedicated": 8,
+ "others": 10,
+ "episodes": {
+  "5": {
+   "dedicated": true,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 97,
+     "time": "0:01:37",
+     "chapter": "Intro e presentazioni",
+     "before": "…subito con le presentazioni Vai Gianluca Boccacci mi occupo di ",
+     "match": "Sicurezza Informatica",
+     "after": " perché si chiamava così quando ho iniziato io vent'anni fa quindi lo sarebbe Security…"
+    },
+    {
+     "t": 193,
+     "time": "0:03:13",
+     "chapter": "DevSecOps: dal penetration test all'automazione",
+     "before": "…vengo offensiva la cura stesso di i servizi ben conosciuti come i ",
+     "match": "penetration test",
+     "after": " e comunque sono attività questo stand alone che vengono fatte sempre su richiesta…"
+    },
+    {
+     "t": 309,
+     "time": "0:05:09",
+     "chapter": "DevSecOps: dal penetration test all'automazione",
+     "before": "…rivedere e finisco a rivedere me stesso vedere il mio approccio alla ",
+     "match": "Sicurezza Informatica",
+     "after": " capire appunto Security non può avvenire appunto con un test deve stare All'inizio dei…"
+    },
+    {
+     "t": 1439,
+     "time": "0:23:59",
+     "chapter": "Non tutti i test di sicurezza si possono automatizzare",
+     "before": "…che potrebbero essere non ottimali no parliamo vogliamo di web ",
+     "match": "penetration test",
+     "after": " usare soltanto un tool e la cosa più inefficiente che poi fare ti può dare dei falsi…"
+    },
+    {
+     "t": 3165,
+     "time": "0:52:45",
+     "chapter": "Fuzzing, resilienza e sicurezza nei contratti",
+     "before": "…nulla resiliente e la stessa cosa è trasferibile anche al tema della ",
+     "match": "Cyber Security",
+     "after": " No per cui Speriamo di non essere attaccati non è una strategia ed è per quello che poi…"
+    },
+    {
+     "t": 4241,
+     "time": "1:10:41",
+     "chapter": "Intrusioni: credenziali e difesa dagli attacchi mirati",
+     "before": "…il suo lavoro se ne esce oppure no nel senso tecnica di fare un ",
+     "match": "penetration test",
+     "after": " che vado proprio al bersaglio grosso No anzi level io Sfido chiunque a resistere non…"
+    },
+    {
+     "t": 4571,
+     "time": "1:16:11",
+     "chapter": "Come si esce da una intrusione?",
+     "before": "…chiesto proprio di provare un pool di quel tipo di girone che fanno ",
+     "match": "penetration test",
+     "after": " automatici che dice che simulano ovviamente intelligenza artificiale e comportamento di…"
+    }
+   ]
+  },
+  "7": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 119,
+     "time": "0:01:59",
+     "chapter": "Intro e presentazioni",
+     "before": "…state negli ultimi 15 anni direttore di sistemi in una impresa di ",
+     "match": "Cyber Security",
+     "after": " e non si può nominare nonché quando mi sono trasferito qui in Spagna e Rho solution…"
+    },
+    {
+     "t": 3656,
+     "time": "1:00:56",
+     "chapter": "Sicurezza: meglio pervasiva e non invasiva",
+     "before": "…quello in pratica l'internet è obbligato a farsi il micro corso di ",
+     "match": "Cyber Security",
+     "after": " mi si spiega che i PDF che scarica ma anche no che nessuno dalla NASA gli chiama il…"
+    }
+   ]
+  },
+  "10": {
+   "dedicated": true,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 24,
+     "time": "0:00:24",
+     "chapter": "Intro e presentazioni",
+     "before": "…diretta sono stata invitata ad Alessandro ed Elia mi occupo di ",
+     "match": "Sicurezza Informatica",
+     "after": " poi anche difendersi da vent'anni e no di più perché ho cominciato nel 2000 quindi 23 e…"
+    },
+    {
+     "t": 1431,
+     "time": "0:23:51",
+     "chapter": "Difendere una PMI e il mito dell'ethical hacker",
+     "before": "…distinguere due profili però Uno è il profilo del l'impiegato della ",
+     "match": "Cyber security",
+     "after": " è la persona affidabile che ha studiato quel parte di Cyber Security sia rete che sia la…"
+    },
+    {
+     "t": 2716,
+     "time": "0:45:16",
+     "chapter": "Una campagna di informazione sulla sicurezza",
+     "before": "…facciamo che tu sei responsabile la campagna per la promozione della ",
+     "match": "sicurezza informatica",
+     "after": " in Italia che cosa dici Dai veloce in qualche punto secco per dire Beh Prima di tutto…"
+    },
+    {
+     "t": 3390,
+     "time": "0:56:30",
+     "chapter": "Soluzioni tecniche e organizzative, zero trust",
+     "before": "…nelle reti che sia un dipendente agli accessi ai dati una filosofia ",
+     "match": "zero Trust",
+     "after": " dice che ogni volta che c'è da un dato devo validare utenza molto perché ci sarà…"
+    },
+    {
+     "t": 3710,
+     "time": "1:01:50",
+     "chapter": "Cloud: sicurezza delegata e dove stanno i dati",
+     "before": "…noi stiamo ancora no a pensare vecchi computer c'è anche fare un ",
+     "match": "penetration test",
+     "after": " in un Cloud dove ti condurrà è diverso e assume delle connotazioni diverse ed edifici…"
+    },
+    {
+     "t": 6076,
+     "time": "1:41:16",
+     "chapter": "Dopo l'incidente: formazione e protezione dei PC",
+     "before": "…che da un punto di vista metodologico spesso tutti tutti molti Cioè ",
+     "match": "penetration test",
+     "after": " rettile vengono fatti anche in assenza di difesa esterne al sistema stesso perché è…"
+    },
+    {
+     "t": 6501,
+     "time": "1:48:21",
+     "chapter": "I trend su minacce e rischi",
+     "before": "…e di come potrebbe evolvere in prospettiva tutto il mondo della ",
+     "match": "Cyber Security",
+     "after": " delle minacce i rischi e tutto quanto c'è qualcosa secondo voi che potrebbe cambiare…"
+    }
+   ]
+  },
+  "27": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1062,
+     "time": "0:17:42",
+     "chapter": "FOSDEM, Puppet, grafica 3D, Operations e DevOps",
+     "before": "…e poi altro argomento che a me interessa sempre e la sicurezza ",
+     "match": "Sicurezza Informatica",
+     "after": " si è declinato nel corso degli anni in diversi modi Quindi inevitabilmente anche la…"
+    },
+    {
+     "t": 1583,
+     "time": "0:26:23",
+     "chapter": "Cybersecurity, social network e reverse engineering",
+     "before": "…grazie per esserci poi di cosa abbiamo parlato puntate successive ",
+     "match": "Cyber Security",
+     "after": " e anche qui abbiamo come spessore Per quanto mi riguarda Ed eccoci qua puntata del nello…"
+    },
+    {
+     "t": 1713,
+     "time": "0:28:33",
+     "chapter": "Cybersecurity, social network e reverse engineering",
+     "before": "…voce e vediamo se la cosa è sostenibile e puntata decima quindi su ",
+     "match": "Cyber Security",
+     "after": " con i Vet Martino e Domenico ed Elia anche qui parecchi argomenti interessanti anche un…"
+    }
+   ]
+  },
+  "40": {
+   "dedicated": true,
+   "mentions": 22,
+   "moments": [
+    {
+     "t": 155,
+     "time": "0:02:35",
+     "chapter": "Intro e presentazioni degli ospiti",
+     "before": "…hors che Eccoli qua che organizzano il Cyber hat forum un evento di ",
+     "match": "Cyber Security",
+     "after": " e quindi parlerò soprattutto di quello di cui mi occupo io la parte offensive perfetto…"
+    },
+    {
+     "t": 332,
+     "time": "0:05:32",
+     "chapter": "Le professioni nel mondo della sicurezza",
+     "before": "…e tutto quello che ne concerne poi ci sono gli ingegneri della ",
+     "match": "Sicurezza Informatica",
+     "after": " che sono quelli che invece disegnano i sistemi in un'ottica di sicurezza Poi ci sono i…"
+    },
+    {
+     "t": 430,
+     "time": "0:07:10",
+     "chapter": "Le professioni nel mondo della sicurezza",
+     "before": "…oggi il è talmente che variegato il mondo che occuparsi Ecco di ",
+     "match": "Cyber Security",
+     "after": " Bisogna guardarla sempre a 360° No sicuramente un una cosa giusta che ha detto Domenico…"
+    },
+    {
+     "t": 811,
+     "time": "0:13:31",
+     "chapter": "Le competenze di base per iniziare",
+     "before": "…e si gettano subito in media res e iniziano a lavorare nella ",
+     "match": "Cyber Security",
+     "after": " io da buon vecchio diciamo Eva anche in qualche modo credo che secondo me avere un…"
+    },
+    {
+     "t": 1498,
+     "time": "0:24:58",
+     "chapter": "Passione, professionalità e improvvisati",
+     "before": "…propio X Mi vien da dire forse anche questo sta arrivando nella ",
+     "match": "Cyber Security",
+     "after": " Oggi no ce ne abbiamo tanti di esempi di ragazzi che appunto escono dal chi era che…"
+    },
+    {
+     "t": 2985,
+     "time": "0:49:45",
+     "chapter": "Intelligenza artificiale, WormGPT e rischi",
+     "before": "…perà In generale no E adesso se ne parla tantissimo nella ",
+     "match": "Cyber Security",
+     "after": " poi in particol modo vuoi per motivi di Cali vooi perché effettivamente c'è darne atto…"
+    },
+    {
+     "t": 3678,
+     "time": "1:01:18",
+     "chapter": "Cosa studiare: basi e certificazioni",
+     "before": "…a niente anzi fanno bene Oggi sono anche delle specializzazioni in ",
+     "match": "Cyber Security",
+     "after": " che se uno vuole se le può prendere tramente Fermo restando che la passione la base…"
+    },
+    {
+     "t": 3953,
+     "time": "1:05:53",
+     "chapter": "Associazioni, eventi e community",
+     "before": "…comunque sia persone che si trovano a voler lavorare nel mondo della ",
+     "match": "Cyber Security",
+     "after": " io vengo da dal mondo sistemistico ero un System administrator un consulente Più che…"
+    }
+   ]
+  },
+  "64": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 776,
+     "time": "0:12:56",
+     "chapter": "Dettagli tecnici, stampa italiana e polemiche",
+     "before": "…esperti di continuous integration q& kernel sviluppo kernel e via ",
+     "match": "Cyber Security",
+     "after": " soprattutto Cyber Security proprio sono spuntati come funghi Però fortunatamente…"
+    },
+    {
+     "t": 966,
+     "time": "0:16:06",
+     "chapter": "Dettagli tecnici, stampa italiana e polemiche",
+     "before": "…Remo mai è irrisolvibile Esatto esatto poi per come funziona la ",
+     "match": "Cyber Security",
+     "after": " Cioè alla fine qualcosa lato carnel porca pupazza lo dovrai caricare se vuoi gestire…"
+    },
+    {
+     "t": 1734,
+     "time": "0:28:54",
+     "chapter": "Chi pagherà? Assicurazioni e responsabilità",
+     "before": "…quindi perché devo metterci io persona uomo o testa per gestire la ",
+     "match": "Cyber Security",
+     "after": " ledr il trat analysis eccetera eccetera Quando pago fior di milioni questa azienda…"
+    }
+   ]
+  },
+  "76": {
+   "dedicated": true,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 501,
+     "time": "0:08:21",
+     "chapter": "Intro: reduci da HackInBo e presentazioni",
+     "before": "…si suol dire mi occupo mi sono sempre occupato di sistemistica e di ",
+     "match": "Cyber Security",
+     "after": " questo ultimo periodo sto dilettando principalmente con la compliance la Gap analysis e…"
+    },
+    {
+     "t": 1684,
+     "time": "0:28:04",
+     "chapter": "Articolo 23, comma 22 e DORA",
+     "before": "…qua di tecnico non c'è nulla Qui si tratta di portare il cuore della ",
+     "match": "Cyber Security",
+     "after": " non più nel reparto it sotto il Ced Come lo vogliamo chiamare tutti i nomi che siamo…"
+    },
+    {
+     "t": 2277,
+     "time": "0:37:57",
+     "chapter": "Articolo 23, comma 22 e DORA",
+     "before": "…perché diventi un fornitore Specialmente se sei un fornitore di ",
+     "match": "Cyber Security",
+     "after": " che è una consulenza non è un servizio Ma sei sempre un fornitore Eti Sì in qualche modo…"
+    },
+    {
+     "t": 2505,
+     "time": "0:41:45",
+     "chapter": "AI e ingegneria sociale",
+     "before": "…non ha mai smesso di essere uno degli strumenti più potenti nella ",
+     "match": "Cyber Security",
+     "after": " e l'intelligenza artifici son 40 anni l'intelligenza artificiale dà un grandane aiuto…"
+    },
+    {
+     "t": 3500,
+     "time": "0:58:20",
+     "chapter": "Come è cambiato il lavoro di chi fa sicurezza",
+     "before": "…e rapportato alla sicurezza Cioè mentre una volta c'era chi faceva ",
+     "match": "Cyber Security",
+     "after": " adesso non c'è più chi fa Cyber Security o fai Blue Team o fai W Team o fai Red Team o…"
+    },
+    {
+     "t": 3952,
+     "time": "1:05:52",
+     "chapter": "Come è cambiato il lavoro di chi fa sicurezza",
+     "before": "…sono milioni di Meme sul il barattolino con le monetine budget for ",
+     "match": "Cyber Security",
+     "after": " before incident e poi il tavolo pieno di soldi eh ma non è problema Il problema è è di…"
+    },
+    {
+     "t": 4410,
+     "time": "1:13:30",
+     "chapter": "Le vignette di Franco e le infrastrutture di attacco",
+     "before": "…no molti di dei colleghi che lavorano e non esisteva il mondo ",
+     "match": "Cyber Security",
+     "after": " quindi inevitabilmente anagraficamente molti di quelli che lavorano oggi nel mondo della…"
+    },
+    {
+     "t": 5354,
+     "time": "1:29:14",
+     "chapter": "AI, vendor e cybercrime: le prove con ChatGPT",
+     "before": "…Cyber Crime è per nostra incapacità No dico nostra del mondo della ",
+     "match": "Cyber Security",
+     "after": " etica diciamo per nostra incapacità eh in capacità anche di convincere chi ha i cordoni…"
+    }
+   ]
+  },
+  "81": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 178,
+     "time": "0:02:58",
+     "chapter": "Gli ospiti e cos'è il prompt hacking",
+     "before": "…da Massimo e Buonasera a tutti eh sono Massimo bozza e mi occupo di ",
+     "match": "Cyber Security",
+     "after": " nello specifico di sicurezza di prodotto grandissimo Maurizio Buonasera a tutti Maurizio…"
+    },
+    {
+     "t": 326,
+     "time": "0:05:26",
+     "chapter": "Gli ospiti e cos'è il prompt hacking",
+     "before": "…su cui bisogna lavorare che è molto differente da quello che è la ",
+     "match": "Cyber Security",
+     "after": " product Security diciamo propriamente standard diciamo Ecco e quindi ancora dare una…"
+    },
+    {
+     "t": 709,
+     "time": "0:11:49",
+     "chapter": "Jailbreak, guardrail e trucchi di offuscamento",
+     "before": "…vi dico anche diciamo una cosa carina che mi è capitata durante un ",
+     "match": "penetration test",
+     "after": " e successivamente potreste anche utilizzare un modo diciamo un un hijack per fare anche…"
+    },
+    {
+     "t": 3718,
+     "time": "1:01:58",
+     "chapter": "Backdoor e inquinamento delle fonti",
+     "before": "…Cioè se se le le ragioni con quello che per noi fino ad oggi è stato ",
+     "match": "Cyber Security",
+     "after": " teoricamente tante cose di etica per esempio non appartengono al al dominio della Cyber…"
+    },
+    {
+     "t": 5482,
+     "time": "1:31:22",
+     "chapter": "Pentest di un LLM: dal bug alla statistica",
+     "before": "…finché non non cap iamo che bisogna shiftare di paradigma cioè fare ",
+     "match": "pen test",
+     "after": " su questo tipologia di di oggetti non è come fare pen test su una web app non è come…"
+    },
+    {
+     "t": 6670,
+     "time": "1:51:10",
+     "chapter": "Agenti, rischio e fiducia digitale",
+     "before": "…penseranno approfonditamente Ecco sì sì sì è l'eterno dilemma della ",
+     "match": "Cyber Security",
+     "after": " in generale non è solo lei ecco Sì sì perché siamo sempre lì alla fine parliamo della…"
+    }
+   ]
+  },
+  "82": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 333,
+     "time": "0:05:33",
+     "chapter": "Intro e presentazioni: Legolas e il Digital Security Festival",
+     "before": "…e che guarda te che caso strano fa consulenza nel campo della ",
+     "match": "sicurezza informatica",
+     "after": " e dell'informatica in generale sono anche l'alfiere del probabilmente l'ultimo…"
+    },
+    {
+     "t": 1520,
+     "time": "0:25:20",
+     "chapter": "Timbri e burocrazia: il rischio dell'adempimento",
+     "before": "…siamo in Italia all'italiana la nis2 rischia di trasformare la ",
+     "match": "Sicurezza Informatica",
+     "after": " che non è solo quello per semplificare in burocrazia amministrazione firme documenti…"
+    },
+    {
+     "t": 2796,
+     "time": "0:46:36",
+     "chapter": "Supply chain, fornitori e partite IVA",
+     "before": "…favore il risultato dei tuoi vulnerability Assessment Dov'è il tuo ",
+     "match": "Cyber Security",
+     "after": " Risk plan e hanno iniziato a chiedergli e improvvisamente qu hanno detto Ma scusami ma…"
+    },
+    {
+     "t": 4321,
+     "time": "1:12:01",
+     "chapter": "Chi è già a posto e il cloud: se il provider brucia",
+     "before": "…neanche un problema Dove sono i tuoi vulnerability Assessment il tuo ",
+     "match": "penetration test",
+     "after": " quando l'hai fatto l'ultima volta la tua rete di monitoraggio Come'è fatta ok e E allora…"
+    },
+    {
+     "t": 6609,
+     "time": "1:50:09",
+     "chapter": "Esperti, tariffe e da dove partire",
+     "before": "…hanno più o meno fatto tutte quante tutte le problematiche di di ",
+     "match": "Sicurezza Informatica",
+     "after": " e hanno pensato che improvvisamente Tutto quanto questo gli cade sul gruppone oggi ok…"
+    },
+    {
+     "t": 6884,
+     "time": "1:54:44",
+     "chapter": "Esperti, tariffe e da dove partire",
+     "before": "…Ma avete mai fatto un vulnerability Assessment non dico un ",
+     "match": "penetration test",
+     "after": " dico un vulnerability ass una Cri per andare a vedere che cosa di vostro c'è dentro il…"
+    }
+   ]
+  },
+  "87": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 267,
+     "time": "0:04:27",
+     "chapter": "Intro: Cyber Warfare con Orlowski, Guardigli e Serra",
+     "before": "…sicurezza noi veramente sempre a volte mi vendono come esperto di ",
+     "match": "cyber security",
+     "after": " ma non lo sono ho grandissimi amici che sono anche amici vostri che sono grandissimi…"
+    },
+    {
+     "t": 505,
+     "time": "0:08:25",
+     "chapter": "Intro: Cyber Warfare con Orlowski, Guardigli e Serra",
+     "before": "…con la mia azienda, Tomer, e occasionalmente mi occupo anche di ",
+     "match": "cyber security",
+     "after": ", probabilmente in contesto enterprise, facendo delle analisi in genere post mortem ad…"
+    },
+    {
+     "t": 1488,
+     "time": "0:24:48",
+     "chapter": "Social engineering e perimetro aziendale",
+     "before": "…tantissimo, non c'è neanche bisogno di... Tu puoi fare tutto il ",
+     "match": "pen test",
+     "after": " che vuoi, Guido, tutto il pen test che vuoi, però alla fine c'entra la gara. Quando è…"
+    }
+   ]
+  },
+  "90": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 2246,
+     "time": "0:37:26",
+     "chapter": "Fonti a pagamento, GDPR e due diligence",
+     "before": "…usano e appannaggia un po' di tutti. Però lo importiamo a livello di ",
+     "match": "sicurezza informatica",
+     "after": ", anche a livello cyber, principalmente dal mondo anglosassone. E una precisazione…"
+    },
+    {
+     "t": 7643,
+     "time": "2:07:23",
+     "chapter": "OSINT Italia, awareness e risorse online",
+     "before": "…OSINT metto e qui ho più o meno tutto lo scibile disponibile sulla ",
+     "match": "cyber security",
+     "after": ". Cioè tutti i link che rimandano a tutta una serie di piattaforme che sostanzialmente…"
+    },
+    {
+     "t": 8838,
+     "time": "2:27:18",
+     "chapter": "Prossima puntata e saluti",
+     "before": "…sicurezza e dove magari si va un po' come dire la versione pro della ",
+     "match": "sicurezza informatica",
+     "after": " per Casalinga e Voghera quindi possiamo fare la sicurezza informatica per il che cazzo…"
+    }
+   ]
+  },
+  "91": {
+   "dedicated": true,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 237,
+     "time": "0:03:57",
+     "chapter": "Sigla e apertura",
+     "before": "…ha fatto entrare e c'erano questi bei signori qui che parlavano di ",
+     "match": "sicurezza informatica",
+     "after": ". Ciao Maurizio. Ciao Domenico, ciao Andrea. Ciao Emiliano, belli come delle statue…"
+    },
+    {
+     "t": 586,
+     "time": "0:09:46",
+     "chapter": "Wi-Fi pubblico e reti malevole",
+     "before": "…sempre nella situazione peggiore, anche mentalmente, nel caso della ",
+     "match": "sicurezza informatica",
+     "after": ". Cioè, sempre mettersi nella situazione di è tutto insicuro, tutte le mie applicazioni…"
+    }
+   ]
+  },
+  "93": {
+   "dedicated": true,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 311,
+     "time": "0:05:11",
+     "chapter": "Apertura e NIS2",
+     "before": "…dicendo che stanno arrivando le PEC della CN, l'Agenzia per la... ",
+     "match": "sicurezza informatica",
+     "after": " alle varie aziende per dire o comunicare che sono dentro il perimetro del MIS-II e…"
+    },
+    {
+     "t": 6467,
+     "time": "1:47:47",
+     "chapter": "Red, blue e purple team",
+     "before": "…infatti mi ricordo sempre tantissimi anni fa uno dei pochi casi di ",
+     "match": "penetration test",
+     "after": " dove non stavamo per uscire dopo tentativi da un cliente perché questo cliente qua più…"
+    },
+    {
+     "t": 7935,
+     "time": "2:12:15",
+     "chapter": "Eventi di cybersecurity in Italia",
+     "before": "…sicurezza sì Comunque ci sono diversi… Ci sono tanti eventi sulla ",
+     "match": "cyber security",
+     "after": ", per fortuna, rispetto a una volta dove praticamente non ce n'erano. Per non parlare poi…"
+    }
+   ]
+  },
+  "97": {
+   "dedicated": true,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 4594,
+     "time": "1:16:34",
+     "chapter": "Zero Trust",
+     "before": "…ci rendono la vita migliore. SAS Dust, C del Secops e quant'altro e ",
+     "match": "Zero Trust",
+     "after": " non dovrebbe essere la soluzione di tutti i problemi, però in realtà i problemi ce ne…"
+    },
+    {
+     "t": 4707,
+     "time": "1:18:27",
+     "chapter": "Zero Trust",
+     "before": "…VPN e avevamo accesso totale a quante più rotte possibili. Ora ",
+     "match": "Zero Trust",
+     "after": " parte dall'assunto che hai segmentazione della rete in piedi. I servizi si parlano in un…"
+    },
+    {
+     "t": 4969,
+     "time": "1:22:49",
+     "chapter": "Zero Trust",
+     "before": "…dove la sicurezza è stata fatta con tutti i crismi, con tutti i ",
+     "match": "zero trust",
+     "after": " o non zero trust, comunque eh Sì. Allora, ho trovato assolutamente direi che l' Allora,…"
+    }
+   ]
+  },
+  "112": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1490,
+     "time": "0:24:50",
+     "chapter": "Efficienza, Telegram e marketplace resilienti",
+     "before": "…soprattutto nel settore in cui lavoriemo noi. Quindi quello della ",
+     "match": "sicurezza informatica",
+     "after": " è sempre più difficile difendersi da persone che già erano geniali prima. Oggi hanno in…"
+    },
+    {
+     "t": 4280,
+     "time": "1:11:20",
+     "chapter": "Accesso fisico, perimetro e NIS 2",
+     "before": "…E allora invece purtroppo bisogna prendere in considerazione che la ",
+     "match": "sicurezza informatica",
+     "after": " deve cambiare marcia, esattamente come ha cambiato marcia tutto ciò che facciamo oggi…"
+    },
+    {
+     "t": 6529,
+     "time": "1:48:49",
+     "chapter": "Difendersi con l'AI, Mythos e AGI",
+     "before": "…risolve un problema che sarebbe enorme. Il rischio in cyber di tipo ",
+     "match": "cyber security",
+     "after": " blocca le aziende, toglie posti di lavoro, cancella fatturato, porta il fallimento, cioè…"
+    }
+   ]
+  },
+  "118": {
+   "dedicated": true,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 65,
+     "time": "0:01:05",
+     "chapter": "Sigla",
+     "before": "…Sando di OT, frequenze nell'aria. Roma 26, la notte straordinaria. ",
+     "match": "Cyber Security",
+     "after": ", passione community, prendi la tenda, c'è spazio per le tue skill sotto le stelle codice…"
+    },
+    {
+     "t": 2312,
+     "time": "0:38:32",
+     "chapter": "Igiene personale: agenti, MCP e OpenClaw",
+     "before": "…ci deve accedere\". Va fatta una un bilanciamento come al solito, una ",
+     "match": "sicurezza informatica",
+     "after": ". \"Chi sei, cosa fai? Il gioco ne vale la candela\". Esatto. Concetto dello zero trust…"
+    }
+   ]
+  },
+  "120": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 507,
+     "time": "0:08:27",
+     "chapter": "PHP2Shell: cos'è, PHP Foundation e risorse limitate",
+     "before": "…delle infrastrutture critiche e che andavano spesi nell'ottica di ",
+     "match": "cyber security",
+     "after": " aggiornamento di tutti quelli che sono i mattoncini fondanti del del delle…"
+    },
+    {
+     "t": 4728,
+     "time": "1:18:48",
+     "chapter": "Buona Fede: segnalare vulnerabilità senza rischi legali",
+     "before": "…ma non autorizzato esplicitamente perché ovviamente se si fa un ",
+     "match": "penetration test",
+     "after": " con firmate tutte le le carte per dire io ti autorizzo a farlo, quello è tutto un altro…"
+    },
+    {
+     "t": 4834,
+     "time": "1:20:34",
+     "chapter": "Buona Fede: segnalare vulnerabilità senza rischi legali",
+     "before": "…poi te le rivendi. Cioè un conto è come in un'attività di ",
+     "match": "penetration test",
+     "after": ". Io arrivo a a determinati punti dell'azienda o determinate informazioni, ma poi quelle…"
+    },
+    {
+     "t": 5100,
+     "time": "1:25:00",
+     "chapter": "Buona Fede: segnalare vulnerabilità senza rischi legali",
+     "before": "…allora parti già che è un po' come quando fai un'attività di ",
+     "match": "penetration test",
+     "after": " che inizia a loggare tutto, logghi le scelle, fai screenshot e addirittura registri…"
+    }
+   ]
+  },
+  "128": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 184,
+     "time": "0:03:04",
+     "chapter": "Sigla: Hai perfettamente ragione",
+     "before": "…perché? E quindi puntata 128 della Brigata de Gek Estti. Parliamo di ",
+     "match": "zero trust",
+     "after": " cognitivo e per chi non lo sapesse Max, che cazzo è il zero trust cognitivo? Ma io…"
+    },
+    {
+     "t": 1338,
+     "time": "0:22:18",
+     "chapter": "L'AI come venditore perfetto e l'isolamento",
+     "before": "…missile. Punto. Ok. Ora, perché in questa relazione, tornando allo ",
+     "match": "zero trust",
+     "after": " cognitivo, io mi pongo, tento di pormi su una terza strada perché eh c'è un'evidenza e…"
+    },
+    {
+     "t": 1621,
+     "time": "0:27:01",
+     "chapter": "Fare domande: il confronto socratico",
+     "before": "…più a prescindere. Si ritorna un po' nello zero nei concetti di ",
+     "match": "zero trust",
+     "after": " e altro. Tant'è che il mio approccio all'utilizzo li uso tanto eh lei e la uso per…"
+    },
+    {
+     "t": 2122,
+     "time": "0:35:22",
+     "chapter": "Relazione interspecifica tra biologico e sintetico",
+     "before": "…più considerare un oggetto. Ecco perché all'interno del concetto di ",
+     "match": "zero trust",
+     "after": " cognitivo io ce ne metto un altro a scatola cinese che però ne ho parlato pure al…"
+    },
+    {
+     "t": 4971,
+     "time": "1:22:51",
+     "chapter": "Metacognizione e il modello che si sente in colpa",
+     "before": "…processo. Quindi quella frizione di cui parlavo nel concetto di ",
+     "match": "zero trust",
+     "after": " cognitivo sta proprio nel generare questo meccanismo, ossia un reciproco meccanismo di…"
+    },
+    {
+     "t": 7412,
+     "time": "2:03:32",
+     "chapter": "Giro finale: consigli pratici e saluti",
+     "before": "…una sua chiusa, una sua considerazione, magari anche in ottica del ",
+     "match": "zero trust",
+     "after": " cognitivo, anche come dire \"Max io voglio consigli pratici, tra virgolette direttive,…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Maurizio Siracusa",
+   "count": 7
+  },
+  {
+   "name": "Domenico Martini",
+   "count": 6
+  },
+  {
+   "name": "Andrea Urbani",
+   "count": 4
+  },
+  {
+   "name": "Marco Guardigli",
+   "count": 3
+  },
+  {
+   "name": "Elia Pinto",
+   "count": 2
+  },
+  {
+   "name": "Francesco Fullone",
+   "count": 2
+  },
+  {
+   "name": "Gianluca Boccacci",
+   "count": 2
+  },
+  {
+   "name": "Michaela Odderoli",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "phishing",
+   "name": "Phishing e truffe"
+  },
+  {
+   "slug": "ransomware",
+   "name": "Ransomware"
+  },
+  {
+   "slug": "privacy",
+   "name": "Privacy e GDPR"
+  },
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  },
+  {
+   "slug": "password",
+   "name": "Password e autenticazione"
+  },
+  {
+   "slug": "supply-chain",
+   "name": "Supply chain, SBOM e vulnerabilità"
+  }
+ ]
+}

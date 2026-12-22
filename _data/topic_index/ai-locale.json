@@ -1,0 +1,456 @@
+{
+ "name": "IA in locale e Colibrì",
+ "area": "Intelligenza artificiale",
+ "dedicated": 3,
+ "others": 5,
+ "episodes": {
+  "67": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 8343,
+     "time": "2:19:03",
+     "chapter": "LM Studio, modelli locali e ultime parole",
+     "before": "…video da Gaming è possibile utilizzare un'applicazione che si chiama ",
+     "match": "LM studio",
+     "after": " LM studio e provare di questi modelli direttamente sul proprio computer non o One…"
+    },
+    {
+     "t": 8583,
+     "time": "2:23:03",
+     "chapter": "LM Studio, modelli locali e ultime parole",
+     "before": "…effettivamente bello C'è un sacco di roba che sta venendo fuori ",
+     "match": "o lama",
+     "after": " lama file LM studio poi anche tutto questo chatter di invidia fare i chatbox in locale…"
+    }
+   ]
+  },
+  "77": {
+   "dedicated": false,
+   "mentions": 13,
+   "moments": [
+    {
+     "t": 978,
+     "time": "0:16:18",
+     "chapter": "Modelli in locale: Ollama, LM Studio, llamafile",
+     "before": "…energetico mi piacerebbe trovare un modo carino no io ho visto ",
+     "match": "LM studio",
+     "after": " e confy ai Devo guardarci dentro quelle cose lì Sono matte e o sei matto e io non ho le…"
+    },
+    {
+     "t": 1121,
+     "time": "0:18:41",
+     "chapter": "Modelli in locale: Ollama, LM Studio, llamafile",
+     "before": "…Vediamo se ce la faccio per chi Magari non ha mai fatto parliamo di ",
+     "match": "modelli in locale",
+     "after": " LM studio è questa cosa qua eh l'altra alternativa che io conosco Eh quindi questi sono…"
+    },
+    {
+     "t": 1273,
+     "time": "0:21:13",
+     "chapter": "Modelli in locale: Ollama, LM Studio, llamafile",
+     "before": "…ed è diciamo ha una velocità abbastanza buona per quanto riguarda ",
+     "match": "modelli locali",
+     "after": " Adesso io sto lavorando c'ho lo stream aperto è un computer questo è un computer…"
+    },
+    {
+     "t": 1403,
+     "time": "0:23:23",
+     "chapter": "Modelli in locale: Ollama, LM Studio, llamafile",
+     "before": "…le pagine web gli dai un indirizzo Lo Passa direttamente in un ",
+     "match": "ai locale",
+     "after": " e butta fuori un riassunto del del sito volevo provare a vedere se era possibile…"
+    },
+    {
+     "t": 1520,
+     "time": "0:25:20",
+     "chapter": "Modelli in locale: Ollama, LM Studio, llamafile",
+     "before": "…dei video di YouTube quello ce l'ho Eh sì ce ne sono utilizza un ",
+     "match": "ai locale",
+     "after": " sempre quello il discorso sto sto cercando di fare cose che lavorino con un ai locale…"
+    },
+    {
+     "t": 1646,
+     "time": "0:27:26",
+     "chapter": "Modelli in locale: Ollama, LM Studio, llamafile",
+     "before": "…One e e Cloud Sonnet sono talmente AV che non puoi farne senza no i ",
+     "match": "modelli locali",
+     "after": " per quanto siano avanzati per quanto no magari si fa girare anche un 8b o o più non…"
+    },
+    {
+     "t": 1861,
+     "time": "0:31:01",
+     "chapter": "Voice Mode, computer use e agenti",
+     "before": "…ai che si sta delineando e bello lo use case di Alessandro per i ",
+     "match": "modelli locali",
+     "after": " AG giurare censure e limitazioni Bisogna vedere se te le fanno aggirare perché poi il…"
+    },
+    {
+     "t": 7036,
+     "time": "1:57:16",
+     "chapter": "Fra due anni: Voice Mode e robot domestici",
+     "before": "…sarà lo facciamo già adesso in qualche modo no con i nostri ",
+     "match": "modelli locali",
+     "after": " che abbiamo visto prima sarà sempre più passibile quindi no computer Vision capire il…"
+    }
+   ]
+  },
+  "81": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 3171,
+     "time": "0:52:51",
+     "chapter": "Il modello migliore, fine tuning e privacy",
+     "before": "…esatto la parte divertente è quella senza limitazioni o lavorare con ",
+     "match": "modelli locali",
+     "after": " Come dicevamo prima perché un con tutto quello che puoi usare on se te lo metti in…"
+    },
+    {
+     "t": 7687,
+     "time": "2:08:07",
+     "chapter": "Open source, modelli cinesi e privacy in azienda",
+     "before": "…e e niente di altre cose in realtà adesso sto lavorando molto con ",
+     "match": "modelli in locale",
+     "after": " per smontarli tra di loro e sto facendo un po' di cose con alcuni modelli senza censure…"
+    },
+    {
+     "t": 8015,
+     "time": "2:13:35",
+     "chapter": "Codice aziendale, LM Studio, Cline e Continue",
+     "before": "…maizo che dicevi che è uno dei migliori per il codice che vedo su ",
+     "match": "LM studio",
+     "after": " lo puoi appunto è scaricabile Intanto ti chiederei quale da prendere di modello da a GF…"
+    }
+   ]
+  },
+  "83": {
+   "dedicated": false,
+   "mentions": 13,
+   "moments": [
+    {
+     "t": 3306,
+     "time": "0:55:06",
+     "chapter": "LLM in locale, Continue e LSP",
+     "before": "…proliferando gli strumenti per usare i modelli... LLM in locale, ",
+     "match": "LM Studio",
+     "after": ", Mist, Ollama e quant'altri. Vogliamo parlare, visto che sono molto, secondo me,…"
+    },
+    {
+     "t": 3849,
+     "time": "1:04:09",
+     "chapter": "LLM in locale, Continue e LSP",
+     "before": "…si chiama continue e questo plugin tu lo puoi usare per collegarti a ",
+     "match": "modelli locali",
+     "after": " oltre che modelli pubblici e questo poi ti fai la il co-pilot del caso però la simpatica…"
+    },
+    {
+     "t": 4079,
+     "time": "1:07:59",
+     "chapter": "LLM in locale, Continue e LSP",
+     "before": "…questo. Language server program. Server protocol, sì. Allora, Misti ",
+     "match": "o Lama",
+     "after": ", già che ci siamo fatti mettere LM Studio. Che bella l'intelligenza artificiale,…"
+    }
+   ]
+  },
+  "103": {
+   "dedicated": true,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 105,
+     "time": "0:01:45",
+     "chapter": "Intro: Michele Sciabarrà e Marco Guardigli",
+     "before": "…puntata 103 della Brigata di Gekstinti. Ci ritroviamo per parlare di ",
+     "match": "Local AI",
+     "after": ". implementazioni, casi d'uso, quando serve, quando non serve farla e usarla e lo…"
+    },
+    {
+     "t": 200,
+     "time": "0:03:20",
+     "chapter": "Intro: Michele Sciabarrà e Marco Guardigli",
+     "before": "…e e cloud allo stesso tempo sono inevitabilmente applicazione di ",
+     "match": "AI privata",
+     "after": " e quindi diciamo che il mercato ci ha trascinato in quella direzione, poi abbiamo…"
+    },
+    {
+     "t": 572,
+     "time": "0:09:32",
+     "chapter": "Cos'è l'AI privata: dati, cloni digitali e controllo",
+     "before": "…perché effettivamente qualcosina Allora, punto di partenza per me l'",
+     "match": "AI privata",
+     "after": " non è l'inferenza e basta. Per me l'I privata è sostanzialmente prima di tutto…"
+    },
+    {
+     "t": 1271,
+     "time": "0:21:11",
+     "chapter": "Cos'è l'AI privata: dati, cloni digitali e controllo",
+     "before": "…prodotti e una serie di funzioni che ti consentono di utilizzare dei ",
+     "match": "modelli locali",
+     "after": " all'interno di engine e poi con una serie di prompt predefiniti abbiamo creato delle…"
+    },
+    {
+     "t": 1776,
+     "time": "0:29:36",
+     "chapter": "GPU, memoria unificata, NPU e TPU",
+     "before": "…a condividere qualcosa, eh le logiche cardine e che stan dietro una ",
+     "match": "local AI",
+     "after": " e i software anche che cosa si usa sostanzialmente a e per fare che cosa? Ehm allora…"
+    },
+    {
+     "t": 3051,
+     "time": "0:50:51",
+     "chapter": "Mainframe o personal computer: AI pubblica o privata",
+     "before": "…che puoi fare solo quello che altri ti autorizzano a fare. Avere una ",
+     "match": "AI privata",
+     "after": ", a parte che ci sono molti casi d'uso che grazie a Dio sono quelli di cui ci ci…"
+    },
+    {
+     "t": 3286,
+     "time": "0:54:46",
+     "chapter": "Modelli piccoli, verticali e a basso consumo",
+     "before": "…i modelli in cloud non sono paragli. È vero, ma perché? Perché i ",
+     "match": "modelli locali",
+     "after": " sono istruiti con lo stesso modo dei modelli grandi che praticamente gli si dà…"
+    },
+    {
+     "t": 3746,
+     "time": "1:02:26",
+     "chapter": "Domanda dalla chat: determinismo e quantizzazione",
+     "before": "…determinismo in ambienti mission critical? Cioè, proprio parlando di ",
+     "match": "local AI",
+     "after": ", di modelli locali che fanno cose su magari sistemi industriali e quant'altro, eh la…"
+    }
+   ]
+  },
+  "114": {
+   "dedicated": true,
+   "mentions": 60,
+   "moments": [
+    {
+     "t": 46,
+     "time": "0:00:46",
+     "chapter": "Sigla",
+     "before": "…codice scritto in Che fa volare i colossi sul tuo PC. È il volo di ",
+     "match": "Colibri",
+     "after": ". Colibri. I grandi modelli si accendono qui. Pochi token al secondo, ma è pura magia.…"
+    },
+    {
+     "t": 470,
+     "time": "0:07:50",
+     "chapter": "Come nasce Colibrì: un gioco diventato progetto",
+     "before": "…fa. Qu no sì tre più o meno tre settimane fa. Tre tre settimane fa ",
+     "match": "Colibri",
+     "after": " non esisteva praticamente. No, assolutamente. Tre settimane e mezzo fa non esisteva…"
+    },
+    {
+     "t": 756,
+     "time": "0:12:36",
+     "chapter": "Che cos'è Colibrì",
+     "before": "…altri. Come se permetto di scrivere qualcuno chiede scrive che cos'è ",
+     "match": "Colibrì",
+     "after": ", così e ci spiega per chi non dovesse saperlo di cosa stiamo parlando. Io allora poi lo…"
+    },
+    {
+     "t": 2941,
+     "time": "0:49:01",
+     "chapter": "Integrazioni, supporto hardware e prova di Michele",
+     "before": "…facendo qualche cosa per rendere più facile la vita di chi fa l'",
+     "match": "LM studio",
+     "after": " di turno, la Open Web UI di turno, per per far sì che supportino anche colibrì o è auto…"
+    },
+    {
+     "t": 4177,
+     "time": "1:09:37",
+     "chapter": "Supercalcolo, AI locale e uso asincrono",
+     "before": "…contatto diretto con Cineca e se può interessare se può interessare ",
+     "match": "Colibrì",
+     "after": ", senza dubbio. Io penso mi fate una chiacchierata e se trovate una forma di convergenza…"
+    },
+    {
+     "t": 4917,
+     "time": "1:21:57",
+     "chapter": "Domande dalla chat",
+     "before": "…dire, infatti è bellissima da questo punto di vista. La comunità di ",
+     "match": "Colibri",
+     "after": " è totalmente aperta, chiunque è il benvenuto, è una comunità nella quale si è giusto che…"
+    },
+    {
+     "t": 5390,
+     "time": "1:29:50",
+     "chapter": "Domande dalla chat",
+     "before": "…ci abbia 29 collaboratori e ha fatto il 99,99 del codice. Lui invece ",
+     "match": "Colibri",
+     "after": ", essendo così modulare c'ha collaboratori e tanti pezzi separati che, insomma, ci si…"
+    },
+    {
+     "t": 6584,
+     "time": "1:49:44",
+     "chapter": "Vincenzo si racconta: errori, community e Rust",
+     "before": "…la mia vita, la programmazione potesse cambiare la mia vita. Ehm, ",
+     "match": "Colibrì",
+     "after": " è stato l'ultima volta che l'ho resistito, è stato un glitch nel mio universo. È stato…"
+    }
+   ]
+  },
+  "122": {
+   "dedicated": true,
+   "mentions": 49,
+   "moments": [
+    {
+     "t": 72,
+     "time": "0:01:12",
+     "chapter": "Sigla",
+     "before": "…da lì dentro al circuito. Il battito forte di un sogno inseguito. ",
+     "match": "Colibri",
+     "after": " sopra la corrente rompi gli schemi nella nostra mente. Live demo scintille nel display.…"
+    },
+    {
+     "t": 465,
+     "time": "0:07:45",
+     "chapter": "Tre mesi dopo: più stelle, più modelli",
+     "before": "…da supportare continuamente e questo è stata la cosa che ha portato ",
+     "match": "Colibri",
+     "after": " da un monomodello a supportare fino a 13 modelli adesso tra i più importanti, ma anche i…"
+    },
+    {
+     "t": 961,
+     "time": "0:16:01",
+     "chapter": "Visualizzazione e System One: modelli decisionali",
+     "before": "…fare tutta la cosa hai sputato l'output direttamente tagliata a metà ",
+     "match": "colibrì",
+     "after": ", quindi diciamo che è un mezzo colibrì che produce l'outputo. Sì, descritto descritto…"
+    },
+    {
+     "t": 1171,
+     "time": "0:19:31",
+     "chapter": "La nuova interfaccia, i server di test e il grant di Vercel",
+     "before": "…o cosa non si dice o bla bla bla. Eh, mi è capitato di scrivere di ",
+     "match": "Colibrì",
+     "after": " e mi capita un post di Killermo Roch, il Versel, il CEO di Versel che ogni tot fa un gr…"
+    },
+    {
+     "t": 2499,
+     "time": "0:41:39",
+     "chapter": "Cosa sono gli esperti (MoE) e la demo su CPU",
+     "before": "…in questo caso è un un nuovo riferimento di inferenza per ",
+     "match": "colibrì",
+     "after": " che è RAM RAM CPU, GPU che lavorano insieme in questo caso. Quindi lo scambio è tra RAM…"
+    },
+    {
+     "t": 3034,
+     "time": "0:50:34",
+     "chapter": "Installazione, uso con gli agenti e come contribuire",
+     "before": "…qua c'è riferimento delle chat, in questo caso poi le varie ",
+     "match": "colibri",
+     "after": " o bla bla bla. Abbiamo fatto anche riferimento a un po' un po' di divertentismo ce lo…"
+    },
+    {
+     "t": 3623,
+     "time": "1:00:23",
+     "chapter": "Lumabri, Colibrì in cluster, e l'idea di startup",
+     "before": "…era eventualmente avere una specie di cluster di colibr, cioè un ",
+     "match": "colibri",
+     "after": " distribuito, via rete. Esiste, esiste, esiste. E si chiama Lumabri. Il Lumabri. Sì, il…"
+    },
+    {
+     "t": 3969,
+     "time": "1:06:09",
+     "chapter": "Lumabri, Colibrì in cluster, e l'idea di startup",
+     "before": "…anche cluster di data center perché possono sfruttare la capacità di ",
+     "match": "colibri",
+     "after": " in cluster con Lumabri. E questo è un progetto abbastanza interessante che stiamo…"
+    }
+   ]
+  },
+  "125": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1395,
+     "time": "0:23:15",
+     "chapter": "Controllo, paragone col nucleare e permessi agli agenti",
+     "before": "…riattacco anch'io. Adesso questa cosa dei modelli di frontiera e dei ",
+     "match": "modelli locali",
+     "after": " che ciascuno si sviluppa come uno sfigato nella cameretta mi sembrano due cose…"
+    },
+    {
+     "t": 5353,
+     "time": "1:29:13",
+     "chapter": "Dalla chat: modelli locali contro modelli di frontiera",
+     "before": "…eh l'ha fatto. Diceva Luciano eh fra la differenza fra i ",
+     "match": "modelli locali",
+     "after": " di frontiera abissale e diventa più costoso avere hardware che permette di avere modelli…"
+    },
+    {
+     "t": 5822,
+     "time": "1:37:02",
+     "chapter": "Dalla chat: modelli locali contro modelli di frontiera",
+     "before": "…quello. Sì. Poi oh, non escludiamo non cioè anche già adesso alcuni ",
+     "match": "modelli locali",
+     "after": " fanno per fare un sacco di lavori cioè per fare bene Diciamo che il rischio è che…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Marco Guardigli",
+   "count": 3
+  },
+  {
+   "name": "Michele Sciabarrà",
+   "count": 3
+  },
+  {
+   "name": "Carlo Sacchi",
+   "count": 2
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 2
+  },
+  {
+   "name": "Marco Foco",
+   "count": 2
+  },
+  {
+   "name": "Maurizio Siracusa",
+   "count": 2
+  },
+  {
+   "name": "Vincenzo Fornaro",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "gpu",
+   "name": "GPU e NVIDIA"
+  },
+  {
+   "slug": "llm",
+   "name": "Modelli linguistici (LLM)"
+  },
+  {
+   "slug": "vibe-coding",
+   "name": "Vibe coding e IA per il codice"
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT e OpenAI"
+  },
+  {
+   "slug": "claude",
+   "name": "Claude e Anthropic"
+  },
+  {
+   "slug": "c-cpp",
+   "name": "C e C++"
+  }
+ ]
+}

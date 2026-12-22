@@ -22,6 +22,16 @@ layout: null
 <loc>{{ site.url }}/media/</loc>
 <priority>0.7</priority>
 </url>
+<url>
+<loc>{{ site.url }}/temi/</loc>
+<priority>0.7</priority>
+</url>
+{% for topic in site.topics %}
+<url>
+<loc>{{ site.url }}{{ topic.url }}</loc>
+<priority>0.6</priority>
+</url>
+{% endfor %}
 {% for episode in site.episodes %}
 <url>
 <loc>{{ site.url }}{{ episode.url }}</loc>

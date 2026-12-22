@@ -1,0 +1,506 @@
+{
+ "name": "Accessibilità e disabilità",
+ "area": "Software",
+ "dedicated": 3,
+ "others": 6,
+ "episodes": {
+  "29": {
+   "dedicated": true,
+   "mentions": 44,
+   "moments": [
+    {
+     "t": 50,
+     "time": "0:00:50",
+     "chapter": "Si riparte: presentazioni",
+     "before": "…strani, Sono una persona non vedente e mi occupo di tecnologia, ",
+     "match": "accessibilità",
+     "after": ". Ampli un po' la presentazione rispetto a prima, magari la cambiamo anche un attimo.…"
+    },
+    {
+     "t": 2238,
+     "time": "0:37:18",
+     "chapter": "IA e due mondi che non si parlano",
+     "before": "…un buon risultato di compressione facendo l'analogia informatica, ",
+     "match": "accessibilità",
+     "after": ", digital divide e conoscenza appunto delle esigenze prima di tutto, quindi parliamo di…"
+    },
+    {
+     "t": 3246,
+     "time": "0:54:06",
+     "chapter": "Se poteste decidere voi: cultura e PIL",
+     "before": "…di vita quando massimo prima ha parlato di condizione è perché la ",
+     "match": "disabilità",
+     "after": " è una condizione nell'arco della della propria vita ma bisogna quindi pensare a tutto…"
+    },
+    {
+     "t": 4355,
+     "time": "1:12:35",
+     "chapter": "Barriere, progettazione e leggi da applicare",
+     "before": "…Windows si sta muovendo, sembrerebbe molto Windows 11 va verso l'",
+     "match": "accessibilità",
+     "after": ", implementa molte cose sia già dal quick assist sia ecco mi è venuto in mente proprio…"
+    },
+    {
+     "t": 5099,
+     "time": "1:24:59",
+     "chapter": "Immagini descritte e web accessibile",
+     "before": "…appunto proprio con Michela siamo andati a Ischia a fare un test di ",
+     "match": "accessibilità",
+     "after": " per un albergo e praticamente abbiamo visto che l'albergo era abbastanza messo bene dal…"
+    },
+    {
+     "t": 5635,
+     "time": "1:33:55",
+     "chapter": "Supermercati, strade, trasporti e turismo",
+     "before": "…di benessere. Però Simone forse ha questi numeri, le persone con ",
+     "match": "disabilità",
+     "after": " sono tantissime, per esempio dal punto di vista turistico è un business, se posso…"
+    },
+    {
+     "t": 6370,
+     "time": "1:46:10",
+     "chapter": "Etica dell'IA ed empatia",
+     "before": "…è quello che hanno imparato. ma esattamente come il discorso dell'",
+     "match": "accessibilità",
+     "after": " dove non si vedono i fruitori del target sull'accessibilità e sono molti di più di…"
+    },
+    {
+     "t": 6801,
+     "time": "1:53:21",
+     "chapter": "Saluti",
+     "before": "…un accenno entriamo come ospiti per un accenno sul discorso dell'",
+     "match": "accessibilità",
+     "after": " perché tanto trasversale non per forza il pippone di due ore come oggi sulla solo…"
+    }
+   ]
+  },
+  "52": {
+   "dedicated": false,
+   "mentions": 32,
+   "moments": [
+    {
+     "t": 210,
+     "time": "0:03:30",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…manager con varie altre professionalità che si occupano proprio di ",
+     "match": "accessibilità",
+     "after": " e inclusione per turismo e aziende come servizi di consulenze Outsourcing Grazie…"
+    },
+    {
+     "t": 318,
+     "time": "0:05:18",
+     "chapter": "I bias nelle IA: le prime esperienze",
+     "before": "…serviva generare delle immagini anche per il lavoro quindi in ambito ",
+     "match": "disabilità",
+     "after": " e non mi era venuto in mente prima di farlo e sono rimasto abbastanza basito Eh si…"
+    },
+    {
+     "t": 1785,
+     "time": "0:29:45",
+     "chapter": "Non solo dati: obiettivi, algoritmi e testing",
+     "before": "…conto che sono un privilegiato da uomo bianco occidentale senza ",
+     "match": "disabilità",
+     "after": " almeno per ora eterosessuale di una religione maggioritaria io di bias sulla mia pelle…"
+    },
+    {
+     "t": 1933,
+     "time": "0:32:13",
+     "chapter": "Non solo dati: obiettivi, algoritmi e testing",
+     "before": "…è un bene Finalmente dopo decenni che sentivo che chi aveva una ",
+     "match": "disabilità",
+     "after": " si lamentava chi apparteneva a una minoranza particolare si lamentava e non veniva…"
+    },
+    {
+     "t": 2123,
+     "time": "0:35:23",
+     "chapter": "Non solo dati: obiettivi, algoritmi e testing",
+     "before": "…vengono testati questi sistemi vengono testati da persone con ",
+     "match": "disabilità",
+     "after": " o tutti quanti possono camminare perché se tutti possono camminare poi fanno come me che…"
+    },
+    {
+     "t": 4592,
+     "time": "1:16:32",
+     "chapter": "Cosa può cambiare le cose: educazione, costi e società",
+     "before": "…una domanda tecnica perché ci sono alcuni Bers è come il discorso ",
+     "match": "disabilità",
+     "after": " cioè la disabilità Palese può essere un po' più semplice perché ha ha spopolato…"
+    },
+    {
+     "t": 4911,
+     "time": "1:21:51",
+     "chapter": "Esempi di immagini generate: rampe e disabilità",
+     "before": "…del genere Qui addirittura questo ha Cre Eh beh qui ha creato la ",
+     "match": "disabilità",
+     "after": " Nel senso che non so ce l'avevi prima usi quello scivolo Eh di escer qua prima o poi la…"
+    },
+    {
+     "t": 8194,
+     "time": "2:16:34",
+     "chapter": "Gruppi minorizzati, disabilità e normalità",
+     "before": "…artificiale quando si parla di dati ufficiali Per quanto riguarda la ",
+     "match": "disabilità",
+     "after": " L'unico dato ufficiale è quello delle persone certificate con una disabilità grave o…"
+    }
+   ]
+  },
+  "56": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1903,
+     "time": "0:31:43",
+     "chapter": "Il frontend segue le mode?",
+     "before": "…Esatto E quindi giustamente dall'altra parte c'è si aprono temi di ",
+     "match": "accessibilità",
+     "after": " usabilità e quant'altro che chiaramente sono provengono anche dall'opinione pubblica ok…"
+    },
+    {
+     "t": 5939,
+     "time": "1:38:59",
+     "chapter": "Dieci anni di frontend: ruoli, mobile e Angular",
+     "before": "…cui dare attenzione Cioè ci sono persone che sono specializzate nell'",
+     "match": "accessibilità",
+     "after": " persone che sono specializzate nel design System O banalmente nel nella user Experience…"
+    },
+    {
+     "t": 6115,
+     "time": "1:41:55",
+     "chapter": "Dieci anni di frontend: ruoli, mobile e Angular",
+     "before": "…le esigenze giustamente come diceva Serena entrano in gioco temi di ",
+     "match": "accessibilità",
+     "after": " e quant'altro quindi il fatto che negli ultimi 10 anni Comunque le diciamo l'accesso…"
+    }
+   ]
+  },
+  "71": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1514,
+     "time": "0:25:14",
+     "chapter": "Le aziende e il prezzo dei biglietti",
+     "before": "…eventi che hanno come full ticket Price 6979 nell'ottica dell'",
+     "match": "accessibilità",
+     "after": " cioè Dal mio punto di vista il il fatto che la persona possa dipendentemente dal…"
+    },
+    {
+     "t": 3669,
+     "time": "1:01:09",
+     "chapter": "L'European Accessibility Act del 28 giugno",
+     "before": "…dell'anno prossimo con l'ingresso in vigore dell European Union ",
+     "match": "accessibility Act",
+     "after": " m dovremo occuparci di un tema che è fondamentale fin troppo tardi il 28 Giuno prossimo…"
+    },
+    {
+     "t": 3925,
+     "time": "1:05:25",
+     "chapter": "L'European Accessibility Act del 28 giugno",
+     "before": "…che invece che tut Con la differenza che una viene Letta dagli ",
+     "match": "screen reader",
+     "after": " e il 28 giugno non sarà passibile di multa l'altra non è inclusiva è discriminatoria e…"
+    }
+   ]
+  },
+  "85": {
+   "dedicated": false,
+   "mentions": 17,
+   "moments": [
+    {
+     "t": 336,
+     "time": "0:05:36",
+     "chapter": "Apertura: IA e lavoro, chi lo perde?",
+     "before": "…Workplaces dove appunto si parla di intelligenza artificiale e ",
+     "match": "accessibilità",
+     "after": " con la scusa come luogo di lavoro perché è dove passiamo otto ore delle ventiquattro e…"
+    },
+    {
+     "t": 1083,
+     "time": "0:18:03",
+     "chapter": "Gen Z e content creator",
+     "before": "…nota positiva, visto che comunque credo che almeno in ambito di... ",
+     "match": "disabilità",
+     "after": " li ha possa aiutare parecchio e tu che hai testimonianze dirette in tal senso cosa ci…"
+    },
+    {
+     "t": 1311,
+     "time": "0:21:51",
+     "chapter": "Gen Z e content creator",
+     "before": "…e perché ci sono queste nuove regole e per quanto riguarda anche l'",
+     "match": "accessibilità",
+     "after": ", la trasparenza, se ne parla molto per esempio la CSRD in termini di sostenibilità,…"
+    },
+    {
+     "t": 1520,
+     "time": "0:25:20",
+     "chapter": "Gen Z e content creator",
+     "before": "…me, tre. E si può fare parallelismo. Musica con necessità dell'",
+     "match": "accessibilità",
+     "after": ". Facciamo un esempio sulla musica. Quando... col peer-to-peer hai iniziato a scaricare…"
+    },
+    {
+     "t": 2493,
+     "time": "0:41:33",
+     "chapter": "Mestieri e competenze trasversali",
+     "before": "…realtà... è il potenziale, e lo si sta vedendo nella medicina, nell'",
+     "match": "accessibilità",
+     "after": " e così via, cioè ci sarà una richiesta di sviluppo da chi ha capito come funziona dentro…"
+    },
+    {
+     "t": 3101,
+     "time": "0:51:41",
+     "chapter": "Burocrazia e documenti generati dalle IA",
+     "before": "…tutti i giorni, che i siti sono diventati inaccessibili alla fine. L'",
+     "match": "accessibilità",
+     "after": " che diceva Simone, secondo me va... ottenuta anche in un certo senso riducendo tutta…"
+    },
+    {
+     "t": 3517,
+     "time": "0:58:37",
+     "chapter": "Burocrazia e documenti generati dalle IA",
+     "before": "…più I capannoni hanno tutti chiuso e questo in un certo senso è un'",
+     "match": "accessibilità",
+     "after": ", uso una parola che forse farà commentare Simone, un pochino farlocca, perché è…"
+    },
+    {
+     "t": 4514,
+     "time": "1:15:14",
+     "chapter": "Regole europee e concorrenza globale",
+     "before": "…Primo, in Australia da più di trent'anni c'è un livello di ",
+     "match": "accessibilità",
+     "after": ", almeno di barriere architettoniche, incredibile. Ogni parco pubblico in Australia ha…"
+    }
+   ]
+  },
+  "88": {
+   "dedicated": true,
+   "mentions": 100,
+   "moments": [
+    {
+     "t": 230,
+     "time": "0:03:50",
+     "chapter": "Intro, ospiti e cos'è l'EAA",
+     "before": "…po' Puntata ottantotto della Brigata dei Geek Estinti, parliamo di ",
+     "match": "accessibilità",
+     "after": " e in particolare della European Accessibility Act che sta per entrare in vigore, lo…"
+    },
+    {
+     "t": 520,
+     "time": "0:08:40",
+     "chapter": "Intro, ospiti e cos'è l'EAA",
+     "before": "…tecnici, quindi non politici, dell'intergruppo parlamentare per l'",
+     "match": "accessibilità",
+     "after": " digitale, che è un team di ibrido politica-tecnici per... rispondere a delle domande che…"
+    },
+    {
+     "t": 1355,
+     "time": "0:22:35",
+     "chapter": "Numeri OMS, dignità e disabilità temporanee",
+     "before": "…quindi un miliardo e trecento milioni di persone che hanno delle ",
+     "match": "disabilità",
+     "after": " permanenti mi sembra che lo studio aggiungesse un cinque per cento per poi le persone…"
+    },
+    {
+     "t": 1696,
+     "time": "0:28:16",
+     "chapter": "Numeri OMS, dignità e disabilità temporanee",
+     "before": "…E adesso, grazie a una cosa di questo tipo, che nasce per di fatto ",
+     "match": "accessibilità",
+     "after": ", Sara ed Emiliano possono mettere il background che preferiscono. Io devo confessare che…"
+    },
+    {
+     "t": 2055,
+     "time": "0:34:15",
+     "chapter": "Dark mode, tema e situazioni d'uso",
+     "before": "…ad utilizzarlo? e ci dimentichiamo che non si tratta solo di appunto ",
+     "match": "disabilità",
+     "after": " ma di usabilità delle cose che aiutano tutti anche in situazioni che non sono standard…"
+    },
+    {
+     "t": 5893,
+     "time": "1:38:13",
+     "chapter": "Disabilità e mercato: milioni di clienti",
+     "before": "…in mente soprattutto nell'ambito del turismo se una persona con ",
+     "match": "disabilità",
+     "after": " viaggia perché viaggiano tendenzialmente soprattutto magari mobilità ridotta oppure…"
+    },
+    {
+     "t": 7563,
+     "time": "2:06:03",
+     "chapter": "Tipografia, overlay e linguaggio inclusivo",
+     "before": "…se si pensa di essere conformi installando un plugin o un overlay di ",
+     "match": "accessibilità",
+     "after": ", stai sbagliando uno perché non ti risolve se non le cose che già potresti risolvere…"
+    },
+    {
+     "t": 7867,
+     "time": "2:11:07",
+     "chapter": "Tipografia, overlay e linguaggio inclusivo",
+     "before": "…di bandi magari sia richiesta adattarsi a certe... logiche di ",
+     "match": "accessibilità",
+     "after": " rispetto a multare i fornitori? Sicuramente a livello di bandi dovrebbero andare a…"
+    }
+   ]
+  },
+  "89": {
+   "dedicated": true,
+   "mentions": 19,
+   "moments": [
+    {
+     "t": 248,
+     "time": "0:04:08",
+     "chapter": "Intro, ospiti e Building With Public",
+     "before": "…oggi cerchiamo di dargli un po' una forma e un'usabilità e un'",
+     "match": "accessibilità",
+     "after": " un pochino migliori, anche sulla luce e alla base di quello che ci siamo detti la volta…"
+    },
+    {
+     "t": 956,
+     "time": "0:15:56",
+     "chapter": "Header e menù: container Bootstrap e breakpoint",
+     "before": "…fare comunque il discorso è quello che facevo l'altra volta cioè l'",
+     "match": "accessibilità",
+     "after": " come concetto va separato dalla disabilità perché l'accessibilità situazionale di una…"
+    },
+    {
+     "t": 1128,
+     "time": "0:18:48",
+     "chapter": "Header e menù: container Bootstrap e breakpoint",
+     "before": "…anche senza la necessità di una libreria e ovviamente a livello di ",
+     "match": "accessibilità",
+     "after": " questo è importante perché per dirti se io vado qui andiamo a vedere ecco il bootstrap…"
+    },
+    {
+     "t": 1932,
+     "time": "0:32:12",
+     "chapter": "Area cliccabile: 44 o 48 pixel",
+     "before": "…che bootstrap non sia cambiato cosa probabile ma allora sistemiamo l'",
+     "match": "accessibilità",
+     "after": " è solo con la possibilità di modificarlo questo è il problema capito allora sto…"
+    },
+    {
+     "t": 4715,
+     "time": "1:18:35",
+     "chapter": "Bootstrap Italia, Bootstrap sì o no e spaziature",
+     "before": "…volta aveva detto che c'era un bootstrap proprio implementato per l'",
+     "match": "accessibilità",
+     "after": ". allora sì in realtà mi aspetto che forse quegli important non ci siano perché…"
+    },
+    {
+     "t": 7401,
+     "time": "2:03:21",
+     "chapter": "Letter spacing e font Peace Sans",
+     "before": "…vi dico una cosa che so io, ma sulla typography non è un discorso di ",
+     "match": "accessibilità",
+     "after": ", è sempre meglio non toccare letter spacing. in generale quindi casomai ci si ritrova…"
+    },
+    {
+     "t": 10768,
+     "time": "2:59:28",
+     "chapter": "Progettare accessibile, cache CDN e MIME type",
+     "before": "…va bene, dai, in tre ore, in due ore si rifà il sito in ottica ",
+     "match": "accessibilità",
+     "after": ". Leader, quanto ci abbiamo messo solo? Perché lì il discorso è sempre il ragionamento di…"
+    },
+    {
+     "t": 11921,
+     "time": "3:18:41",
+     "chapter": "Formazione, studiare HTML e CSS",
+     "before": "…prima. Questo mi ha ucciso, Ale. Va bene, comunque. È il costo dell'",
+     "match": "accessibilità",
+     "after": ". ecco sta accessibilità ma adesso abbiamo fatto in alla fine gli studi lo studio del…"
+    }
+   ]
+  },
+  "116": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3673,
+     "time": "1:01:13",
+     "chapter": "Licenziamenti, debito tecnico e normative europee",
+     "before": "…il licenziamento. Sono d'accordo, però guarda guarda lo European ",
+     "match": "Accessibility Act",
+     "after": ". Sì, sì, che io io speravo che dove non sarebbe arrivata l'etica ci avrebbe pensato la…"
+    }
+   ]
+  },
+  "128": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 4011,
+     "time": "1:06:51",
+     "chapter": "Carbonio e silicio: una nuova forma di vita?",
+     "before": "…beneficio immediato. E secondo un esempio che quando parlo dell'",
+     "match": "accessibilità",
+     "after": ", perché anche lì l'accessibilità è una fatica, bisogna cambiare tutti i sistemi per…"
+    },
+    {
+     "t": 7609,
+     "time": "2:06:49",
+     "chapter": "Giro finale: consigli pratici e saluti",
+     "before": "…alla società. E qui c'è bisogno di tanto lavoro sul fronte delle ",
+     "match": "disabilità",
+     "after": " che diceva Simone, proviamo a girare la frittata, proviamo a dire quali sono le cose che…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Simone Vigevano",
+   "count": 4
+  },
+  {
+   "name": "Andrea Saltarello",
+   "count": 3
+  },
+  {
+   "name": "Emiliano Pisu",
+   "count": 2
+  },
+  {
+   "name": "Francesco Fullone",
+   "count": 2
+  },
+  {
+   "name": "Marco Guardigli",
+   "count": 2
+  },
+  {
+   "name": "Sara Sangalli",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "ia-lavoro",
+   "name": "IA e lavoro"
+  },
+  {
+   "slug": "sostenibilita",
+   "name": "Sostenibilità e clima"
+  },
+  {
+   "slug": "frontend",
+   "name": "Frontend e JavaScript"
+  },
+  {
+   "slug": "bias-ia",
+   "name": "Bias e limiti delle IA"
+  },
+  {
+   "slug": "machine-learning",
+   "name": "Machine learning e reti neurali"
+  },
+  {
+   "slug": "web-marketing",
+   "name": "Web marketing"
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "name": "Demoscene",
+ "area": "Storia e cultura geek",
+ "dedicated": 1,
+ "others": 2,
+ "episodes": {
+  "15": {
+   "dedicated": true,
+   "mentions": 45,
+   "moments": [
+    {
+     "t": 1,
+     "time": "0:00:01",
+     "chapter": "Intro e presentazioni",
+     "before": "…tornati quindi cesima puntata della Brigata de gechi estinti tema ",
+     "match": "scena demo",
+     "after": " e abbiamo qui per la scena demo parecchi personaggi che ne hanno fatto la storia della…"
+    },
+    {
+     "t": 323,
+     "time": "0:05:23",
+     "chapter": "Intro e presentazioni",
+     "before": "…sei Federico e quindi sì sono stato diciamo mi è stata presentata la ",
+     "match": "scena demo",
+     "after": " da persone che comunque erano Erano coinvolte in questo in questo mondo all'epoca…"
+    },
+    {
+     "t": 1367,
+     "time": "0:22:47",
+     "chapter": "Come spiegare che cos'è la scena demo",
+     "before": "…spesso nella situazione dove spiegare agli altri che cos'è questa ",
+     "match": "scena demo",
+     "after": " altrimenti non capiscono e faccio musica Sì ma dove come cioè dove i tuoi album dove…"
+    },
+    {
+     "t": 1954,
+     "time": "0:32:34",
+     "chapter": "Come è cambiata la scena demo",
+     "before": "…che pensavo essere quelle infornabili per cui nel tempo magari la ",
+     "match": "scena demo",
+     "after": " è quella in cui ci sono delle persone che da zero si realizzano tutti i tool poi mi dica…"
+    },
+    {
+     "t": 4331,
+     "time": "1:12:11",
+     "chapter": "I demo party: dagli anni 90 a oggi",
+     "before": "…così come le demo sono l'evoluzione del di cui parlavamo prima i ",
+     "match": "demo parti",
+     "after": " stessi in realtà partono proprio sempre per chi ci segue e chi non ha senso chi non ha…"
+    },
+    {
+     "t": 4895,
+     "time": "1:21:35",
+     "chapter": "I demo party: dagli anni 90 a oggi",
+     "before": "…il mio aereo partiva il 25 e ho scoperto che dal 25 al 28 c'era sto ",
+     "match": "demo party",
+     "after": " a Samos io era San Francisco ho detto vabbè cambio il mondo e come era Scusa il demo…"
+    },
+    {
+     "t": 5543,
+     "time": "1:32:23",
+     "chapter": "I demo party in Italia",
+     "before": "…del Trip la prima edizione fu Secondo me più bella perché era più ",
+     "match": "demoscene",
+     "after": " la seconda Che fecero a Firenze La Fortezza da Basso un sacco di sponsor e mi sembrava…"
+    },
+    {
+     "t": 8142,
+     "time": "2:15:42",
+     "chapter": "La scena italiana: ieri, oggi e domani",
+     "before": "…ci sono una serie di demo di Allora io mi sono io nel mondo della ",
+     "match": "scena demo",
+     "after": " Io purtroppo a un certo punto ho smesso di seguire e mi sono perso tutto tutto tutto un…"
+    }
+   ]
+  },
+  "27": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 2170,
+     "time": "0:36:10",
+     "chapter": "Database, KubeCon, Kubernetes e scena demo",
+     "before": "…successive E poi cosa si è fatto e poi si è fatto il puntatore sulla ",
+     "match": "scena demo",
+     "after": " e qui il mio ritorno al passato con leggende della scena italiana se vogliamo attuale…"
+    },
+    {
+     "t": 2434,
+     "time": "0:40:34",
+     "chapter": "Database, KubeCon, Kubernetes e scena demo",
+     "before": "…può essere un po' troppo Mettiamoci nell'angolino storia della ",
+     "match": "scena demo",
+     "after": " e val la pena Secondo me è stata una di quelle puntate che hanno attività come alta…"
+    },
+    {
+     "t": 3246,
+     "time": "0:54:06",
+     "chapter": "Dalla fotografia al retrocomputing e agli speciali",
+     "before": "…questo è tornare sull'amiga Questo è un po' legato al mondo della ",
+     "match": "scena demo",
+     "after": " ma in realtà non si è parlato solo in scena demo qui con Paolo D'Urso Cosimo steppone…"
+    },
+    {
+     "t": 5086,
+     "time": "1:24:46",
+     "chapter": "IA, musica e mercato musicale",
+     "before": "…polverone perché mancano i numeri fare un gran polverone però nella ",
+     "match": "scena demo",
+     "after": " quando tu dichiararsi che il musicista della scena demo come dire dipende molto parlando…"
+    }
+   ]
+  },
+  "42": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 4932,
+     "time": "1:22:12",
+     "chapter": "Scena demo e retroprogrammazione",
+     "before": "…Secondo me portarlo in tutto tutto il blocco Sovietica insomma ma la ",
+     "match": "scena demo",
+     "after": " sul mondo io scusa sono comodo 64 e amista dopo e seguito molto la scena demo ma scena…"
+    },
+    {
+     "t": 5090,
+     "time": "1:24:50",
+     "chapter": "Scena demo e retroprogrammazione",
+     "before": "…tecniche pazzesche te Sì sì Ninja proprio e quindi cioè quindi sì la ",
+     "match": "scena demo",
+     "after": " è estremamente sviluppata soprattutto in Russia Polonia tutte quelle parti lì abbiamo qu…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Federico Cito",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "amiga",
+   "name": "Amiga"
+  },
+  {
+   "slug": "bbs-fidonet",
+   "name": "BBS, FidoNet e Italian Crackdown"
+  },
+  {
+   "slug": "videogiochi",
+   "name": "Videogiochi"
+  },
+  {
+   "slug": "commodore",
+   "name": "Commodore 64"
+  }
+ ]
+}

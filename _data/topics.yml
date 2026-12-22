@@ -1,0 +1,438 @@
+# Temi della Brigata: ogni tema ha una pagina in /temi/<slug>/.
+#
+# slug:     identificativo stabile, parte dell'URL della pagina
+# aliases:  come il tema compare nelle trascrizioni automatiche, errori compresi
+#           ("cubernets", "akimbo" per HackInBo). Parole intere, senza distinguere
+#           maiuscole e accenti. Un alias appartiene a un solo tema.
+# episodes: puntate dedicate al tema, da mostrare anche se gli alias non bastano
+
+
+# Intelligenza artificiale
+- slug: llm
+  name: "Modelli linguistici (LLM)"
+  area: "Intelligenza artificiale"
+  aliases: ["llm", "large language model", "large language models", "modelli linguistici", "modello linguistico", "transformer", "transformers", "trasformer"]
+  episodes: [3, 18, 81, 122, 126]
+- slug: chatgpt
+  name: "ChatGPT e OpenAI"
+  area: "Intelligenza artificiale"
+  aliases: ["chatgpt", "chat gpt", "chat gbt", "openai", "open ai", "openhai", "gpt"]
+  episodes: [3, 77, 125]
+- slug: claude
+  name: "Claude e Anthropic"
+  area: "Intelligenza artificiale"
+  aliases: ["claude", "claude code", "cloud code", "claud code", "anthropic", "antropic"]
+  episodes: [98]
+- slug: ai-locale
+  name: "IA in locale e Colibrì"
+  area: "Intelligenza artificiale"
+  aliases: ["ollama", "o lama", "lm studio", "llama.cpp", "ai locale", "ia locale", "local ai", "ai privata", "modelli locali", "modelli in locale", "colibrì", "colibray"]
+  episodes: [103, 114, 122]
+- slug: agenti-ai
+  name: "Agenti IA"
+  area: "Intelligenza artificiale"
+  aliases: ["agenti ai", "agentic", "agentica", "agentico", "agentici", "agentiche", "ai agent", "ai agents", "langgraph", "langchain", "openclaw", "openclow", "open clow", "open claw"]
+  episodes: [99, 107, 117]
+- slug: mcp
+  name: "MCP"
+  area: "Intelligenza artificiale"
+  aliases: ["mcp", "model context protocol"]
+  episodes: [95, 117]
+- slug: vibe-coding
+  name: "Vibe coding e IA per il codice"
+  area: "Intelligenza artificiale"
+  aliases: ["vibe coding", "vib coding", "copilot", "co-pilot", "co pilot", "cursor", "kiro", "coding agent", "coding agents", "coding assistant"]
+  episodes: [67, 98, 108, 124]
+- slug: prompt-injection
+  name: "Prompt injection e jailbreak"
+  area: "Intelligenza artificiale"
+  aliases: ["prompt injection", "prompt hacking", "jailbreak", "guardrail", "guardrails", "gardrail"]
+  episodes: [81]
+- slug: ai-art
+  name: "Arte generata dall'IA"
+  area: "Intelligenza artificiale"
+  aliases: ["midjourney", "mid journey", "stable diffusion", "dall-e", "ai art", "immagini generate"]
+  episodes: [6, 26, 27, 57]
+- slug: deepfake
+  name: "Deepfake e voci clonate"
+  area: "Intelligenza artificiale"
+  aliases: ["deepfake", "deep fake", "deep fakes", "voice cloning", "voce clonata", "voci clonate"]
+- slug: ia-lavoro
+  name: "IA e lavoro"
+  area: "Intelligenza artificiale"
+  aliases: ["job apocalypse", "saas apocalypse"]
+  episodes: [85, 116, 121]
+- slug: ai-act
+  name: "AI Act e certificazione dell'IA"
+  area: "Intelligenza artificiale"
+  aliases: ["ai act", "iso 42001", "42001"]
+  episodes: [106]
+- slug: bias-ia
+  name: "Bias e limiti delle IA"
+  area: "Intelligenza artificiale"
+  aliases: ["bias", "allucinazioni", "pappagalli stocastici"]
+  episodes: [52, 128]
+- slug: coscienza-ia
+  name: "Singolarità e coscienza delle macchine"
+  area: "Intelligenza artificiale"
+  aliases: ["singolarità", "autocoscienza", "autoconsapevolezza", "coscienza artificiale", "superintelligenza", "general ai"]
+  episodes: [123, 128]
+- slug: machine-learning
+  name: "Machine learning e reti neurali"
+  area: "Intelligenza artificiale"
+  aliases: ["machine learning", "deep learning", "mlops", "reti neurali", "rete neurale", "data science"]
+  episodes: [26, 52]
+- slug: gpu
+  name: "GPU e NVIDIA"
+  area: "Intelligenza artificiale"
+  aliases: ["gpu", "nvidia", "cuda"]
+  episodes: [104]
+
+# Cloud e infrastrutture
+- slug: kubernetes
+  name: "Kubernetes"
+  area: "Cloud e infrastrutture"
+  aliases: ["kubernetes", "k8s", "kubecon", "kubernet", "kubernets", "kubernetis", "kubernitis", "cubernetes", "cubernets", "cubernet", "cubernetis", "cubernetsk", "cuberneties", "cubernettes", "cubernatis", "cubernitis", "cubernities", "coubernets", "coubernet"]
+  episodes: [14, 22, 53, 92]
+- slug: container
+  name: "Container e Docker"
+  area: "Cloud e infrastrutture"
+  aliases: ["docker", "doker", "container", "containers", "podman", "containerd"]
+  episodes: [34]
+- slug: cloud-native
+  name: "Cloud native e CNCF"
+  area: "Cloud e infrastrutture"
+  aliases: ["cloud native", "cncf", "ebpf", "cilium"]
+  episodes: [14, 53, 92]
+- slug: aws
+  name: "AWS"
+  area: "Cloud e infrastrutture"
+  aliases: ["aws", "avs", "amazon web services"]
+  episodes: [23]
+- slug: azure
+  name: "Azure"
+  area: "Cloud e infrastrutture"
+  aliases: ["azure"]
+  episodes: [39]
+- slug: on-premises
+  name: "Ritorno on premises"
+  area: "Cloud e infrastrutture"
+  aliases: ["on premise", "on premises", "on-premise", "on-premises", "on-prem", "on prem", "cloud repatriation"]
+- slug: finops
+  name: "FinOps e costi del cloud"
+  area: "Cloud e infrastrutture"
+  aliases: ["finops", "fin ops", "greenops", "green ops", "costi del cloud"]
+  episodes: [49]
+- slug: serverless
+  name: "Serverless"
+  area: "Cloud e infrastrutture"
+  aliases: ["serverless"]
+  episodes: [37]
+- slug: vmware
+  name: "VMware e Broadcom"
+  area: "Cloud e infrastrutture"
+  aliases: ["vmware", "vware", "broadcom", "vsphere"]
+  episodes: [46]
+- slug: homelab
+  name: "Homelab"
+  area: "Cloud e infrastrutture"
+  aliases: ["homelab", "home lab", "homeelab", "proxmox", "poxmox", "synology", "sinology", "truenas", "trunas"]
+  episodes: [115]
+- slug: data-center
+  name: "Data center e bare metal"
+  area: "Cloud e infrastrutture"
+  aliases: ["data center", "data centers", "datacenter", "bare metal"]
+  episodes: [104]
+- slug: infrastructure-as-code
+  name: "Infrastructure as Code"
+  area: "Cloud e infrastrutture"
+  aliases: ["infrastructure as code", "terraform", "terraformi", "terra forma", "terra form", "terra forum", "pulumi", "opentofu", "cloudformation", "crossplane"]
+  episodes: [25]
+- slug: configuration-management
+  name: "Configuration management"
+  area: "Cloud e infrastrutture"
+  aliases: ["configuration management", "config management", "puppet", "pabawi", "ansible"]
+  episodes: [4, 48, 50, 108]
+- slug: devops
+  name: "DevOps"
+  area: "Cloud e infrastrutture"
+  aliases: ["devops", "devop", "dev ops"]
+  episodes: [9, 35, 110]
+- slug: platform-engineering
+  name: "Platform engineering"
+  area: "Cloud e infrastrutture"
+  aliases: ["platform engineering", "platform engineer", "internal developer platform"]
+- slug: sre
+  name: "SRE e osservabilità"
+  area: "Cloud e infrastrutture"
+  aliases: ["sre", "site reliability", "observability", "osservabilità", "opentelemetry", "open telemetry", "prometheus", "prometeus", "prometus", "grafana"]
+  episodes: [7]
+- slug: linux
+  name: "Linux"
+  area: "Cloud e infrastrutture"
+  aliases: ["linux", "debian", "ubuntu", "red hat", "systemd"]
+- slug: mainframe-cobol
+  name: "Mainframe e COBOL"
+  area: "Cloud e infrastrutture"
+  aliases: ["mainframe", "cobol"]
+  episodes: [2]
+- slug: quantum
+  name: "Quantum computing"
+  area: "Cloud e infrastrutture"
+  aliases: ["quantum computing", "quantum computer", "computer quantistico", "computer quantistici", "qubit"]
+  episodes: [44]
+- slug: reti
+  name: "Reti, fibra e 5G"
+  area: "Cloud e infrastrutture"
+  aliases: ["fibra ottica", "5g", "fttc", "ftth", "fwa", "starlink", "starling"]
+  episodes: [65]
+
+# Software
+- slug: architetture
+  name: "Architetture, monoliti e microservizi"
+  area: "Software"
+  aliases: ["microservizi", "microservizio", "microservices", "microservice", "monolite", "monoliti", "monolitico", "monolitica", "monolita"]
+  episodes: [8, 58]
+- slug: database
+  name: "Database"
+  area: "Software"
+  aliases: ["database", "postgres", "postgresql", "postgress", "postgre", "mysql", "mariadb", "oracle", "mongodb"]
+  episodes: [13]
+- slug: java
+  name: "Java e JVM"
+  area: "Software"
+  aliases: ["java", "jvm", "quarkus", "spring boot"]
+  episodes: [68]
+- slug: rust
+  name: "Rust"
+  area: "Software"
+  aliases: ["rust"]
+- slug: python
+  name: "Python"
+  area: "Software"
+  aliases: ["python"]
+- slug: php
+  name: "PHP e WordPress"
+  area: "Software"
+  aliases: ["php", "laravel", "wordpress"]
+  episodes: [120]
+- slug: frontend
+  name: "Frontend e JavaScript"
+  area: "Software"
+  aliases: ["frontend", "front end", "front-end", "javascript", "typescript", "typescrit", "react", "angular"]
+  episodes: [56, 89]
+- slug: elixir
+  name: "Erlang ed Elixir"
+  area: "Software"
+  aliases: ["elixir", "erlang", "erlag"]
+  episodes: [113]
+- slug: c-cpp
+  name: "C e C++"
+  area: "Software"
+  aliases: ["c++", "cpp", "c plus plus"]
+- slug: webassembly
+  name: "WebAssembly"
+  area: "Software"
+  aliases: ["webassembly", "web assembly", "wasm"]
+- slug: open-source
+  name: "Open source"
+  area: "Software"
+  aliases: ["open source", "opensource", "software libero", "free software"]
+  episodes: [17, 102]
+- slug: accessibilita
+  name: "Accessibilità e disabilità"
+  area: "Software"
+  aliases: ["accessibilità", "screen reader", "accessibility act", "wcag", "disabilità"]
+  episodes: [29, 88, 89]
+
+# Sicurezza
+- slug: cybersecurity
+  name: "Cybersecurity"
+  area: "Sicurezza"
+  aliases: ["cybersecurity", "cyber security", "sicurezza informatica", "devsecops", "zero trust", "penetration test", "pen test"]
+  episodes: [5, 10, 40, 76, 91, 93, 97, 118]
+- slug: ransomware
+  name: "Ransomware"
+  area: "Sicurezza"
+  aliases: ["ransomware", "cryptolocker"]
+  episodes: [112]
+- slug: phishing
+  name: "Phishing e truffe"
+  area: "Sicurezza"
+  aliases: ["phishing", "smishing", "social engineering", "ingegneria sociale"]
+  episodes: [91]
+- slug: nis2
+  name: "NIS2 e DORA"
+  area: "Sicurezza"
+  aliases: ["nis2", "nis 2", "nis due"]
+  episodes: [82]
+- slug: dark-web
+  name: "Dark web"
+  area: "Sicurezza"
+  aliases: ["dark web", "darkweb", "deep web"]
+  episodes: [69, 112]
+- slug: osint
+  name: "OSINT"
+  area: "Sicurezza"
+  aliases: ["osint"]
+  episodes: [90]
+- slug: reverse-engineering
+  name: "Reverse engineering e Fravia"
+  area: "Sicurezza"
+  aliases: ["reverse engineering", "ghidra", "disassembler", "disassemblare", "decompilatore", "decompilare", "fravia"]
+  episodes: [12, 78, 119]
+- slug: supply-chain
+  name: "Supply chain, SBOM e vulnerabilità"
+  area: "Sicurezza"
+  aliases: ["supply chain", "sbom", "log4j", "log 4j", "log forj", "log forgey", "cve"]
+  episodes: [64, 120]
+- slug: privacy
+  name: "Privacy e GDPR"
+  area: "Sicurezza"
+  aliases: ["privacy", "gdpr"]
+  episodes: [74]
+- slug: password
+  name: "Password e autenticazione"
+  area: "Sicurezza"
+  aliases: ["password manager", "mfa", "autenticazione a due fattori", "autenticazione a più fattori", "passkey", "passkeys"]
+  episodes: [91]
+- slug: hackinbo
+  name: "HackInBo"
+  area: "Sicurezza"
+  aliases: ["hackinbo", "hack in bo", "akimbo", "hakimbo"]
+  episodes: [21, 76]
+- slug: cyberwar
+  name: "Cyber warfare e sovranità digitale"
+  area: "Sicurezza"
+  aliases: ["cyber war", "cyberwar", "cyber warfare", "guerra cibernetica", "cloud sovrano", "sovranità digitale", "sovranità tecnologica"]
+  episodes: [87]
+
+# Storia e cultura geek
+- slug: retrocomputing
+  name: "Retrocomputing"
+  area: "Storia e cultura geek"
+  aliases: ["retrocomputing", "retrocompiuting", "retro computing", "retrogaming", "retro gaming"]
+  episodes: [19, 42, 86]
+- slug: amiga
+  name: "Amiga"
+  area: "Storia e cultura geek"
+  aliases: ["amiga"]
+  episodes: [24, 31]
+- slug: commodore
+  name: "Commodore 64"
+  area: "Storia e cultura geek"
+  aliases: ["commodore", "commodor", "comodor", "c64"]
+  episodes: [73]
+- slug: spectrum
+  name: "ZX Spectrum e Sinclair"
+  area: "Storia e cultura geek"
+  aliases: ["spectrum", "sinclair"]
+- slug: olivetti
+  name: "Olivetti"
+  area: "Storia e cultura geek"
+  aliases: ["olivetti", "programma 101"]
+- slug: bbs-fidonet
+  name: "BBS, FidoNet e Italian Crackdown"
+  area: "Storia e cultura geek"
+  aliases: ["bbs", "fidonet", "fido net", "italian crackdown", "crackdown"]
+  episodes: [33, 94]
+- slug: demoscene
+  name: "Demoscene"
+  area: "Storia e cultura geek"
+  aliases: ["demoscene", "demoscena", "demo scene", "demo scena", "scena demo", "demo party", "demo parti"]
+  episodes: [15]
+- slug: videogiochi
+  name: "Videogiochi"
+  area: "Storia e cultura geek"
+  aliases: ["videogiochi", "videogioco", "videogame", "videogames"]
+  episodes: [45, 96, 127]
+- slug: collezionismo
+  name: "Collezionismo"
+  area: "Storia e cultura geek"
+  aliases: ["collezionismo", "collezionista", "collezionisti", "collezionare"]
+  episodes: [20]
+- slug: giochi-di-ruolo
+  name: "Giochi di ruolo"
+  area: "Storia e cultura geek"
+  aliases: ["gioco di ruolo", "giochi di ruolo", "dungeons and dragons", "d&d"]
+  episodes: [60, 105]
+- slug: radioamatori
+  name: "Radioamatori"
+  area: "Storia e cultura geek"
+  aliases: ["radioamatore", "radioamatori", "codice morse"]
+  episodes: [54]
+- slug: apple
+  name: "Apple"
+  area: "Storia e cultura geek"
+  aliases: ["apple", "iphone", "macbook", "vision pro"]
+  episodes: [66]
+- slug: arduino
+  name: "Arduino e maker"
+  area: "Storia e cultura geek"
+  aliases: ["arduino", "raspberry", "rasberry", "stampa 3d", "stampante 3d", "stampanti 3d"]
+- slug: fantascienza
+  name: "Fantascienza e cyberpunk"
+  area: "Storia e cultura geek"
+  aliases: ["fantascienza", "cyberpunk", "blade runner", "star trek", "asimov"]
+  episodes: [18]
+- slug: fotografia
+  name: "Fotografia"
+  area: "Storia e cultura geek"
+  aliases: ["fotografia", "fotografo", "fotografi"]
+  episodes: [16]
+- slug: criptovalute
+  name: "Criptovalute e blockchain"
+  area: "Storia e cultura geek"
+  aliases: ["bitcoin", "blockchain", "criptovalute", "criptovaluta", "ethereum"]
+- slug: magia-esoterismo
+  name: "Magia ed esoterismo"
+  area: "Storia e cultura geek"
+  aliases: ["esoterismo", "esoterico", "esoterica", "occultismo", "crowley", "wicca", "parapsicologia", "premorte", "tarocchi", "magia nera"]
+  episodes: [62]
+
+# Lavoro e società
+- slug: formazione-junior
+  name: "Formazione e junior"
+  area: "Lavoro e società"
+  aliases: ["bootcamp", "junior", "autodidatta"]
+  episodes: [17, 36, 75, 121]
+- slug: carriera
+  name: "Lavoro e carriera nell'IT"
+  area: "Lavoro e società"
+  aliases: ["recruiter", "recruiting", "job hopping", "partita iva", "partite iva", "smart working", "full remote", "lavoro da remoto", "lavorare da remoto", "burnout"]
+  episodes: [30, 38, 59]
+- slug: social-network
+  name: "Social network"
+  area: "Lavoro e società"
+  aliases: ["facebook", "instagram", "tiktok", "tik tok", "mastodon"]
+  episodes: [11, 51]
+- slug: disinformazione
+  name: "Disinformazione e complotti"
+  area: "Lavoro e società"
+  aliases: ["fake news", "disinformazione", "fact checking", "complotti", "complotto", "complottisti", "complottista"]
+  episodes: [84]
+- slug: sostenibilita
+  name: "Sostenibilità e clima"
+  area: "Lavoro e società"
+  aliases: ["sostenibilità", "green it", "cambiamento climatico", "cambiamenti climatici", "riscaldamento globale"]
+  episodes: [101]
+- slug: donne-tech
+  name: "Donne nel tech"
+  area: "Lavoro e società"
+  aliases: ["women in tech", "donne nel tech", "gender gap"]
+  episodes: [111]
+- slug: community-eventi
+  name: "Community e conferenze"
+  area: "Lavoro e società"
+  aliases: ["fosdem", "codemotion", "grusp", "incontro devops", "meetup"]
+  episodes: [4, 9, 21, 22, 23, 34, 35, 39, 41, 70, 71]
+- slug: web-marketing
+  name: "Web marketing"
+  area: "Lavoro e società"
+  aliases: ["web marketing", "digital marketing", "seo", "newsletter", "lead generation", "personal branding", "personal brand", "influencer", "copywriting"]
+  episodes: [28]
+- slug: agile
+  name: "Agile e coaching"
+  area: "Lavoro e società"
+  aliases: ["agile", "scrum", "kanban", "coaching", "agile coach", "product owner"]
+  episodes: [55]

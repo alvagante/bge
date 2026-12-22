@@ -1,0 +1,384 @@
+{
+ "name": "Architetture, monoliti e microservizi",
+ "area": "Software",
+ "dedicated": 2,
+ "others": 10,
+ "episodes": {
+  "8": {
+   "dedicated": true,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 1891,
+     "time": "0:31:31",
+     "chapter": "La legge di Conway e la sua inversione",
+     "before": "…me, che ci sono state negli ultimi anni, ovviamente se parliamo di ",
+     "match": "monoliti",
+     "after": ", eh, mi viene difficile cambiare il linguaggio di programmazione in corso. Se ho…"
+    },
+    {
+     "t": 2770,
+     "time": "0:46:10",
+     "chapter": "Evoluzione delle architetture software",
+     "before": "…tutto ehm con un solo linguaggio di programmazione, il tipico mono ",
+     "match": "monolite",
+     "after": " ehm ricordo questa applicazione che ha avuto anche un discreto successo, tra l'altro.…"
+    },
+    {
+     "t": 3057,
+     "time": "0:50:57",
+     "chapter": "Evoluzione delle architetture software",
+     "before": "…destrutturizzazione, non so come chiamarla, scomposizione di questi ",
+     "match": "monoliti",
+     "after": " per farli diventare, ehm, microservizi, ehm, che, a mio avviso, non funzionano in tutti…"
+    },
+    {
+     "t": 5243,
+     "time": "1:27:23",
+     "chapter": "No code: nulla di nuovo?",
+     "before": "…risolvere o quello che è di cominciare a dire \"Ah, ok, mi serve un ",
+     "match": "microservice",
+     "after": ", no, per questa roba qua, mi faccio il mio microservice con la mia piccola APIina di…"
+    },
+    {
+     "t": 5741,
+     "time": "1:35:41",
+     "chapter": "Il futuro delle architetture",
+     "before": "…Eh Adesso deve essere tutto serverless, oppure c'è stato il wave dei ",
+     "match": "microservice",
+     "after": ", quindi tutte le architetture dovevano essere microservice. Eh Poi si riscopre più…"
+    }
+   ]
+  },
+  "14": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 4134,
+     "time": "1:08:54",
+     "chapter": "Architetture cloud native distribuite: pro e contro",
+     "before": "…per me il bello è ne ho visti ho visto gente fa così no prendo il ",
+     "match": "monolita",
+     "after": " e lo butto giù cubernets e va Non è che non va funziona Cioè più o meno se se si arranca…"
+    },
+    {
+     "t": 4448,
+     "time": "1:14:08",
+     "chapter": "Storage e database su Kubernetes",
+     "before": "…sconfitto del liechtenshift è il fatto che ti dicono Ok si prende il ",
+     "match": "monolite",
+     "after": " lo metti dentro Cooper nei test però poi non è soltanto l'applicazione Cioè anche lo…"
+    }
+   ]
+  },
+  "17": {
+   "dedicated": false,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 3980,
+     "time": "1:06:20",
+     "chapter": "Competenze in continuo cambiamento",
+     "before": "…metto i miei due sense sono l'aspetto distribuito Quindi rispetto al ",
+     "match": "monolitico",
+     "after": " rispetto alla soluzione che conosciamo fino che abbiamo installato tante tante volte…"
+    },
+    {
+     "t": 4371,
+     "time": "1:12:51",
+     "chapter": "Monoliti, microservizi e Kubernetes",
+     "before": "…indietro per cui puoi togliere invece che aggiungere e roba che il ",
+     "match": "monolitico",
+     "after": " o il Comunque la scalabilità verticale fa faceva molto fatica a offrirti in un senso e…"
+    }
+   ]
+  },
+  "34": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2857,
+     "time": "0:47:37",
+     "chapter": "Operator: usi, abusi e persistenza dei dati",
+     "before": "…perché quella scalabilità lì altrimenti non la raggiungeresti con il ",
+     "match": "monolite",
+     "after": " Java che che deploy su Tomcat no che si deploy Ava su Tom file War e Paradossalmente…"
+    }
+   ]
+  },
+  "37": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 1223,
+     "time": "0:20:23",
+     "chapter": "Microservizi, complessità e tracing",
+     "before": "…volevo chiedere da profissimo non programmatore ma un'architettura ",
+     "match": "microservizi",
+     "after": " immagino sia quella più adeguata per essere messa in un ambiente serverless Con le…"
+    },
+    {
+     "t": 1419,
+     "time": "0:23:39",
+     "chapter": "Microservizi, complessità e tracing",
+     "before": "…di sicurezza Quindi quello che dicevi tu è Sì sicuramente arura ",
+     "match": "microservizi",
+     "after": " è un po' più vicina ma la gente Ci ha deploy anche come dire un bel il corrispettivo di…"
+    },
+    {
+     "t": 1539,
+     "time": "0:25:39",
+     "chapter": "Microservizi, complessità e tracing",
+     "before": "…che ci sono in tutti i servizi distribuiti perché anche avere 1000 ",
+     "match": "microservizi",
+     "after": " se non ha un un ID di correlazione ha voglia trovare qualche un problema sì sì sì…"
+    },
+    {
+     "t": 3184,
+     "time": "0:53:04",
+     "chapter": "Startup, POC e monolite",
+     "before": "…volte mi sono reso conto che il il vecchio cioè la vecchia modalità ",
+     "match": "monolita",
+     "after": " quando sei ancora prima del market Fit cioè stai andando a validare l'idea cioè perché…"
+    },
+    {
+     "t": 3538,
+     "time": "0:58:58",
+     "chapter": "Come iniziare e il database dal frontend",
+     "before": "…magari più completo dentro la tua applicazione magari hai una un ",
+     "match": "monolite",
+     "after": " o comunque in generale hai un sistema più complesso da gestire e il fatto di poter…"
+    },
+    {
+     "t": 3949,
+     "time": "1:05:49",
+     "chapter": "Monorepo, stato e limiti di scala",
+     "before": "…una funzione che normalmente viene usata dentro un codice più o meno ",
+     "match": "monolitico",
+     "after": " e cioè ci sono delle particolari cose da considerare Io non sono programmatore quindi…"
+    },
+    {
+     "t": 6240,
+     "time": "1:44:00",
+     "chapter": "Consigli finali e saluti",
+     "before": "…Ok che hai sempre usato in in architetture fatte diverse siano S ",
+     "match": "microservizio",
+     "after": " ok Oppure anche diciamo non dico i vecchi agb però poco ci sono poco ci manca Cioè…"
+    }
+   ]
+  },
+  "39": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4995,
+     "time": "1:23:15",
+     "chapter": "WebAssembly, mentorship e blocchi dell'agenda",
+     "before": "…server ma toccava diciamo iniziava a parlare anche di architettura ",
+     "match": "microservizi",
+     "after": " per i vantag che vengono Insomma abilitati dal nuovo paradigma diciamo web assembly…"
+    },
+    {
+     "t": 6078,
+     "time": "1:41:18",
+     "chapter": "Evoluzione del cloud e piccole imprese",
+     "before": "…di RP che te la fa in maniera tale da essere in grado di girare ",
+     "match": "monolitica",
+     "after": " monolitica dentro una Virtual machine che un container Manco sanno quelli che hanno…"
+    }
+   ]
+  },
+  "58": {
+   "dedicated": true,
+   "mentions": 17,
+   "moments": [
+    {
+     "t": 708,
+     "time": "0:11:48",
+     "chapter": "Cloud, big data e intelligenza artificiale",
+     "before": "…di tecnologie di concetti Eh non so cloud computing e poi più in là ",
+     "match": "microservices",
+     "after": " ma in quello stesso periodo c'è è stato eh l'evoluzione diciamo l'aumento del traffico…"
+    },
+    {
+     "t": 4221,
+     "time": "1:10:21",
+     "chapter": "Full stack e microservizi",
+     "before": "…abbiamo detto qualcosa su cloud non abbiamo parlato assolutamente di ",
+     "match": "microservices",
+     "after": " eh Dobbiamo parlarne forse qua Ci vorrebbe una seconda puntata però Sì anche perché io…"
+    },
+    {
+     "t": 4473,
+     "time": "1:14:33",
+     "chapter": "Full stack e microservizi",
+     "before": "…esiste Allora ragazzi sono le 10:40 io non affronterei l'argomento ",
+     "match": "microservices",
+     "after": " perché secondo me ci porta lontanissimo cioè faremo alle 11:30 mezzanotte non so non so…"
+    },
+    {
+     "t": 4720,
+     "time": "1:18:40",
+     "chapter": "Full stack e microservizi",
+     "before": "…un che ne so un database di utenti nel monolito m eh Poi se Split in ",
+     "match": "microservices",
+     "after": " microservices a un certo punto ci sarà qualcuno che avrà bisogno di informazioni…"
+    },
+    {
+     "t": 4968,
+     "time": "1:22:48",
+     "chapter": "Monoliti, costi, database multipli e ritorni",
+     "before": "…quasi ridere vendo è interessante no che si torna indietro sa questi ",
+     "match": "microservizi",
+     "after": " magari ne hai decine queste micro istanze poi devi far crescere devi considerare i costi…"
+    }
+   ]
+  },
+  "61": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 899,
+     "time": "0:14:59",
+     "chapter": "Serverless, scelte tecnologiche, formazione e rischio",
+     "before": "…faccio serverless comunque AC Chiappi di tutti i tipi eh rispetto al ",
+     "match": "monolitico",
+     "after": " voglio dire retto monolitico monolitico Allora no Allora secondo me il vado per per…"
+    }
+   ]
+  },
+  "70": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 2496,
+     "time": "0:41:36",
+     "chapter": "Kubernetes: quando dissuadere",
+     "before": "…dei casi in cui fare io insomma chiede Livio se sei forse se è un ",
+     "match": "monolite",
+     "after": " cont base non lo vedo molto conveniente eh spaccherei la domande in due allora sì nella…"
+    },
+    {
+     "t": 2634,
+     "time": "0:43:54",
+     "chapter": "Kubernetes: quando dissuadere",
+     "before": "…che è quello del consumo delle risorse che per mettere in piedi due ",
+     "match": "microservizi",
+     "after": " del piffero di ricreare un'architettura mostruosa con almeno tre master Poi worker Node…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 51,
+   "moments": [
+    {
+     "t": 614,
+     "time": "0:10:14",
+     "chapter": "Geek code: Vim, Commodore 64, monoliti e Master vs main",
+     "before": "…Vale tutto sono esempi Cosimo Eh ma quali erano gli esempi E cos'era ",
+     "match": "microservizi",
+     "after": " o monolitico monolitico microservizi e poi Master versus main su questo io sono…"
+    },
+    {
+     "t": 5316,
+     "time": "1:28:36",
+     "chapter": "Cloud, Azure DevOps e il sistemista che non muore",
+     "before": "…lasciam perdere No no no Sono sono arrivato dopo sono arrivato Dopo ",
+     "match": "microservizi",
+     "after": " maiti Ah microservizi Eh sono già arrivato da lì questa vedi che è giov ragazzi Qua…"
+    },
+    {
+     "t": 9833,
+     "time": "2:43:53",
+     "chapter": "Codemotion, Talos e monoliti contro microservizi",
+     "before": "…lo Spectrum troppo giovane No no troppo giovane ma gente giovane ",
+     "match": "monoliti",
+     "after": " monoliti hanno vinto anche quelli perché ho sentito solo un monoli ho sentito solo un…"
+    }
+   ]
+  },
+  "95": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1438,
+     "time": "0:23:58",
+     "chapter": "MCP o semplici API?",
+     "before": "…cosa che sto facendo... portare l'implementazione è una specie di ",
+     "match": "microservice",
+     "after": " no è una specie di immaginati un architettura monolitica verso un'architettura…"
+    }
+   ]
+  },
+  "113": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 329,
+     "time": "0:05:29",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…Allora, perché ma infatti, cioè spero molto in questa, cioè i ",
+     "match": "microservizi",
+     "after": " mi hanno dato tanto lavoro, la l'applicazione sbagliata alle metodologie AGI, mi hanno…"
+    },
+    {
+     "t": 5159,
+     "time": "1:25:59",
+     "chapter": "Erlang o Elixir? Chi li usa davvero",
+     "before": "…di fare. Quindi, per esempio, nuovi behaviors, connessioni tra ",
+     "match": "microservices",
+     "after": " eccetera. Ecco, questa è poi i microservice stessi eh li andrei a scrivere in elexir.…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Alessandro Palumbo",
+   "count": 2
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 2
+  },
+  {
+   "name": "Livio Francisconi",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "serverless",
+   "name": "Serverless"
+  },
+  {
+   "slug": "container",
+   "name": "Container e Docker"
+  },
+  {
+   "slug": "database",
+   "name": "Database"
+  },
+  {
+   "slug": "kubernetes",
+   "name": "Kubernetes"
+  },
+  {
+   "slug": "frontend",
+   "name": "Frontend e JavaScript"
+  },
+  {
+   "slug": "java",
+   "name": "Java e JVM"
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "name": "Erlang ed Elixir",
+ "area": "Software",
+ "dedicated": 1,
+ "others": 2,
+ "episodes": {
+  "56": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 6426,
+     "time": "1:47:06",
+     "chapter": "Elixir, Elm e Blazor",
+     "before": "…sì FR non non è fronten è un linguaggio funzionale ma dov'è questo ",
+     "match": "Elixir",
+     "after": " dov'è che l'ha scritto non lo vedo Tony zucchini una domanda diretta un poco prima ah…"
+    }
+   ]
+  },
+  "58": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4648,
+     "time": "1:17:28",
+     "chapter": "Full stack e microservizi",
+     "before": "…lavorava su uno Smart Smart Home ha deciso di fare un componenti in ",
+     "match": "Elixir",
+     "after": " Elixir È una versione un po' migliorata di di erlang Ok quindi tecnologicamente…"
+    }
+   ]
+  },
+  "113": {
+   "dedicated": true,
+   "mentions": 59,
+   "moments": [
+    {
+     "t": 677,
+     "time": "0:11:17",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…sono tutti in airline in diversi paesi del mondo e poi ovviamente ",
+     "match": "elixir",
+     "after": " e con l'ercio quando mi sono dato il 70% di quello che facevamo era elixir, ecco. E…"
+    },
+    {
+     "t": 942,
+     "time": "0:15:42",
+     "chapter": "Erlang ed Elixir: cosa sono e come nascono",
+     "before": "…Interessante. Puoi aggiungere, Gabriele? Aggiungiamo il pezzo di ",
+     "match": "elixir",
+     "after": ", cioè on top, qual è il rapporto? Ma allora mi piace perché c'è sempre un feel rouge che…"
+    },
+    {
+     "t": 1092,
+     "time": "0:18:12",
+     "chapter": "Erlang ed Elixir: cosa sono e come nascono",
+     "before": "…tanto l'infrastruttura, la filosofia, tutto quello che stava dietro, ",
+     "match": "Erlang",
+     "after": " e la Molticor era Esatto. Cioè, tutta quella roba lì gli si sono gli sono venuti gli…"
+    },
+    {
+     "t": 1622,
+     "time": "0:27:02",
+     "chapter": "Videogiochi, deploy e tooling di Elixir",
+     "before": "…direttive, ecco. E e quindi non c noi avevamo tutti i tools che ha ",
+     "match": "Elixir",
+     "after": " c'avevamo il package manager nel 20078, avevamo il il nostro mix, ecco, si chiamava…"
+    },
+    {
+     "t": 2140,
+     "time": "0:35:40",
+     "chapter": "Let it crash, gradual typing e la BEAM",
+     "before": "…la ruota. Non l'ha reinventato la ruota. Eh, quindi ecco, vediamo ",
+     "match": "Elixir",
+     "after": " un po' come un wrapper attorno a Airlang con Pro Tools che è così a cui i Tools è un…"
+    },
+    {
+     "t": 3167,
+     "time": "0:52:47",
+     "chapter": "Cambiare mentalità: processi e pattern matching",
+     "before": "…e lo capisci, l'accetti. Ecco, ma poi imparando un piccolo subset di ",
+     "match": "elixir",
+     "after": ", eh puoi puoi usare, ecco, inviare puoi creare, ecco, applicazioni Phoenix ehm in poche…"
+    },
+    {
+     "t": 3488,
+     "time": "0:58:08",
+     "chapter": "Programmazione sequenziale, processi e OTP",
+     "before": "…grande difficoltà, cioè poi per entrare nel mondo airlang prima, ma ",
+     "match": "elixir",
+     "after": " no, cioè elixir se devo dire la verità io primi momenti l'ho anche un po' snobbato…"
+    },
+    {
+     "t": 5373,
+     "time": "1:29:33",
+     "chapter": "Erlang o Elixir? Chi li usa davvero",
+     "before": "…e le customizzazioni a livello di protocollo e avevo sempre fatto in ",
+     "match": "Erlang",
+     "after": ", poi la sopra di interazione con l'umano, un po' quello che diceva Francesco, l'ho fatta…"
+    }
+   ]
+  }
+ },
+ "guests": [],
+ "related": [
+  {
+   "slug": "php",
+   "name": "PHP e WordPress"
+  },
+  {
+   "slug": "architetture",
+   "name": "Architetture, monoliti e microservizi"
+  },
+  {
+   "slug": "frontend",
+   "name": "Frontend e JavaScript"
+  },
+  {
+   "slug": "java",
+   "name": "Java e JVM"
+  },
+  {
+   "slug": "python",
+   "name": "Python"
+  }
+ ]
+}

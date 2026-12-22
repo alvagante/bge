@@ -1,0 +1,406 @@
+{
+ "name": "Agenti IA",
+ "area": "Intelligenza artificiale",
+ "dedicated": 3,
+ "others": 8,
+ "episodes": {
+  "95": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 790,
+     "time": "0:13:10",
+     "chapter": "Che cos'è MCP e che problema risolve",
+     "before": "…chiamati, con quali argomenti, eccetera. Quindi da qua parte tutto l'",
+     "match": "agentic",
+     "after": ", che adesso nel duemila e venticinque c'è questo push enorme, Microsoft, tutti quanti…"
+    },
+    {
+     "t": 2055,
+     "time": "0:34:15",
+     "chapter": "Sicurezza: jailbreak, API esposte e human in the loop",
+     "before": "…sono le transazioni dell'utente. Allora, con tutte queste cose ",
+     "match": "agentiche",
+     "after": ", chiaramente l'idea sarebbe, aspetta, se l'LLM... a questo tool che gli consente di fare…"
+    },
+    {
+     "t": 6114,
+     "time": "1:41:54",
+     "chapter": "Shell all'LLM, Devin e Manus",
+     "before": "…tutti nella marketing campaign per dire Devin sostituirà il nostro ",
+     "match": "AI agent",
+     "after": " Devin sostituirà tutti gli sviluppatori cinque sei mesi fa forse anche di più però…"
+    }
+   ]
+  },
+  "98": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 648,
+     "time": "0:10:48",
+     "chapter": "Strumenti, modelli e gestione del contesto",
+     "before": "…apri i tuoi file del progetto e poi invece c'è la versione più ",
+     "match": "agentica",
+     "after": " in cui gli puoi dare semplicemente un prompt sul tuo progetto e lui va per conto suo ti…"
+    },
+    {
+     "t": 1379,
+     "time": "0:22:59",
+     "chapter": "Revisione del codice e agenti per le pull request",
+     "before": "…Diciamo, io uso Agno che è un, non so se si pronuncia bene è un ",
+     "match": "agentic",
+     "after": " framework in Python che è molto è abbastanza recente, però è ben fatto perché hai…"
+    },
+    {
+     "t": 8231,
+     "time": "2:17:11",
+     "chapter": "Claude Code: l'app di Cosimo in tre ore",
+     "before": "…o no Cosimo questa è proprio una cosa perfetta per questi framework ",
+     "match": "agentici",
+     "after": " perché se ci pensi questo lo puoi modellare con degli agenti, c'è un agente che viene…"
+    }
+   ]
+  },
+  "99": {
+   "dedicated": true,
+   "mentions": 2,
+   "moments": [
+    {
+     "t": 1914,
+     "time": "0:31:54",
+     "chapter": "Più LLM, costi e modelli più piccoli",
+     "before": "…come andare a precisare eh ma a precisare il precisare il workflow ",
+     "match": "agentico",
+     "after": ", precisare i prompt, magari spacchettare anche l'attività in agenti più piccoli che però…"
+    },
+    {
+     "t": 2554,
+     "time": "0:42:34",
+     "chapter": "Un caso pratico: generare metadati con agenti",
+     "before": "…questo è il contesto. Voglio generare i sei data con un'applicazione ",
+     "match": "agentica",
+     "after": ". Adesso parto da una query singola che mi porta un riporta un Yamle su cui faccio giusto…"
+    }
+   ]
+  },
+  "103": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1740,
+     "time": "0:29:00",
+     "chapter": "Hardware, inferenza locale e agenti",
+     "before": "…grandissima opportunità. Allora, ci sta. Quindi noi siamo un sistema ",
+     "match": "agentico",
+     "after": " per privata. A gente open privata e che comunque poi è pezzo inferenza pezzo…"
+    },
+    {
+     "t": 4498,
+     "time": "1:14:58",
+     "chapter": "Agenti, coding assistito e privacy degli IDE",
+     "before": "…al modello. Quindi è un ripeto, il io sono convinto che l'elemento ",
+     "match": "agentico",
+     "after": " sia molto più importante del modello, però sono convinzioni. Sì, una bella combinazione…"
+    },
+    {
+     "t": 5632,
+     "time": "1:33:52",
+     "chapter": "Competenza, CAPEX e interfacce conversazionali",
+     "before": "…lei privata integra i dati e i processi, per esempio i processi ",
+     "match": "agentici",
+     "after": " che diceva prima Michele che sono alla ribalta in questo particolare momento storico e e…"
+    }
+   ]
+  },
+  "107": {
+   "dedicated": true,
+   "mentions": 15,
+   "moments": [
+    {
+     "t": 283,
+     "time": "0:04:43",
+     "chapter": "Cos'è OpenClaw: nomi, stelle e agenti always-on",
+     "before": "…Sì, magari mettiamo mettiamo i paletti, diciamo. Io sto usando Clow ",
+     "match": "Open Clow",
+     "after": " da un paio di settimane, quindi non è che ovviamente sei un esperto, però questo Tool…"
+    },
+    {
+     "t": 857,
+     "time": "0:14:17",
+     "chapter": "Moltbook: API aperta e utenti finti",
+     "before": "…aggamp credo non so quanto, ma aggampate il codice di notebook e ",
+     "match": "open clow",
+     "after": " e tutta roba AI generated, per cui ehm ci sta che sia questa grande esplosione di di…"
+    },
+    {
+     "t": 1129,
+     "time": "0:18:49",
+     "chapter": "Token bruciati e costi: da Claude a Kimi",
+     "before": "…perdere\". Poi negli ultimi mesi, insomma, con le versioni un po' più ",
+     "match": "agentiche",
+     "after": " un po' aggiustare, cioè perché la la ID di suo allucina sempre, cioè il modello allucina…"
+    },
+    {
+     "t": 1354,
+     "time": "0:22:34",
+     "chapter": "Demo via Telegram: i film dal subreddit",
+     "before": "…giusto per parlare anche su uno schermo, diciamo, di Molbook ",
+     "match": "Open Clow",
+     "after": ". Ma tu che hai installato Open Clow, magari Open Clow, se anche tu Fabio, non so se hai…"
+    },
+    {
+     "t": 1499,
+     "time": "0:24:59",
+     "chapter": "Da OpenClaw a Moltbook: skill e prompt injection",
+     "before": "…di questo sito. Quindi infatti un'altra cosa interessante di ",
+     "match": "Open Clow",
+     "after": " è il concetto di skill. Ci sono adesso dei siti dove ci sono centinaia di skill che…"
+    },
+    {
+     "t": 1726,
+     "time": "0:28:46",
+     "chapter": "Demo dal vivo: la VPS di Luciano",
+     "before": "…giusto per darvi il minimo di contesto. Allora, quando è uscito sto ",
+     "match": "open Clow",
+     "after": " c'è stata questa strana cosa che a un certo punto sembrava che o che se non avevi un Mac…"
+    },
+    {
+     "t": 2207,
+     "time": "0:36:47",
+     "chapter": "Demo dal vivo: la VPS di Luciano",
+     "before": "…niente e poi c'ha un E poi c'ha tutta una serie di di comandi, no? ",
+     "match": "Open Clow",
+     "after": ". Eh, e infatti vediamoli un po' sti comandi. Eh, per esempio, c'è questo gateway, no? Il…"
+    },
+    {
+     "t": 2964,
+     "time": "0:49:24",
+     "chapter": "Use case: standard o fiammata?",
+     "before": "…WhatsApp e me lo vende a $20 l' una cosa ridicola. Ma tornando alla ",
+     "match": "Open Clow",
+     "after": ", eh secondo voi al netto del, cioè ha può diventare uno standard se ha una una fiammata…"
+    }
+   ]
+  },
+  "112": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 510,
+     "time": "0:08:30",
+     "chapter": "Dark AI e le quattro famiglie",
+     "before": "…seriamente preoccupante. Preoccupante perché dove abbiamo le parti ",
+     "match": "agentiche",
+     "after": " che ci danno una mano nel dover andare a sviluppare eh e quindi dare rischi distinti,…"
+    },
+    {
+     "t": 6405,
+     "time": "1:46:45",
+     "chapter": "Difendersi con l'AI, Mythos e AGI",
+     "before": "…altro potrebbe fare altre cose, altrettanto. Tropica è sempre stata ",
+     "match": "agentica",
+     "after": " fin dall'inizio è sempre stata la più agentica, tanto che ha senz'altro raggiunto il…"
+    }
+   ]
+  },
+  "113": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 6097,
+     "time": "1:41:37",
+     "chapter": "Elixir e coding agents",
+     "before": "…genere potrebbe aiutare la la programmazione, la la programmazione ",
+     "match": "agentica",
+     "after": ", ma anche se non hai un framework è quello di sempre mentre interagisci con il tuo…"
+    },
+    {
+     "t": 7004,
+     "time": "1:56:44",
+     "chapter": "Il futuro di Erlang ed Elixir",
+     "before": "…molto positiva. E poi si diceva della anche della programmazione ",
+     "match": "agentica",
+     "after": ", cioè ovunque c'è orchestrazione, ovunque ci sono tante cose attive che devono essere…"
+    }
+   ]
+  },
+  "114": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2919,
+     "time": "0:48:39",
+     "chapter": "Altri modelli, fiducia nei pesi aperti e quantizzazioni",
+     "before": "…ha un computer abbastanza valido, può far andare un suo agente ",
+     "match": "open clow",
+     "after": " sul proprio computer con l'Ibri. Quindi le opportunità infatti qui ho l'altra ho l'altra…"
+    },
+    {
+     "t": 4448,
+     "time": "1:14:08",
+     "chapter": "Supercalcolo, AI locale e uso asincrono",
+     "before": "…a sincrono è estremamente importante e per esempio nella componente ",
+     "match": "agentica",
+     "after": " e anche adesso tu ti sei focalizzato, il tuo focus è sui grandi modelli, ma anche sui…"
+    },
+    {
+     "t": 6230,
+     "time": "1:43:50",
+     "chapter": "Gestire la community e lo spirito open source",
+     "before": "…no? È bello. Non non Ecco, ripeto una una frase di fondatore di ",
+     "match": "OpenClow",
+     "after": ". finché lui l'aveva data sulle corporation, cioè come può una corporation battere…"
+    }
+   ]
+  },
+  "117": {
+   "dedicated": true,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 3839,
+     "time": "1:03:59",
+     "chapter": "Marketplace, plugin e gatekeeping",
+     "before": "…il framework che aveva più integrazioni. Cioè tu avevi il framework ",
+     "match": "agentic",
+     "after": " che aveva 200 integrazioni con tutti i tools e quindi qu lo sceglievi perché aveva…"
+    },
+    {
+     "t": 4241,
+     "time": "1:10:41",
+     "chapter": "MCP scritto dall'AI, infrastruttura e competenze",
+     "before": "…ci risentiremo su questo discorso degli agenti e del dell'ecosistema ",
+     "match": "agentico",
+     "after": " Cosmo Francesco, perché secondo me locale l'ecosistemangico locale no locale. Vedi già…"
+    },
+    {
+     "t": 4925,
+     "time": "1:22:05",
+     "chapter": "Startup di nicchia per gli agenti",
+     "before": "…sono aziende startup che operano su problemi di nicchia, su ambienti ",
+     "match": "agentic",
+     "after": ". Allora, per hai hai qualche esempio in mente? Sì. Problemi di nicchia o problemi in…"
+    },
+    {
+     "t": 5589,
+     "time": "1:33:09",
+     "chapter": "Agenti che consumano il web: blocchi, pagamenti, Context7",
+     "before": "…controllo da da user agent dato da IP content 7 up to date docs AI ",
+     "match": "AI agents",
+     "after": ". Questo il loro e anche se ci pensate questi prendono codici sorgente. Eh, ciao…"
+    },
+    {
+     "t": 5974,
+     "time": "1:39:34",
+     "chapter": "Orca, agent orchestrator e modelli locali",
+     "before": "…sto coso anche poi c'ha le il compagnon, quindi tutte le guinate di ",
+     "match": "open clow",
+     "after": " affini con cui parlo via coso. è più comoda una cosa di questo genere che per come la…"
+    }
+   ]
+  },
+  "118": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 2217,
+     "time": "0:36:57",
+     "chapter": "Igiene personale: agenti, MCP e OpenClaw",
+     "before": "…è uscito per stato comprato, come si chiamava Clow Clow Finger, no, ",
+     "match": "Open Clow",
+     "after": ", come si chiamava? Eh, Open Clow, sì, open Open Clow. Eh quello praticamente quando è…"
+    },
+    {
+     "t": 2371,
+     "time": "0:39:31",
+     "chapter": "Igiene personale: agenti, MCP e OpenClaw",
+     "before": "…legati proprio alle vulnerabilità specifiche degli MCP e del eh di ",
+     "match": "Open Clow",
+     "after": " in particolare, ma di tanti altri. Eh, guarda, il classica cosa che chi è nella Security…"
+    }
+   ]
+  },
+  "126": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 424,
+     "time": "0:07:04",
+     "chapter": "Intro: Paolo Caressa, matematico e informatico",
+     "before": "…infrastrutture di calcolo a cui uno può fare un abbonamento, sistemi ",
+     "match": "agentici",
+     "after": " ai quali puoi accedere per donare la tua code base e farti aiutare o direttamente far…"
+    },
+    {
+     "t": 3240,
+     "time": "0:54:00",
+     "chapter": "Curve ellittiche, crittografia e corsa agli armamenti",
+     "before": "…utilizzare modelli linguistici attorniati da chissà quali sistemi ",
+     "match": "agentici",
+     "after": ", perché poi non ci sono dettagli su quello che sta, cioè il modello di OpenAI è stato…"
+    },
+    {
+     "t": 4962,
+     "time": "1:22:42",
+     "chapter": "Dalla pratica alla matematica nuova",
+     "before": "…che è un po' un cervello nella vasca, adesso in realtà con i sistemi ",
+     "match": "agentici",
+     "after": " questi grandi cervelli hanno anche degli arti, possono fare cose perché possono…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Cosimo Streppone",
+   "count": 3
+  },
+  {
+   "name": "Luciano Fiandesio",
+   "count": 3
+  },
+  {
+   "name": "Marco Guardigli",
+   "count": 2
+  },
+  {
+   "name": "Michele Sciabarrà",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "mcp",
+   "name": "MCP"
+  },
+  {
+   "slug": "claude",
+   "name": "Claude e Anthropic"
+  },
+  {
+   "slug": "prompt-injection",
+   "name": "Prompt injection e jailbreak"
+  },
+  {
+   "slug": "llm",
+   "name": "Modelli linguistici (LLM)"
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT e OpenAI"
+  },
+  {
+   "slug": "vibe-coding",
+   "name": "Vibe coding e IA per il codice"
+  }
+ ]
+}

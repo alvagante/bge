@@ -1,0 +1,54 @@
+{% assign index = site.data.topic_index[page.topic] %}
+{% assign sorted_episodes = site.episodes | sort: "date" | reverse %}
+{% assign total = index.dedicated | plus: index.others %}
+<section class="topic-detail">
+  <div class="container">
+    <div class="page-hero">
+      <p class="eyebrow">Tema · {{ index.area }}</p>
+      <h1>{{ index.name }}</h1>
+      <p class="page-lede">Quando se ne è parlato nella Brigata, con il link al momento giusto.</p>
+      <div class="meta-row">
+        <span class="meta-chip">{{ total }} puntat{% if total == 1 %}a{% else %}e{% endif %}</span>
+        {% if index.dedicated > 0 %}<span class="meta-chip">{{ index.dedicated }} dedicat{% if index.dedicated == 1 %}a{% else %}e{% endif %}</span>{% endif %}
+      </div>
+    </div>
+
+    <div class="topic-grid">
+      <div>
+        {% if content != blank %}<div class="prose">{{ content }}</div>{% endif %}
+        {% if index.dedicated > 0 %}
+        <h2 class="block-title">{% if index.dedicated == 1 %}La puntata dedicata{% else %}Puntate dedicate{% endif %}</h2>
+        {% for episode in sorted_episodes %}
+          {% assign entry = index.episodes[episode.number] %}
+          {% if entry and entry.dedicated %}{% include topic_episode.html episode=episode entry=entry %}{% endif %}
+        {% endfor %}
+        {% endif %}
+        {% if index.others > 0 %}
+        <h2 class="block-title">Se ne parla{% if index.dedicated > 0 %} anche{% endif %} in</h2>
+        {% for episode in sorted_episodes %}
+          {% assign entry = index.episodes[episode.number] %}
+          {% if entry %}{% unless entry.dedicated %}{% include topic_episode.html episode=episode entry=entry %}{% endunless %}{% endif %}
+        {% endfor %}
+        {% endif %}
+        <p class="topic-note">Estratti dai sottotitoli automatici: possono contenere errori e non indicano chi parla.</p>
+      </div>
+      <aside class="meta-card">
+        {% if index.guests.size > 0 %}
+        <h3>Ospiti in più puntate</h3>
+        <div class="chips chips-stack">
+          {% for guest in index.guests %}{% include geek_chip.html name=guest.name %}{% endfor %}
+        </div>
+        {% endif %}
+        {% if index.related.size > 0 %}
+        <h3>Temi vicini</h3>
+        <div class="tags">
+          {% for item in index.related %}
+          {% assign related_page = site.topics | where: "topic", item.slug | first %}
+          {% if related_page %}<a class="tag" href="{{ site.url }}{{ related_page.url }}">{{ item.name | escape }}</a>{% else %}<span class="tag">{{ item.name | escape }}</span>{% endif %}
+          {% endfor %}
+        </div>
+        {% endif %}
+      </aside>
+    </div>
+  </div>
+</section>

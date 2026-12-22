@@ -1,0 +1,80 @@
+{
+ "name": "Magia ed esoterismo",
+ "area": "Storia e cultura geek",
+ "dedicated": 1,
+ "others": 0,
+ "episodes": {
+  "62": {
+   "dedicated": true,
+   "mentions": 42,
+   "moments": [
+    {
+     "t": 148,
+     "time": "0:02:28",
+     "chapter": "Intro e presentazioni",
+     "before": "…chi parteciperà alle varie puntate quest'oggi parliamo di magia ed ",
+     "match": "esoterismo",
+     "after": " con Yuri e Valerio rosso e Marilù moglie di Valerio a cui intanto chiedo di presentarsi…"
+    },
+    {
+     "t": 433,
+     "time": "0:07:13",
+     "chapter": "Che cos'è la magia: Crowley e le scuole occidentali",
+     "before": "…1800 inizio 1900 in Inghilterra e poi tante altre correnti poi la ",
+     "match": "Wicca",
+     "after": " garneri e alexandri che viene fondata negli anni 50 da appunto Gerald Gardner c'è la…"
+    },
+    {
+     "t": 692,
+     "time": "0:11:32",
+     "chapter": "Lo sguardo dello psichiatra: paura, metafisico e scienza",
+     "before": "…da qualcosa Io lo sono sempre e ve lo confesso per questioni di tipo ",
+     "match": "esoterico",
+     "after": " in qualche maniera no nel senso Raramente sono preoccupato in un bosco di essere non so…"
+    },
+    {
+     "t": 1779,
+     "time": "0:29:39",
+     "chapter": "Anestesia, coma ed esperienze di premorte",
+     "before": "…vedano qualcosa no come dicevi tu Alessandro No le esperienze ",
+     "match": "premorte",
+     "after": " chiamiamole eccetera qualche cosa accade al nostro cervello Ecco quello che forse diceva…"
+    },
+    {
+     "t": 3298,
+     "time": "0:54:58",
+     "chapter": "I quattro paradigmi, tecnomagia e psicologia",
+     "before": "…volevo volevo chiederti per Avvicinarsi a diciamo una versione Tecno ",
+     "match": "esoterica",
+     "after": " Cioè tu come la vedi il Tecno esoterismo Oh è una roba che va avanti dagli anni 80 i…"
+    },
+    {
+     "t": 5607,
+     "time": "1:33:27",
+     "chapter": "I numeri della magia: Wicca, neopaganesimo e Italia",
+     "before": "…wica in tutte le sue forme in tutte le sue Scusa l'interruzione ",
+     "match": "Wicca",
+     "after": " definizione cioè spiega un attimo ok La Wicca la Wicca propriamente detta è una…"
+    },
+    {
+     "t": 5966,
+     "time": "1:39:26",
+     "chapter": "I numeri della magia: Wicca, neopaganesimo e Italia",
+     "before": "…però diciamo come interesse generale nei confronti della Magia dell'",
+     "match": "esoterismo",
+     "after": " l'Italia è da sempre un paese estremamente fertile cioè il mercato dei praticanti dei…"
+    },
+    {
+     "t": 7095,
+     "time": "1:58:15",
+     "chapter": "Considerazioni finali e saluti",
+     "before": "…e scherzando abbiamo fatto 2 ore di di discussione su magia e ",
+     "match": "esoterismo",
+     "after": " psicologia e contorno e intanto ringraziavo Maria che ci ha scritto in chat anche il…"
+    }
+   ]
+  }
+ },
+ "guests": [],
+ "related": []
+}

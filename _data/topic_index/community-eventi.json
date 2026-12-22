@@ -1,0 +1,425 @@
+{
+ "name": "Community e conferenze",
+ "area": "Lavoro e società",
+ "dedicated": 11,
+ "others": 4,
+ "episodes": {
+  "4": {
+   "dedicated": true,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 85,
+     "time": "0:01:25",
+     "chapter": "Intro",
+     "before": "…personaggi che ci siamo che abbiamo incontrato ho incontrato al ",
+     "match": "fosdem",
+     "after": " Management e con le quali andremo a discutere parlare un po' di questi eventi in cui di…"
+    },
+    {
+     "t": 262,
+     "time": "0:04:22",
+     "chapter": "Impressioni a caldo su FOSDEM e Config Management Camp",
+     "before": "…parlare di noi stessi parliamo un po' di quello che abbiamo visto al ",
+     "match": "fosdem",
+     "after": " quindi in ordine sparso chi vuole darsi le prime impressioni su Allora intanto premessa…"
+    },
+    {
+     "t": 416,
+     "time": "0:06:56",
+     "chapter": "Impressioni a caldo su FOSDEM e Config Management Camp",
+     "before": "…giusto giusto assolutamente la componente italiana 52 giradito di ",
+     "match": "fosdem",
+     "after": " tantissimi che questo non so se chi chiave leggerlo però diciamo che il forse mi è…"
+    },
+    {
+     "t": 780,
+     "time": "0:13:00",
+     "chapter": "Impressioni a caldo su FOSDEM e Config Management Camp",
+     "before": "…docker in una Five minute Session in qualche Roms sperduta lì al ",
+     "match": "fosdem",
+     "after": " e mi ricordo proprio questo evento particolare questo questo caso in cui vi presentava…"
+    },
+    {
+     "t": 4212,
+     "time": "1:10:12",
+     "chapter": "Compliance, cloud nelle banche ed exit strategy",
+     "before": "…Call fate pure Esatto Lui chiede anche cosa ma adesso mi chiede dei ",
+     "match": "fosdem",
+     "after": " allora ne abbiamo parlato all'inizio in realtà e torniamo un po' a un po' sugli…"
+    }
+   ]
+  },
+  "9": {
+   "dedicated": true,
+   "mentions": 2,
+   "moments": [
+    {
+     "t": 180,
+     "time": "0:03:00",
+     "chapter": "Intro e presentazioni",
+     "before": "…il mio zampino da qualche parte e quindi i Tap copernentis Milano ",
+     "match": "incontro devops",
+     "after": " è uno dei Insomma delle delle conferenze che più mi sta a cuore perché forse è stato è…"
+    },
+    {
+     "t": 782,
+     "time": "0:13:02",
+     "chapter": "Una cosa da portare a casa dall'evento",
+     "before": "…tutto quanto ma nel tu non c'eri Ci sei stato nel passato all'",
+     "match": "incontro devops",
+     "after": " Sì sì è difficile pandemia quindi adesso è un attimo difficile immaginare come sia stato…"
+    }
+   ]
+  },
+  "21": {
+   "dedicated": true,
+   "mentions": 0,
+   "moments": []
+  },
+  "22": {
+   "dedicated": true,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 393,
+     "time": "0:06:33",
+     "chapter": "L'evento KCD Italy 2023",
+     "before": "…sia online non mi insomma E quindi insomma come come è stato con l'",
+     "match": "incontro devops",
+     "after": " qualche mese fa anche lì insomma è stato un po' un ritorno Anche questa è stata molto…"
+    },
+    {
+     "t": 3264,
+     "time": "0:54:24",
+     "chapter": "Kubernetes per gestire ogni oggetto IT",
+     "before": "…intenzione ma il fatto che come diceva credo un Massimo referrea l'",
+     "match": "incontro devops",
+     "after": " lui ha detto il concetto sotto quella volta dicendo che Qualcuno ha detto che cubernets…"
+    },
+    {
+     "t": 5038,
+     "time": "1:23:58",
+     "chapter": "Socialità e partecipazione alle community",
+     "before": "…cercando di supportare il K a Milano ora è chiaro che supportate Il ",
+     "match": "meetup",
+     "after": " solo di Milano probabilmente non è il massimo perché poi la politica italiana a persone…"
+    }
+   ]
+  },
+  "23": {
+   "dedicated": true,
+   "mentions": 0,
+   "moments": []
+  },
+  "27": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 904,
+     "time": "0:15:04",
+     "chapter": "FOSDEM, Puppet, grafica 3D, Operations e DevOps",
+     "before": "…fa il tutto e poi che cosa è successo È successo che sono andato al ",
+     "match": "fosdem",
+     "after": " forse Management Camp e inizio febbraio appuntamento classico perché lavora nelle…"
+    },
+    {
+     "t": 1427,
+     "time": "0:23:47",
+     "chapter": "FOSDEM, Puppet, grafica 3D, Operations e DevOps",
+     "before": "…Italia incontro dei box Italia in questa a Bologna e i ragazzi del ",
+     "match": "grusp",
+     "after": " e c'era Francesco fullone del grusp c'era Jacopo Nardiello Lino telera e il suo compagno…"
+    }
+   ]
+  },
+  "34": {
+   "dedicated": true,
+   "mentions": 0,
+   "moments": []
+  },
+  "35": {
+   "dedicated": true,
+   "mentions": 0,
+   "moments": []
+  },
+  "39": {
+   "dedicated": true,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 1287,
+     "time": "0:21:27",
+     "chapter": "Le impressioni di chi c'era",
+     "before": "…Eh io Mi sono tolto lo sfizio di andare tipo a cinque conferenze due ",
+     "match": "meetup",
+     "after": " settimana scorsa sono offeso che una non ma invitato son andata pure a quella e però il…"
+    },
+    {
+     "t": 2337,
+     "time": "0:38:57",
+     "chapter": "Costruire l'agenda: mix di talk e speaker donne",
+     "before": "…Certo però vedi Marco proprio tu tu sei una persona che frequenta i ",
+     "match": "meetup",
+     "after": " serali delle Community S quell serali infrasettimanali e per un punto di partenza per…"
+    },
+    {
+     "t": 2691,
+     "time": "0:44:51",
+     "chapter": "Meetup, community e primi talk",
+     "before": "…tendenzialmente 6 anni fa a a frequentare are assiduamente ",
+     "match": "meetup",
+     "after": " e conferenze la quantità di conoscenze che fai di persone interessanti che incontri con…"
+    },
+    {
+     "t": 3691,
+     "time": "1:01:31",
+     "chapter": "I talk da ricordare: AI e machine learning",
+     "before": "…ho fatto forse la mia prima sessione anche se ho fatto qualche ",
+     "match": "meetup",
+     "after": " l'altro anno a a un evento a Roma e e lì che ho usato la prima volta Open er appena…"
+    },
+    {
+     "t": 8849,
+     "time": "2:27:29",
+     "chapter": "Ultimi annunci e saluti",
+     "before": "…quelli di Cloud Champions adesso stiamo facendo ripartire eh Le ",
+     "match": "meetup",
+     "after": " Milano e e quindi ci sarà un Global Aure ad aprile a Milano il mio consiglio è così ci…"
+    }
+   ]
+  },
+  "41": {
+   "dedicated": true,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 469,
+     "time": "0:07:49",
+     "chapter": "Sempre gli stessi speaker: community davvero aperte?",
+     "before": "…abbiamo fatto già da questo è già il secondo anno che facciamo a ",
+     "match": "codemotion",
+     "after": " Milano è un programma di wab speaker dove il nostro team di Ambassador fa da Mentor per…"
+    },
+    {
+     "t": 1007,
+     "time": "0:16:47",
+     "chapter": "Non solo eventi: il valore di vedersi dal vivo",
+     "before": "…online però viva anche gli eventi non solo le conferenze anche ",
+     "match": "meetup",
+     "after": " di 10 persone per andare a mangiare una pizza eh Cioè nel senso sì sì sì ovviamente eh…"
+    },
+    {
+     "t": 1417,
+     "time": "0:23:37",
+     "chapter": "Nuove leve, junior e ricambio alle conferenze",
+     "before": "…frequentava da poco il mondo delle Conf Ehm magari aveva fatto dei ",
+     "match": "meetup",
+     "after": " o delle Conf diverse da grus Però per la prima volta veniva a react day quindi non so…"
+    },
+    {
+     "t": 1598,
+     "time": "0:26:38",
+     "chapter": "Nuove leve, junior e ricambio alle conferenze",
+     "before": "…sono dati Reali anche perché è solo della faccio un esempio l'ultimo ",
+     "match": "codemotion",
+     "after": " Milano la sala era da 1000 persone sono state più Di 20002 2300 persone che hanno…"
+    },
+    {
+     "t": 2372,
+     "time": "0:39:32",
+     "chapter": "Lurker, obiettivi e cosa definisce una community",
+     "before": "…corretti e a questo punto faccio la domanda Sì Certo sono d'accordo ",
+     "match": "meetup",
+     "after": " di Go a Torino è una community Ma no non credo No no ma perché Scusami non è che ogni…"
+    }
+   ]
+  },
+  "70": {
+   "dedicated": true,
+   "mentions": 0,
+   "moments": []
+  },
+  "71": {
+   "dedicated": true,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 370,
+     "time": "0:06:10",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…anche se ne fino a gennaio sono un po' impegnato con conferenze ",
+     "match": "meetup",
+     "after": " però mi invitano direttamente o indirettamente mi fa piacere vado e è una cosa positiva…"
+    },
+    {
+     "t": 1116,
+     "time": "0:18:36",
+     "chapter": "Perché si parla alle conferenze: condivisione e networking",
+     "before": "…un un Talk fu nella sede di Microsoft Nel senso che era un un un ",
+     "match": "meetup",
+     "after": " normalissimo normalmente facevo un ufficio scrauso con 10 persone messe in croce quella…"
+    },
+    {
+     "t": 1668,
+     "time": "0:27:48",
+     "chapter": "Le aziende e il prezzo dei biglietti",
+     "before": "…ha ancora L'azienda che gli può che può pagare €400 di biglietto di ",
+     "match": "codemotion",
+     "after": " che fa benissimo a vendere a quella cifra perché se vuoi fare un evento e sei profit e…"
+    },
+    {
+     "t": 2369,
+     "time": "0:39:29",
+     "chapter": "Eventi come community, non come revenue",
+     "before": "…abbiamo potuto pagare le spillette e i biscotti e varie cose per Il ",
+     "match": "meetup",
+     "after": " quello della sustainability week della cloud computing Foundation Il bello è che quando…"
+    },
+    {
+     "t": 6697,
+     "time": "1:51:37",
+     "chapter": "Social dev, brand personale e visibilità",
+     "before": "…per quello nel senso che diverse Cioè anche banalmente andare a ",
+     "match": "meetup",
+     "after": " andare a meetup mi ha aiutato a conoscere aziende che poi sono andate a lavorare non in…"
+    }
+   ]
+  },
+  "75": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 258,
+     "time": "0:04:18",
+     "chapter": "Intro e presentazioni degli ospiti",
+     "before": "…Diciamo che ho iniziato con l'insegnare ai ragazzi con coder doog e ",
+     "match": "codemotion",
+     "after": " Kids e attualmente Mi sono spostato sui Master del Sole 24 ore in particolar modo modulo…"
+    },
+    {
+     "t": 4543,
+     "time": "1:15:43",
+     "chapter": "Se aveste 18 anni: università, bootcamp o autodidatta",
+     "before": "…perché volevo un confronto con le persone e non esistevano dei dei ",
+     "match": "meetup",
+     "after": " e quindi quella è stata la cosa che mi ha fatto crescere Sicuramente sicuramente di più…"
+    },
+    {
+     "t": 7173,
+     "time": "1:59:33",
+     "chapter": "Il primo impiego: cercare un mentor",
+     "before": "…Beh un modo per trovarlo è partecipare a eventi partecipare a a ",
+     "match": "meetup",
+     "after": " a comunque far parte di una qualche Community così che tu possa chiedere ad altre…"
+    },
+    {
+     "t": 7427,
+     "time": "2:03:47",
+     "chapter": "Giro finale di considerazioni",
+     "before": "…confronto è fondamentale andare quindi avere amici con cui parlare ",
+     "match": "meetup",
+     "after": " comunque sempre cercare di uscire D propria zona di comfort e cercare sempre di imparare…"
+    }
+   ]
+  },
+  "98": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4947,
+     "time": "1:22:27",
+     "chapter": "Gestire il contesto nelle sessioni lunghe",
+     "before": "…perché c'è il context in giro. Ma anche ho partecipato al Cursor ",
+     "match": "Meetup",
+     "after": " a Milano, il primo Cursor Meetup qualche settimana fa, è venuto un DevRel di Cursor da…"
+    },
+    {
+     "t": 7155,
+     "time": "1:59:15",
+     "chapter": "Server MCP, Solveit e nuovi modi di programmare",
+     "before": "…chiamata sono le 11 grazie a te Francesco ci sono anche a presto il ",
+     "match": "codemotion",
+     "after": " allora facciamo una cosa qua ha fatto Luc ha fatto le sue cose è a posto io gli faccio…"
+    }
+   ]
+  },
+  "111": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1135,
+     "time": "0:18:55",
+     "chapter": "Perché parlare di donne nel tech nel 2026",
+     "before": "…temi e che ci fossero pochissime donne, ma perché semplicemente i ",
+     "match": "meetup",
+     "after": " erano di tipo tecnico e quindi poi appunto chi veniva rappresentava la la percentuale…"
+    },
+    {
+     "t": 1423,
+     "time": "0:23:43",
+     "chapter": "Perché parlare di donne nel tech nel 2026",
+     "before": "…cosa, ehm spesso vedo m come dire eh magari nelle occasioni, nei ",
+     "match": "meetup",
+     "after": " in cui si parla di queste tematiche quello che dicevamo prima, il pubblico è…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Andrea Saltarello",
+   "count": 4
+  },
+  {
+   "name": "Christian Nastasi",
+   "count": 2
+  },
+  {
+   "name": "Francesco Belacca",
+   "count": 2
+  },
+  {
+   "name": "Gabriele Santomaggio",
+   "count": 2
+  },
+  {
+   "name": "Giorgio Fochesato",
+   "count": 2
+  },
+  {
+   "name": "Martino Fornasa",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "kubernetes",
+   "name": "Kubernetes"
+  },
+  {
+   "slug": "devops",
+   "name": "DevOps"
+  },
+  {
+   "slug": "container",
+   "name": "Container e Docker"
+  },
+  {
+   "slug": "frontend",
+   "name": "Frontend e JavaScript"
+  },
+  {
+   "slug": "database",
+   "name": "Database"
+  },
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "name": "Olivetti",
+ "area": "Storia e cultura geek",
+ "dedicated": 0,
+ "others": 5,
+ "episodes": {
+  "19": {
+   "dedicated": false,
+   "mentions": 22,
+   "moments": [
+    {
+     "t": 358,
+     "time": "0:05:58",
+     "chapter": "Intro e presentazioni",
+     "before": "…Ecco qua anche dietro di me ci sarà un po' di pezzi Questa è un ",
+     "match": "programma 101",
+     "after": " del 67 del 23 anniversario di Macintosh del 92 meraviglioso questo è uno Xerox del 77 un…"
+    },
+    {
+     "t": 3024,
+     "time": "0:50:24",
+     "chapter": "Quanto valgono i vecchi computer",
+     "before": "…che secondo me invece è il top del top del top della storia Il ",
+     "match": "programma 101",
+     "after": " che ha valore storico importantissimo tra disturbo da un punto di vista di valore…"
+    },
+    {
+     "t": 7571,
+     "time": "2:06:11",
+     "chapter": "Preservare la storia dell'informatica italiana",
+     "before": "…quando noi siamo andati a Zurigo a fare l'esposizione del materiale ",
+     "match": "Olivetti",
+     "after": " Ecco conoscitori gente appassionata ovviamente non genera il polso che manca in Italia…"
+    },
+    {
+     "t": 8043,
+     "time": "2:14:03",
+     "chapter": "Preservare la storia dell'informatica italiana",
+     "before": "…lì non solo la capì ha fatto ha dovuto pagare i diritti alla ",
+     "match": "Olivetti",
+     "after": " Proprio perché loro avevano inventato Olivetti avevano inventato quel sistema lì con la…"
+    },
+    {
+     "t": 8391,
+     "time": "2:19:51",
+     "chapter": "La leggendaria Programma 101",
+     "before": "…di Zurigo Allora c'è Antonio invece vuole saperne di più sulla ",
+     "match": "programma 101",
+     "after": " magari Fatela vedere questo primo destop italiano che non la posso prendere perché pesa…"
+    },
+    {
+     "t": 8649,
+     "time": "2:24:09",
+     "chapter": "La leggendaria Programma 101",
+     "before": "…facevano dei processione all'epoca Il bello è che lo stand degli ",
+     "match": "Olivetti",
+     "after": " Aveva tutte le calcolatrici e del retro praticamente di questo stand c'erano al…"
+    },
+    {
+     "t": 8882,
+     "time": "2:28:02",
+     "chapter": "La leggendaria Programma 101",
+     "before": "…anche lui insomma tutta una storia bellissima quella di ",
+     "match": "Olivetti",
+     "after": " che a riguardo basta sguardo vi faccio la domanda di Salvatore che chiede ai magnifici…"
+    },
+    {
+     "t": 9187,
+     "time": "2:33:07",
+     "chapter": "Il declino dell'industria italiana",
+     "before": "…o a fabbricarti tutto io sarei stato curioso purtroppo Adriano ",
+     "match": "Olivetti",
+     "after": " è morto sarei stato lui vedere dopo altri dieci anni di Adriano Olivetti cosa sarebbe…"
+    }
+   ]
+  },
+  "20": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 799,
+     "time": "0:13:19",
+     "chapter": "Roberto e il Micro Museo della Nostalgia",
+     "before": "…sufficienti per essere esposto o alcune per esempio macchine ",
+     "match": "Olivetti",
+     "after": " degli anni 50 calcolatori da ufficio che non funzionano perché non ho il cavo di…"
+    },
+    {
+     "t": 2823,
+     "time": "0:47:03",
+     "chapter": "Riproduzioni vintage e restauro",
+     "before": "…piuttosto che tutto di poco il meno museo Cioè non è il museo della ",
+     "match": "Olivetti",
+     "after": " piuttosto che il museo della Atlantic piuttosto che il museo della Philips Cioè non…"
+    }
+   ]
+  },
+  "33": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 4999,
+     "time": "1:23:19",
+     "chapter": "Ha senso usare FidoNet oggi? Preservare la storia",
+     "before": "…prima citava le macchine che sullo sfondo io guardo per esempio ",
+     "match": "programma 101",
+     "after": " che c'ha lì dietro che è stato uno dei dei CAP diciamo le macchine storiche italiani tra…"
+    }
+   ]
+  },
+  "69": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 2911,
+     "time": "0:48:31",
+     "chapter": "Non solo ransomware: manuali e attivismo",
+     "before": "…e ci è capitato di recuperare una macchina meravigliosa un ",
+     "match": "Olivetti",
+     "after": " macchina italiana l'olivetti era il top del top del top l'Italia era il top e questa…"
+    }
+   ]
+  },
+  "73": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 4798,
+     "time": "1:19:58",
+     "chapter": "Biodiversità culturale e MTV",
+     "before": "…in realtà no non è che non c'era prima eh Ma un discorso è prendiamo ",
+     "match": "Olivetti",
+     "after": " come imprenditoria o Crespi secolo prima o comunque quella tipologia di approccio per…"
+    },
+    {
+     "t": 5717,
+     "time": "1:35:17",
+     "chapter": "Salute, fumo e giocattoli pericolosi",
+     "before": "…di chirurgia del San Martino di Genova ho visto mi ricordo i primi ",
+     "match": "Olivetti",
+     "after": " tipo l'20 tutte quelle robe lì quelli primi ce l'avevano non servivano un cazzo…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Carlo Santagostino",
+   "count": 2
+  },
+  {
+   "name": "Domenico Martini",
+   "count": 2
+  },
+  {
+   "name": "Sergio Gervasini",
+   "count": 2
+  },
+  {
+   "name": "Stefania Calcagno",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "collezionismo",
+   "name": "Collezionismo"
+  },
+  {
+   "slug": "commodore",
+   "name": "Commodore 64"
+  },
+  {
+   "slug": "retrocomputing",
+   "name": "Retrocomputing"
+  },
+  {
+   "slug": "spectrum",
+   "name": "ZX Spectrum e Sinclair"
+  },
+  {
+   "slug": "bbs-fidonet",
+   "name": "BBS, FidoNet e Italian Crackdown"
+  },
+  {
+   "slug": "amiga",
+   "name": "Amiga"
+  }
+ ]
+}

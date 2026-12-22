@@ -1,0 +1,327 @@
+{
+ "name": "SRE e osservabilità",
+ "area": "Cloud e infrastrutture",
+ "dedicated": 1,
+ "others": 7,
+ "episodes": {
+  "7": {
+   "dedicated": true,
+   "mentions": 0,
+   "moments": []
+  },
+  "48": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 595,
+     "time": "0:09:55",
+     "chapter": "Config Management Camp: numeri e nuovi partecipanti",
+     "before": "…cicd room at some point was uh standing room only we had to move the ",
+     "match": "observability",
+     "after": " room to another track because it was basically in a way too small room so from that…"
+    },
+    {
+     "t": 1239,
+     "time": "0:20:39",
+     "chapter": "C'è ancora spazio per i tool classici?",
+     "before": "…like everybody who calls themselves a devops engineer and ",
+     "match": "SRE",
+     "after": " is a systems administrator platform Engineers that's all the I did for the first decade…"
+    },
+    {
+     "t": 1775,
+     "time": "0:29:35",
+     "chapter": "Nuovi tool: System Initiative, Wing e il serverless",
+     "before": "…see many gaps like one is the deployment and reactionary thing with ",
+     "match": "observability",
+     "after": " but that might be you know kind of the feedback loop that you know MGMT is looking at…"
+    },
+    {
+     "t": 3248,
+     "time": "0:54:08",
+     "chapter": "Astrazioni, complessità e competenze",
+     "before": "…space and we still need to set those rules and Patrick pointed to ",
+     "match": "observability",
+     "after": " and feedback loops and that all of that is still not there we still need to find ways to…"
+    },
+    {
+     "t": 3440,
+     "time": "0:57:20",
+     "chapter": "AI e operations",
+     "before": "…things we had aiops which was basically looking at statistics for ",
+     "match": "observability",
+     "after": " and trying to reduce what is the next thing or Trend that we'd be looking for then we…"
+    },
+    {
+     "t": 3797,
+     "time": "1:03:17",
+     "chapter": "AI e operations",
+     "before": "…there's a whole scrutiny we can work on creating better tests and ",
+     "match": "observability",
+     "after": " to make sure that we're not shooting ourselves in the foot and which is something I've…"
+    },
+    {
+     "t": 4235,
+     "time": "1:10:35",
+     "chapter": "DevOps è un job title?",
+     "before": "…it's an internal team whether you're running a software as a service ",
+     "match": "observability",
+     "after": " platform or whether you're building uh shopping carts I mean you're building things that…"
+    },
+    {
+     "t": 4474,
+     "time": "1:14:34",
+     "chapter": "DevOps è un job title?",
+     "before": "…hiring for that role I'd rather have somebody who's hiring for an ",
+     "match": "SRE",
+     "after": " or a platform engineer because that's much more clear to describe what the organization…"
+    }
+   ]
+  },
+  "49": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 898,
+     "time": "0:14:58",
+     "chapter": "Tool di terze parti, costi SaaS e Vendr",
+     "before": "…Glass con Google Cloud Azure Oracle e tutto forse può aver senso di ",
+     "match": "Open telemetry",
+     "after": " che il buon Gary ci suggerisce in chat cosa sai dire conosci allora immagino che sia…"
+    },
+    {
+     "t": 2845,
+     "time": "0:47:25",
+     "chapter": "Consigli pratici per risparmiare su AWS",
+     "before": "…per rispondere a un paio di Dom intanto Eh citava prima Gary come ",
+     "match": "Open telemetry",
+     "after": " come possibile alternativa Cloud Watch per tutto il discorso di monitoraggio e quindi…"
+    },
+    {
+     "t": 3336,
+     "time": "0:55:36",
+     "chapter": "Cloud repatriation, on-prem e costi nascosti",
+     "before": "…o magari esci per dei mattoncini della tua infrastruttura cioè anche ",
+     "match": "Open telemetry",
+     "after": " quindi gestirsi in casa la parte di tracing performance manag Ok Devi avere delle…"
+    }
+   ]
+  },
+  "70": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2320,
+     "time": "0:38:40",
+     "chapter": "Kubernetes: quando dissuadere",
+     "before": "…una è l'infrastruttura l'altra grossa che vedo io è la parte di ",
+     "match": "observability",
+     "after": " che anche lì ce n'è da da dire di cose e e generalmente io tutte le organizzazioni che…"
+    },
+    {
+     "t": 3662,
+     "time": "1:01:02",
+     "chapter": "Cultura prima della tecnologia",
+     "before": "…a me poi lo step successivo che per me deve esserci è quello dell' ",
+     "match": "observability",
+     "after": " e il monitoring se non hai quelli subito dopo ti vai a affidare ad una macchina statica…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 4940,
+     "time": "1:22:20",
+     "chapter": "Cloud, Azure DevOps e il sistemista che non muore",
+     "before": "…platform engineer Esattamente esattamente e dall'altro adesso c'è ",
+     "match": "observability",
+     "after": " engineer che praticamente è l' Srs sostanzialmente sono nomi un po' diversi però alla…"
+    },
+    {
+     "t": 5193,
+     "time": "1:26:33",
+     "chapter": "Cloud, Azure DevOps e il sistemista che non muore",
+     "before": "…se hai 100 persone che fanno Operations in un'azienda Ok puoi avere ",
+     "match": "observability",
+     "after": " puoi avere monitor puoi avere tutto quello che vuoi ma Sen No il povero cristo che ti…"
+    },
+    {
+     "t": 6902,
+     "time": "1:55:02",
+     "chapter": "Observability, Cursor e startup AI fuffa",
+     "before": "…vedere dentro il tuo i tuoi schermati normali invece a proposito di ",
+     "match": "observability",
+     "after": " conoscete corut scritto così così e così anche questo m'ai sentito allora eh m'ai…"
+    },
+    {
+     "t": 8012,
+     "time": "2:13:32",
+     "chapter": "Basi che mancano, fail fast e post-mortem",
+     "before": "…quindi quello è è un po' per ricollegarmi alla discussione di prima ",
+     "match": "sre",
+     "after": " o altro mia opinione o quantomeno è che ci sono sempre più sistemi e sempre più sistemi…"
+    }
+   ]
+  },
+  "92": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 1645,
+     "time": "0:27:25",
+     "chapter": "MCP, agenti e OpenTelemetry come standard",
+     "before": "…sempre più guarda Sempre sono già due o tre cube, che ovviamente ",
+     "match": "OpenTelemetry",
+     "after": " la fa da padrone. OpenTelemetry è diventato lo standard, finalmente, definitivo. Non c'è…"
+    },
+    {
+     "t": 1882,
+     "time": "0:31:22",
+     "chapter": "Gateway API, networking e Cilium",
+     "before": "…quindi c'è Sillium CLI, poi c'è per esempio Hubble, che è l'",
+     "match": "observability",
+     "after": " che sta attaccata a Sillium, che la puoi installare dalla stessa CLI, si basa sullo…"
+    },
+    {
+     "t": 2618,
+     "time": "0:43:38",
+     "chapter": "Progetti CNCF e manutentori open source",
+     "before": "…progetti vecchi di un decennio cioè il Kubernetes quasi undici, ma ",
+     "match": "Prometheus",
+     "after": " anche, Prometheus, etcd etcd anche prima di Kubernetes etcd penso quindici anni, non so…"
+    },
+    {
+     "t": 2718,
+     "time": "0:45:18",
+     "chapter": "Progetti CNCF e manutentori open source",
+     "before": "…mettiamo sul progetto e loro fanno full time su ATCD, full time su ",
+     "match": "Prometheus",
+     "after": " per ora funziona nessun progetto è arrivato al punto da chiudere per mancanza di…"
+    }
+   ]
+  },
+  "110": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 404,
+     "time": "0:06:44",
+     "chapter": "Intro e Incontro DevOps Italia",
+     "before": "…come come portata e e poi ci sono i grandi classici telemetria, ",
+     "match": "osservabilità",
+     "after": " e e scalabilità, quindi cose che in ambito de VOPS non si possono toccare. Mi ha…"
+    },
+    {
+     "t": 886,
+     "time": "0:14:46",
+     "chapter": "L'AI nel DevOps: il caso Amazon, IaC e debug",
+     "before": "…leggere i log, andare dritti sul data dog della situazione, sul sull'",
+     "match": "observability",
+     "after": " e leggersi le cose a una velocità che ovviamente tu non riesci a emulare neanche per…"
+    },
+    {
+     "t": 2568,
+     "time": "0:42:48",
+     "chapter": "Founder tecnici e agenti in produzione",
+     "before": "…di GitHub per leggersi dei repo oppure chiamare l'API del del dell'",
+     "match": "observability",
+     "after": " per leggersi log o le metriche oppure chiamare le pi cubernetes per vedere lo stato del…"
+    },
+    {
+     "t": 4494,
+     "time": "1:14:54",
+     "chapter": "FinOps, Green Ops e temi di Incontro DevOps",
+     "before": "…e e continuous delivery eh e tutti i temi poi di monitoraggio e e ",
+     "match": "osservabilità",
+     "after": " rimangono molto forti nel mondo de VOPS, ma probabilmente perché ancora non c'è questa…"
+    }
+   ]
+  },
+  "115": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 1058,
+     "time": "0:17:38",
+     "chapter": "La rete di casa con UniFi, dashboard e alternative",
+     "before": "…io, un file stesso altro, quello che mi piace a me usare è sempre ",
+     "match": "Grafana",
+     "after": ", quindi completamente stack open source con Grafana, Prometeus e vari exporter, eh tutta…"
+    },
+    {
+     "t": 2711,
+     "time": "0:45:11",
+     "chapter": "LackRack, TrueNAS, Netboot.XYZ e monitoraggio",
+     "before": "…io in Kubernetes, che tra l'altro non ha una dashboard, però ho solo ",
+     "match": "grafana",
+     "after": " per farvelo vedere. L'unica dashboard che ho per Kubernetes è anche qui il vecchio me la…"
+    },
+    {
+     "t": 3500,
+     "time": "0:58:20",
+     "chapter": "DNS interno, LanCache e un server NTP con GPS",
+     "before": "…dominio gestito dall RPZ. Quindi quando creavo qualcosa tipo non so ",
+     "match": "prometus",
+     "after": ".nodisk.spspace.override l'external DNST mi aggiornava sul record override, ma essendo un…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Alessandro Vozza",
+   "count": 2
+  },
+  {
+   "name": "Andrea Spagnolo",
+   "count": 2
+  },
+  {
+   "name": "Carlo Sacchi",
+   "count": 2
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 2
+  },
+  {
+   "name": "Martino Fornasa",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "kubernetes",
+   "name": "Kubernetes"
+  },
+  {
+   "slug": "devops",
+   "name": "DevOps"
+  },
+  {
+   "slug": "container",
+   "name": "Container e Docker"
+  },
+  {
+   "slug": "azure",
+   "name": "Azure"
+  },
+  {
+   "slug": "platform-engineering",
+   "name": "Platform engineering"
+  },
+  {
+   "slug": "finops",
+   "name": "FinOps e costi del cloud"
+  }
+ ]
+}

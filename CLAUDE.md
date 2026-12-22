@@ -11,6 +11,17 @@ Geek Estinti** podcast.
 - `bin/` contains Python and shell utilities for turning recordings and YouTube
   metadata into transcripts, summaries, quotes, articles, covers, and episode
   frontmatter.
+- `_transcripts/<number>.txt` holds what was said in each episode, one
+  `[H:MM:SS] text` line per ~30 seconds, and `_data/chapters/<number>.yml` the
+  chapters shown on episode pages. Grep these to find where a topic was
+  discussed: episode pages mention only part of it. Times match the YouTube
+  video (`&t=<seconds>s`). Transcripts are automatic captions: names and
+  technical terms may be misspelled (Kubernetes also appears as "cubernetes")
+  and speakers are not identified, so never attribute a sentence to a person
+  without checking the recording.
+- `_data/topics.yml` is the hand-edited list of topics, with the spellings that
+  captions use for each one. `_data/topic_index/` is generated from it;
+  `_topics/<slug>.md` pages are created once and may hold a hand-written intro.
 - `social-quote-generator/` is a separate installable Python package. Follow its
   more specific `CLAUDE.md` when working in that subtree.
 
@@ -43,6 +54,14 @@ bundle exec jekyll build
 # Validate one episode, or the full collection
 python3 bin/validate_frontmatter.py _episodes/114.md
 python3 bin/validate_frontmatter.py _episodes
+
+# Get chapters and transcripts of new episodes from YouTube (generated files, do
+# not edit by hand). Rerun if captions or chapters are not on YouTube yet; add
+# --input '{"episodes":[128]}' to refresh specific episodes
+swamp model method run episode-text-importer fetch
+
+# Refresh the topic pages after new transcripts or changes to _data/topics.yml
+swamp model method run topic-indexer index
 
 # Work on the nested Python package
 cd social-quote-generator

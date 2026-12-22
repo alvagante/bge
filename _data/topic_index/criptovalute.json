@@ -1,0 +1,318 @@
+{
+ "name": "Criptovalute e blockchain",
+ "area": "Storia e cultura geek",
+ "dedicated": 0,
+ "others": 9,
+ "episodes": {
+  "2": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2003,
+     "time": "0:33:23",
+     "chapter": "Dalle banche al metaverso",
+     "before": "…che sono buzzword del momento dal momento da un po' da web tre ",
+     "match": "blockchain",
+     "after": " non è tuttora quello che luccica però delle degli usi di quelle tecnologie sono…"
+    },
+    {
+     "t": 2167,
+     "time": "0:36:07",
+     "chapter": "Dalle banche al metaverso",
+     "before": "…comprare Così le paghi comunque sempre con l'equivalente che so ",
+     "match": "Bitcoin",
+     "after": " forse oppure no di PayPal che poi ti arrivano a casa comunque ste scarpe Beh può essere…"
+    },
+    {
+     "t": 6332,
+     "time": "1:45:32",
+     "chapter": "Temi per le prossime puntate e saluti",
+     "before": "…parte che casomai Ecco interessante vedremo il mondo Finance come il ",
+     "match": "blockchain",
+     "after": " poi obiettivamente vengono utilizzati ad esempio è una cosa Cioè ma nella realtà poi che…"
+    }
+   ]
+  },
+  "32": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1471,
+     "time": "0:24:31",
+     "chapter": "I linguaggi più pagati: remoto e Stack Overflow",
+     "before": "…strana che vedo adesso solidity mi sarei aspettato che con in ambito ",
+     "match": "blockchain",
+     "after": " sia comunque una un linguaggio richiesto me lo sarei aspettato un po' più in alto anche…"
+    },
+    {
+     "t": 1680,
+     "time": "0:28:00",
+     "chapter": "I ruoli IT più pagati: manager, security, junior",
+     "before": "…ambito solo e poi un'altra cosa anche qui che mi stupisco un po' la ",
+     "match": "blockchain",
+     "after": " giusto perché più più e più volte ho visto richieste Come dicevamo prima quell era molto…"
+    },
+    {
+     "t": 1853,
+     "time": "0:30:53",
+     "chapter": "I ruoli IT più pagati: manager, security, junior",
+     "before": "…di vista che salga la security e ho paura Ho paura E probabilmente ",
+     "match": "blockchain",
+     "after": " a causa delle mille bolle che sono esplose avrà quasi sicuramente un periodo di…"
+    }
+   ]
+  },
+  "43": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 734,
+     "time": "0:12:14",
+     "chapter": "Attacco a Ledger e il 2023 delle criptovalute",
+     "before": "…che ha avuto un Bell impatto perché poi ovviamente il bello della ",
+     "match": "blockchain",
+     "after": " è che è tutto trasparente Quindi puoi vedere in tempo reale Quanti soldi stanno venendo…"
+    },
+    {
+     "t": 9129,
+     "time": "2:32:09",
+     "chapter": "Progetti per le feste",
+     "before": "…fuori dall'ambito de boxs sto seguendo molto lo sviluppo di delle ",
+     "match": "criptovalute",
+     "after": " eterium in particolare e e ora se se mi riesce c'era l'idea di di lanciare dei progetti…"
+    }
+   ]
+  },
+  "44": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 980,
+     "time": "0:16:20",
+     "chapter": "Quantum nel 2024: biomedica, cybersecurity e crittografia",
+     "before": "…Insomma quindi poi per non parlare Vabbè big data piuttosto che ",
+     "match": "blockchain",
+     "after": " criptovalute piuttosto che Sì altre altre cose che comunque sono già in fase di avanzato…"
+    },
+    {
+     "t": 4001,
+     "time": "1:06:41",
+     "chapter": "Bot e finti clienti creati dall'IA",
+     "before": "…anche quello sicuramente della della compravendita di di AZ di ",
+     "match": "Bitcoin",
+     "after": " o criptovalute in genere insomma quindi potrebbe esserci anche questa tra virgolette…"
+    }
+   ]
+  },
+  "51": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 681,
+     "time": "0:11:21",
+     "chapter": "Social media e psiche: dati e percezione",
+     "before": "…di intelligenza artificiale videogame per No per per per scambiare ",
+     "match": "criptovalute",
+     "after": " mining fatti in posti strani facendo le cose strane eh ripeto questa grande diffusione…"
+    },
+    {
+     "t": 2528,
+     "time": "0:42:08",
+     "chapter": "Opacità delle piattaforme, azzardo e dipendenza",
+     "before": "…Scusami sì È verissimo è incredibile come il fenomeno delle ",
+     "match": "criptovalute",
+     "after": " non abbia suscitato in tutti no l'ovvio collegamento con una slot machine o col gioco…"
+    },
+    {
+     "t": 3706,
+     "time": "1:01:46",
+     "chapter": "Tempo, attenzione e vite messe in scena",
+     "before": "…dal telefono non è che abbiamo solo Instagram no poi c'abbiamo le ",
+     "match": "criptovalute",
+     "after": " c'abbiamo la banca c'abbiamo WhatsApp le mail se siamo grandi decidiamo che le mail sono…"
+    }
+   ]
+  },
+  "69": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 573,
+     "time": "0:09:33",
+     "chapter": "Bitcoin, Silk Road e l'esperienza di Paolo Duina",
+     "before": "…Dark web non si paga né in euro né tanto meno in dollari si paga in ",
+     "match": "Bitcoin",
+     "after": " sistema per non essere tracciati perché Ricordiamoci che ciò che è Bitcoin vero puro…"
+    },
+    {
+     "t": 811,
+     "time": "0:13:31",
+     "chapter": "Bitcoin, Silk Road e l'esperienza di Paolo Duina",
+     "before": "…un po' Sì diciamo che io diciamo che lei ha parlato di Proton mail ",
+     "match": "Bitcoin",
+     "after": " eccetera queste cose qua diciamo le le conosco per per diletto non non per lavoro come…"
+    },
+    {
+     "t": 1951,
+     "time": "0:32:31",
+     "chapter": "Ransomware: come funziona e se pagare",
+     "before": "…lì ti spiegano anche come fare per dover andare a utilizzare i ",
+     "match": "Bitcoin",
+     "after": " ma mi è capitato su Milano RW di un cliente che ahimè contro la mia Totale volontà…"
+    },
+    {
+     "t": 2154,
+     "time": "0:35:54",
+     "chapter": "Ransomware: come funziona e se pagare",
+     "before": "…qui è una società grossissima non me ne frega niente che tu prendi i ",
+     "match": "Bitcoin",
+     "after": " da questo qua eccetera eccetera quanto vuoi per vendermi quei dati lì cioè il fatto che…"
+    },
+    {
+     "t": 5405,
+     "time": "1:30:05",
+     "chapter": "Credenziali rubate, leak e password",
+     "before": "…Cavoli è vera perché è quella che avevi su LinkedIn e o mi paghi un ",
+     "match": "Bitcoin",
+     "after": " Oppure io rivelo con la webcam che tu vai nei siti brutti e cattivi Ah chi è che non ha…"
+    }
+   ]
+  },
+  "76": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 5413,
+     "time": "1:30:13",
+     "chapter": "AI, vendor e cybercrime: le prove con ChatGPT",
+     "before": "…così a Sì sì assolutamente assolutamente mi ricorda molto la ",
+     "match": "blockchain",
+     "after": " sta roba No è vero tutto blockchain pollo in blockchain BL il pollo chato in blockchain…"
+    }
+   ]
+  },
+  "87": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2698,
+     "time": "0:44:58",
+     "chapter": "Propaganda, sabotatori e DDoS rivendicati",
+     "before": "…anche molti italiani che contattano e ti pagano diecimila dollari in ",
+     "match": "bitcoin",
+     "after": " per fare dei attentati in Italia. Poi che magari le ferrovie dello Stato l'abbiano…"
+    },
+    {
+     "t": 3033,
+     "time": "0:50:33",
+     "chapter": "Hacker, talenti, budget e gruppi legati agli Stati",
+     "before": "…vi proteggiamo, cioè gente russa Noi vi proteggiamo. Voi rubate i ",
+     "match": "bitcoin",
+     "after": " che volete in giro, ma lo fanno anche i nordcoreani, una parte l'ha data il governo e…"
+    },
+    {
+     "t": 3308,
+     "time": "0:55:08",
+     "chapter": "Hacker, talenti, budget e gruppi legati agli Stati",
+     "before": "…che magari ti fanno uno zero day e si beccano tre milioni di euro in ",
+     "match": "bitcoin",
+     "after": " dal Qatar, hai capito? Per cui bisogna anche capire quali di questi top, si dice ok,…"
+    }
+   ]
+  },
+  "90": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 782,
+     "time": "0:13:02",
+     "chapter": "Cos'è l'OSINT, mercato e criptovalute",
+     "before": "…modo sono, in realtà, mi occupo molto di OSINT in ambito anche di ",
+     "match": "criptovalute",
+     "after": ". Ok. E come tutti noi sappiamo, sono anonime, ma poi non troppo. Ok. Quindi per capire…"
+    },
+    {
+     "t": 977,
+     "time": "0:16:17",
+     "chapter": "Cos'è l'OSINT, mercato e criptovalute",
+     "before": "…molto più alta di quella che crediamo. Percentualmente quanti sono i ",
+     "match": "bitcoin",
+     "after": " apparentemente perduti rispetto al quantitativo geografico? Eh, allora... allora non c'è…"
+    },
+    {
+     "t": 2338,
+     "time": "0:38:58",
+     "chapter": "Fonti a pagamento, GDPR e due diligence",
+     "before": "…tu quando fai un'operazione e lo dicevo tornando sul discorso delle ",
+     "match": "criptovalute",
+     "after": " di cui parlavamo prima quando io faccio le operazioni di OSINT in ambito di criptovalute…"
+    },
+    {
+     "t": 9051,
+     "time": "2:30:51",
+     "chapter": "Prossima puntata e saluti",
+     "before": "…Shodan non poteva mancare. Se volete andare a ritirare qualche ",
+     "match": "bitcoin",
+     "after": ", c'è anche una mappa che vi segnala gli ATM. che è più divertente. Beh, Shodan credo che…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Domenico Martini",
+   "count": 3
+  },
+  {
+   "name": "Andrea Urbani",
+   "count": 2
+  },
+  {
+   "name": "Ervis Jace",
+   "count": 2
+  },
+  {
+   "name": "Marco Foco",
+   "count": 2
+  },
+  {
+   "name": "Maurizio Siracusa",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "osint",
+   "name": "OSINT"
+  },
+  {
+   "slug": "ransomware",
+   "name": "Ransomware"
+  },
+  {
+   "slug": "carriera",
+   "name": "Lavoro e carriera nell'IT"
+  },
+  {
+   "slug": "nis2",
+   "name": "NIS2 e DORA"
+  },
+  {
+   "slug": "devops",
+   "name": "DevOps"
+  },
+  {
+   "slug": "social-network",
+   "name": "Social network"
+  }
+ ]
+}

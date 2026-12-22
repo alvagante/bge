@@ -1,0 +1,9 @@
+type: '@alvagante/episode-text-importer'
+typeVersion: 2026.12.22.1
+id: 94501e34-576f-4269-ba87-28101da6d36d
+name: episode-text-importer
+version: 1
+tags: {}
+globalArguments:
+  archiveDir: /Users/al/OneDrive/BGE
+methods: {}

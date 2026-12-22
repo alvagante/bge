@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro"
+- t: 129
+  time: "0:02:09"
+  title: "Francesco Cambiaso: dalla frugalità ligure a Docebo"
+- t: 533
+  time: "0:08:53"
+  title: "I primi grandi tagli e il monitoraggio dei costi"
+- t: 822
+  time: "0:13:42"
+  title: "Tool di terze parti, costi SaaS e Vendr"
+- t: 1293
+  time: "0:21:33"
+  title: "Il framework FinOps"
+- t: 1620
+  time: "0:27:00"
+  title: "Portare il FinOps nei team di sviluppo"
+- t: 2205
+  time: "0:36:45"
+  title: "Consigli pratici per risparmiare su AWS"
+- t: 2872
+  time: "0:47:52"
+  title: "Come diffondere il FinOps, e altri casi di risparmio"
+- t: 3272
+  time: "0:54:32"
+  title: "Cloud repatriation, on-prem e costi nascosti"
+- t: 3878
+  time: "1:04:38"
+  title: "Tag delle risorse e GreenOps"
+- t: 4687
+  time: "1:18:07"
+  title: "Supporto AWS e reservation convertibili"
+- t: 5259
+  time: "1:27:39"
+  title: "Istanze, container, lock-in e sconti"
+- t: 5884
+  time: "1:38:04"
+  title: "Elettrificare casa: fotovoltaico, batterie e rete"
+- t: 6161
+  time: "1:42:41"
+  title: "Prossimi passi in azienda e unit economics"
+- t: 6523
+  time: "1:48:43"
+  title: "Saluti"

@@ -1,0 +1,272 @@
+{
+ "name": "Arduino e maker",
+ "area": "Storia e cultura geek",
+ "dedicated": 0,
+ "others": 8,
+ "episodes": {
+  "19": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 6783,
+     "time": "1:53:03",
+     "chapter": "Reperti di archeologia informatica",
+     "before": "…parti Adesso lo facciamo spesso a quelle diciamo più solide quelle ",
+     "match": "stampanti 3D",
+     "after": " oppure essere commissionando la parte diciamo di gomma se è una cinghia a qualcuno che…"
+    },
+    {
+     "t": 6894,
+     "time": "1:54:54",
+     "chapter": "Reperti di archeologia informatica",
+     "before": "…da Balzac però arriveremo anche quello lo vediamo mi sono già le ",
+     "match": "stampanti 3D",
+     "after": " che stampano ancora registrarmi se serve che però attenzione non toccare Carletto sul…"
+    },
+    {
+     "t": 9383,
+     "time": "2:36:23",
+     "chapter": "Il declino dell'industria italiana",
+     "before": "…della vita che succede perché abbiamo delle realtà come quella di ",
+     "match": "Arduino",
+     "after": " come altri che sono eccezionali Ma è un caso Cioè non è la regola se torniamo indietro…"
+    }
+   ]
+  },
+  "29": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1892,
+     "time": "0:31:32",
+     "chapter": "Ricerca, stampa 3D e biotecnologie",
+     "before": "…di accessibilità per disabili, ci sta tantissimo nel mondo delle ",
+     "match": "stampanti 3D",
+     "after": ", si sta creando di tutto, qualsiasi tipo di personalizzazione, ma dagli arti a…"
+    },
+    {
+     "t": 2092,
+     "time": "0:34:52",
+     "chapter": "Ricerca, stampa 3D e biotecnologie",
+     "before": "…come diceva Massimiliano, dalla costruzione tipo adesso ci sono le ",
+     "match": "stampanti 3D",
+     "after": ", vediamo come applicarli sia a livello meccanico che con la biologia. piuttosto che il…"
+    }
+   ]
+  },
+  "45": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 850,
+     "time": "0:14:10",
+     "chapter": "CoderDojo Pavia: Scratch, Arduino, droni e ricamo",
+     "before": "…a usare il saldatore facendo dei piccoli circuitino ci piace quindi ",
+     "match": "Arduino",
+     "after": " Sicuramente è una delle piattaforme che andiamo ad implementare in questo contesto…"
+    },
+    {
+     "t": 987,
+     "time": "0:16:27",
+     "chapter": "CoderDojo Pavia: Scratch, Arduino, droni e ricamo",
+     "before": "…magari ti possono essere utile non so per stamparti qualcosa con una ",
+     "match": "stampante 3D",
+     "after": " un minimo di CAD Eh lo devi saper usare senò altrimenti ti limiti a scaricare i modelli…"
+    },
+    {
+     "t": 2346,
+     "time": "0:39:06",
+     "chapter": "Unreal Engine, stampanti 3D e intelligenza artificiale",
+     "before": "…ai ragazzi arriva ad essere di 7-8 laboratori in parallelo le ",
+     "match": "stampanti 3D",
+     "after": " sono straordinarie potentissime ma facciamo un po' fatica perché sono un po' lente…"
+    },
+    {
+     "t": 2466,
+     "time": "0:41:06",
+     "chapter": "Unreal Engine, stampanti 3D e intelligenza artificiale",
+     "before": "…robot a volte abbastanza più carrozzati rispetto alla alla classica ",
+     "match": "Arduino",
+     "after": " con i motori gialli che che invece si trova facilmente e È potentissimo per i ragazzini…"
+    },
+    {
+     "t": 3838,
+     "time": "1:03:58",
+     "chapter": "Informatica a scuola: Papert e la gabbia delle materie",
+     "before": "…dire Ok lo prendo e lo porto in una classe non si presta le famose ",
+     "match": "stampanti 3D",
+     "after": " che vi citavo Prima ne abbiamo una dozzina tutte diverse alcune anche autocostruite eh…"
+    },
+    {
+     "t": 4593,
+     "time": "1:16:33",
+     "chapter": "Insegnanti, laboratori e imparare sbagliando",
+     "before": "…tutte le volte reinventare la ruota da zero un altro tema sono le ",
+     "match": "stampanti 3D",
+     "after": " nella maggior parte delle scuole con cui noi abbiamo avuto modo di interfacciarsi ne…"
+    }
+   ]
+  },
+  "63": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 573,
+     "time": "0:09:33",
+     "chapter": "Esperienze personali: dalle BBS a internet",
+     "before": "…di come dire di eh di tecnologia adesso mi mi diletto con ",
+     "match": "Arduino",
+     "after": " e con la stampante 3D che è una cosa che ti assicuro devi assolutamente pendere perché…"
+    },
+    {
+     "t": 2147,
+     "time": "0:35:47",
+     "chapter": "Qualità tecnica, compromessi e business",
+     "before": "…schedina che sennò la schedina ti arriva in faccia No cioè la simile ",
+     "match": "rasberry",
+     "after": " Pie su cui ti faccio girare una i docker eh Che aggiorno che aggiorna il mio it in tempo…"
+    },
+    {
+     "t": 6074,
+     "time": "1:41:14",
+     "chapter": "Se non dovessi lavorare: insegnare",
+     "before": "…c'erano i ragazzini di terza media le ho fatto un un'introduzione ad ",
+     "match": "Arduino",
+     "after": " no E con un ragazzo gli abbiamo fatto anche una radio doveva portar la radio per storia…"
+    }
+   ]
+  },
+  "78": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4652,
+     "time": "1:17:32",
+     "chapter": "Wayback Machine, Gopher e small web",
+     "before": "…hanno dei dei diciamo City gofer dei gofer Hall il mio ad esempio ",
+     "match": "Raspberry",
+     "after": " P collegato a Fastweb perché tu hai un hai un sito gofer Io ho un sito gofer…"
+    },
+    {
+     "t": 4896,
+     "time": "1:21:36",
+     "chapter": "Wayback Machine, Gopher e small web",
+     "before": "…l'idea di di questo progetto è far girare un server gofer su un ",
+     "match": "Raspberry",
+     "after": " P Pico che è hardware molto economico che consuma pochissimo e che può essere portato in…"
+    },
+    {
+     "t": 5195,
+     "time": "1:26:35",
+     "chapter": "Progetto Gutenberg e i LLM",
+     "before": "…e io nel dubbio Ho fatto un backup del progetto Gutenberg su un ",
+     "match": "Raspberry",
+     "after": " Tha e e circa 1 TB di dati giusto per chi è interessato a questa cosa e Esistono un…"
+    }
+   ]
+  },
+  "90": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 6506,
+     "time": "1:48:26",
+     "chapter": "Chiavette USB, Flipper Zero e porto di strumenti",
+     "before": "…dire ma queste cose si possono tranquillamente fare anche con un ",
+     "match": "arduino",
+     "after": " o con un raspberry guarda come se lo accarezza No, però la domanda è, strumenti hardware…"
+    },
+    {
+     "t": 8664,
+     "time": "2:24:24",
+     "chapter": "Wigle, pineapple e reti WiFi false",
+     "before": "…come questi firewall hardware che uno ha a casa ma anche un banale ",
+     "match": "raspberry",
+     "after": " per farsi una VPN privata potrebbe aiutare? io mi connetto in giro per il mondo…"
+    }
+   ]
+  },
+  "115": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 2320,
+     "time": "0:38:40",
+     "chapter": "Pabawi e l'infrastruttura di Andrea Spagnolo",
+     "before": "…Ho anche mi sono anche fatto già che c'ero questo coso qui che è un ",
+     "match": "Raspberry",
+     "after": " che fa da NTP Stratum 1 perché Strat perché non e certo c'è il collegato direttamente…"
+    },
+    {
+     "t": 3794,
+     "time": "1:03:14",
+     "chapter": "DNS interno, LanCache e un server NTP con GPS",
+     "before": "…col progetto di Stratom 1, ho comprato anche questi che sono i di ",
+     "match": "Raspberry",
+     "after": " direttamente col GPS, invece poi alla fine ho deciso di avere la schedina RX. Eh, quindi…"
+    }
+   ]
+  },
+  "122": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 3776,
+     "time": "1:02:56",
+     "chapter": "Lumabri, Colibrì in cluster, e l'idea di startup",
+     "before": "…Mentre l'altro caso è stato far andare l'umabri su un cluster di ",
+     "match": "Raspberry",
+     "after": ", mentre un utente, ma Marco ha fatto andare in inferenza su sul quattro su quattro…"
+    },
+    {
+     "t": 4544,
+     "time": "1:15:44",
+     "chapter": "La community, il codice in C e le quantizzazioni",
+     "before": "…per esempio, di poterlo implementare eh che so una dentro dentro ",
+     "match": "Rasberry",
+     "after": ", ma anche qualcosa di di un po' più piccolo, eh, e lì se devi cominciare ad avere un…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Domenico Martini",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "bbs-fidonet",
+   "name": "BBS, FidoNet e Italian Crackdown"
+  },
+  {
+   "slug": "reti",
+   "name": "Reti, fibra e 5G"
+  },
+  {
+   "slug": "apple",
+   "name": "Apple"
+  },
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  },
+  {
+   "slug": "videogiochi",
+   "name": "Videogiochi"
+  },
+  {
+   "slug": "llm",
+   "name": "Modelli linguistici (LLM)"
+  }
+ ]
+}

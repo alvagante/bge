@@ -1,0 +1,1482 @@
+{
+ "name": "Linux",
+ "area": "Cloud e infrastrutture",
+ "dedicated": 0,
+ "others": 37,
+ "episodes": {
+  "1": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 985,
+     "time": "0:16:25",
+     "chapter": "Come sono cambiate le professioni IT",
+     "before": "…aperto un provider internet inizio 96 e a quei tempi c'era il server ",
+     "match": "Linux",
+     "after": " un serverone Linux o meglio Linux non era ancora tanto diffuso però nel caso specifico…"
+    },
+    {
+     "t": 1269,
+     "time": "0:21:09",
+     "chapter": "Come sono cambiate le professioni IT",
+     "before": "…mi sembra una cosa fuori dal mondo tu avevi la tua Shell e del tuo ",
+     "match": "Linux",
+     "after": " e poi lanciavi il come dire la macchina virtuale Excel che era un precursore c'è ancora…"
+    },
+    {
+     "t": 2576,
+     "time": "0:42:56",
+     "chapter": "Development nel mondo dei videogiochi",
+     "before": "…una libreria per rendering che va abbastanza automaticamente senza ",
+     "match": "Linux",
+     "after": " però è ancora troppo Insomma è sempre l'anno prossimo se vogliamo va bene però anche lì…"
+    }
+   ]
+  },
+  "2": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1066,
+     "time": "0:17:46",
+     "chapter": "CDC Kafka per l'offload dal mainframe",
+     "before": "…Quindi avevi già una è la cosa che arriva da tardi e poi è stato ",
+     "match": "Linux",
+     "after": " Anche perché lì non serve si mette più giovane Linux ormai io ovviamente sdoganato anche…"
+    },
+    {
+     "t": 3998,
+     "time": "1:06:38",
+     "chapter": "Public cloud e SaaS in ambito bancario",
+     "before": "…della versione Git Ad esempio se utilizzi diciamo Me l'hanno già usa ",
+     "match": "Linux",
+     "after": " kernel però ci sta anche Facebook Facebook già seduto a creare uno strumento suo per…"
+    }
+   ]
+  },
+  "4": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 2330,
+     "time": "0:38:50",
+     "chapter": "Puppet, Chef, Terraform e il configuration management",
+     "before": "…per cui puoi mettere la sua 10 target 5 versioni di Enterprise ",
+     "match": "Linux",
+     "after": " Ubuntu Debian e lui ti testa lo stesso cook-book con Ok quindi applica il cucù sulla…"
+    },
+    {
+     "t": 4801,
+     "time": "1:20:01",
+     "chapter": "The new Nix on the block",
+     "before": "…se no possiamo soltanto speculare noi noi normali utenti dei ",
+     "match": "Linux",
+     "after": " di una volta magari lo puoi usare per impacchettare No io te l'ho già detto Io in realtà…"
+    }
+   ]
+  },
+  "7": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 148,
+     "time": "0:02:28",
+     "chapter": "Intro e presentazioni",
+     "before": "…partner di Amazon e per quelli più vecchi che hanno trafficato con ",
+     "match": "Linux",
+     "after": " agli albori qualsiasi ricorderanno di valtellinox E come no Di quelli di quelli che…"
+    },
+    {
+     "t": 743,
+     "time": "0:12:23",
+     "chapter": "Il Site Reliability Engineer: figura e definizione",
+     "before": "…fa 20 anni fa su questo io non ho dubbi quindici anni fa gli lvs di ",
+     "match": "Linux",
+     "after": " esistevano già e funzionano abbastanza bene io mi ricordo che ancora in data center…"
+    },
+    {
+     "t": 968,
+     "time": "0:16:08",
+     "chapter": "Esistono ancora sistemi da gestire?",
+     "before": "…voi Oddio Secondo me nel sistema cioè dal punto di vista Data Center ",
+     "match": "Linux",
+     "after": " o cose di questo tipo è una figura che è stata un po' convertita non so se l'S3 o…"
+    },
+    {
+     "t": 1218,
+     "time": "0:20:18",
+     "chapter": "Le competenze oggi richieste lato operations",
+     "before": "…se sono allargate e non di poco Insomma una volta sapevi un po' di ",
+     "match": "Linux",
+     "after": " in teoria potrei definirti un sistemista adesso Linux è il prerequisito tra virgolette…"
+    },
+    {
+     "t": 1600,
+     "time": "0:26:40",
+     "chapter": "Le competenze oggi richieste lato operations",
+     "before": "…partenza nel senso ovviamente è vero Perché chissà quattro cose di ",
+     "match": "Linux",
+     "after": " perché magari ne sa proprio quattro però un punto di partenza un punto di comunicazione…"
+    },
+    {
+     "t": 1901,
+     "time": "0:31:41",
+     "chapter": "Selezione e ricerca di personale IT",
+     "before": "…puoi essere bravo in qbernets lasciamolo così se non sai niente di ",
+     "match": "Linux",
+     "after": " ci Group e New spaces quelli di Linux sono quelli di coubernets Exedra che sono la base…"
+    }
+   ]
+  },
+  "8": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 3001,
+     "time": "0:50:01",
+     "chapter": "Evoluzione delle architetture software",
+     "before": "…avviene in, ehm, millisecondi, ehm, se si pensa magari a Quarkus di ",
+     "match": "Red Hat",
+     "after": " piuttosto che a a Spring Boot, ad ad esempio. Ehm, e e quindi, diciamo, c'è stato il…"
+    },
+    {
+     "t": 3637,
+     "time": "1:00:37",
+     "chapter": "Java, JVM e linguaggi di scripting",
+     "before": "…che volevo dire era che questo questo Perl nel 99 girava già su eh ",
+     "match": "Linux",
+     "after": ", Windows NT, NetWare, AIX, AS/400, cioè ragazzi, eh la stessa lo stesso codice girava…"
+    }
+   ]
+  },
+  "10": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1258,
+     "time": "0:20:58",
+     "chapter": "Difendere una PMI e il mito dell'ethical hacker",
+     "before": "…un sistema operativo diventa un sistemista scegli tu poi Windows ",
+     "match": "Linux",
+     "after": " però devi conoscerlo perché come fai a fare ad attaccare un server web qualunque esso…"
+    }
+   ]
+  },
+  "13": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 118,
+     "time": "0:01:58",
+     "chapter": "Intro e presentazioni",
+     "before": "…serie di anni di informatica bellissima ho iniziato come sistemista ",
+     "match": "Linux",
+     "after": " me lo porto sempre nel cuore perché comunque infrastrutture e sistemi sarà sempre…"
+    },
+    {
+     "t": 2618,
+     "time": "0:43:38",
+     "chapter": "Database e Kubernetes",
+     "before": "…veramente poco non so io ho visto una comparativa e il 5%, perde su ",
+     "match": "Linux",
+     "after": " dopo che rispetto a Linux e quindi diciamo rispetto al fatto che si gira insomma sul…"
+    },
+    {
+     "t": 2813,
+     "time": "0:46:53",
+     "chapter": "Database su macchine virtuali, container e operator",
+     "before": "…non mi meraviglia che utilizza il loro sistema operativo a loro con ",
+     "match": "Linux",
+     "after": " sotto diciamo con il relativo diciamo orfestatore ottimizzato da loro ma soprattutto una…"
+    },
+    {
+     "t": 5868,
+     "time": "1:37:48",
+     "chapter": "Domande dalla chat: CockroachDB, MySQL e MariaDB",
+     "before": "…che mette direttamente nel di Center poi dentro è una macchina ",
+     "match": "Linux",
+     "after": " Quindi se adesso non mi ricordo che il database utilizza però rispetto a verso 26 di 12…"
+    }
+   ]
+  },
+  "14": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 1905,
+     "time": "0:31:45",
+     "chapter": "Breve storia di Kubernetes e l'Orchestrators war",
+     "before": "…piattaforma alla fine come dire faccio girare le mie applicativi sul ",
+     "match": "Linux",
+     "after": " c'è mica qualcuno che che metti in dubbio che Linux può far girare applicativi può far…"
+    },
+    {
+     "t": 2026,
+     "time": "0:33:46",
+     "chapter": "Breve storia di Kubernetes e l'Orchestrators war",
+     "before": "…scappa 3 S di Rangers cosa abbiamo anche micro k8s microcates di ",
+     "match": "Ubuntu",
+     "after": " canonical Quindi in realtà principalmente non bisogna farsi spaventare da dire Oh mio…"
+    },
+    {
+     "t": 2224,
+     "time": "0:37:04",
+     "chapter": "Performance di Kubernetes vs bare metal",
+     "before": "…sui nodi cubelet come proxy ci sono come ci sono dei servizi di ",
+     "match": "Linux",
+     "after": " che girano tutti tutte le macchine news per far funzionare una macchina Linux ci saranno…"
+    },
+    {
+     "t": 5900,
+     "time": "1:38:20",
+     "chapter": "Considerazioni finali",
+     "before": "…Foundation Quindi tutti i soldi che fanno in realtà vanno su alla ",
+     "match": "Linux",
+     "after": " Foundation se fanno Hanno quando lavori per la Sens è assunto dalla Linux Foundation…"
+    }
+   ]
+  },
+  "17": {
+   "dedicated": false,
+   "mentions": 14,
+   "moments": [
+    {
+     "t": 42,
+     "time": "0:00:42",
+     "chapter": "Intro e presentazioni",
+     "before": "…ero bambino da metà degli anni 90 Io sono dell'89 prima versione di ",
+     "match": "Debian",
+     "after": " da lì non ho mai smesso e una malattia che ha preso e non mi ha più mollato e come…"
+    },
+    {
+     "t": 219,
+     "time": "0:03:39",
+     "chapter": "Intro e presentazioni",
+     "before": "…misura in cui ai tempi delle riviste cartacee avevo scritto per ",
+     "match": "Linux",
+     "after": " Journal se qualcuno se la ricorda Linux e C Tutte quelle riviste che diciamo un po'…"
+    },
+    {
+     "t": 702,
+     "time": "0:11:42",
+     "chapter": "Come è cambiata la formazione IT",
+     "before": "…dai libri cartaceo in pdf al agli Opus galleriste ai Magazine cioè ",
+     "match": "Linux",
+     "after": " C è stato è stato una grande Manna per noi tutti e anche perché ti confrontavi con…"
+    },
+    {
+     "t": 2197,
+     "time": "0:36:37",
+     "chapter": "Corsi online: la sindrome da seduta spiritica",
+     "before": "…dal fatto che lo faccia con la mia azienda con redatto con la ",
+     "match": "Linux",
+     "after": " Foundation qualsiasi tipo di discorso quindi qualsiasi tipo di audience non cambia molto…"
+    },
+    {
+     "t": 2409,
+     "time": "0:40:09",
+     "chapter": "Corsi online: la sindrome da seduta spiritica",
+     "before": "…con puppet e tutto è un disastro tutto ma redatto ma per dire la ",
+     "match": "Linux",
+     "after": " Foundation nella stessa maniera per cui lavoro ma sapete che secondo me A quel punto il…"
+    },
+    {
+     "t": 3109,
+     "time": "0:51:49",
+     "chapter": "Contenuti generati dall'intelligenza artificiale",
+     "before": "…che è successo in America su un articolo di recente di mia mamma usa ",
+     "match": "Linux",
+     "after": " ne ho parlato perché era è clamoroso praticamente una casa editrice americana che…"
+    },
+    {
+     "t": 4619,
+     "time": "1:16:59",
+     "chapter": "Puppet, Ansible e gestione dell'hardware",
+     "before": "…E via networking e gli Metti l'immagine che tu avevi deciso quindi è ",
+     "match": "Ubuntu",
+     "after": " Debian senza essere d'arte Insomma immagini claudinette già pre per configurati per…"
+    },
+    {
+     "t": 5264,
+     "time": "1:27:44",
+     "chapter": "Le motivazioni di chi fa divulgazione",
+     "before": "…un modo per me sin dai tempi degli articoli che erano apparsi sul ",
+     "match": "Linux",
+     "after": " Journal di certificare le mie competenze che nel momento in cui io le scrivevo e non me…"
+    }
+   ]
+  },
+  "23": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 71,
+     "time": "0:01:11",
+     "chapter": "Intro e presentazioni",
+     "before": "…molto attivamente perché negli anni ero impegnato con un altro ",
+     "match": "Linux",
+     "after": " user Group qui più nella mia zona il sambug sempiono defunto però ha vissuto anche se…"
+    },
+    {
+     "t": 3254,
+     "time": "0:54:14",
+     "chapter": "Sorgenti di Red Hat e licenze open source",
+     "before": "…Comunque secondo me ha tanti più di prima non interessa di ",
+     "match": "Linux",
+     "after": " o di qualsiasi sia il sistema operativo Io faccio il container lo faccio il sorgente che…"
+    },
+    {
+     "t": 3352,
+     "time": "0:55:52",
+     "chapter": "Sorgenti di Red Hat e licenze open source",
+     "before": "…il software modificato in servizio No tu prendi sorgenti del Kennedy ",
+     "match": "Linux",
+     "after": " lo modifichi per fare il tuo routerino e vendi il router Quindi stai distribuendo il…"
+    },
+    {
+     "t": 4009,
+     "time": "1:06:49",
+     "chapter": "Sorgenti di Red Hat e licenze open source",
+     "before": "…look No più della mia zona una volta con Secondo noi eravamo con il ",
+     "match": "Linux",
+     "after": " barbanese anche sulla sede Sesto Calende sono tuttorattivi Se non sbaglio quindi per chi…"
+    },
+    {
+     "t": 4712,
+     "time": "1:18:32",
+     "chapter": "ARM nel cloud",
+     "before": "…negli anni hai portato avanti le versioni di podcast in Apache di ",
+     "match": "Linux",
+     "after": " di qualsiasi cosa che tu stai usando porti avanti puoi portare avanti allo stesso modo…"
+    },
+    {
+     "t": 5934,
+     "time": "1:38:54",
+     "chapter": "AI generativa e Copilot",
+     "before": "…Non ho detto questo ho detto che se installi nella sua posizione con ",
+     "match": "Linux",
+     "after": " v2 livello superiore quando lui quando Windows fa il boot a via due Carrieri Ostia e che…"
+    }
+   ]
+  },
+  "25": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 5043,
+     "time": "1:24:03",
+     "chapter": "Pet, cattle, silos e gestione del cambiamento",
+     "before": "…sistemi che fa solo sistemi Che vuol dire restart dei servizi dietro ",
+     "match": "Linux",
+     "after": " altive network che si occupa solo di network e vogliono avere loro Giardinetto con le…"
+    },
+    {
+     "t": 7559,
+     "time": "2:05:59",
+     "chapter": "La scelta di Red Hat sui sorgenti",
+     "before": "…in realtà la mia L'unico problema è quelli che chiamo cantinari ",
+     "match": "Linux",
+     "after": " perché chi non usava arredato prima non lo continueranno usarla Chi usava le date prima…"
+    }
+   ]
+  },
+  "36": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2835,
+     "time": "0:47:15",
+     "chapter": "In Germania con il CD vuoto",
+     "before": "…era ancora ti guardavano male quando proponevi poi soprattutto su ",
+     "match": "Linux",
+     "after": " addirittura Vabbè comunque era giunta voce alla casa madre in Germania che noi stavamo…"
+    },
+    {
+     "t": 2939,
+     "time": "0:48:59",
+     "chapter": "In Germania con il CD vuoto",
+     "before": "…Arriv arrivavamo là il server loro avevano già preparato un server ",
+     "match": "Linux",
+     "after": " ficavam il CD dentro paio di domande per configurare Bam doveva andare su tutto prima…"
+    },
+    {
+     "t": 7420,
+     "time": "2:03:40",
+     "chapter": "Riconoscimento del proprio lavoro",
+     "before": "…mio In pratica sentito in in dovere dal di parlare di questa cosa a ",
+     "match": "Linux",
+     "after": " day di Cagliari Quest'anno purtroppo non non si è fatto ma l'abbiamo a parte la pandemia…"
+    }
+   ]
+  },
+  "39": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 8143,
+     "time": "2:15:43",
+     "chapter": "I servizi Azure più usati e il Marketplace",
+     "before": "…una botta gigantesca sempre comunque è stata data dal dal mondo ",
+     "match": "Linux",
+     "after": " su Aure le macchine virtuali Linux hanno superato Windows da mo ci sono tra gli sponsor…"
+    }
+   ]
+  },
+  "43": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 2545,
+     "time": "0:42:25",
+     "chapter": "Open source, licenze e il caso HashiCorp",
+     "before": "…del Sistem rete o comunque l'azienda specializzata in Open Source ",
+     "match": "Linux",
+     "after": " in generale ti dava lei il supporto e a quel punto poi erano loro a a fare in modo che…"
+    },
+    {
+     "t": 5498,
+     "time": "1:31:38",
+     "chapter": "I giovani e la paura che l'IA rubi il lavoro",
+     "before": "…le scrive come non c'è bisogno di gente che ci scrive il care nel ",
+     "match": "Linux",
+     "after": " per dire o c'è bisogno ma e come dire non è una cosa di massa non è per il il…"
+    },
+    {
+     "t": 7646,
+     "time": "2:07:26",
+     "chapter": "Marco Foco: il suo 2023 tra IA e programmazione",
+     "before": "…Marco prima di chiudere questo discorso dato che io sono nell'orbita ",
+     "match": "Linux",
+     "after": " Foundation ma parte cncf cuber ntis e quant'altro cncf organizza dei mentorship program…"
+    },
+    {
+     "t": 7890,
+     "time": "2:11:30",
+     "chapter": "Talos Linux, sicurezza e Kubeflow",
+     "before": "…altri Matteo Ma infatti sapevo che qua cascavo bene perché Mat talus ",
+     "match": "Linux",
+     "after": " Sì sì io perché tra le varie cose con cui sto giocando Appunto ho mi sono costruito una…"
+    },
+    {
+     "t": 8072,
+     "time": "2:14:32",
+     "chapter": "Talos Linux, sicurezza e Kubeflow",
+     "before": "…ho fatto eh Francamente eraa sull' pv4 il flag ipv4 forwarding di ",
+     "match": "Linux",
+     "after": " che è disabilitato di default ah ah V Beh che bisogna saperlo per certo basi e io davo…"
+    }
+   ]
+  },
+  "44": {
+   "dedicated": false,
+   "mentions": 15,
+   "moments": [
+    {
+     "t": 2155,
+     "time": "0:35:55",
+     "chapter": "Come si programma un computer quantistico",
+     "before": "…quantistico che che sistemi operativi girano lì dentro che cosa c'è ",
+     "match": "Linux",
+     "after": " obiettivamente C aspetta quindi c'è un Linux Sì come interfaccia gira come interfaccia…"
+    },
+    {
+     "t": 2268,
+     "time": "0:37:48",
+     "chapter": "Come si programma un computer quantistico",
+     "before": "…nel vostro rec che si mette in data sender ci sono macchine virtuali ",
+     "match": "Linux",
+     "after": " che girano su normali processori Intel e simili queste parlano Si interfacciano con…"
+    },
+    {
+     "t": 6719,
+     "time": "1:51:59",
+     "chapter": "Linux sul desktop, Steam Deck e WSL",
+     "before": "…discorso per chi relativo va Va bene dai sarà anche l'anus del ",
+     "match": "Linux",
+     "after": " del Linux sul desktop immagino quindi finalmente avremo Beh però voi ridete Io rido da…"
+    }
+   ]
+  },
+  "50": {
+   "dedicated": false,
+   "mentions": 18,
+   "moments": [
+    {
+     "t": 143,
+     "time": "0:02:23",
+     "chapter": "Gli ospiti e le loro esperienze",
+     "before": "…Grazie e sono Fabio sand Cati anche noto come fale sono un utente ",
+     "match": "Linux",
+     "after": " ormai da più di 20 anni perché ho cominciato nel lontano 2001 e ho cominciato a lavorare…"
+    },
+    {
+     "t": 1257,
+     "time": "0:20:57",
+     "chapter": "Ansible e Puppet: architetture a confronto",
+     "before": "…fa ansible e connessione via SSH o RM di solito e su su Windows o su ",
+     "match": "Linux",
+     "after": " e o o simili insomma E su questa connessione tramite questa connessione da un sistema…"
+    },
+    {
+     "t": 1694,
+     "time": "0:28:14",
+     "chapter": "Come si usa Ansible: playbook, ruoli e controller",
+     "before": "…Operation di quel Team si fanno in ansible ha tutto il dipartimento ",
+     "match": "Linux",
+     "after": " o unix che decide la stessa roba è così quindi dipende molto dalla situazione di cui…"
+    },
+    {
+     "t": 1877,
+     "time": "0:31:17",
+     "chapter": "Come si usa Ansible: playbook, ruoli e controller",
+     "before": "…delle Cloud tutta la parte di networking eh tutte le i sistemi ",
+     "match": "Linux",
+     "after": " Windows sulle macchine e e poi anche tutti i software applicativi sopra quindi…"
+    },
+    {
+     "t": 2846,
+     "time": "0:47:26",
+     "chapter": "Testing e validazione del codice",
+     "before": "…o un server fisico che sarà che farà girare che usa utilizza un ",
+     "match": "Linux",
+     "after": " con una qualche versione che ne so Ubuntu con systemd eccetera eccetera quando hai un…"
+    },
+    {
+     "t": 3080,
+     "time": "0:51:20",
+     "chapter": "Testing e validazione del codice",
+     "before": "…per le che crea in automatico istanze EQ eh che crea insomma per ",
+     "match": "Ubuntu",
+     "after": " 2204 eh Ubuntu 204 redat 8 no a che versione siamo non lo so eh Rocky Linux insomma E…"
+    },
+    {
+     "t": 5435,
+     "time": "1:30:35",
+     "chapter": "Gestire la complessità: variabili, inventory e Hiera",
+     "before": "…un ambiente abbastanza complesso è che ci siano diversi Team che so ",
+     "match": "Linux",
+     "after": " Team il database Team Java team e così via Ognuno di questi va a creare delle Collection…"
+    },
+    {
+     "t": 9218,
+     "time": "2:33:38",
+     "chapter": "Fra 10 anni: AI, resilienza e competenze",
+     "before": "…standard era un sistemista gestisce un servizio su una macchina ",
+     "match": "Linux",
+     "after": " poi magari ha 10 servizi su 10 macchine Linux oggi la maggior parte dei sistemisti…"
+    }
+   ]
+  },
+  "53": {
+   "dedicated": false,
+   "mentions": 13,
+   "moments": [
+    {
+     "t": 299,
+     "time": "0:04:59",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…molti italiani quindi AB una buona rappresentanza Beh comunque email ",
+     "match": "linux",
+     "after": ".com Eh quindi tanto tanto rispetto ho cambiato da microsoft.com a linux.com la gente è…"
+    },
+    {
+     "t": 441,
+     "time": "0:07:21",
+     "chapter": "Kubernetes oggi: dieci anni di evoluzione",
+     "before": "…Source clown Native e si può dire che si è mangiata anche la ",
+     "match": "Linux",
+     "after": " Foundation cioè la cncf in realtà è una subordinata alla Linus Foundation ma in termini…"
+    },
+    {
+     "t": 4543,
+     "time": "1:15:43",
+     "chapter": "Cosa ci appassiona: FOMO, eBPF, Linux ed Envoy",
+     "before": "…appassionato di basso livello per cui già D parecchio studio eh i ",
+     "match": "Linux",
+     "after": " container senza kubernetes senza docker senza niente di niente quindi tutto il mondo…"
+    },
+    {
+     "t": 5144,
+     "time": "1:25:44",
+     "chapter": "eBPF contro WebAssembly, e la storia dei container",
+     "before": "…5 lui ha citato adesso Eli 5 io vedo un pacchetto Python Enterprise ",
+     "match": "Linux",
+     "after": " cos'è il Io leggo spiegaci cos'è Eli 5 Io leggo Eli 5 e non so cosa sia cioè vedo che è…"
+    },
+    {
+     "t": 5576,
+     "time": "1:32:56",
+     "chapter": "eBPF contro WebAssembly, e la storia dei container",
+     "before": "…col target wasm no così il l'artifice di essere un binario per ",
+     "match": "Linux",
+     "after": " per dire E un binario web assembly e lo devi far girare col One Time che è un runtime è…"
+    },
+    {
+     "t": 5689,
+     "time": "1:34:49",
+     "chapter": "eBPF contro WebAssembly, e la storia dei container",
+     "before": "…concetto proprio di Nam spaces Group diola all'interno del kerner di ",
+     "match": "Linux",
+     "after": " che lì hanno fatto il botto e la cosa paradossale che io ripropongo sempre che noi…"
+    }
+   ]
+  },
+  "54": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 7485,
+     "time": "2:04:45",
+     "chapter": "Guerra fredda, amicizie via radio e formazione",
+     "before": "…decina di anni fa all'epoca io ero nell Lari C ci invitarono a al ",
+     "match": "Linux",
+     "after": " day Sì potenza eh Quelle sono di quelle realtà dove poi c uno alla fine più o meno fa…"
+    },
+    {
+     "t": 7931,
+     "time": "2:12:11",
+     "chapter": "Linux, SDR, scanner e invito finale",
+     "before": "…prima di chiudere veramente e Avi accennato prima il discorso ",
+     "match": "Linux",
+     "after": " day no Io mi ricordo quando compilo il kernel Linux il modulo AM Radio Che cosa fai fare…"
+    },
+    {
+     "t": 8184,
+     "time": "2:16:24",
+     "chapter": "Linux, SDR, scanner e invito finale",
+     "before": "…passaggio sull SDR essenzialmente è quello però tu con il software ",
+     "match": "Linux",
+     "after": " puoi mettere in piede dei sistemi di comunicazione per esempio ecco giusto perché ce…"
+    }
+   ]
+  },
+  "61": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2136,
+     "time": "0:35:36",
+     "chapter": "Relazioni, orticelli e identità tecnica",
+     "before": "…allucinante poi come dicevi tu o è lui il solo a usarla perché Eh no ",
+     "match": "Linux",
+     "after": " non era Linux Linus non era Simpaticissimo mi dicono però è riuscito a fare una cosa…"
+    },
+    {
+     "t": 5893,
+     "time": "1:38:13",
+     "chapter": "Il valore dell'open source",
+     "before": "…Esatto esatto come fai eh generalmente ti dovrebbe supportare la ",
+     "match": "Linux",
+     "after": " Foundation poi non so che forza abbia però in teoria se hai problemi di questo genere…"
+    }
+   ]
+  },
+  "64": {
+   "dedicated": false,
+   "mentions": 15,
+   "moments": [
+    {
+     "t": 893,
+     "time": "0:14:53",
+     "chapter": "Dettagli tecnici, stampa italiana e polemiche",
+     "before": "…colpa loro tra chi dice By The Way I use Arch come per dire uso ",
+     "match": "Linux",
+     "after": " Quindi io sono Dio non mi può succedere nulla Ah se voi usaste tutti i Linux questo non…"
+    },
+    {
+     "t": 1045,
+     "time": "0:17:25",
+     "chapter": "Dettagli tecnici, stampa italiana e polemiche",
+     "before": "…il kernel Windows gestisce i problemi in maniera diversa del kerner ",
+     "match": "Linux",
+     "after": " tutta una serie di discussioni però quando succedono questo genere di cose cioè il punto…"
+    },
+    {
+     "t": 2181,
+     "time": "0:36:21",
+     "chapter": "Quali lezioni? Log4j, SBOM e il caso xz",
+     "before": "…inizieranno e visto che questo parliamo di Insomma di dei grossi in ",
+     "match": "Linux",
+     "after": " Microsoft Mac magari si implementeranno logiche per cui se la macchina cresce al Boot il…"
+    },
+    {
+     "t": 3978,
+     "time": "1:06:18",
+     "chapter": "La console web di Falcon",
+     "before": "…vuoi devi scaricarti il tuo sensore che la gente che installi su Mac ",
+     "match": "Linux",
+     "after": " o Windows e una volta che lo installi poi c'è una chiave con cui lo attivi diciamo E…"
+    },
+    {
+     "t": 4270,
+     "time": "1:11:10",
+     "chapter": "Errore umano, il caso GitLab e il crollo del titolo",
+     "before": "…ok ok ok delle cose supporto un po' per tutto Mac Windows e poi vari ",
+     "match": "Linux",
+     "after": " c'è anche Dev One forse no tra l'altro A proposito di Linux System TR poco anche non…"
+    },
+    {
+     "t": 4429,
+     "time": "1:13:49",
+     "chapter": "Errore umano, il caso GitLab e il crollo del titolo",
+     "before": "…Fun fact notizie gente esperta in qualsiasi scibile informatica viva ",
+     "match": "Linux",
+     "after": " basso Windows eccetera eccetera eccetera Infatti è sempre bello Sì no come dici a me mi…"
+    },
+    {
+     "t": 4778,
+     "time": "1:19:38",
+     "chapter": "Dipendenza dalla tecnologia e rimedi per gli utenti",
+     "before": "…Nadia satella Microsoft fa tutto Open Source Eh sì Microsoft loves ",
+     "match": "Linux",
+     "after": " loves Linux Esatto una bomba Imp Esatto anche quella può essere dell' eteria e è assai e…"
+    }
+   ]
+  },
+  "66": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3382,
+     "time": "0:56:22",
+     "chapter": "Ecosistema chiuso, affidabilità e funzioni poco usate",
+     "before": "…a leggerlo là sotto è chiaro ma eh anonio forse felice utente di ",
+     "match": "Linux",
+     "after": " Android ma riuscito a passare a Mac iOS Eh beh diciamo che Linux Macos è unix Based…"
+    },
+    {
+     "t": 3739,
+     "time": "1:02:19",
+     "chapter": "Ecosistema chiuso, affidabilità e funzioni poco usate",
+     "before": "…Windows o Mac Van benissimo i server non metterei altro che un ",
+     "match": "Linux",
+     "after": " Ma questo Vabbè va da sé prossimo commento Mettilo su che secondo me Pietro ci dà una…"
+    }
+   ]
+  },
+  "68": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 2170,
+     "time": "0:36:10",
+     "chapter": "Licenze e governance di Java",
+     "before": "…Windows no Io tanti anni che non la vedo perché tanti anni che uso ",
+     "match": "Linux",
+     "after": " formazione di servizio però ecco anche aziende che magari avevano 5.000 desktop con Java…"
+    },
+    {
+     "t": 4737,
+     "time": "1:18:57",
+     "chapter": "Programmare in Java: divertimento, tool e diffusione",
+     "before": "…progetto mono e dicono che Wine il progetto di emulazione Windows su ",
+     "match": "Linux",
+     "after": " ha preso in mano mono per svilupparlo ulteriormente da S dotnet Core come diceva anche…"
+    }
+   ]
+  },
+  "71": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 844,
+     "time": "0:14:04",
+     "chapter": "Perché si parla alle conferenze: condivisione e networking",
+     "before": "…Ma che serve che è diciamo la programmazione di basso livello ",
+     "match": "Linux",
+     "after": " Insomma concetti che noi usiamo tutti i giorni che ma che probabilmente la maggior parte…"
+    },
+    {
+     "t": 3036,
+     "time": "0:50:36",
+     "chapter": "Qualità delle conferenze: Codemotion e talk marchetta",
+     "before": "…per un Talk che ha portato un tizio che io conosco su la tecnologia ",
+     "match": "Linux",
+     "after": " bpf che a me piace moltissimo detto vi prego cioè io rinuncio al mio Talk io ho detto…"
+    },
+    {
+     "t": 3338,
+     "time": "0:55:38",
+     "chapter": "NoSlide Conf, dissing e Platform Engineering Conf",
+     "before": "…classici quindi quindi quello vedi qu vedi il caso classico non so ",
+     "match": "systemd",
+     "after": " è una merda poi trovi il mega esperto systemd che ti dimostra che non lo è e se trovi Se…"
+    },
+    {
+     "t": 5247,
+     "time": "1:27:27",
+     "chapter": "Lo stesso talk proposto a più eventi",
+     "before": "…capito che se ho impiegato questo come alcuni degli internals di ",
+     "match": "Linux",
+     "after": " che ho che ho fatto da te io ci ho messo mesi per per prepararlo me lo vorrei me lo…"
+    },
+    {
+     "t": 6798,
+     "time": "1:53:18",
+     "chapter": "Social dev, brand personale e visibilità",
+     "before": "…per Ah ok Quindi opiss era di fatto una piattaforma per i corsi su ",
+     "match": "Linux",
+     "after": " che facevamo Però tutti i contenuti erano online e si faceva così ho appena trovato…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 35,
+   "moments": [
+    {
+     "t": 1180,
+     "time": "0:19:40",
+     "chapter": "Vim contro Emacs e VS Code",
+     "before": "…all'argomento perché Anch'io uso jeet Brains ma e cioè eh io su ",
+     "match": "Linux",
+     "after": " bazzico molto poco Anzi quasi niente Allora parliamo di perché Vim è meglio di emx…"
+    },
+    {
+     "t": 1763,
+     "time": "0:29:23",
+     "chapter": "iOS contro Android, Apple e il nuovo corso di Microsoft",
+     "before": "…sul su portatile uso Apple perché c'è stato un periodo che usavo ",
+     "match": "Linux",
+     "after": " ma stava a rincorrere gli aggiornamenti del kernel basta Cioè per far andare le schede…"
+    },
+    {
+     "t": 1893,
+     "time": "0:31:33",
+     "chapter": "iOS contro Android, Apple e il nuovo corso di Microsoft",
+     "before": "…però però sto avendo un po' di problemini Cioè non è proprio come ",
+     "match": "Linux",
+     "after": " Nel senso che c'ha sti Ste sue idiosincrasie ste cose che non non riesci a fare cioè…"
+    },
+    {
+     "t": 2108,
+     "time": "0:35:08",
+     "chapter": "Shell, history infinita e disastri da root",
+     "before": "…eh passando a ero ancora su hpx passando poi su AX e direttamente su ",
+     "match": "Linux",
+     "after": " poi Bash sempre ovunque odio la zsh su Mac che ormai è di default Ma la cambio sempre…"
+    },
+    {
+     "t": 2689,
+     "time": "0:44:49",
+     "chapter": "Shell, history infinita e disastri da root",
+     "before": "…sudo su Windows che praticamente funziona esattamente come sudo su ",
+     "match": "Linux",
+     "after": " su powershell lo usi Sì vabbè io io uso terminale Quindi vado direttamente in powershell…"
+    },
+    {
+     "t": 4055,
+     "time": "1:07:35",
+     "chapter": "systemd: odio, conversione e centralizzazione",
+     "before": "…con System che sia vmware che sia redat che sia suse che sia ",
+     "match": "Ubuntu",
+     "after": " che sia qualsiasi realtà medio grande che sia a meno che non sei il cantinaro che hai i…"
+    },
+    {
+     "t": 7906,
+     "time": "2:11:46",
+     "chapter": "Basi che mancano, fail fast e post-mortem",
+     "before": "…mi definisco così eh Sei l su sistemi Windows o in realtà o tutti ",
+     "match": "Linux",
+     "after": " No no Io in verità arrivo dal mondo Linux e adottato da adottato da diciamo per mia…"
+    },
+    {
+     "t": 8381,
+     "time": "2:19:41",
+     "chapter": "Basi che mancano, fail fast e post-mortem",
+     "before": "…basi che sono sempre di più cioè nel senso se ci pensate una volta ",
+     "match": "Linux",
+     "after": " era uno skill conoscere Linux conoscere le reti era uno skill adesso in teoria è un…"
+    }
+   ]
+  },
+  "78": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1942,
+     "time": "0:32:22",
+     "chapter": "Stallman, Linux Day e motori di ricerca",
+     "before": "…e e io Ebi l'incarico di contribuire ad organizzare uno dei primi ",
+     "match": "Linux",
+     "after": " day nel 2000 e invitai Richard stollman e invitai anche fravia a Milano e e loro non si…"
+    },
+    {
+     "t": 4410,
+     "time": "1:13:30",
+     "chapter": "Guadagnarsi la conoscenza: indovinelli e Foobar",
+     "before": "…tra l'altro tu raccontavi di Smau come evento Dovi portato appunto ",
+     "match": "Linux",
+     "after": " l' Source ma in quel periodo lì eh incredibilmente perché era una roba super commerciale…"
+    }
+   ]
+  },
+  "83": {
+   "dedicated": false,
+   "mentions": 17,
+   "moments": [
+    {
+     "t": 302,
+     "time": "0:05:02",
+     "chapter": "Hashiqube, Dev Container e Codespaces",
+     "before": "…anche a vedere, di fatto fa girare tutto dentro un container, con un ",
+     "match": "systemd",
+     "after": ", dentro il quale poi può girarci tutti questi software, può anche girarci il minikube, E…"
+    },
+    {
+     "t": 458,
+     "time": "0:07:38",
+     "chapter": "Hashiqube, Dev Container e Codespaces",
+     "before": "…ha installato, vabbè, parte da un... una sua immagine basata su ",
+     "match": "Ubuntu",
+     "after": " in cui di fatto c'è il contenuto di questo repository O meglio, nel container si può…"
+    },
+    {
+     "t": 1434,
+     "time": "0:23:54",
+     "chapter": "Hashiqube, Dev Container e Codespaces",
+     "before": "…Anche cose non del tutto banalissime, non è soltanto installare ",
+     "match": "Systemd",
+     "after": ", ha fatto qualche cosa particolare per gestire il cgroup, poter lanciare il container…"
+    },
+    {
+     "t": 1796,
+     "time": "0:29:56",
+     "chapter": "VS Code e privacy",
+     "before": "…Lo usi da Windows, Alessandro? Da Windows o da Mac, o anche da ",
+     "match": "Linux",
+     "after": ", se devo usare Linux. No, beh, su questo si presta bene. Roba Microsoft comunque fatta…"
+    },
+    {
+     "t": 2110,
+     "time": "0:35:10",
+     "chapter": "Terminali e client SSH",
+     "before": "…multiplatform, sia sotto Windows che sotto non Windows, quindi Mac e ",
+     "match": "Linux",
+     "after": ", Non so se riesco a condividerlo. Scusami, per far vedere un attimo. Sì, ce l'hai anche…"
+    },
+    {
+     "t": 2318,
+     "time": "0:38:38",
+     "chapter": "Terminali e client SSH",
+     "before": "…varie shell che tu hai. Multi-platform, gira su Windows, su Mac, su ",
+     "match": "Linux",
+     "after": " e ha questi cromatismi che possono essere un pochino accattivanti. In più puoi…"
+    },
+    {
+     "t": 2647,
+     "time": "0:44:07",
+     "chapter": "Terminali e client SSH",
+     "before": "…e incolla dei file. permessi permettendo, quindi segui la logica ",
+     "match": "Linux",
+     "after": " su SSH, c'è anche il remote desktop di Windows, volendo, WNC, c'è anche comunque sia il…"
+    },
+    {
+     "t": 2837,
+     "time": "0:47:17",
+     "chapter": "Terminali e client SSH",
+     "before": "…siano più disponibili. Per la gestione di sessioni multiple su ",
+     "match": "Linux",
+     "after": " vi suggerisco NCCM. NCCM, che è un multi-console client per Linux. NCCM? NCCM, sì. viene…"
+    }
+   ]
+  },
+  "87": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 2121,
+     "time": "0:35:21",
+     "chapter": "Cloud sovrano, Proton Mail e compliance",
+     "before": "…vent'anni fa del comune di Monaco con il progetto di passare a ",
+     "match": "Linux",
+     "after": " però ragazzi credo che abbiano fatto retromarcia perché avevano dei costi di gestione…"
+    },
+    {
+     "t": 3016,
+     "time": "0:50:16",
+     "chapter": "Hacker, talenti, budget e gruppi legati agli Stati",
+     "before": "…gli anni del mille e tre, del mille e quattro le prime distro live ",
+     "match": "Linux",
+     "after": " che giravano, erano appunto ragazzi all'OA che da una parte rollavano la canna…"
+    },
+    {
+     "t": 3622,
+     "time": "1:00:22",
+     "chapter": "Compliance, portatili e intercettazioni",
+     "before": "…di questi ragazzi ha usato il Mac una volta, ma ha installato Kali ",
+     "match": "Linux",
+     "after": " e ha tolto il Mac OS subito, per cui c'è un accordo meglio di quello. Se lavoriamo in un…"
+    }
+   ]
+  },
+  "93": {
+   "dedicated": false,
+   "mentions": 14,
+   "moments": [
+    {
+     "t": 730,
+     "time": "0:12:10",
+     "chapter": "WSL: Linux dentro Windows",
+     "before": "…command line fondamentalmente su Windows, su del SAP System for ",
+     "match": "Linux",
+     "after": ", che è uno strumento formidabile per affrontare tanti temi e utilizzare all'interno…"
+    },
+    {
+     "t": 1152,
+     "time": "0:19:12",
+     "chapter": "WSL: Linux dentro Windows",
+     "before": "…in concorrenza, sulla stessa macchina, diverse distribuzioni, ",
+     "match": "Debian",
+     "after": ", Ubuntu, SUSE, Red Hat e... quelle che vuoi, e ho fatto anche diverse ingegnerie…"
+    },
+    {
+     "t": 1285,
+     "time": "0:21:25",
+     "chapter": "WSL: Linux dentro Windows",
+     "before": "…nel mila e venticinque non sa, dovrebbe sapere cos'è la VSL, è ",
+     "match": "Linux",
+     "after": " su Windows. come giustamente ha detto il buon Marco e poi suggerisco di usarla…"
+    },
+    {
+     "t": 7062,
+     "time": "1:57:42",
+     "chapter": "Wazuh, XDR e SIEM",
+     "before": "…o separati e poi puoi clasterizzare vari pezzi e questo sta su ",
+     "match": "Linux",
+     "after": " loro tirano solo la versione cloud se no... il fatto è un sì, cioè comunque... nel mondo…"
+    }
+   ]
+  },
+  "94": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 2681,
+     "time": "0:44:41",
+     "chapter": "L'impatto sulle persone e sui sequestri",
+     "before": "…Però sicuramente l'open source dopo Richard Stallman, dopo anche ",
+     "match": "Linux",
+     "after": ", voglio dire, perché senza Linux non avrebbe l'importanza che adesso l'open source…"
+    },
+    {
+     "t": 4474,
+     "time": "1:14:34",
+     "chapter": "Pirateria in Italia: occasione o danno?",
+     "before": "…Windows, perché purtroppo quello era, poi uno gli diceva, no, io uso ",
+     "match": "Linux",
+     "after": ", te lo faccio vedere, bene, perfetto, però... la pirateria la contrasti così, non certo…"
+    },
+    {
+     "t": 5085,
+     "time": "1:24:45",
+     "chapter": "Etica hacker e informazione libera",
+     "before": "…Il segnalo di Lorenz Lessing. Scusami Fabrizio. Bisogna ringraziare ",
+     "match": "Linux",
+     "after": " che litigò con Tannenbaum e vinse Linux invece di Minix. Inizialmente avevamo ancora…"
+    }
+   ]
+  },
+  "95": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 6942,
+     "time": "1:55:42",
+     "chapter": "Modelli locali, quantizzazione e hardware",
+     "before": "…fosse una Apple. A me ricorda tanto anche... Io sono sempre stato un ",
+     "match": "Linux",
+     "after": " user, no? Da quando ero ragazzino, perché lo penso... Poi quando eravamo piccolino in…"
+    }
+   ]
+  },
+  "100": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2329,
+     "time": "0:38:49",
+     "chapter": "IA privata, open source e dipendenza dal cloud",
+     "before": "…cosa. Io nel 2000 ho fatto un convegno a Milano e per per portare ",
+     "match": "Linux",
+     "after": " nell'Enterprise, ecco, nel 99-2000, a partire da quegli anni là. Qualcosa abbiamo fatto…"
+    }
+   ]
+  },
+  "102": {
+   "dedicated": false,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 341,
+     "time": "0:05:41",
+     "chapter": "Dai CD di Linux al 90% del software",
+     "before": "…quelli matti che andavano in giro con i CD in tasca a installare ",
+     "match": "Linux",
+     "after": " pure a chi non lo voleva, pure a chi non sapeva di pure a chi non sapeva di averlo…"
+    },
+    {
+     "t": 618,
+     "time": "0:10:18",
+     "chapter": "Maturità, rischi e cambi di licenza",
+     "before": "…nome a casa cassa. Esatto. Ma non solo loro comunque. E quindi ",
+     "match": "Linux",
+     "after": " Foundation che fa il for open source. Tu come la vedi un po' tutta questa situazione?…"
+    },
+    {
+     "t": 894,
+     "time": "0:14:54",
+     "chapter": "Business model e venture capital",
+     "before": "…c'ha il diritto anche di di creare un un derivato separato Ashigor ",
+     "match": "Linux",
+     "after": " Foundation. E ma in realtà è proprio proprio tutto dovuto alla al alla per certi versi…"
+    },
+    {
+     "t": 1290,
+     "time": "0:21:30",
+     "chapter": "Evangelist, Redis e MongoDB",
+     "before": "…con una cosa. Du passato quello che era la il tour mondiale del ",
+     "match": "Linux",
+     "after": " World Expo, 23 anni dopo già le licenze erano il minore dei problemi. Mh. Se volevi fare…"
+    },
+    {
+     "t": 2953,
+     "time": "0:49:13",
+     "chapter": "Open source e modelli IA: chi vincerà?",
+     "before": "…economie di di che c'erano che c'erano quando il con la nascita con ",
+     "match": "Linux",
+     "after": " Linux Thorvals se l'è scritto sul computer di casa praticamente e ora non non fai la…"
+    },
+    {
+     "t": 3133,
+     "time": "0:52:13",
+     "chapter": "Open source e modelli IA: chi vincerà?",
+     "before": "…se se pensate ai tempi in cui l'open source era una minaccia e e ",
+     "match": "Linux",
+     "after": " un come dire uno strumento di pirati che volevano Esatto. che sfruttavano licenze che…"
+    },
+    {
+     "t": 3547,
+     "time": "0:59:07",
+     "chapter": "Cyber Resilience Act",
+     "before": "…Europe e anche della Ecclipse Foundation. Queste tre sono lean e la ",
+     "match": "Linux",
+     "after": " Foundation Europa anche sono le organizzazioni coinvolte e se tra chi ci segue ci sono…"
+    },
+    {
+     "t": 3896,
+     "time": "1:04:56",
+     "chapter": "Give back, pacchetti orfani e codice scritto dall'IA",
+     "before": "…tu, contributo che facevo io 20 e passa anni fa con Mandrei o con ",
+     "match": "Debian",
+     "after": ". Però se tu guardi glipcaler, il business che hanno fatto sull'open source, sì, qualcuno…"
+    }
+   ]
+  },
+  "104": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 381,
+     "time": "0:06:21",
+     "chapter": "Intro e presentazioni",
+     "before": "…che adesso si chiama infrastruttura. Una volta si chiamava GT server ",
+     "match": "Linux",
+     "after": ", probabilmente e al momento mi occupo di consulenza DevOps. Ho lavorato molto su…"
+    },
+    {
+     "t": 4445,
+     "time": "1:14:05",
+     "chapter": "Perché i provider abbandonano il bare metal",
+     "before": "…il controplay di Cubernetes per per manipolare il virtualizzatore ",
+     "match": "Linux",
+     "after": " comunque e però lo fai con gli strumenti di Gubernetes, ecco, e che è sicuramente…"
+    },
+    {
+     "t": 7732,
+     "time": "2:08:52",
+     "chapter": "Considerazioni finali e Cluster API",
+     "before": "…2026 sia l'anno di Cubanismo sul Bermetal. L'hanno detto. Adesso che ",
+     "match": "Linux",
+     "after": " è veramente arrivato sul desktop, possiamo passare al problema successivo. Dai, scusa,…"
+    }
+   ]
+  },
+  "108": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 2904,
+     "time": "0:48:24",
+     "chapter": "Si riprova su un'altra macchina: Forge e nginx",
+     "before": "…che funziona male. Eh sì, vabbè, vediamo se funziona bene su Alma ",
+     "match": "Linux",
+     "after": ", visto che era un problema di installazione di chiavi su Debian, quindi magari qua è più…"
+    },
+    {
+     "t": 3086,
+     "time": "0:51:26",
+     "chapter": "Si riprova su un'altra macchina: Forge e nginx",
+     "before": "…modulo che si aspetta che ci sia questa directory anche Tu su Centos ",
+     "match": "Ubuntu",
+     "after": " in realtà non c'è, quindi questa roba qua dobbiamo correggerla. Vabbè, per adesso la…"
+    },
+    {
+     "t": 3253,
+     "time": "0:54:13",
+     "chapter": "Si riprova su un'altra macchina: Forge e nginx",
+     "before": "…Probabilmente questa directory anche su potrebbe esistere anche su ",
+     "match": "Debian",
+     "after": ". Vabbè, detto questo, vediamo se adesso corregge questa parte. Allora, c'è un…"
+    },
+    {
+     "t": 3668,
+     "time": "1:01:08",
+     "chapter": "Il codice generato: nginx, puristi e Debian 13",
+     "before": "…qua che è giusto, eh? La logica è giusta. Questo è un facte su ",
+     "match": "Debian",
+     "after": " va a usare quelle directory. Sulle altre non ha supported. No, proviamo a fare così di…"
+    },
+    {
+     "t": 3767,
+     "time": "1:02:47",
+     "chapter": "Il codice generato: nginx, puristi e Debian 13",
+     "before": "…ci mette un po' del suo del tipo \"Vabbè, ma perché limitare a ",
+     "match": "Debian",
+     "after": " Red Deet?\" Io bene o male so che questa directory verosimilmente è buona per tutte le di…"
+    },
+    {
+     "t": 3981,
+     "time": "1:06:21",
+     "chapter": "Il codice generato: nginx, puristi e Debian 13",
+     "before": "…modulo perché io mi sono bellato di dire che questo modulo supporta ",
+     "match": "Debian",
+     "after": " non l'ho provato Debian tutti i Debian possibili immaginabili. In realtà mi sono accorto…"
+    }
+   ]
+  },
+  "115": {
+   "dedicated": false,
+   "mentions": 23,
+   "moments": [
+    {
+     "t": 1436,
+     "time": "0:23:56",
+     "chapter": "Proxmox, Docker, un Synology da recuperare e Talos",
+     "before": "…tutto. Cosa ho fatto? Ho ho tolto i dischi, li ho messi in un server ",
+     "match": "Linux",
+     "after": " normalissimo e ho recuperato ehm la partizione Sinology. È stato un disastro perché senò…"
+    },
+    {
+     "t": 1612,
+     "time": "0:26:52",
+     "chapter": "Proxmox, Docker, un Synology da recuperare e Talos",
+     "before": "…è neanche quello ufficiale, perché Sinology gira su ehm non proprio ",
+     "match": "Linux",
+     "after": ", ma eh come si chiama il Linux più semplice, vabbè. Eh, insomma, insomma, il Linux per…"
+    },
+    {
+     "t": 2000,
+     "time": "0:33:20",
+     "chapter": "Backup e storage: Synology o TrueNAS",
+     "before": "…sistema operativo dedicato? Trunas, praticamente Trunas è base ",
+     "match": "Linux",
+     "after": ". Trunas scale base Linux praticamente lo preferivo con BST. Eh no, io lo preferisco con…"
+    },
+    {
+     "t": 2647,
+     "time": "0:44:07",
+     "chapter": "LackRack, TrueNAS, Netboot.XYZ e monitoraggio",
+     "before": "…far girare anche Solaris, non so, ci sono de delle distribuzioni di ",
+     "match": "Linux",
+     "after": " assurde, però la metà non funziona, quindi sì, anche non so se hai provato anche Windows…"
+    },
+    {
+     "t": 4271,
+     "time": "1:11:11",
+     "chapter": "Guida pratica: rete, costi e da dove iniziare",
+     "before": "…Un vecchio computer, un vecchio laptop, lo prendi, ci sali sopra ",
+     "match": "Linux",
+     "after": ", diventa il tuo nuovo server, diventa il nuovo POL, diventa il nuovo Adeguard, ti posto…"
+    },
+    {
+     "t": 4405,
+     "time": "1:13:25",
+     "chapter": "Guida pratica: rete, costi e da dove iniziare",
+     "before": "…che legge che che costa relativamente poco, ci installi sopra un ",
+     "match": "Linux",
+     "after": " e inizi a smanacciare, inizia a metterti sopra i primi servizi, inizi a metterti sul…"
+    },
+    {
+     "t": 4763,
+     "time": "1:19:23",
+     "chapter": "NAS e virtualizzazione: Synology, Proxmox, Hyper-V",
+     "before": "…vabbè, adesso meglio, cioè vado su una cosa un po' più mainstream, ",
+     "match": "Linux",
+     "after": ", ZFS, sennò sto sempre dietro a questa azienda che che è una alla fine. E allora ho…"
+    },
+    {
+     "t": 5315,
+     "time": "1:28:35",
+     "chapter": "NAS e virtualizzazione: Synology, Proxmox, Hyper-V",
+     "before": "…anche ciert in questi hyper converged infastivo. Il problema sotto ",
+     "match": "Linux",
+     "after": " è che ci sono 100.000 cose diverse. Come sempre Linux ti dà un sacco di scelta che è una…"
+    }
+   ]
+  },
+  "118": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 757,
+     "time": "0:12:37",
+     "chapter": "Un anno di sicurezza: il bollettino Debian sul kernel",
+     "before": "…sicuramente particolare è uno degli ultimi bollettini di sicurezza ",
+     "match": "Debian",
+     "after": " relativo al kernel che riportava qualcosa tipo 1200 CVE nello stesso bollettino 1300…"
+    },
+    {
+     "t": 863,
+     "time": "0:14:23",
+     "chapter": "Un anno di sicurezza: il bollettino Debian sul kernel",
+     "before": "…ci sono ancora ovetà scoperte che almeno nei grossi progetti come ",
+     "match": "Linux",
+     "after": " e e principale per io come l'impressione che stiamo passando questa fase particolarmente…"
+    },
+    {
+     "t": 3471,
+     "time": "0:57:51",
+     "chapter": "Buone pratiche: antivirus, password manager, PC separati",
+     "before": "…si usa più da anni, non devi usare l'antivirus, non vuol dire che su ",
+     "match": "Linux",
+     "after": " non devi stare attento, però il warm, i virus, Malware, pardon, come si chiamano adesso,…"
+    }
+   ]
+  },
+  "120": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 260,
+     "time": "0:04:20",
+     "chapter": "Intro: Michel Morelli e il suo lungo rapporto con PHP",
+     "before": "…zio Buddha e per chi non lo conoscesse Michelle Morelli, antico eh ",
+     "match": "Linux",
+     "after": " eh geek adesso sui tu detto sei programmatore, usi lei come di fatto ormai parecchi…"
+    },
+    {
+     "t": 1833,
+     "time": "0:30:33",
+     "chapter": "Node2Shell: l'altra vulnerabilità critica",
+     "before": "…ma è come parlare di dei buchi di Windows e i buchi di OSX o di ",
+     "match": "Linux",
+     "after": ". È ovvio che i bchi di Windows fanno più rumore perché sono più utilizzati. Windows…"
+    },
+    {
+     "t": 2605,
+     "time": "0:43:25",
+     "chapter": "L'onda d'urto dei CVE 2026 e IA tra attaccanti e difensori",
+     "before": "…le famose quattro cinture nellaità scoperte con la nel carne di ",
+     "match": "Linux",
+     "after": " funziona allo stesso modo tutto per riagganciarci al prima, nel senso però e raga noi…"
+    },
+    {
+     "t": 3270,
+     "time": "0:54:30",
+     "chapter": "Il caso eMudhra",
+     "before": "…e sistemi operativi, no? Se hai certificates che ti scarichi sul tuo ",
+     "match": "Linux",
+     "after": " con cui Ah, ok. Quindi anche lì in teoria c'è il pacchetto di aggiornamento. Sì, sì, sì,…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Andrea Spagnolo",
+   "count": 7
+  },
+  {
+   "name": "Marco Guardigli",
+   "count": 6
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 5
+  },
+  {
+   "name": "Maurizio Siracusa",
+   "count": 5
+  },
+  {
+   "name": "Alessandro Vozza",
+   "count": 4
+  },
+  {
+   "name": "Elia Pinto",
+   "count": 4
+  },
+  {
+   "name": "Livio Francisconi",
+   "count": 4
+  },
+  {
+   "name": "Marco Foco",
+   "count": 4
+  }
+ ],
+ "related": [
+  {
+   "slug": "container",
+   "name": "Container e Docker"
+  },
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  },
+  {
+   "slug": "kubernetes",
+   "name": "Kubernetes"
+  },
+  {
+   "slug": "database",
+   "name": "Database"
+  },
+  {
+   "slug": "configuration-management",
+   "name": "Configuration management"
+  },
+  {
+   "slug": "devops",
+   "name": "DevOps"
+  }
+ ]
+}

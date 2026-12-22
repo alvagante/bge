@@ -1,0 +1,180 @@
+{
+ "name": "Platform engineering",
+ "area": "Cloud e infrastrutture",
+ "dedicated": 0,
+ "others": 6,
+ "episodes": {
+  "7": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 352,
+     "time": "0:05:52",
+     "chapter": "Il Site Reliability Engineer: figura e definizione",
+     "before": "…fare 3-4 puntate sono come scegliere le metriche per adottare essere ",
+     "match": "platform Engineering",
+     "after": " anch'esso e la parola di moda sempre quello è alla fine tieni che devi mantenere quello…"
+    },
+    {
+     "t": 1718,
+     "time": "0:28:38",
+     "chapter": "Le competenze oggi richieste lato operations",
+     "before": "…è avvenuto quello del devops Beh lo stesso sta passando adesso con ",
+     "match": "platform Engineering",
+     "after": " Sì sono le ondate di come dire di tendenze che poi sono termini Però in realtà ci sono…"
+    },
+    {
+     "t": 3122,
+     "time": "0:52:02",
+     "chapter": "L'ineffabile e controverso \"DevOps Engineer\"",
+     "before": "…Poi magari se non sono più magari è abbastanza moderni perché c'è ",
+     "match": "platform engineer",
+     "after": " o le srl o quello che vogliamo però insomma mettiamola così per quanto mi riguarda io la…"
+    }
+   ]
+  },
+  "43": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 3023,
+     "time": "0:50:23",
+     "chapter": "Platform engineering e internal developer platform",
+     "before": "…e legato In quest'anno che si è consolidato tutto quel mondo del ",
+     "match": "platform Engineering",
+     "after": " Tra l'altro Matteo tu ci torni al configuration Management Camp dove ci Sio incontrati…"
+    },
+    {
+     "t": 3906,
+     "time": "1:05:06",
+     "chapter": "Con Dario: platform engineering e modello open source",
+     "before": "…È complicato però in realtà dico la mia soltanto sulla questione del ",
+     "match": "platform Engineering",
+     "after": " e in realtà ci voleva anche andr a spagnolo qua nel senso che comunque mi ricordo Ale…"
+    },
+    {
+     "t": 7999,
+     "time": "2:13:19",
+     "chapter": "Talos Linux, sicurezza e Kubeflow",
+     "before": "…è molto inusuale perché come tornavamo anche prima che parlavamo di ",
+     "match": "platform Engineering",
+     "after": " sono cose che fanno Chi ha tanti soldi principalmente e quindi hai scelto thalos Cioè…"
+    }
+   ]
+  },
+  "44": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 6230,
+     "time": "1:43:50",
+     "chapter": "Big data, platform engineering e il ruolo del sistemista",
+     "before": "…voi del del nuovo lavoro che va per la maggiore adesso sarebbe il ",
+     "match": "platform engineer",
+     "after": " non se può può essere qualcosa assimilabile a quello che dici tu cioè come voglio dire…"
+    },
+    {
+     "t": 6515,
+     "time": "1:48:35",
+     "chapter": "Big data, platform engineering e il ruolo del sistemista",
+     "before": "…questo genere È sempre minori e poi a me questa mania dell' idp dell'",
+     "match": "internal developer platform",
+     "after": " non so quanto su cui gira tutto il mondo del platform Engineering non so quanto sia una…"
+    }
+   ]
+  },
+  "48": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4185,
+     "time": "1:09:45",
+     "chapter": "DevOps è un job title?",
+     "before": "…everyone have have built Chris one day we will do the devops versus ",
+     "match": "platform engineering",
+     "after": " uh Ed of our where I will invite you we we already had that Adam already explained that…"
+    },
+    {
+     "t": 4475,
+     "time": "1:14:35",
+     "chapter": "DevOps è un job title?",
+     "before": "…for that role I'd rather have somebody who's hiring for an SRE or a ",
+     "match": "platform engineer",
+     "after": " because that's much more clear to describe what the organization is actually looking for…"
+    }
+   ]
+  },
+  "71": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3396,
+     "time": "0:56:36",
+     "chapter": "NoSlide Conf, dissing e Platform Engineering Conf",
+     "before": "…assieme a Mitch stiamo pensando di aggiungere al catalogo Eh una ",
+     "match": "platform Engineering",
+     "after": " Conf quindi per avere un un evento dedicato a devops platform Engineering e quant'altro…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 4935,
+     "time": "1:22:15",
+     "chapter": "Cloud, Azure DevOps e il sistemista che non muore",
+     "before": "…la ricerca adesso non è più su signor devops engineer Ma è su Senior ",
+     "match": "platform engineer",
+     "after": " Esattamente esattamente e dall'altro adesso c'è observability engineer che praticamente…"
+    },
+    {
+     "t": 8454,
+     "time": "2:20:54",
+     "chapter": "Basi che mancano, fail fast e post-mortem",
+     "before": "…le aziende vogliono bravo ed è questo il motivo per cui secondo me ",
+     "match": "platform Engineering",
+     "after": " è popolare perché c'è un team che si occupa degi cazzi e mazzi kubernetes deployment…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Cosimo Streppone",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "sre",
+   "name": "SRE e osservabilità"
+  },
+  {
+   "slug": "devops",
+   "name": "DevOps"
+  },
+  {
+   "slug": "aws",
+   "name": "AWS"
+  },
+  {
+   "slug": "kubernetes",
+   "name": "Kubernetes"
+  },
+  {
+   "slug": "infrastructure-as-code",
+   "name": "Infrastructure as Code"
+  },
+  {
+   "slug": "linux",
+   "name": "Linux"
+  }
+ ]
+}

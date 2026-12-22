@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 216
+  time: "0:03:36"
+  title: "Intro: Cyber Warfare con Orlowski, Guardigli e Serra"
+- t: 556
+  time: "0:09:16"
+  title: "Sovranità tecnologica, Paragon e WhatsApp"
+- t: 870
+  time: "0:14:30"
+  title: "On-prem, sistemisti e stipendi dei developer"
+- t: 1340
+  time: "0:22:20"
+  title: "Social engineering e perimetro aziendale"
+- t: 1675
+  time: "0:27:55"
+  title: "Cyber Command, proxy e devops"
+- t: 2030
+  time: "0:33:50"
+  title: "Cloud sovrano, Proton Mail e compliance"
+- t: 2580
+  time: "0:43:00"
+  title: "Propaganda, sabotatori e DDoS rivendicati"
+- t: 2910
+  time: "0:48:30"
+  title: "Hacker, talenti, budget e gruppi legati agli Stati"
+- t: 3465
+  time: "0:57:45"
+  title: "Compliance, portatili e intercettazioni"
+- t: 3895
+  time: "1:04:55"
+  title: "Paragon, telefoni infettati e bug bounty"
+- t: 4385
+  time: "1:13:05"
+  title: "Competenze globali, data breach e difesa nazionale"
+- t: 4865
+  time: "1:21:05"
+  title: "DDoS, WAF e fiducia nei fornitori"
+- t: 5280
+  time: "1:28:00"
+  title: "Europa, compliance e segnalazioni dello Stato"
+- t: 5905
+  time: "1:38:25"
+  title: "Chat e saluti"

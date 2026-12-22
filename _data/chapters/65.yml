@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla e intro: telecomunicazioni dopo la pausa estiva"
+- t: 249
+  time: "0:04:09"
+  title: "Dal router di casa a Internet"
+- t: 568
+  time: "0:09:28"
+  title: "Rete mobile: antenne, siti condivisi e Tower Company"
+- t: 1161
+  time: "0:19:21"
+  title: "Armadi di strada e vendita della rete TIM a KKR"
+- t: 1476
+  time: "0:24:36"
+  title: "Apparati stranieri, sicurezza e Golden Power"
+- t: 1857
+  time: "0:30:57"
+  title: "Fibra: operatori, arrivo in casa e rete ottica passiva"
+- t: 2879
+  time: "0:47:59"
+  title: "Saturazione della banda, Wi-Fi e FWA"
+- t: 3468
+  time: "0:57:48"
+  title: "Scavi, infrastrutture esistenti e Internet Exchange Point"
+- t: 4078
+  time: "1:07:58"
+  title: "Rete mobile: da 2G a 5G, latenza e gaming"
+- t: 5070
+  time: "1:24:30"
+  title: "Il futuro: 6G ed efficienza del 5G"
+- t: 5533
+  time: "1:32:13"
+  title: "Limiti elettromagnetici e salute"
+- t: 6387
+  time: "1:46:27"
+  title: "Antenne, spettro, frequenze 5G e digitale terrestre"
+- t: 7868
+  time: "2:11:08"
+  title: "Starlink, beamforming e satellite sui cellulari"
+- t: 8695
+  time: "2:24:55"
+  title: "Colli di bottiglia e fibra nelle aree bianche"
+- t: 9386
+  time: "2:36:26"
+  title: "Saluti"

@@ -1,0 +1,1202 @@
+{
+ "name": "Modelli linguistici (LLM)",
+ "area": "Intelligenza artificiale",
+ "dedicated": 5,
+ "others": 20,
+ "episodes": {
+  "3": {
+   "dedicated": true,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1251,
+     "time": "0:20:51",
+     "chapter": "IA generative, GAN e Transformer",
+     "before": "…paio d'anni c'è stato con degli altri tipi di rete che sono ",
+     "match": "Transformer",
+     "after": " Network. Non entro nel dettaglio di quelle, però sono molto utili per il la modellazione…"
+    },
+    {
+     "t": 1575,
+     "time": "0:26:15",
+     "chapter": "MusicLM: come le IA generano musica, immagini e testo",
+     "before": "…sistemi eh funzionare, ma probabilmente un un modello basato sul ",
+     "match": "Transformer",
+     "after": " che sta macinando eh immagini piuttosto che testi, alla fine la modalità con cui opera…"
+    },
+    {
+     "t": 3573,
+     "time": "0:59:33",
+     "chapter": "Il futuro dell'IA",
+     "before": "…e dove loro hanno proposto eh questo modello retro, quindi un un ",
+     "match": "transformer",
+     "after": " però eh con aggiunta di un modello di retri information retrieval. Quindi loro fanno…"
+    }
+   ]
+  },
+  "18": {
+   "dedicated": true,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 1856,
+     "time": "0:30:56",
+     "chapter": "IA, lavoro e ottimismo sul futuro",
+     "before": "…anch'esso posso praticamente all'interno di Google architettura dei ",
+     "match": "Transformers",
+     "after": " che poi è stata pubblicata ed è stata messa a disposizione quindi il capitalismo Io…"
+    },
+    {
+     "t": 3441,
+     "time": "0:57:21",
+     "chapter": "Sud Italia, modelli LLM e libri scolastici",
+     "before": "…un'altra domanda Cosa ne pensi della volta di rendere i modelli ",
+     "match": "llm",
+     "after": " sotto licenza e/o a pagamento i vari livelli di manager il prolungamento di quello che…"
+    },
+    {
+     "t": 3780,
+     "time": "1:03:00",
+     "chapter": "I modelli di business open source",
+     "before": "…una di noi a mortale dal punto di vista tecnologico messi insieme su ",
+     "match": "Transformers",
+     "after": " fai delle prove con diversi Se non usate nessuno Quella è la ricetta che funziona meglio…"
+    },
+    {
+     "t": 4461,
+     "time": "1:14:21",
+     "chapter": "Reti neurali, AGI e guida autonoma",
+     "before": "…scrivere per generare i world And Bedding che poi vengono usati nei ",
+     "match": "Transformer",
+     "after": " quindi per trasformare una parola in un vettore di numeri più piccolo Quindi…"
+    }
+   ]
+  },
+  "44": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 4319,
+     "time": "1:11:59",
+     "chapter": "LLM e codice: come cambierà il lavoro nel 2024",
+     "before": "…ci ci sarà probabilmente sempre di più larga adozione sui con gli ",
+     "match": "llm",
+     "after": " Ok quindi ambito informatico io qui parlo di generazione di codice banalmente quindi è…"
+    },
+    {
+     "t": 5461,
+     "time": "1:31:01",
+     "chapter": "IA, junior e mercato del lavoro IT",
+     "before": "…modellino in locale Ci son ormai è molto semplice anche iniziare a ",
+     "match": "llm",
+     "after": " in locale S Sì sì sì Source e quant'altro fino a che però una cosa non la capisci…"
+    }
+   ]
+  },
+  "49": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4481,
+     "time": "1:14:41",
+     "chapter": "Tag delle risorse e GreenOps",
+     "before": "…sempre più grossa voi avete avuto un impatto sui costi dovuti agli ",
+     "match": "llm",
+     "after": " da quando sono usciti Allora Quest domanda che potrebbe essere anche di difficile…"
+    }
+   ]
+  },
+  "57": {
+   "dedicated": false,
+   "mentions": 27,
+   "moments": [
+    {
+     "t": 2190,
+     "time": "0:36:30",
+     "chapter": "Da Photoshop ai prompt: la storia si ripete?",
+     "before": "…un modello con qualche tipo all'epoca Non c'erano nemmeno i ",
+     "match": "trasformer",
+     "after": " un tipo di algoritmi che mi consentono di mettere in pancia 70 80 100 1000 Midi con la…"
+    },
+    {
+     "t": 2590,
+     "time": "0:43:10",
+     "chapter": "Come sono addestrati i modelli: il diritto d'autore",
+     "before": "…di tutto quello che è stato precedente ok Il problema è che i ",
+     "match": "large language Model",
+     "after": " imparano in una maniera imparano lo metto tra virgolette ma la questione è questa cioè…"
+    },
+    {
+     "t": 5524,
+     "time": "1:32:04",
+     "chapter": "L'AI è utile: si può regolare?",
+     "before": "…consultabile Quindi ha costruito diciamo una base etica dell ",
+     "match": "llm",
+     "after": " E appunto questo Cioè in questo momento si potrebbe quasi obiettare che m Journey sta…"
+    },
+    {
+     "t": 6499,
+     "time": "1:48:19",
+     "chapter": "AI in medicina: diagnosi e responsabilità",
+     "before": "…sono dubbi perché è proprio uno degli di di come sono costituiti gli ",
+     "match": "llm",
+     "after": " No la base percentuale di stocastica che poi Cerca la il modello comune eh ma dal punto…"
+    },
+    {
+     "t": 6800,
+     "time": "1:53:20",
+     "chapter": "AI in medicina: diagnosi e responsabilità",
+     "before": "…quello che ha detto prima Yuri cioè il fatto che i produttori degli ",
+     "match": "llm",
+     "after": " tendono a fare politica sul fatto di dire che gli LM siano autosufficienti cioè…"
+    },
+    {
+     "t": 10995,
+     "time": "3:03:15",
+     "chapter": "AI nella produzione musicale e limiti degli LLM",
+     "before": "…stiamo andando in questa dire Cioè In realtà C GPT e gli strumenti ",
+     "match": "llm",
+     "after": " sono un ottimo strumento per facilitare la nostra produttività Sì guarda questo è…"
+    },
+    {
+     "t": 11418,
+     "time": "3:10:18",
+     "chapter": "AI nella produzione musicale e limiti degli LLM",
+     "before": "…si parla di Rinascimento della i di Nuova Primavera attuale è che il ",
+     "match": "large language Model",
+     "after": " applicati di Adesso hanno dimostrato uno dei paradigmi che prima non si riusciva a…"
+    },
+    {
+     "t": 11664,
+     "time": "3:14:24",
+     "chapter": "AI nella produzione musicale e limiti degli LLM",
+     "before": "…alla fine è quello che poi abbiamo ottenuto attualmente se tu ha un ",
+     "match": "llm",
+     "after": " gli chiedi di fare una cosa Lui farà sempre in modo di farla quella cosa cioè non si…"
+    }
+   ]
+  },
+  "68": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 1837,
+     "time": "0:30:37",
+     "chapter": "I framework: Spring, Quarkus e gli altri",
+     "before": "…con tipo l Chain degli agenti che si integrano con con vari ",
+     "match": "llm",
+     "after": " sia locali che che remote Insomma Boh poi non so Luca Quali sono i progetti più…"
+    },
+    {
+     "t": 4444,
+     "time": "1:14:04",
+     "chapter": "Programmare in Java: divertimento, tool e diffusione",
+     "before": "…le librerie che lavorare con linguaggi del genere sono molto ",
+     "match": "llm",
+     "after": " friendly Nel senso che sì eh tu gli fai una domanda gli dice sto facendo un progetto che…"
+    },
+    {
+     "t": 5300,
+     "time": "1:28:20",
+     "chapter": "Il futuro di Java e dei linguaggi",
+     "before": "…e non so voi avete fatto la puntata l'altra settimana su su su ",
+     "match": "llm",
+     "after": " però in generale E con questo tipo di con questo tipo di eh eh gener artificial…"
+    },
+    {
+     "t": 5478,
+     "time": "1:31:18",
+     "chapter": "Il futuro di Java e dei linguaggi",
+     "before": "…alla fine devo usare Java non mi non cioè vedo tranquillamente un ",
+     "match": "llm",
+     "after": " fra qualche anno che che però la parte già transazionale eh di Adesso voglio essere cioè…"
+    },
+    {
+     "t": 6007,
+     "time": "1:40:07",
+     "chapter": "Efficienza energetica, Java e IA",
+     "before": "…di creare AG è è una è una è una è un facade per parlare con ",
+     "match": "llm",
+     "after": " o locali o o remote non crei modelli non conoscevo il progetto specifico ma per Cè molto…"
+    },
+    {
+     "t": 7464,
+     "time": "2:04:24",
+     "chapter": "Consigli a chi inizia e mentorship",
+     "before": "…su Python eccetera e la differenza di codice generato da questa ",
+     "match": "llm",
+     "after": " per codice di frontend soprattutto react che è un framework così noto con un sacco di…"
+    }
+   ]
+  },
+  "78": {
+   "dedicated": false,
+   "mentions": 13,
+   "moments": [
+    {
+     "t": 5499,
+     "time": "1:31:39",
+     "chapter": "Progetto Gutenberg e i LLM",
+     "before": "…da copyright Sarebbe bello unire le nuove nuovissime tecnologie tipo ",
+     "match": "large language Models",
+     "after": " a a goofer ne verrebbe fuori un intermix di tecnologie archeologiche da una parte e…"
+    },
+    {
+     "t": 6375,
+     "time": "1:46:15",
+     "chapter": "Cosa farebbe Fravia con i LLM",
+     "before": "…componenti fanno parte di un di un dell'ecosistema di un grande ",
+     "match": "llm",
+     "after": " oggi a parte che non è un'entità sola che sono 50 e Eh io sto lavorando a un progetto…"
+    },
+    {
+     "t": 6684,
+     "time": "1:51:24",
+     "chapter": "Cosa farebbe Fravia con i LLM",
+     "before": "…lui potrebbe diventare un accentratore di conoscenza riguardo ai ",
+     "match": "large language Model",
+     "after": " nello specifico perché l'odierno mondo i è prevalentemente large language Model Ma…"
+    },
+    {
+     "t": 6812,
+     "time": "1:53:32",
+     "chapter": "Cosa farebbe Fravia con i LLM",
+     "before": "…anche addestrare che ne so con tutti i suoi contenuti un un ",
+     "match": "llm",
+     "after": " e poter e poter consentire agli altri di chattar anche quando lui non c'è più e questa è…"
+    },
+    {
+     "t": 6921,
+     "time": "1:55:21",
+     "chapter": "Cosa farebbe Fravia con i LLM",
+     "before": "…espresse nelle varie lingue è stato formidabile per addestrare gli ",
+     "match": "llm",
+     "after": " a parlare le varie lingue e questo tanto prima ancora degli llm Cioè non erano neanche…"
+    }
+   ]
+  },
+  "81": {
+   "dedicated": true,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 1433,
+     "time": "0:23:53",
+     "chapter": "Red teaming statistico e scanner come garak",
+     "before": "…parole ma il meaning quindi il significato è quello ora anche per un ",
+     "match": "llm",
+     "after": " discernere una cosa del genere soprattutto pensiamo che sta roba Poi lo dovremmo fare in…"
+    },
+    {
+     "t": 1750,
+     "time": "0:29:10",
+     "chapter": "Red teaming statistico e scanner come garak",
+     "before": "…un Pain test e poi diciamo lo chiamiamo Red Teaming di un di un un ",
+     "match": "llm",
+     "after": " la persona singola Sì puoi cercare puoi capire manualmente determinati determinati…"
+    },
+    {
+     "t": 1921,
+     "time": "0:32:01",
+     "chapter": "RAG, assistenti aziendali e best practice dei prompt",
+     "before": "…EA implementati per l'assistenza clienti e quindi appunto l'uso di ",
+     "match": "llm",
+     "after": " user facing per tipo chatbot o cose di questo genere Però visto che insomma Amazon di…"
+    },
+    {
+     "t": 2122,
+     "time": "0:35:22",
+     "chapter": "RAG, assistenti aziendali e best practice dei prompt",
+     "before": "…ancora Maggiore rispetto a quelli che magari utilizzano i i per di ",
+     "match": "llm",
+     "after": " Infatti io li trovo un po' stupidi rispetto a quello che potrebbero fare sapendo il…"
+    },
+    {
+     "t": 2717,
+     "time": "0:45:17",
+     "chapter": "Guardrail, proxy e WAF per gli LLM",
+     "before": "…sarà anche molto interessante in visione di utilizzo dei degli ",
+     "match": "llm",
+     "after": " per gli utenti anche per sanitizzare tra virgolette a livello privacy determinate…"
+    },
+    {
+     "t": 5180,
+     "time": "1:26:20",
+     "chapter": "Pentest di un LLM: dal bug alla statistica",
+     "before": "…di calcolo da Un output di garak che va a fare un fine tuning di un ",
+     "match": "llm",
+     "after": " che in tempo reale poi prova subito a cambiare le carte in tavola quindi potrebbe essere…"
+    },
+    {
+     "t": 5555,
+     "time": "1:32:35",
+     "chapter": "Pentest di un LLM: dal bug alla statistica",
+     "before": "…un miscuglio di vulnerabilità web e vulnerabilità specifiche degli ",
+     "match": "llm",
+     "after": " perché secondo me vanno tenute abbastanza diciamo divise Però anche lì c'è una roba…"
+    }
+   ]
+  },
+  "83": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 3304,
+     "time": "0:55:04",
+     "chapter": "LLM in locale, Continue e LSP",
+     "before": "…i vari... Stanno proliferando gli strumenti per usare i modelli... ",
+     "match": "LLM",
+     "after": " in locale, LM Studio, Mist, Ollama e quant'altri. Vogliamo parlare, visto che sono…"
+    },
+    {
+     "t": 3757,
+     "time": "1:02:37",
+     "chapter": "LLM in locale, Continue e LSP",
+     "before": "…cose. Quindi, questo te lo scrivo nella chat qua. Ok, data set ",
+     "match": "LLM",
+     "after": ", anche in chat purtroppo da YouTube non si possono mettere i link. Allora lo metto nella…"
+    }
+   ]
+  },
+  "85": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4452,
+     "time": "1:14:12",
+     "chapter": "Regole europee e concorrenza globale",
+     "before": "…quel potere. E di conseguenza dobbiamo sempre considerare, perché i ",
+     "match": "Transformers",
+     "after": " non sono nati in Europa? Perché la Tesla non è in Europa? Perché SpaceX non è in Europa?…"
+    },
+    {
+     "t": 6178,
+     "time": "1:42:58",
+     "chapter": "Imparare a fare domande",
+     "before": "…i prompt classici per fare le meglio cose aggiungo una cosa, gli ",
+     "match": "LLM",
+     "after": " possono essere inconsapevolmente dei coach motivazionali perché non so voi ma io mi…"
+    },
+    {
+     "t": 6531,
+     "time": "1:48:51",
+     "chapter": "Imparare a fare domande",
+     "before": "…posso dire una cosa prima che procedi perché una cosa di cui che gli ",
+     "match": "llm",
+     "after": " c'è un valore aggiunto un enorme che portano al mondo e abbatterle a barriere…"
+    }
+   ]
+  },
+  "95": {
+   "dedicated": false,
+   "mentions": 117,
+   "moments": [
+    {
+     "t": 629,
+     "time": "0:10:29",
+     "chapter": "Che cos'è MCP e che problema risolve",
+     "before": "…che sono investiti nell'intelligenza artificiale generativa, negli ",
+     "match": "LLM",
+     "after": ", la promessa è quella di rimpiazzare delle parti produttive del sistema rimpiazzale…"
+    },
+    {
+     "t": 1016,
+     "time": "0:16:56",
+     "chapter": "Server, client e host: sensi e braccia",
+     "before": "…quindi, che offre il servizio di quello che noi vogliamo esporre all'",
+     "match": "LLM",
+     "after": ". Dall'altra parte c'è il client, che è semplicemente una libreria che invece di fare...…"
+    },
+    {
+     "t": 1747,
+     "time": "0:29:07",
+     "chapter": "MCP o semplici API?",
+     "before": "…lo stesso perché in realtà NCP non implementa il prompting dell'",
+     "match": "LLM",
+     "after": " NCP implementa il protocollo per listare che cosa è disponibile dai server e come vanno…"
+    },
+    {
+     "t": 2555,
+     "time": "0:42:35",
+     "chapter": "Sicurezza: jailbreak, API esposte e human in the loop",
+     "before": "…corretto per l'utente che sta interagendo in questo momento con l'",
+     "match": "LLM",
+     "after": ". Però sì, hai ragione, un po' di roba ovviamente fatta nel client, perché tipicamente il…"
+    },
+    {
+     "t": 4116,
+     "time": "1:08:36",
+     "chapter": "Agenti, reliability e futuro degli LLM",
+     "before": "…principale non era la sicurezza, che poi puoi risolvere fuori dall'",
+     "match": "LLM",
+     "after": ", nel senso metti access control, l'LLM può chiamare get user ID to tutte le volte che…"
+    },
+    {
+     "t": 5036,
+     "time": "1:23:56",
+     "chapter": "Come ragiona un LLM: pattern e interpolazione",
+     "before": "…senso. Come dire, alla fine noi... Cioè da quello che ho capito un ",
+     "match": "LLM",
+     "after": " ragiona per, come dire, si dice statisticamente sequenza di token, che poi non sono…"
+    },
+    {
+     "t": 5473,
+     "time": "1:31:13",
+     "chapter": "Domande dalla chat: RAG, A2A e hype",
+     "before": "…chat, se avete domande specifiche su MCP, ma a questo punto anche su ",
+     "match": "LLM",
+     "after": ". Intanto prendo sempre dell'acqua. Vai a prendere l'acqua. dice buon Andrea Saltarello…"
+    },
+    {
+     "t": 6035,
+     "time": "1:40:35",
+     "chapter": "Shell all'LLM, Devin e Manus",
+     "before": "…si è di solito io sono molto diciamo scettico rispetto a dare all'",
+     "match": "LLM",
+     "after": " un terminale che è possibile fare puoi scrivergli una funzione un tool che si chiama…"
+    }
+   ]
+  },
+  "98": {
+   "dedicated": false,
+   "mentions": 26,
+   "moments": [
+    {
+     "t": 447,
+     "time": "0:07:27",
+     "chapter": "Vibe coding: esperienze e scetticismo",
+     "before": "…un po' tutto il castello. Non so se seguite poi i gruppi Reddit, di ",
+     "match": "LLM",
+     "after": ", local LLM, c'è gente che scrive, ho vibe code in un'applicazione in una settimana e…"
+    },
+    {
+     "t": 937,
+     "time": "0:15:37",
+     "chapter": "Strumenti, modelli e gestione del contesto",
+     "before": "…quanto riguarda le specifiche e diciamo fare rimpallare idee con l'",
+     "match": "LLM",
+     "after": " quasi esclusivamente c'è il GPT e poi una volta che ho una serie di prompt che mi…"
+    },
+    {
+     "t": 1289,
+     "time": "0:21:29",
+     "chapter": "Revisione del codice e agenti per le pull request",
+     "before": "…fai un commento sulla pull request su codice chiaramente è scritto ",
+     "match": "LLM",
+     "after": " e poi ci rispondono il giorno dopo perché magari non sanno bene è abbastanza patetico si…"
+    },
+    {
+     "t": 5926,
+     "time": "1:38:46",
+     "chapter": "Programmare con gli LLM e impatto sul lavoro",
+     "before": "…o comunque uno stile di programmazione che, come dire, facilita l'",
+     "match": "LLM",
+     "after": ", non so se mi spiego diciamo, se tu lavorando con dei clienti che hanno magari il codice…"
+    },
+    {
+     "t": 6147,
+     "time": "1:42:27",
+     "chapter": "Programmare con gli LLM e impatto sul lavoro",
+     "before": "…all'idea di luciano che i linguaggi si sposteranno più per essere ",
+     "match": "llm",
+     "after": " friendly secondo me anche nel futuro cioè comunque stiamo parlando di sistemi non…"
+    },
+    {
+     "t": 9158,
+     "time": "2:32:38",
+     "chapter": "Demo finale, revisione e prospettive",
+     "before": "…a vedere se esiste, molto probabilmente è stata generata da un ",
+     "match": "LLM",
+     "after": ", oppure se scrivono codice, appunto, che potrebbe essere risolto da una chiamata, una…"
+    },
+    {
+     "t": 9854,
+     "time": "2:44:14",
+     "chapter": "Demo finale, revisione e prospettive",
+     "before": "…come una serie di agenti che ognuno fa il suo lavoretto parla con ",
+     "match": "LLM",
+     "after": ", poi LLM diverse sarebbe interessato a fare una puntata a un certo punto vedere un po'…"
+    },
+    {
+     "t": 10016,
+     "time": "2:46:56",
+     "chapter": "Demo finale, revisione e prospettive",
+     "before": "…veloci da fare poi ovviamente se tu dai la documentazione a un ",
+     "match": "LLM",
+     "after": " una volta che metti sulla struttura poi la maggior parte del codice te lo scrive…"
+    }
+   ]
+  },
+  "99": {
+   "dedicated": false,
+   "mentions": 24,
+   "moments": [
+    {
+     "t": 443,
+     "time": "0:07:23",
+     "chapter": "Dalla vecchia AI alla generativa: cosa resta valido",
+     "before": "…un certo punto è diventato state di colpo. Secondo te cos'è stato il ",
+     "match": "Transformer",
+     "after": "? È stato Cos'è che ha fatto uscire dall'inverno? Ma allora considera che di inverni ne…"
+    },
+    {
+     "t": 1099,
+     "time": "0:18:19",
+     "chapter": "Agenti: cosa sono e cosa non sono",
+     "before": "…e poi usa per massima parte, per simulare il ragionamento un ",
+     "match": "LLM",
+     "after": ". Quindi è vincolato a quello che è il funzionamento dell LLM. Eh, si possono usare altri…"
+    },
+    {
+     "t": 1534,
+     "time": "0:25:34",
+     "chapter": "Agenti o workflow: costi, non determinismo, guardrail",
+     "before": "…gli agenti riusciamo a fare di più, eh, perché migliorando gli ",
+     "match": "LLM",
+     "after": ", diventando migliori gli LM riusciamo a fare di più, saranno più capaci. In realtà il…"
+    },
+    {
+     "t": 1812,
+     "time": "0:30:12",
+     "chapter": "Agenti o workflow: costi, non determinismo, guardrail",
+     "before": "…con una classica botta di fortuna, eh, l'hanno risolto con ",
+     "match": "LLM",
+     "after": " in maniera in maniera banale, come una chiamata API, peraltro GPT ti dà anche il log…"
+    },
+    {
+     "t": 1984,
+     "time": "0:33:04",
+     "chapter": "Più LLM, costi e modelli più piccoli",
+     "before": "…cioè questi agenti sono lenti, costano tanto. Quando uso un ",
+     "match": "LLM",
+     "after": " enorme, che ha centinaia di di billion di parametri, lo trasolvi in un problema che è un…"
+    },
+    {
+     "t": 2490,
+     "time": "0:41:30",
+     "chapter": "Un caso pratico: generare metadati con agenti",
+     "before": "…senso cercare di automatizzare in ottica di prendo il risultato di ",
+     "match": "LLM",
+     "after": " che è in un in uno schema predefinito e e poi lancio cose per testare, per vedere,…"
+    },
+    {
+     "t": 3922,
+     "time": "1:05:22",
+     "chapter": "Sandbox per eseguire codice: E2B e Firecracker",
+     "before": "…bisogna togliere tutta l'incertezza da quello che è la generazione ",
+     "match": "LLM",
+     "after": " secondo me. Cioè nel senso se tu puoi fare una cosa con un tool, puoi fare una cosa con…"
+    },
+    {
+     "t": 5461,
+     "time": "1:31:01",
+     "chapter": "MCP, tool e code review multi-agente",
+     "before": "…o tre, eh lui stampa tutte le interazioni che sta facendo con l'AL ",
+     "match": "LLM",
+     "after": " e vedi la requesta, vedi la risposta, eccetera eccetera. Però, come dicevamo prima,…"
+    }
+   ]
+  },
+  "100": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1432,
+     "time": "0:23:52",
+     "chapter": "Pappagalli stocastici o ragionamento?",
+     "before": "…e ma sono passati 5 anni il meccanismo di attention nelle nei negli ",
+     "match": "LLM",
+     "after": " è diventato qualcosa di mostruoso che se chiedi ai ricercatori diventato cosa è…"
+    },
+    {
+     "t": 6289,
+     "time": "1:44:49",
+     "chapter": "Scuola e formazione nell'era dell'IA",
+     "before": "…un mondo che comunque tenderà a utilizzare sempre di più i i modelli ",
+     "match": "LLM",
+     "after": " ha ancora più senso. No, non è Ma tu pensa che stai dicendo una cosa così vera che uno…"
+    },
+    {
+     "t": 6542,
+     "time": "1:49:02",
+     "chapter": "Dove esiste un LLM? Coscienza e Severino",
+     "before": "…che che si modifica. Ehm quando facciamo una domanda a a un a un ",
+     "match": "LLM",
+     "after": ", quand'è che lui esiste? esiste nell'intervallo di tempo che c'è tra la domanda e la…"
+    }
+   ]
+  },
+  "103": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1800,
+     "time": "0:30:00",
+     "chapter": "GPU, memoria unificata, NPU e TPU",
+     "before": "…Dopo a salire cosa si inizia a spendere per poter avere sisteme. ",
+     "match": "LLM",
+     "after": " e di effettuare delle elaborazioni matriciali su questi sui sulle matrici dei pesi e…"
+    },
+    {
+     "t": 3718,
+     "time": "1:01:58",
+     "chapter": "Modelli piccoli, verticali e a basso consumo",
+     "before": "…in casi specifici, come per esempio nelle immagini o o neanche negli ",
+     "match": "Llm",
+     "after": " con l'ora consente notevolissime funzioni a basso costo. Immagini? Eh eh scusate,…"
+    },
+    {
+     "t": 5144,
+     "time": "1:25:44",
+     "chapter": "Competenza, CAPEX e interfacce conversazionali",
+     "before": "…è già avvenuto dai contenitori informativi pubblici dentro a a agli ",
+     "match": "LLM",
+     "after": " che, come diceva prima Michele, hanno assorbito gran parte della conoscenza in forma…"
+    },
+    {
+     "t": 6516,
+     "time": "1:48:36",
+     "chapter": "Vibe coding e il futuro del programmatore",
+     "before": "…che sia quello italiano, eh perché o inglese, perché pare che gli ",
+     "match": "LLM",
+     "after": " capiscono bene se tu gli dici eh parole in libertà usando un linguaggio particolare che…"
+    }
+   ]
+  },
+  "107": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3411,
+     "time": "0:56:51",
+     "chapter": "Come si scrive codice oggi: vibe coding e costi",
+     "before": "…diciamo i miei superpoteri si perdono automaticamente. sei come un ",
+     "match": "LLM",
+     "after": ", c'è un contesto molto Sì, cioè vabbè comunque eh però sono in contatto con veramente…"
+    },
+    {
+     "t": 5587,
+     "time": "1:33:07",
+     "chapter": "Futuro del codice, Rust e LLM locali",
+     "before": "…di là dopo il rast può essere che venga fuori il last, no? Per gli ",
+     "match": "LLM",
+     "after": " che è un linguaggio e diciamo ottimizzato per il neural network che è anche leggibile…"
+    },
+    {
+     "t": 6195,
+     "time": "1:43:15",
+     "chapter": "Futuro del codice, Rust e LLM locali",
+     "before": "…che ha ha lanciato Cloud COD l'altro giorno dove anche se era stessa ",
+     "match": "LLM",
+     "after": " però avendo ognuna un contesto separato si saturano più meno velocemente e quindi sono…"
+    }
+   ]
+  },
+  "114": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 803,
+     "time": "0:13:23",
+     "chapter": "Che cos'è Colibrì",
+     "before": "…e allora, Colibri è sostanzialmente un motore di esecuzione di ",
+     "match": "LLM",
+     "after": " scritto in C a manina, se se ho capito bene, perché mi sembra codice tutto scritto senza…"
+    },
+    {
+     "t": 1364,
+     "time": "0:22:44",
+     "chapter": "Esperti MoE: dalla RAM al disco",
+     "before": "…che mi ha aiutato a tenermi sempre più informato sul mondo degli ",
+     "match": "LLM",
+     "after": " perché eh in questo mondo che sta diventando quasi un po' più closed, un po' più open e…"
+    },
+    {
+     "t": 2898,
+     "time": "0:48:18",
+     "chapter": "Altri modelli, fiducia nei pesi aperti e quantizzazioni",
+     "before": "…GLM. Quindi il mio la mia idea era voglio darti il miglior modello ",
+     "match": "LLM",
+     "after": " che tutti hanno testato, ci siamo resi conto che funziona abbastanza bene. Molti lo…"
+    },
+    {
+     "t": 3063,
+     "time": "0:51:03",
+     "chapter": "Integrazioni, supporto hardware e prova di Michele",
+     "before": "…Colibray può essere messo come un layer di riferimento verso un tuo ",
+     "match": "LLM",
+     "after": " di riferimento, un tuo tool di riferimento alla quale lui poi si comporta di…"
+    },
+    {
+     "t": 6131,
+     "time": "1:42:11",
+     "chapter": "Gestire la community e lo spirito open source",
+     "before": "…committa che non valgo un cazzo. Quando fai dei commit tramite un ",
+     "match": "llm",
+     "after": " l'LM ci tiene a fare autored da quel punto di vista. Ehm, qualcuno di più attivo, Sorry.…"
+    }
+   ]
+  },
+  "116": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 2496,
+     "time": "0:41:36",
+     "chapter": "Il paradosso dei junior",
+     "before": "…ragazzi che adesso c'hanno 10 15 20 anni a competere fra 10 anni con ",
+     "match": "LLM",
+     "after": " che si stanno sviluppando a una velocità molto più rapida di quello che si pensava.…"
+    },
+    {
+     "t": 4819,
+     "time": "1:20:19",
+     "chapter": "Nuove figure professionali e il ruolo del dev",
+     "before": "…sviluppare nuovi agenti, nuove skill, nuove modi di sfruttare varie ",
+     "match": "LLM",
+     "after": ". Eh, sta diventando anche quello un un altro bel mercato. Conosco non poca gente che…"
+    },
+    {
+     "t": 5188,
+     "time": "1:26:28",
+     "chapter": "Nuove figure professionali e il ruolo del dev",
+     "before": "…controllo più. Realisticamente poi come lo controlli il codice di un ",
+     "match": "LLM",
+     "after": " che ti genera magari, che ne so, 3000 righe di codice? C'è anche, cioè se parliamo della…"
+    },
+    {
+     "t": 6864,
+     "time": "1:54:24",
+     "chapter": "Inferenza locale: hardware, architetture e consulenza",
+     "before": "…un settore un'azienda che non beneficierebbe al momento di di un ",
+     "match": "LLM",
+     "after": " di frontiera? Cioè, poi io non vedo non c'è non c'è un settore che barber shop, scusa,…"
+    },
+    {
+     "t": 7747,
+     "time": "2:09:07",
+     "chapter": "Estinzione o evoluzione?",
+     "before": "…Eh, esattamente. Quindi questi qua stanno i primi che poi con un ",
+     "match": "LLM",
+     "after": " locale, ciaone, ma anche di frontiera, non per forza locale, voglio dire. Bene, dai. E…"
+    }
+   ]
+  },
+  "119": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 715,
+     "time": "0:11:55",
+     "chapter": "SaaS sempre più cari: rifarselo in casa",
+     "before": "…e lo e ricrea l'I dice di ricreare. Quindi con sottostat di un ",
+     "match": "LLM",
+     "after": ", come dicevo, io l'ho collegato Open router e ho usato dall'utilizzo che ho visto, ho…"
+    },
+    {
+     "t": 6209,
+     "time": "1:43:29",
+     "chapter": "Robot umanoidi e AI fisica",
+     "before": "…cose di questo genere e questi qui sono gestiti proprio da da GPU, ",
+     "match": "LLM",
+     "after": ", cose del genere, cioè sono proprio sistemi combinati, eh modelli visilision, modelli…"
+    },
+    {
+     "t": 7455,
+     "time": "2:04:15",
+     "chapter": "Software su misura, interfacce al volo e agenti locali",
+     "before": "…Yes. Eent praticamente una specie di canvas dove voi potete usare un ",
+     "match": "LLM",
+     "after": " per creare interfacce utenti rispetto al task che volete eseguire e secondo me si…"
+    },
+    {
+     "t": 7594,
+     "time": "2:06:34",
+     "chapter": "Software su misura, interfacce al volo e agenti locali",
+     "before": "…e le sbagliava, gli facevi i conti e le sbagliava perché un ",
+     "match": "LLM",
+     "after": " non ha questa cosa. Quando hanno iniziato invece a fa a crearti, mi sembra Fu Cloud, il…"
+    },
+    {
+     "t": 7688,
+     "time": "2:08:08",
+     "chapter": "Software su misura, interfacce al volo e agenti locali",
+     "before": "…e fai il conto. Quindi si chiamano proprio tool per questo, cioè gli ",
+     "match": "Llm",
+     "after": " utilizzano la struttura del linguaggio, ma sono stati estesi per fare quello che…"
+    },
+    {
+     "t": 7857,
+     "time": "2:10:57",
+     "chapter": "Software su misura, interfacce al volo e agenti locali",
+     "before": "…il gap che c'è fra questi due tipi di sistemi, non devi prendere l' ",
+     "match": "LLM",
+     "after": " da sola, ma devi aggiungere tool calling, devi aggiungere un search agent, deve…"
+    }
+   ]
+  },
+  "120": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 2391,
+     "time": "0:39:51",
+     "chapter": "L'onda d'urto dei CVE 2026 e IA tra attaccanti e difensori",
+     "before": "…resto, ci sono anche gli utenti che proprio perché hanno in mano un ",
+     "match": "LLM",
+     "after": " di nuova generazione dicono \"Ah, te lo trovo io il bug, così contribuisco\". Cioè, lo…"
+    },
+    {
+     "t": 2702,
+     "time": "0:45:02",
+     "chapter": "Modelli cinesi, modelli senza censure e accesso all'IA",
+     "before": "…calcolo. Quindi sì, nel senso ormai è facile avere il la il proprio ",
+     "match": "LLM",
+     "after": " chested anche a casa. deve avere un un certo tipo di hardware anche a casa, nel senso…"
+    },
+    {
+     "t": 5339,
+     "time": "1:28:59",
+     "chapter": "Scrivere codice con l'IA e l'AGI già raggiunta",
+     "before": "…di farmi il comit della cose delle cose scritte dal dal dallo stesso ",
+     "match": "LLM",
+     "after": " che correggono l' LLM per intenderci. Sì. E e tra l'altro anche sotto questo punto di…"
+    }
+   ]
+  },
+  "122": {
+   "dedicated": true,
+   "mentions": 21,
+   "moments": [
+    {
+     "t": 459,
+     "time": "0:07:39",
+     "chapter": "Tre mesi dopo: più stelle, più modelli",
+     "before": "…a chiedere modelli per poter utilizzare colibr, altri modelli ",
+     "match": "LLM",
+     "after": " da supportare continuamente e questo è stata la cosa che ha portato Colibri da un…"
+    },
+    {
+     "t": 831,
+     "time": "0:13:51",
+     "chapter": "Visualizzazione e System One: modelli decisionali",
+     "before": "…l'ho capita. Cioè, allora nel mio piccolo ho capito che i modelli ",
+     "match": "LLM",
+     "after": " prendono un input e turnano il next token. E vabbè. i modelli decisionali, nella mia…"
+    },
+    {
+     "t": 1271,
+     "time": "0:21:11",
+     "chapter": "La nuova interfaccia, i server di test e il grant di Vercel",
+     "before": "…per capire come funziona. Quello che vedete è intanto un codice ",
+     "match": "LLM",
+     "after": " sta rispondendo in GPU. Quelle che vedete le attivazioni sono gli esperti che si stanno…"
+    },
+    {
+     "t": 2217,
+     "time": "0:36:57",
+     "chapter": "Cosa sono gli esperti (MoE) e la demo su CPU",
+     "before": "…sei Vado io. Allora, praticamente ci sono due tipi di riferimento di ",
+     "match": "LLM",
+     "after": " che sono stati sempre nella storia. Il primo è dance, praticamente un modello dance…"
+    },
+    {
+     "t": 2649,
+     "time": "0:44:09",
+     "chapter": "Cosa sono gli esperti (MoE) e la demo su CPU",
+     "before": "…perché abbiamo ottimizzato i kernel, abbiamo lavorato molto per ogni ",
+     "match": "LLM",
+     "after": " e rispetto ad Ollama anche perché tipo c'è un utente che ci ha fatto un confronto con…"
+    },
+    {
+     "t": 3318,
+     "time": "0:55:18",
+     "chapter": "Curie: un LLM pensato per l'SSD",
+     "before": "…che è nettamente interessante. Eh, Curie. Cos'è Curie? Qie è un ",
+     "match": "LLM",
+     "after": " alla quale stiamo lavorando e nasce da un'idea ehm molto semplice. Eh i lab di…"
+    },
+    {
+     "t": 3528,
+     "time": "0:58:48",
+     "chapter": "Curie: un LLM pensato per l'SSD",
+     "before": "…in questo mondo per capire cosa noi possiamo fare per portare un ",
+     "match": "LLM",
+     "after": " che sia ehm non per forza quantizzabile, cioè tu non devi per forza non siide ok,…"
+    },
+    {
+     "t": 5524,
+     "time": "1:32:04",
+     "chapter": "Come hanno imparato: curiosità, esperienza e ossessione",
+     "before": "…anche troppe di cose, seppure c'è il vostro la vostra il vostro ",
+     "match": "LLM",
+     "after": ", il nostro focus deve essere il motore. Il motore è già sufficiente per per dare poi…"
+    }
+   ]
+  },
+  "124": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1634,
+     "time": "0:27:14",
+     "chapter": "Paolo da utente: come si fa la domanda giusta",
+     "before": "…Qual è la domanda fatta bene? Al di là del fatto che la fa l'",
+     "match": "LLM",
+     "after": ", ma come lo aiutiamo? Allora, semplicemente il protocollo MCP è fatto in modo tale che…"
+    },
+    {
+     "t": 1743,
+     "time": "0:29:03",
+     "chapter": "Paolo da utente: come si fa la domanda giusta",
+     "before": "…tu qual è il problema di sostuito IIIS. Quindi diciamo eh gli ",
+     "match": "LLM",
+     "after": " sono stati addestrati molto bene da questo punto di vista, quindi ehm è una black box. è…"
+    },
+    {
+     "t": 2044,
+     "time": "0:34:04",
+     "chapter": "Ottimizzazione: quanto si risparmia, Caveman, RTK e troppi tool",
+     "before": "…Cavem, c'ho messo dentro Cavem, c'ho messo dentro il linking a una ",
+     "match": "LLM",
+     "after": " wiki, c'ho messo dentro RTK per comprimere per comprimere i i comandi in shell, c'ho…"
+    }
+   ]
+  },
+  "125": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 3911,
+     "time": "1:05:11",
+     "chapter": "Paura del progresso e discorsi da boomer",
+     "before": "…che non vengono da nulla, che hanno delle ottime performance con i ",
+     "match": "modelli linguistici",
+     "after": " e addirittura con il coding, quelli che hanno bisogno di farsi le app, eccetera,…"
+    },
+    {
+     "t": 6136,
+     "time": "1:42:16",
+     "chapter": "Frontier lab, problemi matematici e scrittura",
+     "before": "…in fondo senza capire il percorso che è stato fatto nel caso di un ",
+     "match": "LLM",
+     "after": " ci dà il risultato che magari il risultato in realtà non ci serviva tanto, ci siam persi…"
+    },
+    {
+     "t": 7860,
+     "time": "2:11:00",
+     "chapter": "Job title, soft skill e rivincita degli umanisti",
+     "before": "…vi devo dire, no? E magari adesso sta facendo miliardi con qualche ",
+     "match": "modello linguistico",
+     "after": " o li farà tra 6 mesi. Io sono contento che in qualche modo ci sia riequilibrio e e che…"
+    },
+    {
+     "t": 7962,
+     "time": "2:12:42",
+     "chapter": "Saluti",
+     "before": "…mi è mancato mai. Eh, lo so che che le tue Anche perché se ti del ",
+     "match": "modello linguistico",
+     "after": " Ma io sono fan di Claude e sono hater di ChatGPT, quindi Eh, vabbè. Eh, prossima volta…"
+    }
+   ]
+  },
+  "126": {
+   "dedicated": true,
+   "mentions": 18,
+   "moments": [
+    {
+     "t": 490,
+     "time": "0:08:10",
+     "chapter": "Intro: Paolo Caressa, matematico e informatico",
+     "before": "…un sistema di agenti che utilizzano, che consumano token di un ",
+     "match": "large language model",
+     "after": " per fare un sacco di cose in un loop agentico, e le cose possono essere scrivere il…"
+    },
+    {
+     "t": 1163,
+     "time": "0:19:23",
+     "chapter": "L'AI come strumento: articoli, Lean e calcolo",
+     "before": "…da quando sono disponibili, in vario modo. Un primo modo è che un ",
+     "match": "modello linguistico",
+     "after": " che si è letto in tutto un settore di letteratura scientifica è come se fosse un…"
+    },
+    {
+     "t": 3237,
+     "time": "0:53:57",
+     "chapter": "Curve ellittiche, crittografia e corsa agli armamenti",
+     "before": "…perché sono riusciti a arrivare al punto di creare, utilizzare ",
+     "match": "modelli linguistici",
+     "after": " attorniati da chissà quali sistemi agentici, perché poi non ci sono dettagli su quello…"
+    },
+    {
+     "t": 3457,
+     "time": "0:57:37",
+     "chapter": "Pappagalli stocastici e come funziona un LLM",
+     "before": "…quell'articolo non si interessa minimamente di come sono fatti gli ",
+     "match": "LLM",
+     "after": ", né vuole affermare che fossero pappagalli stocastici, per quanto quelli che c'erano nel…"
+    },
+    {
+     "t": 3569,
+     "time": "0:59:29",
+     "chapter": "Pappagalli stocastici e come funziona un LLM",
+     "before": "…poi finiscono l'ipotesi rimane così, viene fuori statisticamente un ",
+     "match": "LLM",
+     "after": " non fa questo un LLM oggi, a parte che c'ha il meccanismo di self-attention che è legato…"
+    },
+    {
+     "t": 3811,
+     "time": "1:03:31",
+     "chapter": "Pappagalli stocastici e come funziona un LLM",
+     "before": "…quindi ci pensi un attimo e questa operazione viene fatta dai ",
+     "match": "large language model",
+     "after": " con la catena di pensieri per esempio, con tutta una serie di altri accorgimenti che…"
+    },
+    {
+     "t": 4644,
+     "time": "1:17:24",
+     "chapter": "Che cosa succede in 4000 dimensioni",
+     "before": "…è fondamentale per esempio per rendere efficiente il modo con cui i ",
+     "match": "large language model",
+     "after": " trattano aggregati di parole chi potrebbe andare avanti però insomma quindi diciamo…"
+    },
+    {
+     "t": 4956,
+     "time": "1:22:36",
+     "chapter": "Dalla pratica alla matematica nuova",
+     "before": "…la realtà. Quindi direi che invece è un ottimo banco di prova per un ",
+     "match": "LLM",
+     "after": " che è un po' un cervello nella vasca, adesso in realtà con i sistemi agentici questi…"
+    }
+   ]
+  },
+  "128": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 544,
+     "time": "0:09:04",
+     "chapter": "La frizione non produce soldi",
+     "before": "…forse non lo è. Magari noi ci chiamo meglio. Quando lavoriamo con un ",
+     "match": "LLM",
+     "after": " commerciale non c'è niente da fare. Ma lo ammette anche lui se tu lo incastri lo ammette…"
+    },
+    {
+     "t": 1280,
+     "time": "0:21:20",
+     "chapter": "L'AI come venditore perfetto e l'isolamento",
+     "before": "…Tant'è che a livello commerciale che hanno fatto? Hanno preso degli ",
+     "match": "LLM",
+     "after": " potentissimi e li hanno sovrapposti ai canali social e l'hanno fatto senza chiedere il…"
+    },
+    {
+     "t": 1788,
+     "time": "0:29:48",
+     "chapter": "Fare domande: il confronto socratico",
+     "before": "…È negativo il come è stato impostato un qualsiasi modello di ",
+     "match": "LLM",
+     "after": " in cui eh psicofantia, il l'essere sempre il io dico il servis della situazione, no?…"
+    },
+    {
+     "t": 2582,
+     "time": "0:43:02",
+     "chapter": "Relazione interspecifica tra biologico e sintetico",
+     "before": "…per supposizioni hanno scoperto che la stessa cosa avviene negli ",
+     "match": "LLM",
+     "after": " centralizzati, giganteschi. Era stato programmato, no? Era stato ingegnerizzato, no?…"
+    },
+    {
+     "t": 7867,
+     "time": "2:11:07",
+     "chapter": "Giro finale: consigli pratici e saluti",
+     "before": "…me. Se io vengo meno la sua struttura viene giù e torna a essere un ",
+     "match": "LLM",
+     "after": " di base, capito? Ma tu fai filtro, tu decidi quando lei risponde se quello è la…"
+    },
+    {
+     "t": 7958,
+     "time": "2:12:38",
+     "chapter": "Giro finale: consigli pratici e saluti",
+     "before": "…prima di tutto, cioè reintrodurre nella relazione con il modello ",
+     "match": "LLM",
+     "after": " la frizione. Io con tu io sono libero di contestare te, tu sei libero di contestare me.…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Marco Guardigli",
+   "count": 7
+  },
+  {
+   "name": "Luciano Fiandesio",
+   "count": 5
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 4
+  },
+  {
+   "name": "Maurizio Siracusa",
+   "count": 4
+  },
+  {
+   "name": "Michele Sciabarrà",
+   "count": 4
+  },
+  {
+   "name": "Francesco Fullone",
+   "count": 3
+  },
+  {
+   "name": "Andrea Saltarello",
+   "count": 2
+  },
+  {
+   "name": "Davide Eynard",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT e OpenAI"
+  },
+  {
+   "slug": "claude",
+   "name": "Claude e Anthropic"
+  },
+  {
+   "slug": "python",
+   "name": "Python"
+  },
+  {
+   "slug": "machine-learning",
+   "name": "Machine learning e reti neurali"
+  },
+  {
+   "slug": "ai-locale",
+   "name": "IA in locale e Colibrì"
+  },
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  }
+ ]
+}

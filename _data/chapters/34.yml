@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazione degli ospiti"
+- t: 295
+  time: "0:04:55"
+  title: "Com'è andata: ContainerDay e DevSecOpsDay"
+- t: 645
+  time: "0:10:45"
+  title: "ContainerDay: i talk e i temi emergenti"
+- t: 896
+  time: "0:14:56"
+  title: "Operator, over-engineering e quickstart"
+- t: 1548
+  time: "0:25:48"
+  title: "Il prossimo hype: IA e metaverso"
+- t: 1886
+  time: "0:31:26"
+  title: "Restare aggiornati e specializzarsi"
+- t: 2250
+  time: "0:37:30"
+  title: "Operator: usi, abusi e persistenza dei dati"
+- t: 2868
+  time: "0:47:48"
+  title: "Alfresco su Kubernetes"
+- t: 3169
+  time: "0:52:49"
+  title: "Basso livello, fondamenta e astrazioni"
+- t: 3968
+  time: "1:06:08"
+  title: "DevSecOpsDay: SBOM e supply chain"
+- t: 4432
+  time: "1:13:52"
+  title: "L'IA ruberà il lavoro agli sviluppatori?"
+- t: 5109
+  time: "1:25:09"
+  title: "La sicurezza nel lavoro di tutti i giorni"
+- t: 5735
+  time: "1:35:35"
+  title: "RabbitMQ: team, business e aggiornamenti"
+- t: 6211
+  time: "1:43:31"
+  title: "Le prossime conferenze GrUSP"
+- t: 6395
+  time: "1:46:35"
+  title: "Saluti"

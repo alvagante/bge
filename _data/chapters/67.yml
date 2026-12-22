@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro: gli ospiti e il loro rapporto con l'AI"
+- t: 249
+  time: "0:04:09"
+  title: "L'evoluzione degli strumenti AI per il codice"
+- t: 425
+  time: "0:07:05"
+  title: "ChatGPT o1 e Claude alla prova, con un errore SSH"
+- t: 1050
+  time: "0:17:30"
+  title: "Cursor e gli editor con AI"
+- t: 1485
+  time: "0:24:45"
+  title: "Copilot e l'algoritmo di Bresenham"
+- t: 2240
+  time: "0:37:20"
+  title: "Un modulo Puppet con o1-mini: codice da controllare"
+- t: 3085
+  time: "0:51:25"
+  title: "Strumenti AI per DevOps e AI dentro i prodotti"
+- t: 3875
+  time: "1:04:35"
+  title: "Shader e OpenGL generati dall'AI"
+- t: 4505
+  time: "1:15:05"
+  title: "Gli esperimenti del 2022: analisi del codice e coding interview"
+- t: 5040
+  time: "1:24:00"
+  title: "Documentazione tecnica, democratizzazione e lavoro"
+- t: 5655
+  time: "1:34:15"
+  title: "Bug nel codice generato e usi quotidiani dell'AI"
+- t: 6080
+  time: "1:41:20"
+  title: "Indovinelli, logica e ragionamento con o1"
+- t: 7745
+  time: "2:09:05"
+  title: "Progetti di Claude, hype e AI in medicina"
+- t: 8255
+  time: "2:17:35"
+  title: "LM Studio, modelli locali e ultime parole"
+- t: 8605
+  time: "2:23:25"
+  title: "Saluti"

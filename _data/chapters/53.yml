@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazione degli ospiti"
+- t: 315
+  time: "0:05:15"
+  title: "Kubernetes oggi: dieci anni di evoluzione"
+- t: 682
+  time: "0:11:22"
+  title: "Operatori: manca uno standard"
+- t: 1154
+  time: "0:19:14"
+  title: "Operatori per le risorse cloud e alternative"
+- t: 1392
+  time: "0:23:12"
+  title: "Configurazioni di riferimento e Day 2"
+- t: 1590
+  time: "0:26:30"
+  title: "AI e Cloud Native dalla KubeCon"
+- t: 2125
+  time: "0:35:25"
+  title: "Il futuro a due anni e il ritorno on prem"
+- t: 2727
+  time: "0:45:27"
+  title: "Fra 5 e 10 anni: cluster che scompaiono"
+- t: 3190
+  time: "0:53:10"
+  title: "Quanti cluster, quanti nodi e alta disponibilità"
+- t: 3368
+  time: "0:56:08"
+  title: "Stato, storage e persistenza dei dati"
+- t: 3960
+  time: "1:06:00"
+  title: "Networking: Cilium e le altre soluzioni"
+- t: 4148
+  time: "1:09:08"
+  title: "Sistemi di messaggistica su Kubernetes"
+- t: 4454
+  time: "1:14:14"
+  title: "Cosa ci appassiona: FOMO, eBPF, Linux ed Envoy"
+- t: 5104
+  time: "1:25:04"
+  title: "eBPF contro WebAssembly, e la storia dei container"
+- t: 5798
+  time: "1:36:38"
+  title: "Saluti"

@@ -1,0 +1,103 @@
+{
+ "name": "HackInBo",
+ "area": "Sicurezza",
+ "dedicated": 2,
+ "others": 0,
+ "episodes": {
+  "21": {
+   "dedicated": true,
+   "mentions": 2,
+   "moments": [
+    {
+     "t": 442,
+     "time": "0:07:22",
+     "chapter": "Com'è andata questa edizione di HackInBo",
+     "before": "…che in Italia sono sono altrettanto importanti alla festa magari di ",
+     "match": "akimbo",
+     "after": " che faremo a settembre o alle elezioni invernali di cui più abitanti cosa non è che…"
+    },
+    {
+     "t": 1179,
+     "time": "0:19:39",
+     "chapter": "I talk all'HackInBo e il voto del pubblico",
+     "before": "…a decine di eventi business molto più famosi molto più antichi di ",
+     "match": "hakimbo",
+     "after": " Ovviamente non è ancora facile non facciamo i numeri di altri eventi Però giustamente io…"
+    }
+   ]
+  },
+  "76": {
+   "dedicated": true,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 213,
+     "time": "0:03:33",
+     "chapter": "Intro: reduci da HackInBo e presentazioni",
+     "before": "…alla puntata 76 della Brigata dei G estinti reduci da uno splendido ",
+     "match": "akimbo",
+     "after": " come sempre e quindi parleremo di akimbo parleremo di sicurezza e lo facciamo un po' con…"
+    },
+    {
+     "t": 663,
+     "time": "0:11:03",
+     "chapter": "Intro: reduci da HackInBo e presentazioni",
+     "before": "…la licenza di un altro noto nome di cui non faccio il nome di di ",
+     "match": "akimbo",
+     "after": " che paga che paga prontamente Mario e però si può usare solo su una slide cioè su una…"
+    },
+    {
+     "t": 986,
+     "time": "0:16:26",
+     "chapter": "I numeri di HackInBo e i Forensic Game",
+     "before": "…ma sono una delle cose più belle e strane che che ci siano in ",
+     "match": "akimbo",
+     "after": " No Ah aspetta questa è per Mario che ce l'hanno appena chiesta due parole su cos'è a…"
+    },
+    {
+     "t": 2755,
+     "time": "0:45:55",
+     "chapter": "Il microfono di Mario e il futuro dei sistemisti",
+     "before": "…E giustamente lo dici da lato di quello che la organizza Io dico che ",
+     "match": "akimbo",
+     "after": " è il posto migliore dove poter passare il proprio tempo perché ci si toglie tutti del…"
+    },
+    {
+     "t": 2916,
+     "time": "0:48:36",
+     "chapter": "Il microfono di Mario e il futuro dei sistemisti",
+     "before": "…sì poi il silenzio e poi un'altra cosa di cui si è parlato in In ",
+     "match": "akimbo",
+     "after": " cosa interessante è il fatto che la il mestiere del dell'architetto di rete va a…"
+    },
+    {
+     "t": 4240,
+     "time": "1:10:40",
+     "chapter": "Le vignette di Franco e le infrastrutture di attacco",
+     "before": "…un po' però adesso sono in pensione Adesso faccio la regia di ",
+     "match": "akimbo",
+     "after": " e la fai bene possiamo dire Io vi saluto e buona serata a tutti quanti Grazie Franco è…"
+    },
+    {
+     "t": 7383,
+     "time": "2:03:03",
+     "chapter": "Il futuro della sicurezza e delle community",
+     "before": "…avremo modo di parlarne oggi invece parliamo di sicurezza O meglio ",
+     "match": "akimbo",
+     "after": " o meglio facciamo una chiusa su quello che è stato l' kimbau di quella di settimana…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Domenico Martini",
+   "count": 2
+  },
+  {
+   "name": "Mario Anglani",
+   "count": 2
+  }
+ ],
+ "related": []
+}

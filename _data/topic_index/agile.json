@@ -1,0 +1,180 @@
+{
+ "name": "Agile e coaching",
+ "area": "Lavoro e società",
+ "dedicated": 1,
+ "others": 3,
+ "episodes": {
+  "7": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3232,
+     "time": "0:53:52",
+     "chapter": "Sicurezza: meglio pervasiva e non invasiva",
+     "before": "…anche che noi siamo nei Google né Netflix quindi adattiamo tre Safe ",
+     "match": "agile",
+     "after": " e tutto quello che è il ciringuito di turno a quello che è la nostra realtà è la cosa…"
+    },
+    {
+     "t": 3456,
+     "time": "0:57:36",
+     "chapter": "Sicurezza: meglio pervasiva e non invasiva",
+     "before": "…o anche dei produttori Giusto per tirare fuori figure mitiche di ",
+     "match": "agile",
+     "after": " scrum il produttore quando gli dici che poi bisogna fare questa cosa se sa di quello che…"
+    }
+   ]
+  },
+  "38": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1085,
+     "time": "0:18:05",
+     "chapter": "Budget, priorità, mani in pasta e delega",
+     "before": "…sono partite dal basso cioè pensiamo avere modelli organizzativi ",
+     "match": "agile",
+     "after": " piuttosto che Cloud eccetera portandoli su poi hanno portato quei fattori che si…"
+    },
+    {
+     "t": 4593,
+     "time": "1:16:33",
+     "chapter": "Condivisione della conoscenza e bus factor",
+     "before": "…è arrivata proprio qualche giorno fa proprio nella sessione Group ",
+     "match": "coaching",
+     "after": " chea proprio dal concetto di Bass Factor no che si portava dietro queste cose qua e…"
+    },
+    {
+     "t": 6480,
+     "time": "1:48:00",
+     "chapter": "L'intelligenza artificiale e il ruolo del CTO",
+     "before": "…Beh allora io ho fatto un esperimento siccome adesso i Group ",
+     "match": "coaching",
+     "after": " che faccio con CTO eccetera dicevo un sacco di domande volta ho fatto proprio questa…"
+    }
+   ]
+  },
+  "55": {
+   "dedicated": true,
+   "mentions": 122,
+   "moments": [
+    {
+     "t": 436,
+     "time": "0:07:16",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…il mio sono anche ho una formazione in counseling poi sviluppata in ",
+     "match": "coaching",
+     "after": " coaching principalmente come aspetto solution Focus ho avuto la fortuna di conoscere…"
+    },
+    {
+     "t": 757,
+     "time": "0:12:37",
+     "chapter": "Ha ancora senso parlare di coaching agile nel 2024?",
+     "before": "…iniziale Alessandro era se ha senso oggi parlare ancora di Agel ",
+     "match": "coaching",
+     "after": " e e la mia risposta è avrebbe senso iniziare a parlare veramente di Agel coaching perché…"
+    },
+    {
+     "t": 1512,
+     "time": "0:25:12",
+     "chapter": "Quando serve il coaching, e di che tipo",
+     "before": "…qualcosa abbiamo un obiettivo e un timeframe e vediamo se serve il ",
+     "match": "coaching",
+     "after": " la prima domanda è serve il coaching perché se il cliente ha un problema di istruzione…"
+    },
+    {
+     "t": 5405,
+     "time": "1:30:05",
+     "chapter": "Executive reflection, supervisione ed etica",
+     "before": "…no dove stiamo andando per questo la supervisione in ambito ",
+     "match": "coaching",
+     "after": " è è davvero fondamentale e non so quanto sia sviluppato in ambito agile Noi abbiamo…"
+    },
+    {
+     "t": 5784,
+     "time": "1:36:24",
+     "chapter": "Executive reflection, supervisione ed etica",
+     "before": "…di stampo inglese io faccio parte di mcc sarebbe European mentoring ",
+     "match": "coaching",
+     "after": " Council anche se Global perché è nata come Europea ma adesso è Global poi l'altra è ICF…"
+    },
+    {
+     "t": 6661,
+     "time": "1:51:01",
+     "chapter": "Formazione dei coach e supervisione tra colleghi",
+     "before": "…lo stesso tipo di coach no E immagino che lo stesso ci sia nel mondo ",
+     "match": "agile",
+     "after": " il che poi R ma anche nel calcio cioè sono tutti i direttori tecnici nel calcio No non…"
+    },
+    {
+     "t": 6854,
+     "time": "1:54:14",
+     "chapter": "Ma è solo buon senso?",
+     "before": "…buon senso alla fine quello che emerge da magari una sessione di ",
+     "match": "coaching",
+     "after": " Eh sì è vero tu me l'hai fatto capire come uno psicologo che fa parlare il suo cliente e…"
+    },
+    {
+     "t": 7798,
+     "time": "2:09:58",
+     "chapter": "Differenze culturali e coaching in altre lingue",
+     "before": "…fa la differenza vi risuona io non cioè io ti dico come a livello di ",
+     "match": "coaching",
+     "after": " se devo far coaching a uno straniero Ho difficoltà Ho più difficoltà eh più è lontano…"
+    }
+   ]
+  },
+  "61": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 219,
+     "time": "0:03:39",
+     "chapter": "Intro e presentazioni",
+     "before": "…inizialmente poi come CTO e e OS anche e anche scusate come coach ",
+     "match": "agile",
+     "after": " e ho lavorato nelle telecomunicazioni nell'it per le telecomunicazioni nella bolla più o…"
+    },
+    {
+     "t": 1974,
+     "time": "0:32:54",
+     "chapter": "Torre di Babele, clienti e consulenza sulle tecnologie",
+     "before": "…tutto è andato bene perché ho dovuto usare skill diciamo di di di ",
+     "match": "coaching",
+     "after": " di diciamo di gestire le persone li hai fatti parlare li hai fatti interagire in modo…"
+    },
+    {
+     "t": 3350,
+     "time": "0:55:50",
+     "chapter": "Saper dire di no e rapporti nel team",
+     "before": "…viene a fare una consulenza Un po' come fa Paolo magari un po' da da ",
+     "match": "coaching",
+     "after": " tecnico perché comunque non per forza il coaching tecnico secondo me deve sapere la…"
+    },
+    {
+     "t": 4043,
+     "time": "1:07:23",
+     "chapter": "Comunicare il valore: il caso IoT e i pochi bug",
+     "before": "…e per quello che mi riguarda mi sono avvicinato a tutto quello che è ",
+     "match": "agile",
+     "after": " che è esattamente il contrario cioè che non è cioè non è aggiungendo un nuovo…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Paolo Mangano",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "linux",
+   "name": "Linux"
+  }
+ ]
+}

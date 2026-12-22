@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla e intro con Gianluca Varisco"
+- t: 275
+  time: "0:04:35"
+  title: "Lo scenario attuale: superficie d'attacco e supply chain"
+- t: 835
+  time: "0:13:55"
+  title: "Shadow IT, codice dell'AI, autenticazione"
+- t: 1440
+  time: "0:24:00"
+  title: "Attori malevoli, tecniche e truffe"
+- t: 1725
+  time: "0:28:45"
+  title: "Token, scope e vecchie vulnerabilità"
+- t: 2115
+  time: "0:35:15"
+  title: "Open source, maintainer e package manager"
+- t: 2385
+  time: "0:39:45"
+  title: "AI e attaccanti"
+- t: 2780
+  time: "0:46:20"
+  title: "Velocità, complessità e cultura della sicurezza"
+- t: 3150
+  time: "0:52:30"
+  title: "Rischio, Incident Response e backup"
+- t: 3395
+  time: "0:56:35"
+  title: "NIS 2 e DORA"
+- t: 3720
+  time: "1:02:00"
+  title: "Shadow IT, formazione e phishing"
+- t: 4590
+  time: "1:16:30"
+  title: "Zero Trust"
+- t: 5100
+  time: "1:25:00"
+  title: "AI, lavoro in security e futuro"
+- t: 5840
+  time: "1:37:20"
+  title: "Domande dalla chat: OAuth e come convincere i clienti"
+- t: 6570
+  time: "1:49:30"
+  title: "Saluti"

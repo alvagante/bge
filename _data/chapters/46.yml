@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazioni"
+- t: 165
+  time: "0:02:45"
+  title: "Il riassunto dell'acquisizione di VMware da parte di Broadcom"
+- t: 404
+  time: "0:06:44"
+  title: "Il punto di vista di un partner"
+- t: 749
+  time: "0:12:29"
+  title: "Le nuove licenze viste da cliente: subscription e portafoglio"
+- t: 1172
+  time: "0:19:32"
+  title: "Precedenti: Java e la vTax"
+- t: 1485
+  time: "0:24:45"
+  title: "Domande dalla chat: licenze perpetue e free"
+- t: 2058
+  time: "0:34:18"
+  title: "Il canale e i partner"
+- t: 2293
+  time: "0:38:13"
+  title: "Tanzu, Kubernetes e Nutanix"
+- t: 2564
+  time: "0:42:44"
+  title: "Le alternative: Proxmox, Nutanix, OpenShift, OpenStack"
+- t: 3483
+  time: "0:58:03"
+  title: "End user computing, Horizon e VDI"
+- t: 4120
+  time: "1:08:40"
+  title: "Ancora su Tanzu e il Cloud Native"
+- t: 4550
+  time: "1:15:50"
+  title: "La community VMUG dopo l'acquisizione"
+- t: 5502
+  time: "1:31:42"
+  title: "Previsioni: intelligenza artificiale e AIOps"
+- t: 5798
+  time: "1:36:38"
+  title: "Cloud repatriation"
+- t: 6188
+  time: "1:43:08"
+  title: "Saluti"

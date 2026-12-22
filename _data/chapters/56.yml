@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazione degli ospiti"
+- t: 390
+  time: "0:06:30"
+  title: "Da webmaster ai ruoli del frontend di oggi"
+- t: 590
+  time: "0:09:50"
+  title: "Risorse e competenze per fare frontend"
+- t: 1532
+  time: "0:25:32"
+  title: "Il frontend segue le mode?"
+- t: 2088
+  time: "0:34:48"
+  title: "Compatibilità dei browser e dominio di Chromium"
+- t: 2700
+  time: "0:45:00"
+  title: "TypeScript: vantaggi e limiti"
+- t: 3175
+  time: "0:52:55"
+  title: "WebAssembly, WebGL e WebGPU"
+- t: 3968
+  time: "1:06:08"
+  title: "Cosa studiare e come orientarsi"
+- t: 4845
+  time: "1:20:45"
+  title: "Basi o framework? Junior e colloqui"
+- t: 5520
+  time: "1:32:00"
+  title: "W3C, Google e gli standard del web"
+- t: 5823
+  time: "1:37:03"
+  title: "Dieci anni di frontend: ruoli, mobile e Angular"
+- t: 6397
+  time: "1:46:37"
+  title: "Elixir, Elm e Blazor"
+- t: 6713
+  time: "1:51:53"
+  title: "Il web fra dieci anni"
+- t: 6990
+  time: "1:56:30"
+  title: "Quale strumento per un sito, e gli aggiornamenti"
+- t: 7440
+  time: "2:04:00"
+  title: "Consigli finali e saluti"

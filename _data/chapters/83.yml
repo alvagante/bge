@@ -1,0 +1,42 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 215
+  time: "0:03:35"
+  title: "Intro e formato Open Mic"
+- t: 270
+  time: "0:04:30"
+  title: "Hashiqube, Dev Container e Codespaces"
+- t: 1530
+  time: "0:25:30"
+  title: "VS Code e privacy"
+- t: 1890
+  time: "0:31:30"
+  title: "Terminali e client SSH"
+- t: 2915
+  time: "0:48:35"
+  title: "Screenshot e iPad come secondo monitor"
+- t: 3275
+  time: "0:54:35"
+  title: "LLM in locale, Continue e LSP"
+- t: 4175
+  time: "1:09:35"
+  title: "Everything, fzf e strumenti Sysinternals"
+- t: 4890
+  time: "1:21:30"
+  title: "Veilid, TrueCrypt e Clipperz"
+- t: 5640
+  time: "1:34:00"
+  title: "Linguaggi: Mojo, Wing e Q#"
+- t: 6105
+  time: "1:41:45"
+  title: "Password manager e Have I Been Pwned"
+- t: 6465
+  time: "1:47:45"
+  title: "Mail temporanee, RansomFeed e Thor"
+- t: 6935
+  time: "1:55:35"
+  title: "Video editing, Malwarebytes e CCleaner"
+- t: 7525
+  time: "2:05:25"
+  title: "Kubernetes in WSL e saluti"

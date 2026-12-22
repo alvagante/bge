@@ -24,6 +24,17 @@
   </div>
 
   <div class="container">
+    {% assign chapters = site.data.chapters[page.number] %}
+    {% if chapters %}
+    <nav class="chapters" aria-labelledby="capitoli">
+      <h2 class="block-title" id="capitoli">Capitoli</h2>
+      <ol class="chapter-list">
+        {% for chapter in chapters %}
+        <li><a href="https://www.youtube.com/watch?v={{ page.youtube }}&amp;t={{ chapter.t }}s" target="_blank" rel="noopener" data-chapter="{{ chapter.t }}"><span class="chapter-time">{{ chapter.time }}</span><span>{{ chapter.title | escape }}</span></a></li>
+        {% endfor %}
+      </ol>
+    </nav>
+    {% endif %}
     <div class="quotes-grid detail-quotes">
       <figure class="quote-card persona-openai">
         <blockquote>{{ page.quote_openai }}</blockquote>

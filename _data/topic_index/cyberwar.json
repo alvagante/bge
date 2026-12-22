@@ -1,0 +1,48 @@
+{
+ "name": "Cyber warfare e sovranità digitale",
+ "area": "Sicurezza",
+ "dedicated": 1,
+ "others": 0,
+ "episodes": {
+  "87": {
+   "dedicated": true,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 213,
+     "time": "0:03:33",
+     "chapter": "Intro: Cyber Warfare con Orlowski, Guardigli e Serra",
+     "before": "…puntata ottantasette della Brigata dei Geek Estinti. Si parla di ",
+     "match": "cyber warfare",
+     "after": ", di tutte le cose infami che succedono in rete. E lo facciamo con Alex Orlowski, il…"
+    },
+    {
+     "t": 373,
+     "time": "0:06:13",
+     "chapter": "Intro: Cyber Warfare con Orlowski, Guardigli e Serra",
+     "before": "…per il tema della serata, decisamente. Io sempre ho detto che le ",
+     "match": "cyber war",
+     "after": " non esistono perché una guerra è da un'entità all'altra, noi ci siamo anche occupati,…"
+    },
+    {
+     "t": 2578,
+     "time": "0:42:58",
+     "chapter": "Propaganda, sabotatori e DDoS rivendicati",
+     "before": "…aziende e della situazione italiana, se possiamo parlare magari di ",
+     "match": "cyber warfare",
+     "after": "? Eh, magari sì, volevo intervenire su quello, perché divaghiamo un po' troppo e usciamo…"
+    },
+    {
+     "t": 5968,
+     "time": "1:39:28",
+     "chapter": "Chat e saluti",
+     "before": "…per proseguire. Non siamo le persone giuste per parlare di ",
+     "match": "cyber warfare",
+     "after": " in modo consapevole. Bene, grazie a te Marco, ovviamente grazie a Guido e Alex che sono…"
+    }
+   ]
+  }
+ },
+ "guests": [],
+ "related": []
+}

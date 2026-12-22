@@ -1,0 +1,912 @@
+{
+ "name": "Configuration management",
+ "area": "Cloud e infrastrutture",
+ "dedicated": 4,
+ "others": 14,
+ "episodes": {
+  "2": {
+   "dedicated": false,
+   "mentions": 18,
+   "moments": [
+    {
+     "t": 604,
+     "time": "0:10:04",
+     "chapter": "IT nel mondo finanziario: come è evoluto nel tempo",
+     "before": "…Legacy che poi Legacy appunto il termine lo potremmo anche ",
+     "match": "puppet",
+     "after": " può essere Legacy no su tanti aspetti Cioè quindi è pure noi era ancora oggi si usa però…"
+    },
+    {
+     "t": 3636,
+     "time": "1:00:36",
+     "chapter": "Public cloud e SaaS in ambito bancario",
+     "before": "…di spingerla ancora di più e ancora intorno ad Alessandro con ",
+     "match": "puppet",
+     "after": " è la come dire una sorta di retrofit delle cose buone che il cloud ha costruito per…"
+    },
+    {
+     "t": 4859,
+     "time": "1:20:59",
+     "chapter": "DevOps, CI/CD, continuous compliance e tempi dei change",
+     "before": "…a quel punto ingeni per forza Vabbè è il mezzo si è introdotto ",
+     "match": "puppet",
+     "after": " per quello A proposito di proliferazione di server adesso che devops sta diventando una…"
+    },
+    {
+     "t": 5300,
+     "time": "1:28:20",
+     "chapter": "Configuration management e anticipazione Puppet vs Ansible",
+     "before": "…cose vanno fatte in un certo modo non ho mai mai a mano ma solo con ",
+     "match": "puppet",
+     "after": " o strumenti di pubblicare e però poi però dovresti sapere quello che stai facendo cioè…"
+    },
+    {
+     "t": 5459,
+     "time": "1:30:59",
+     "chapter": "Configuration management e anticipazione Puppet vs Ansible",
+     "before": "…no dei dei flussi che attraversavano gli strumenti per cui usi ",
+     "match": "puppet",
+     "after": " Tra l'altro buona parte è propappetenziale e anziball che fa figata Mi piace il casino…"
+    },
+    {
+     "t": 5590,
+     "time": "1:33:10",
+     "chapter": "Configuration management e anticipazione Puppet vs Ansible",
+     "before": "…si parla di ancora strumenti Education Management classici come ",
+     "match": "puppet",
+     "after": " e se vogliamo anciball è la durata della media del tuo sistema divide il suo sistema…"
+    },
+    {
+     "t": 5904,
+     "time": "1:38:24",
+     "chapter": "Configuration management e anticipazione Puppet vs Ansible",
+     "before": "…curriculum questo Quel su quella risorsa lì e eseguire naturalmente ",
+     "match": "puppet",
+     "after": " è uno strumento più forte no però il problema può essere Secondo me questo alto anche…"
+    },
+    {
+     "t": 6027,
+     "time": "1:40:27",
+     "chapter": "Configuration management e anticipazione Puppet vs Ansible",
+     "before": "…ti dà una grandissima ma non sono roba del genere bene la puntata su ",
+     "match": "puppet",
+     "after": " Non vedo l'ora di farla con Cosimo anche in chat e ragazzi tu fai la rappresentante c'è…"
+    }
+   ]
+  },
+  "4": {
+   "dedicated": true,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 662,
+     "time": "0:11:02",
+     "chapter": "Impressioni a caldo su FOSDEM e Config Management Camp",
+     "before": "…che invece ha bisogno ancora di queste cose mentre devo dire ",
+     "match": "configuration Management",
+     "after": " del tempo sono stato solo un giorno le cose che ho visto C'erano tutte comunque livello…"
+    },
+    {
+     "t": 1057,
+     "time": "0:17:37",
+     "chapter": "Il talk di Adam Jacob: Infrastructure as Model",
+     "before": "…fatto i primi cioè gli ultimi dieci anni Abbiamo provato a fare ",
+     "match": "configuration Management",
+     "after": " in una certa maniera evitando degli script super complicati e poi ci ritroviamo pari…"
+    },
+    {
+     "t": 1782,
+     "time": "0:29:42",
+     "chapter": "Infrastrutture dinamiche, discovery e limiti di GitOps",
+     "before": "…permettono di segnare anche un tool che ho visto di un trans sfogo ",
+     "match": "puppet",
+     "after": " che si chiama Daniel Radcliffe over Mind e praticamente loro cosa fanno raccolgono con…"
+    },
+    {
+     "t": 2122,
+     "time": "0:35:22",
+     "chapter": "Puppet, Chef, Terraform e il configuration management",
+     "before": "…con un po' di idee confuse sul mio futuro e il suo futuro di ",
+     "match": "puppet",
+     "after": " Nello specifico per cui come dire era evidente che parte che non è più lo strumento di…"
+    },
+    {
+     "t": 2382,
+     "time": "0:39:42",
+     "chapter": "Puppet, Chef, Terraform e il configuration management",
+     "before": "…tutte cose che io faccio gratis con i tipi di teste tipi da danni ",
+     "match": "puppet",
+     "after": " e i check sono automatici poi le cose che fai però vabbè qua non vi sto non visto…"
+    },
+    {
+     "t": 3404,
+     "time": "0:56:44",
+     "chapter": "Domanda dalla chat: Kubernetes, API e upgrade obbligati",
+     "before": "…più ignorante e senza quei modelli appresi che funzionavano di del ",
+     "match": "configuration Management",
+     "after": " della configurazione delle macchine eccetera eccetera avrei avuto sicuramente meno…"
+    },
+    {
+     "t": 4606,
+     "time": "1:16:46",
+     "chapter": "The new Nix on the block",
+     "before": "…po' di parole su questo blog Vabbè io lo posso installare contano i ",
+     "match": "puppet",
+     "after": " o uno mi ha sfidato a farlo e glielo ho fatto ti ritrovi in X il Packaging System sul…"
+    },
+    {
+     "t": 5676,
+     "time": "1:34:36",
+     "chapter": "Prossimi appuntamenti e saluti",
+     "before": "…qualche trucco da quelle parti per avere la scusa di andarci Dani ",
+     "match": "puppet",
+     "after": " for the Devil Va beh dai con questo possiamo chiudere mettere la pietra tombale su…"
+    }
+   ]
+  },
+  "13": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 3282,
+     "time": "0:54:42",
+     "chapter": "Database su macchine virtuali, container e operator",
+     "before": "…punto ci sono altri progetti come poteva essere dopo shift 3 con ",
+     "match": "ansible",
+     "after": " che ti tirava su tutta l'infrastruttura Comunque è tutta terra from per esempio ci sono…"
+    },
+    {
+     "t": 4458,
+     "time": "1:14:18",
+     "chapter": "Sul futuro dell'IT",
+     "before": "…Però come si suol dire io quando dicono quando mi chiedo Ma tu con ",
+     "match": "puppet",
+     "after": " cosa fai Ci vai alla pensione con puppet Non lo so io francamente vorrei anche fare…"
+    }
+   ]
+  },
+  "14": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 1434,
+     "time": "0:23:54",
+     "chapter": "Sui business che sfruttano l'Open Source",
+     "before": "…tutto e mi metto a scrivere codice di nuovo Vabbè io scrivo ancora ",
+     "match": "puppet",
+     "after": " codice puppet che stiamo guardando in un altro mondo tra l'altro Ale noi ci siamo…"
+    },
+    {
+     "t": 2123,
+     "time": "0:35:23",
+     "chapter": "Breve storia di Kubernetes e l'Orchestrators war",
+     "before": "…tu Alessandro meno che ha messo poi in parte fuorigioco anche in ",
+     "match": "configuration Management",
+     "after": " perché io ho sentito persone che facevano male il computer Insomma Management per fare…"
+    }
+   ]
+  },
+  "17": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 2172,
+     "time": "0:36:12",
+     "chapter": "Corsi online: la sindrome da seduta spiritica",
+     "before": "…online post pandemica io ho visto la stessa cosa e ho visto per ",
+     "match": "puppet",
+     "after": " e tutti tentativi che si possono provare a fare per animare discussioni interazione bla…"
+    },
+    {
+     "t": 2404,
+     "time": "0:40:04",
+     "chapter": "Corsi online: la sindrome da seduta spiritica",
+     "before": "…dei casi dalla pandemia è così È tutto così e non lo vedo anche con ",
+     "match": "puppet",
+     "after": " e tutto è un disastro tutto ma redatto ma per dire la Linux Foundation nella stessa…"
+    },
+    {
+     "t": 4439,
+     "time": "1:13:59",
+     "chapter": "Puppet, Ansible e gestione dell'hardware",
+     "before": "…era già un pochino Quella no Vabbè e torneremo a gestire le cose con ",
+     "match": "puppet",
+     "after": " Raul che dici dura Ale dura durissima che mi sa che non si vede qualcuno lo fotografa…"
+    },
+    {
+     "t": 4560,
+     "time": "1:16:00",
+     "chapter": "Puppet, Ansible e gestione dell'hardware",
+     "before": "…cade nel vuoto totalmente perché fa due cose diverse anzible e ",
+     "match": "puppet",
+     "after": " tendenzialmente Mi verrebbe da dire sono sovrapponibili per un certo pezzo Però secondo…"
+    }
+   ]
+  },
+  "25": {
+   "dedicated": false,
+   "mentions": 20,
+   "moments": [
+    {
+     "t": 154,
+     "time": "0:02:34",
+     "chapter": "Sigla e presentazioni: gli strumenti di ognuno",
+     "before": "…Alessandro teorico poi possiamo aggiungere satellitari e Andrea Poi ",
+     "match": "puppet",
+     "after": " poi siamo passati a formation e da quando son qua in Spagna hanno fatto con la formation…"
+    },
+    {
+     "t": 698,
+     "time": "0:11:38",
+     "chapter": "Terraform, CloudFormation e uno strumento per ogni scopo",
+     "before": "…che tipo di architettura è un architettura un po' più Legacy Magari ",
+     "match": "puppet",
+     "after": " Va benissimo Un architettura un po' più recente magari i pappetta non è più ancora non…"
+    },
+    {
+     "t": 1791,
+     "time": "0:29:51",
+     "chapter": "Sistemisti e sviluppatori davanti al codice",
+     "before": "…collega sistemista per come gestire l'appository kit del progetto su ",
+     "match": "puppet",
+     "after": " e ho detto ma scusa ma ci abbiamo un team di sviluppatori che lo fanno tutti i giorni…"
+    },
+    {
+     "t": 1934,
+     "time": "0:32:14",
+     "chapter": "Sistemisti e sviluppatori davanti al codice",
+     "before": "…mie esperienze personali però francamente io quando vedo codice ",
+     "match": "puppet",
+     "after": " il 99%, 90 per cento dei casi mi sembra a codice di volo e però eh qual è il colpo di…"
+    },
+    {
+     "t": 2121,
+     "time": "0:35:21",
+     "chapter": "Pulumi, CDK e idempotenza",
+     "before": "…mio amico sufficientemente di questa cosa che per esempio parlando i ",
+     "match": "puppet",
+     "after": " contro non mi ricordo se era chef Salt diceva Eh ma io con puppet devo usare il DSL non…"
+    },
+    {
+     "t": 2374,
+     "time": "0:39:34",
+     "chapter": "Pulumi, CDK e idempotenza",
+     "before": "…con i vostri strumenti compatto e funziona benissimo anche il codice ",
+     "match": "puppet",
+     "after": " dove l'ipno potenza non esisteva innanzitutto i ruoli che veramente sono idee potenti li…"
+    },
+    {
+     "t": 3109,
+     "time": "0:51:49",
+     "chapter": "Terraform Enterprise, segreti, state, provider e costi",
+     "before": "…necessario e se sono i moduli di merda come quelli che trovate sulla ",
+     "match": "puppet",
+     "after": " Forge anche su terreni aggiungo io come dire io rispondo già ad Alessandro che si…"
+    },
+    {
+     "t": 3473,
+     "time": "0:57:53",
+     "chapter": "Terraform Enterprise, segreti, state, provider e costi",
+     "before": "…poi dopo si prende in azienda Allora vedo che qua la discussione a ",
+     "match": "puppet",
+     "after": " contro ansaball Io sono solo configuration Management E allora no allora domanda Domanda…"
+    }
+   ]
+  },
+  "27": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 261,
+     "time": "0:04:21",
+     "chapter": "Retrospettiva: le prime puntate di BGE",
+     "before": "…io cercavo di sviluppare il supporto per questo mio modulo ",
+     "match": "puppet",
+     "after": " e in realtà ho visto che quella cosa non aveva tanto senso non funzionava molto…"
+    },
+    {
+     "t": 934,
+     "time": "0:15:34",
+     "chapter": "FOSDEM, Puppet, grafica 3D, Operations e DevOps",
+     "before": "…il software con cui ho basato gli ultimi 10-15 anni la mia carriera ",
+     "match": "puppet",
+     "after": " e è destinato all'irrilevanza e in quanto tale forse il caso insago guarda sento da meno…"
+    },
+    {
+     "t": 1401,
+     "time": "0:23:21",
+     "chapter": "FOSDEM, Puppet, grafica 3D, Operations e DevOps",
+     "before": "…di giovani Sport Però non vorrei fare un monologo su e se vuole ",
+     "match": "puppet",
+     "after": " vuoi fare un confronto e poi cosa è successo È successo che abbiamo fatto un'altra…"
+    },
+    {
+     "t": 2127,
+     "time": "0:35:27",
+     "chapter": "Database, KubeCon, Kubernetes e scena demo",
+     "before": "…accecato e abbaiato comunque semplicemente dietro ai miei lavori con ",
+     "match": "puppet",
+     "after": " ma d'altronde non si può sapere tutto e imparare tutto quindi ormai su questo…"
+    },
+    {
+     "t": 3367,
+     "time": "0:56:07",
+     "chapter": "Dalla fotografia al retrocomputing e agli speciali",
+     "before": "…un quotidiano fino a un certo punto perché non separato soltanto di ",
+     "match": "puppet",
+     "after": " ma anche degli altri strumenti che di fatto ci permettono di gestire le infrastrutture…"
+    },
+    {
+     "t": 3577,
+     "time": "0:59:37",
+     "chapter": "Il futuro della Brigata",
+     "before": "…ci sono in questo momento ci sono solo io e di cosa posso parlare di ",
+     "match": "puppet",
+     "after": " non vi parlo ancora voglio qualche interlocutore Se no potrei continuare a parlare per…"
+    }
+   ]
+  },
+  "32": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 8500,
+     "time": "2:21:40",
+     "chapter": "Infrastruttura, SBOM e supply chain",
+     "before": "…quello che è mancato oggi è la gestione D infrastr struttura delle ",
+     "match": "configuration Management",
+     "after": " no tutte queste tecnologie linguaggi in un certo senso non non li abbiamo citati non ne…"
+    },
+    {
+     "t": 8614,
+     "time": "2:23:34",
+     "chapter": "Infrastruttura, SBOM e supply chain",
+     "before": "…non il tutto ma il suo pezzo specifico Vabbè se vuoi parliamo di ",
+     "match": "configuration Management",
+     "after": " linguaggi di gestione di infrastrutture lì forse no Secondo me ma secondo me anche cioè…"
+    },
+    {
+     "t": 9340,
+     "time": "2:35:40",
+     "chapter": "Test, ambienti e infrastructure as code",
+     "before": "…pipeline dove gestisci il rollout del Cod il deploy del tuo codice ",
+     "match": "puppet",
+     "after": " nel mio caso è passa per classiche cose che fate anche voi veri programmatori eh test di…"
+    },
+    {
+     "t": 9578,
+     "time": "2:39:38",
+     "chapter": "Test, ambienti e infrastructure as code",
+     "before": "…ma tutto È fattibile in real qu quello che ti dico che si fa con ",
+     "match": "puppet",
+     "after": " comunemente dove però Comp gestisce più le le configurazioni de serve più che le…"
+    }
+   ]
+  },
+  "34": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 206,
+     "time": "0:03:26",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…i deployment tools di alfresco quindi gli Chart e il PlayBook ",
+     "match": "ansible",
+     "after": " oltre a fare un po' da da supporto a tutta l'engineering di di alfresco sulle tematiche…"
+    },
+    {
+     "t": 1345,
+     "time": "0:22:25",
+     "chapter": "Operator, over-engineering e quickstart",
+     "before": "…clown Nav Io sono un po' vecchio mondo viene in mente cosa ha fatto ",
+     "match": "puppet",
+     "after": " con il suo prodotto CD 4p che è un sistema di ci per puppet che di fatto è…"
+    },
+    {
+     "t": 1471,
+     "time": "0:24:31",
+     "chapter": "Operator, over-engineering e quickstart",
+     "before": "…che noi siamo perdiamo il cavallo del Cloud Native Perché siamo uno ",
+     "match": "puppet",
+     "after": " uno strumento di ovation Management classico e quindi cosa Facciamo non facciamo…"
+    },
+    {
+     "t": 2966,
+     "time": "0:49:26",
+     "chapter": "Alfresco su Kubernetes",
+     "before": "…d'oggi di al fresco tu puoi comodamente fare l'installazione con ",
+     "match": "ansible",
+     "after": " su nodi fisici o macchine virtuali o avere l'installazione su su kubernetes chiaramente…"
+    }
+   ]
+  },
+  "36": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 538,
+     "time": "0:08:58",
+     "chapter": "Abbiamo qualcosa da insegnare?",
+     "before": "…essere fatta deve essere configurata a mano perché i nuovi metodi di ",
+     "match": "configuration Management",
+     "after": " non li capisco e quindi no troppo complicato e per me è importantissima quella cosa lì…"
+    },
+    {
+     "t": 2195,
+     "time": "0:36:35",
+     "chapter": "Consigli di Alessandro e metodo di lavoro",
+     "before": "…con mio paet e tutto quanto però resta il fatto che E vabbè finora ",
+     "match": "puppet",
+     "after": " basta avanza per tenermi in piedi terzo E quindi al netto del come dire le cose da…"
+    },
+    {
+     "t": 6984,
+     "time": "1:56:24",
+     "chapter": "Infrastruttura, coinvolgimento e Puppi",
+     "before": "…di quell'applicazione e in più e quel applicazione lo gestisce via ",
+     "match": "puppet",
+     "after": " con codice puppet che può essere prendi il T da questa parte scompattato lo prendi il…"
+    },
+    {
+     "t": 7155,
+     "time": "1:59:15",
+     "chapter": "Infrastruttura, coinvolgimento e Puppi",
+     "before": "…di cose erano automatiche tipo gestisci con il tuo server web con ",
+     "match": "puppet",
+     "after": " pu automaticamente ti Configura e ti gestisce il check del servizio e della porta hai…"
+    }
+   ]
+  },
+  "43": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 3026,
+     "time": "0:50:26",
+     "chapter": "Platform engineering e internal developer platform",
+     "before": "…mondo del platform Engineering Tra l'altro Matteo tu ci torni al ",
+     "match": "configuration Management",
+     "after": " Camp dove ci Sio incontrati l'anno scorso Sì ci sono e c'ho anche un Talk quest'anno ah…"
+    },
+    {
+     "t": 5295,
+     "time": "1:28:15",
+     "chapter": "IA generativa: ChatGPT al lavoro e policy aziendali",
+     "before": "…perché alla fine pensiamo anche soltanto all'inizio i tool come ",
+     "match": "ansible",
+     "after": " che sembra Ah sì pushy file e pushy configurazioni però poi alla fine principalmente…"
+    },
+    {
+     "t": 7592,
+     "time": "2:06:32",
+     "chapter": "Burnout, stress e lavoro non pagato",
+     "before": "…tanto mi scrive qualcuno in chat mi chiede consigli o o risposte su ",
+     "match": "puppet",
+     "after": " e io gratis ma come cioè gliele do e son cose che hanno un valore Non tanto per il tempo…"
+    },
+    {
+     "t": 8353,
+     "time": "2:19:13",
+     "chapter": "Talos Linux, sicurezza e Kubeflow",
+     "before": "…sempre te Alessandro che manda su varie cose contemporaneamente ",
+     "match": "puppet",
+     "after": " puppet Ok come comando su su puppet eh Cioè non è è più difficile farlo su un nodo solo…"
+    },
+    {
+     "t": 8588,
+     "time": "2:23:08",
+     "chapter": "Talos Linux, sicurezza e Kubeflow",
+     "before": "…l'infrastruttura in tiro su una nuova che è quasi l'opposto del ",
+     "match": "configuration Management",
+     "after": " infatti ogni tanto si discute ma serve ancora il configuration Management qua Alessandro…"
+    }
+   ]
+  },
+  "48": {
+   "dedicated": true,
+   "mentions": 35,
+   "moments": [
+    {
+     "t": 302,
+     "time": "0:05:02",
+     "chapter": "Presentazioni incrociate degli ospiti",
+     "before": "…um yeah um did it was it vagrant we were talking about or was it ",
+     "match": "puppet",
+     "after": " yeah it was oh my vagrant and I don't want to have that discussion anymore yeah so I…"
+    },
+    {
+     "t": 783,
+     "time": "0:13:03",
+     "chapter": "Come è cambiato il config management in dieci anni",
+     "before": "…probably more mixed right I think the you know stuff like chef and ",
+     "match": "puppet",
+     "after": " and CF engine were like were more like leading the edge Docker not a thing yet right…"
+    },
+    {
+     "t": 950,
+     "time": "0:15:50",
+     "chapter": "Come è cambiato il config management in dieci anni",
+     "before": "…transition and it might not be that visible for the people attending ",
+     "match": "config management",
+     "after": " camp but the tooling and the languages definitely made an impact on organizations that…"
+    },
+    {
+     "t": 1231,
+     "time": "0:20:31",
+     "chapter": "C'è ancora spazio per i tool classici?",
+     "before": "…going to come out of that and you know when we talk about it not as ",
+     "match": "config management",
+     "after": " it's the same way we talk about not having systems administrators like everybody who…"
+    },
+    {
+     "t": 1700,
+     "time": "0:28:20",
+     "chapter": "Nuovi tool: System Initiative, Wing e il serverless",
+     "before": "…it's probably fine you know like you're going to what like another ",
+     "match": "configuration management",
+     "after": " system that works rough the same way puppet and Chef and CF engine 3 worked like okay I…"
+    },
+    {
+     "t": 2198,
+     "time": "0:36:38",
+     "chapter": "Clic su Jenkins, Theo ed enterprise che si muovono",
+     "before": "…in the same way so I had this argument at the very beginning of ",
+     "match": "configuration management",
+     "after": " as a thing that you would talk about at config management camp with Theo schnegel do you…"
+    },
+    {
+     "t": 2408,
+     "time": "0:40:08",
+     "chapter": "Clic su Jenkins, Theo ed enterprise che si muovono",
+     "before": "…Conflict Management camp and we had them actually adopt a lot of the ",
+     "match": "configuration management",
+     "after": " tools yeah we have uh well these are people who traditionally are very slow in moving um…"
+    },
+    {
+     "t": 2622,
+     "time": "0:43:42",
+     "chapter": "Modellare il tempo, reconciliation loop e Kubernetes",
+     "before": "…tooling forces it so I had this conversation a couple of times at ",
+     "match": "config management",
+     "after": " camp with people where they were like well the way we deploy is we did we start with…"
+    }
+   ]
+  },
+  "50": {
+   "dedicated": true,
+   "mentions": 209,
+   "moments": [
+    {
+     "t": 111,
+     "time": "0:01:51",
+     "chapter": "Intro",
+     "before": "…50 della Brigata dei gic estinti e in questa puntata parleremo di ",
+     "match": "ansible",
+     "after": " puppet configuration Management Questi strumenti che i sistemisti usano per gestire e…"
+    },
+    {
+     "t": 871,
+     "time": "0:14:31",
+     "chapter": "A cosa serve il configuration management",
+     "before": "…sistemi la tua attività lavorativa si è tutta davanti al tuo codice ",
+     "match": "puppet",
+     "after": " chef ansible è lì Cioè tu lavori continuamente sul tuo codice per gestire Change per…"
+    },
+    {
+     "t": 2098,
+     "time": "0:34:58",
+     "chapter": "Da Chef ad Ansible, velocità ed enforcement",
+     "before": "…sono state tante lacrime e sangue no tradurre 10 anni di chef in in ",
+     "match": "ansible",
+     "after": " una delle differenze più notevoli che che abbiamo visto è la velocità ansible è molto…"
+    },
+    {
+     "t": 3112,
+     "time": "0:51:52",
+     "chapter": "Testing e validazione del codice",
+     "before": "…che quella modifica di tre righe che fatto alla configurazione di ",
+     "match": "ansible",
+     "after": " funziona perfettamente su su tutti i sistemi operativi che supporti molto bene e ciao…"
+    },
+    {
+     "t": 3717,
+     "time": "1:01:57",
+     "chapter": "L'esperienza di Andrea: idempotenza, DSL e YAML",
+     "before": "…si stanno muovendo riguardo la mia esperienza invece con pappette ",
+     "match": "ansible",
+     "after": " Beh allora io parto ormai 15 anni or sono con puppet grazie al buon Alessandro Tra…"
+    },
+    {
+     "t": 4801,
+     "time": "1:20:01",
+     "chapter": "Codice pubblico e codice interno: ruoli e profili",
+     "before": "…a o sito B E questo è un po' l'approccio che viene fatto nel mondo ",
+     "match": "puppet",
+     "after": " per vostra conoscenza mia vai nella mia esperienza di utilizzo sia di puppet che di…"
+    },
+    {
+     "t": 5758,
+     "time": "1:35:58",
+     "chapter": "Gestire la complessità: variabili, inventory e Hiera",
+     "before": "…un progetto separato dalla Community poi è stato integrato dentro ",
+     "match": "puppet",
+     "after": " inizialmente poteva essere considerato Tu hai detto che sei arrivato fino a puppet 4 a è…"
+    },
+    {
+     "t": 9671,
+     "time": "2:41:11",
+     "chapter": "Il flame finale: Puppet contro Ansible",
+     "before": "…era un bagno di sangue Perché Perché farlo Nella logica di ",
+     "match": "puppet",
+     "after": " era bagno di sangue perché nella logica di pappe tu puoi anche usarlo per interrogare il…"
+    }
+   ]
+  },
+  "67": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 626,
+     "time": "0:10:26",
+     "chapter": "ChatGPT o1 e Claude alla prova, con un errore SSH",
+     "before": "…di fare una prova anch'io che era una cosa abbastanza banale di ",
+     "match": "puppet",
+     "after": " che per gestire a Paci però che mi fallivano sempre i vari strumenti qui semplicemente…"
+    },
+    {
+     "t": 2175,
+     "time": "0:36:15",
+     "chapter": "Copilot e l'algoritmo di Bresenham",
+     "before": "…quello sicuro anche perché scusami se come ti dicevo il codice ",
+     "match": "puppet",
+     "after": " io non scriverei probabilmente difficilmente Sì il codice che genera è come anche quello…"
+    },
+    {
+     "t": 2325,
+     "time": "0:38:45",
+     "chapter": "Un modulo Puppet con o1-mini: codice da controllare",
+     "before": "…erano scritte in F yaml poi per dire questo è sintassi vecchia di ",
+     "match": "puppet",
+     "after": " non c'è validazione dei parametri che normalmente dovrebbe essere fatta poi ok No non…"
+    },
+    {
+     "t": 2481,
+     "time": "0:41:21",
+     "chapter": "Un modulo Puppet con o1-mini: codice da controllare",
+     "before": "…altri funzione magari dovrebbe dirti guarda installati modulo X da ",
+     "match": "puppet",
+     "after": " Forge No dovrebbe dirlo dovrebbe dirlo per esempio qui lo dice per ombu su mecos per Eh…"
+    }
+   ]
+  },
+  "70": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 1091,
+     "time": "0:18:11",
+     "chapter": "Gli speaker e la proposta di una DissingConf",
+     "before": "…si conosce già da tempo no Come dire un concetto sdoganato l'uso di ",
+     "match": "puppet",
+     "after": " e poi magari anche altri sistemi sono nati Proprio in virtù di puppet per farlo in un…"
+    },
+    {
+     "t": 3371,
+     "time": "0:56:11",
+     "chapter": "Automazione su infrastruttura legacy",
+     "before": "…si riduce a quello ma tutto sommato andavamo appunto a a fare un ",
+     "match": "configuration Management",
+     "after": " dei pacchetti Gu Jar per poi andare a defogliare su infrastruttura Pocket classica su DM…"
+    },
+    {
+     "t": 3849,
+     "time": "1:04:09",
+     "chapter": "Puppet e gli scheletri negli armadi",
+     "before": "…possono motivare ad andare avanti e poi nel caso specifico Vabbè con ",
+     "match": "puppet",
+     "after": " se è partito anche come diceva Martino prima Intanto il nuovo tutto automatizzato e…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4145,
+     "time": "1:09:05",
+     "chapter": "systemd: odio, conversione e centralizzazione",
+     "before": "…più devo passare i mesi a convertire tutto il mio mia repository di ",
+     "match": "config Management",
+     "after": " perché c'è sto System d e mi rompe le palle Scusa eh infatti cio quindi non è che si può…"
+    },
+    {
+     "t": 10502,
+     "time": "2:55:02",
+     "chapter": "Codemotion, Talos e monoliti contro microservizi",
+     "before": "…ma in realtà la persone che cioè prima puntata quello che ha fatto ",
+     "match": "puppet",
+     "after": " il fondatore di puppet e la seconda puntata Chris boart tu lo conosci Chris boart Cosimo…"
+    }
+   ]
+  },
+  "108": {
+   "dedicated": true,
+   "mentions": 37,
+   "moments": [
+    {
+     "t": 301,
+     "time": "0:05:01",
+     "chapter": "Building with public: perché questa puntata",
+     "before": "…rilasciare una Ciao Olivio, intanto una nuova versione di questo ",
+     "match": "Pabawi",
+     "after": " che è un'interfaccia web fatta in wibing selvaggio ehm in Typescript, JavaScript e per…"
+    },
+    {
+     "t": 508,
+     "time": "0:08:28",
+     "chapter": "Cosa fa Pabawi 0.7: nodi, Puppet, Ansible e Bolt",
+     "before": "…allineato con Upstream. dove siamo già un pull request Kitab. Ecco, ",
+     "match": "Pabawi",
+     "after": " 0.7 è sta roba qui interfaccia web senza autenticazione con integrazioni con pappet in…"
+    },
+    {
+     "t": 924,
+     "time": "0:15:24",
+     "chapter": "Il modulo Puppet scritto dall'AI e gli steering",
+     "before": "…quello fatto finora. Tra l'altro gli ho fatto fare anche un modulo ",
+     "match": "Puppet",
+     "after": " che se c'è un linguaggio che conosco è quello di Pappet devo dire che l'ha fatto anche…"
+    },
+    {
+     "t": 1076,
+     "time": "0:17:56",
+     "chapter": "Il modulo Puppet scritto dall'AI e gli steering",
+     "before": "…funzionale e fa quello che deve fare. Mi è stato comodo, conoscendo ",
+     "match": "Puppet",
+     "after": " saper dove andare a intervenire più velocemente per fargli sistemare alcune cose o…"
+    },
+    {
+     "t": 1367,
+     "time": "0:22:47",
+     "chapter": "Vibe coding: il problema è l'umano, poi la pull request",
+     "before": "…Olivio. Allora, il repo del codice, appunto, è questo, Example 42/ ",
+     "match": "Pabawi",
+     "after": " e questo è il repository. c'è un backend, un front end con tutte le sue componenti.…"
+    },
+    {
+     "t": 1922,
+     "time": "0:32:02",
+     "chapter": "Refactoring o da zero: due mesi di tentativi",
+     "before": "…che non conosco e io chiedo a lui di far cose e con col modulo ",
+     "match": "puppet",
+     "after": " in realtà già meno perché vabbè lì so dove mettere le mani, però qui tendenzialmente…"
+    },
+    {
+     "t": 2343,
+     "time": "0:39:03",
+     "chapter": "Il modulo Puppet per installare Pabawi e il test Docker",
+     "before": "…che ha messo ha fatto già come vabbè dove mettere le cose e Barli ",
+     "match": "Pabawi",
+     "after": ". Ok, si installa anche New PG. Perché vabbè, poi vabbè, queste sono integrazioni. TC…"
+    },
+    {
+     "t": 4433,
+     "time": "1:13:53",
+     "chapter": "CI rossa: gem, lint e il developer del futuro",
+     "before": "…ma sono sicuro che sarà un'altra gemma da sistemare qua. Airpeck ",
+     "match": "Puppet",
+     "after": " FS. Ma che rompi balle. Però anche te. Dai, fammi un po' di C. Vediamo un po' le dove…"
+    }
+   ]
+  },
+  "115": {
+   "dedicated": false,
+   "mentions": 14,
+   "moments": [
+    {
+     "t": 2067,
+     "time": "0:34:27",
+     "chapter": "Pabawi e l'infrastruttura di Andrea Spagnolo",
+     "before": "…https. Allora, scusate, vi interrompo per fare il mio shameless plug ",
+     "match": "Pabawi",
+     "after": " e e i coded web interface fatta per anche se vuoi condivido, te lo faccio vedere che…"
+    },
+    {
+     "t": 3042,
+     "time": "0:50:42",
+     "chapter": "Kubernetes in homelab, GitOps e automazione",
+     "before": "…unifi sotto Terraform. Allora, Sni, più che Terraform preferisco ",
+     "match": "Ansible",
+     "after": " perché ho concetti un po' diversi di cosa fa, di cosa dovrebbe fare Terraform, di cosa…"
+    },
+    {
+     "t": 3175,
+     "time": "0:52:55",
+     "chapter": "Kubernetes in homelab, GitOps e automazione",
+     "before": "…ho fatto? L'agent mi ha configurato tutto il firewigato il modulo ",
+     "match": "Ansible",
+     "after": " per poter gestire tutto questo tramite Ansible. Infatti anche la parte DNS di cui vi…"
+    },
+    {
+     "t": 6854,
+     "time": "1:54:14",
+     "chapter": "Fibra, modem libero, firewall, NAS e ad blocking",
+     "before": "…il buon Wazu, un CM open source. Tra l'altro ci avevo fatto i moduli ",
+     "match": "puppet",
+     "after": " per gestirlo. Sì, Wasu è molto bello, però è un CM. Eh, tieni conto che se metti in…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Andrea Spagnolo",
+   "count": 5
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 3
+  },
+  {
+   "name": "Giovanni Toraldo",
+   "count": 3
+  },
+  {
+   "name": "Marco Foco",
+   "count": 3
+  },
+  {
+   "name": "Alessandro Vozza",
+   "count": 2
+  },
+  {
+   "name": "Antonio Liccardi",
+   "count": 2
+  },
+  {
+   "name": "Antonio Masucci",
+   "count": 2
+  },
+  {
+   "name": "Dario Tranchitella",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "container",
+   "name": "Container e Docker"
+  },
+  {
+   "slug": "kubernetes",
+   "name": "Kubernetes"
+  },
+  {
+   "slug": "devops",
+   "name": "DevOps"
+  },
+  {
+   "slug": "linux",
+   "name": "Linux"
+  },
+  {
+   "slug": "infrastructure-as-code",
+   "name": "Infrastructure as Code"
+  },
+  {
+   "slug": "database",
+   "name": "Database"
+  }
+ ]
+}

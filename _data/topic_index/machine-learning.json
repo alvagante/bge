@@ -1,0 +1,982 @@
+{
+ "name": "Machine learning e reti neurali",
+ "area": "Intelligenza artificiale",
+ "dedicated": 2,
+ "others": 25,
+ "episodes": {
+  "3": {
+   "dedicated": false,
+   "mentions": 55,
+   "moments": [
+    {
+     "t": 522,
+     "time": "0:08:42",
+     "chapter": "Presentazioni degli ospiti",
+     "before": "…in produzione alcuni sistemi abbastanza interessanti, direi, di di ",
+     "match": "machine learning",
+     "after": ". E e ora, ovviamente, tutti hanno aperto gli occhi, quindi questo è un campo…"
+    },
+    {
+     "t": 936,
+     "time": "0:15:36",
+     "chapter": "Introduzione all'intelligenza artificiale",
+     "before": "…che domani piova o no. In questo caso parliamo di modelli, diciamo, ",
+     "match": "machine learning",
+     "after": ", intelligenza artificiale, anche se le abbiamo adesso eh inclusi in un unico calderone,…"
+    },
+    {
+     "t": 1786,
+     "time": "0:29:46",
+     "chapter": "MusicLM: come le IA generano musica, immagini e testo",
+     "before": "…quella matrice. Eh, quindi il modello finale è deterministico di una ",
+     "match": "rete neurale",
+     "after": ". Forse Emiliano non si riferiva alla rete neurale, ma alle previsioni del tempo, adesso…"
+    },
+    {
+     "t": 2417,
+     "time": "0:40:17",
+     "chapter": "IA generative e machine learning classico",
+     "before": "…bene a queste cose. E qui abbiamo quindi utilizzato un sistema di ",
+     "match": "machine learning",
+     "after": " supervisionato per fare una classificazione automatica e via dicendo. Nel nostro sistema…"
+    },
+    {
+     "t": 3372,
+     "time": "0:56:12",
+     "chapter": "Il futuro dell'IA",
+     "before": "…cosa succede se è una cosa tipicamente umana e il tipo di modelli di ",
+     "match": "deep learning",
+     "after": " che conosciamo oggi questa roba qua realmente non la non la fa oggi e non la potranno…"
+    },
+    {
+     "t": 3975,
+     "time": "1:06:15",
+     "chapter": "Limiti di crescita, embodied AI e cervello umano",
+     "before": "…comunque ottenere buoni risultati con ehm il mondo fisico perché una ",
+     "match": "rete neurale",
+     "after": " tu la puoi addestrare velocissimamente con milioni di interazioni, nel mondo fisico…"
+    },
+    {
+     "t": 4716,
+     "time": "1:18:36",
+     "chapter": "Risorse per approfondire l'IA",
+     "before": "…della computer grafica è sempre stato molto orientato verso il ",
+     "match": "machine learning",
+     "after": " in generale eh ma adesso è proprio deep learning, non non c'è più un algoritmo classico,…"
+    },
+    {
+     "t": 5989,
+     "time": "1:39:49",
+     "chapter": "Considerazioni finali",
+     "before": "…Tutte queste cose, voglio vedere se riesco ad addestrare una ",
+     "match": "rete neurale",
+     "after": " che spero non richieda chissà quale hardware, anche perché sì, è vero. Ho l'hardware di…"
+    }
+   ]
+  },
+  "6": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 2094,
+     "time": "0:34:54",
+     "chapter": "Musica generata da IA",
+     "before": "…le analogo del la musica per chi ama sperimentare sul tema del ",
+     "match": "machine Learning",
+     "after": " è probabilmente una delle modalità più semplici per fare qualche test per chi magari…"
+    },
+    {
+     "t": 2197,
+     "time": "0:36:37",
+     "chapter": "Musica generata da IA",
+     "before": "…10 secondi e quindi quello diventa un nuovo pattern su cui poi la ",
+     "match": "rete neurale",
+     "after": " fa le sue ragionamenti qual è la cosa carina che tu puoi mettere qualche nota del tuo…"
+    },
+    {
+     "t": 3014,
+     "time": "0:50:14",
+     "chapter": "Un video in 3D, la tecnologia e la creatività",
+     "before": "…volta e anche la i lì dietro che ci sta facendo è un modello di ",
+     "match": "Deep Learning",
+     "after": " che ci ritaglia la faccia ed è così normale che appunto quando si parla di aerei e già…"
+    },
+    {
+     "t": 4109,
+     "time": "1:08:29",
+     "chapter": "Fotorealismo e ricerca dell'imperfezione",
+     "before": "…dicendo foto realismo di qualità ma Renato impasto ad un sistema di ",
+     "match": "Deep Learning",
+     "after": " che la ricostruita confrontando tutti i vari oggetti con quelli che ha del proprio…"
+    },
+    {
+     "t": 5702,
+     "time": "1:35:02",
+     "chapter": "NeRF, tempi di rendering e di training",
+     "before": "…d'inventario credo che sostanzialmente un po' Come accade nel ",
+     "match": "machine Learning",
+     "after": " i tempi non cambiano cambia quello che fai Perché nel film con il mare ha imparato una…"
+    },
+    {
+     "t": 6696,
+     "time": "1:51:36",
+     "chapter": "ChatGPT, codice e allucinazioni",
+     "before": "…cioè quando dire non so è un problema comune per le per le ",
+     "match": "reti neurali",
+     "after": " è un problema che c'è in tanti altri campi e cioè quello del creare allucinazioni quando…"
+    }
+   ]
+  },
+  "12": {
+   "dedicated": false,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 4443,
+     "time": "1:14:03",
+     "chapter": "Reverse engineering di reti neurali",
+     "before": "…in termini di Reverse Engineering come quanto si applica e alle ",
+     "match": "reti neurali",
+     "after": " e capire che cosa Cosa fa curiosa dentro questo è un bel discorso un po' lungo però un…"
+    },
+    {
+     "t": 4693,
+     "time": "1:18:13",
+     "chapter": "Reverse engineering di reti neurali",
+     "before": "…è molto interessante e questo viene anche utilizzato per parti di ",
+     "match": "reti neurali",
+     "after": " Cioè in alcuni casi si cerca di capire per esempio parlando di quelle reti neurali…"
+    },
+    {
+     "t": 4954,
+     "time": "1:22:34",
+     "chapter": "Reverse engineering di reti neurali",
+     "before": "…di retti neurali è Robert Miles ed è un esperto di sicurezza delle ",
+     "match": "reti neurali",
+     "after": " e in particolare faceva vedere delle cose del tipo fornendo apparentemente casuali di…"
+    },
+    {
+     "t": 5101,
+     "time": "1:25:01",
+     "chapter": "Futuro e prompt engineering",
+     "before": "…se non sapevano bene di come e dove ne avevamo a parare alla fine di ",
+     "match": "reti neurali",
+     "after": " e scusate di Roberts Engineering sto guardando il video riassuntiering se ne ce n'è…"
+    },
+    {
+     "t": 5356,
+     "time": "1:29:16",
+     "chapter": "Considerazioni finali e saluti",
+     "before": "…Se non hai niente da aggiungere Non aggiungiamo e Come utilizzare le ",
+     "match": "reti neurali",
+     "after": " per le verso ingegneri Poi reversal direi in generale Beh iniziavo detto non ne so nulla…"
+    }
+   ]
+  },
+  "18": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 851,
+     "time": "0:14:11",
+     "chapter": "Intelligenza artificiale: modelli linguistici e rischi",
+     "before": "…al centro della tua ricerca Bisognerebbe prendere atto che noi i le ",
+     "match": "reti neurali",
+     "after": " le sappiamo addomesticare ma non sappiamo come funzionano al loro interno le chiuse è…"
+    },
+    {
+     "t": 4422,
+     "time": "1:13:42",
+     "chapter": "Reti neurali, AGI e guida autonoma",
+     "before": "…magari un pochino più meno ambiziosi se questa domanda io con le ",
+     "match": "reti neurali",
+     "after": " Ho una storia vecchia perché ho iniziato a giocarci all'inizio degli anni 2000 2001-2002…"
+    }
+   ]
+  },
+  "26": {
+   "dedicated": true,
+   "mentions": 14,
+   "moments": [
+    {
+     "t": 785,
+     "time": "0:13:05",
+     "chapter": "IA, software engineering e basi di programmazione",
+     "before": "…belle cose C'è qui e mi sono dedicato principalmente al campo del ",
+     "match": "machine Learning",
+     "after": " ormai specificatamente Cosa fai in questo campo nel campo di planning Io lavoro molto…"
+    },
+    {
+     "t": 984,
+     "time": "0:16:24",
+     "chapter": "IA, software engineering e basi di programmazione",
+     "before": "…a zero Esatto esatto di conoscenza di dominio ovviamente perché poi ",
+     "match": "data Science",
+     "after": " si va applicato ai settori in cui tu sei esperto No devi continuare Questi strumenti…"
+    },
+    {
+     "t": 1114,
+     "time": "0:18:34",
+     "chapter": "Democratizzazione dell'IA e data science",
+     "before": "…Non a caso the best practices nell'ambito della Science ",
+     "match": "machine Learning",
+     "after": " sono quelle di mettere anche a disposizione data 7 correlative distribuzioni dei databot…"
+    },
+    {
+     "t": 1236,
+     "time": "0:20:36",
+     "chapter": "MLOps: pipeline, tracking ed esperimenti",
+     "before": "…per chiarirvi una cosa a me mi intriga l'aspetto Operations del ",
+     "match": "machine Learning",
+     "after": " di tutto quello che è il processo di che ci sta dietro e quindi le varie logiche e poi…"
+    },
+    {
+     "t": 1362,
+     "time": "0:22:42",
+     "chapter": "MLOps: pipeline, tracking ed esperimenti",
+     "before": "…a sfruttare un Array di diciamo modelli a partire per esempio dalle ",
+     "match": "reti neurali",
+     "after": " stesse e poi il discorso è questo è che qui arriva la parte Secondo me più opinabile…"
+    },
+    {
+     "t": 1945,
+     "time": "0:32:25",
+     "chapter": "DLSS, GPU NVIDIA e Colab",
+     "before": "…sulla base di modelli che sono inventate in natura c'è una parte di ",
+     "match": "Deep Learning",
+     "after": " Appunto perché se è una parte di L ovviamente e quindi c'è un piccolo adesso da quello…"
+    },
+    {
+     "t": 2523,
+     "time": "0:42:03",
+     "chapter": "DLSS, GPU NVIDIA e Colab",
+     "before": "…è il progetto nostro che è ti permette di fare una serie di cose di ",
+     "match": "Machine Learning",
+     "after": " non Dip Learning su gpu e ed è cioè Gira su qualunque scheda almeno dovrei non voglio…"
+    },
+    {
+     "t": 2689,
+     "time": "0:44:49",
+     "chapter": "DLSS, GPU NVIDIA e Colab",
+     "before": "…diciamo ancora la parte più utilizzato ecco per fare addestramento ",
+     "match": "reti neurali",
+     "after": " e anche per avere rispetto a base accelerati con GPS molto bene Quindi ma con la base…"
+    }
+   ]
+  },
+  "29": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 871,
+     "time": "0:14:31",
+     "chapter": "IA oggi: guida autonoma, diagnosi e voce",
+     "before": "…artificiale sono tanti software che hanno determinati i compiti, dal ",
+     "match": "machine learning",
+     "after": " all'applicazione, ma sappiamo che questa intelligenza è di più sicuramente di un…"
+    },
+    {
+     "t": 6345,
+     "time": "1:45:45",
+     "chapter": "Etica dell'IA ed empatia",
+     "before": "…ma tanto è a beneficio di tutti. Si parla di etica proprio perché i ",
+     "match": "machine learning",
+     "after": ", il limite l'abbiamo visto, se imparano da chi alza di più la voce o chi scrive di più…"
+    }
+   ]
+  },
+  "32": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 8194,
+     "time": "2:16:34",
+     "chapter": "Linguaggi esotici: Zig, Mojo, Svelte, Flutter",
+     "before": "…quello che fanno in Python cioè la parte più dinamica delle delle ",
+     "match": "reti neurali",
+     "after": " poter giocare con con attaccarsi anche a framework come Torch e cose del genere e ehm…"
+    },
+    {
+     "t": 10769,
+     "time": "2:59:29",
+     "chapter": "Come si standardizza il C++",
+     "before": "…Quindi voglio fare una proposal di intelligenza artificiale per fare ",
+     "match": "reti neurali",
+     "after": " Ti parlo di una proposal che c'è sul tavolo eh questa proposal dovrà andare c'è un…"
+    }
+   ]
+  },
+  "37": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 5820,
+     "time": "1:37:00",
+     "chapter": "Cosa non fare in serverless",
+     "before": "…è limitata Quindi è chiaro che non puoi trainare un modello di ",
+     "match": "Machine Learning",
+     "after": " per esempio e tendenzialmente tutte le cose bch anche che hanno necessità di star su per…"
+    },
+    {
+     "t": 5951,
+     "time": "1:39:11",
+     "chapter": "Il caso d'uso ideale",
+     "before": "…precedente abbiamo creato una pipeline che gestiva dati di ",
+     "match": "Machine Learning",
+     "after": " faceva ingesting dati machine learning li trasformava per darli poi ai modelli di…"
+    }
+   ]
+  },
+  "39": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 434,
+     "time": "0:07:14",
+     "chapter": "Intro e presentazioni degli ospiti",
+     "before": "…che mi piacciono e ultimamente sono molto più Dedicato all' ai e ",
+     "match": "machine Learning",
+     "after": " e è una vecchia passione che ho avuto la fortuna di riprendere qualche tempo fa e spero…"
+    },
+    {
+     "t": 3272,
+     "time": "0:54:32",
+     "chapter": "I talk da ricordare: AI e machine learning",
+     "before": "…in un progetto che è durato un paio d'anni dedicato completamente al ",
+     "match": "machine Learning",
+     "after": " intelligenza artificiale ma era costruito dal basso da zero quindi non c'era Cloud non…"
+    },
+    {
+     "t": 3585,
+     "time": "0:59:45",
+     "chapter": "I talk da ricordare: AI e machine learning",
+     "before": "…detto che è inutile dire ai ragazzi in genere che se vuoi fare ",
+     "match": "machine Learning",
+     "after": " la matematica non è necessaria Non è vero matematica la devi conoscere non non c'è poco…"
+    }
+   ]
+  },
+  "43": {
+   "dedicated": false,
+   "mentions": 13,
+   "moments": [
+    {
+     "t": 5019,
+     "time": "1:23:39",
+     "chapter": "IA generativa: ChatGPT al lavoro e policy aziendali",
+     "before": "…usare vi racconto anche una piccola storia per quanto riguarda ai ",
+     "match": "machine Learning",
+     "after": " a dire verità riguardo alle licenze ince proxy cioè il vp of Engineering anzi director…"
+    },
+    {
+     "t": 5209,
+     "time": "1:26:49",
+     "chapter": "IA generativa: ChatGPT al lavoro e policy aziendali",
+     "before": "…in ambito del nostro lavoro che ho visto con non è neanche eii ",
+     "match": "machine Learning",
+     "after": " anche se machine Learning possiamo dire che fa parte eii è un'altra cosa che ho visto Ne…"
+    },
+    {
+     "t": 7942,
+     "time": "2:12:22",
+     "chapter": "Talos Linux, sicurezza e Kubeflow",
+     "before": "…lo fanno molto molto in pochi principalmente quando si parla di ai e ",
+     "match": "machine Learning",
+     "after": " su kuber nitis si pensa al Jupiter app Jupiter notebook principalmente Quindi hai questo…"
+    },
+    {
+     "t": 8744,
+     "time": "2:25:44",
+     "chapter": "Talos Linux, sicurezza e Kubeflow",
+     "before": "…però a questo punto io una domanda per gli esperti kubernetes e ",
+     "match": "machine Learning",
+     "after": " ma cu Cube Flow V la pena è bello si usa quanto è usato aggiungo che cos'è kubeflow È…"
+    },
+    {
+     "t": 8884,
+     "time": "2:28:04",
+     "chapter": "Talos Linux, sicurezza e Kubeflow",
+     "before": "…stessa cosa di cu Flow Dario Cioè è un serve per gestire workflow di ",
+     "match": "Machine Learning",
+     "after": " appoggiandoci e usando diversi componenti esterni tipo i classici con cui S è molto…"
+    },
+    {
+     "t": 9047,
+     "time": "2:30:47",
+     "chapter": "Progetti per le feste",
+     "before": "…però non usa nessuno e quindi forse è inutile Oppure mi dedicherò al ",
+     "match": "machine Learning",
+     "after": " durante queste Ecco Dai facci chiudiamola così nelle due settimane di pausa natalizia…"
+    }
+   ]
+  },
+  "49": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 785,
+     "time": "0:13:05",
+     "chapter": "I primi grandi tagli e il monitoraggio dei costi",
+     "before": "…e c'è Ecco il il cost anomaly detection quindi ai in realtà semplice ",
+     "match": "machine Learning",
+     "after": " che Ti identifica dei Trend anomali nei tuoi costi a livello di account a livello di…"
+    },
+    {
+     "t": 2169,
+     "time": "0:36:09",
+     "chapter": "Portare il FinOps nei team di sviluppo",
+     "before": "…settare ci sono Poi appunto quello che diceva Francesco i sistemi di ",
+     "match": "Machine Learning",
+     "after": " che ti notano malie per cui esat insomma gli strumenti però c C'è anche un altro…"
+    },
+    {
+     "t": 4540,
+     "time": "1:15:40",
+     "chapter": "Tag delle risorse e GreenOps",
+     "before": "…i loro i loro i loro servizi eh abbiamo già tanti servizi di ai ",
+     "match": "machine Learning",
+     "after": " classici eh eh eh ci sarà da divertirsi ci probabilmente ci sarà l'M finops perché de…"
+    }
+   ]
+  },
+  "52": {
+   "dedicated": true,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 1020,
+     "time": "0:17:00",
+     "chapter": "Dati, riconoscimento facciale e immagini",
+     "before": "…facciale tendono Di norma a basarsi su un concetto di di ",
+     "match": "rete neurale",
+     "after": " che si chiama convoluzione OK Praticamente io prendo un'immagine ne Estraggo…"
+    },
+    {
+     "t": 1133,
+     "time": "0:18:53",
+     "chapter": "Dati, riconoscimento facciale e immagini",
+     "before": "…vuol dire che c'è più dispendio da parte dell'azienda che scrive la ",
+     "match": "rete neurale",
+     "after": " sia per trovare i dati sia per fare tutte quelle micr modifiche ai modelli per renderli…"
+    },
+    {
+     "t": 1274,
+     "time": "0:21:14",
+     "chapter": "Dati, riconoscimento facciale e immagini",
+     "before": "…per le cose più particolari nel senso se Se scrivessi a una ",
+     "match": "rete neurale",
+     "after": " costruiscimi un reattore nucleare con tot uranio dentro vai in tilt e tu mi dirai Sì…"
+    },
+    {
+     "t": 4084,
+     "time": "1:08:04",
+     "chapter": "Cosa può cambiare le cose: educazione, costi e società",
+     "before": "…a far girare degli algoritmi molto sofisticati tipo immaginiamo una ",
+     "match": "rete neurale",
+     "after": " che riconosca i globastard tridimensionale riesce a farti una segmentazione lì sul…"
+    },
+    {
+     "t": 5572,
+     "time": "1:32:52",
+     "chapter": "Dataset, prompt, limiti e trasparenza dei modelli",
+     "before": "…magari lavorando un pochettino bene sul prompt Engineering della ",
+     "match": "rete neurale",
+     "after": " quindi capendo bene come usare il text to image per fare in modo che funzioni bene in…"
+    },
+    {
+     "t": 5728,
+     "time": "1:35:28",
+     "chapter": "Dataset, prompt, limiti e trasparenza dei modelli",
+     "before": "…potrebbe essere pulito Eh io te lo dico per esperienza ho scritto ",
+     "match": "reti neurali",
+     "after": " con dataset puliti che gli chiedevi cos'era una mela e ti rispondevano che era una…"
+    },
+    {
+     "t": 6307,
+     "time": "1:45:07",
+     "chapter": "Dataset, prompt, limiti e trasparenza dei modelli",
+     "before": "…che noi possiamo riconoscere questi comportamenti sbagliati delle ",
+     "match": "reti neurali",
+     "after": " e correggerlo prima di metterli in campo possiamo applicare dei pesi ovvero…"
+    },
+    {
+     "t": 6420,
+     "time": "1:47:00",
+     "chapter": "Black box e modelli surrogati",
+     "before": "…ed è anche quasi impossibile da fare ma se io istruisco una ",
+     "match": "rete neurale",
+     "after": " a fare il problema all'opposto Cioè è curioso so che è un po' Mind blowing Ok però tu…"
+    }
+   ]
+  },
+  "57": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 5699,
+     "time": "1:34:59",
+     "chapter": "L'AI è utile: si può regolare?",
+     "before": "…nati negli anni 60 negli anni 50 cioè i dati per cetrone del 58 le ",
+     "match": "reti neurali",
+     "after": " sono nate nel 58 quello che stiamo vedendo adesso è solo il funzionamento di questo…"
+    },
+    {
+     "t": 7155,
+     "time": "1:59:15",
+     "chapter": "AI in medicina: diagnosi e responsabilità",
+     "before": "…devi dire chiaramente se l'hai fatta appoggiandoti un sistema di ",
+     "match": "Machine Learning",
+     "after": " ecco tutto lì ma poi al di là di quello resta sempre il problema base il profitto Allora…"
+    },
+    {
+     "t": 11520,
+     "time": "3:12:00",
+     "chapter": "AI nella produzione musicale e limiti degli LLM",
+     "before": "…funzionano e che quindi attualmente con gli algoritmi neurali con le ",
+     "match": "reti neurali",
+     "after": " si riesce Poi a creare un fenomeno di autoapprendimento di milioni di sassi è lui che si…"
+    }
+   ]
+  },
+  "58": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 797,
+     "time": "0:13:17",
+     "chapter": "Cloud, big data e intelligenza artificiale",
+     "before": "…quello che vuoi però alla fine se puoi delegare qualche tipo di ",
+     "match": "Machine Learning",
+     "after": " l'analisi di questi dati e il loro utilizzo sicuramente aiuta Eh sì Ehm mi farebbe…"
+    },
+    {
+     "t": 1809,
+     "time": "0:30:09",
+     "chapter": "Docker, linguaggi, framework e version control",
+     "before": "…migliore un peggiore Dipende quello che vuoi fare No se vuoi fare il ",
+     "match": "machine Learning",
+     "after": " se non consideri Python Non sei serio Ok poi magari quando si parla del del inference…"
+    },
+    {
+     "t": 4920,
+     "time": "1:22:00",
+     "chapter": "Monoliti, costi, database multipli e ritorni",
+     "before": "…puntata questo backend poverino che adesso deve sapere anche ai ",
+     "match": "machine Learning",
+     "after": " come fa si fa non ce la fa non ce la fa non ce la farà mai che poi tra l'altro non so…"
+    }
+   ]
+  },
+  "64": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 5172,
+     "time": "1:26:12",
+     "chapter": "AI e machine learning nella sicurezza",
+     "before": "…Barcellona prima del della pandemia che c'erano tutte le rivoluzioni ",
+     "match": "machine Learning",
+     "after": " di network Security bla bla si sente parlare adesso chat GPT eccetera eccet e ci sono…"
+    },
+    {
+     "t": 5289,
+     "time": "1:28:09",
+     "chapter": "AI e machine learning nella sicurezza",
+     "before": "…tutti i vari TR analisis e eccetera di avere tanti dati altrimenti ",
+     "match": "machine Learning",
+     "after": " non serve a niente se non hai i dati Esatto so Adesso anche Apple se pensi che ha fatto…"
+    }
+   ]
+  },
+  "66": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1111,
+     "time": "0:18:31",
+     "chapter": "Privacy, ChatGPT e il ritardo di Apple sull'AI",
+     "before": "…Pietro dimi se sbaglio ma forse ancora non programmabi Non lo so Il ",
+     "match": "machine Learning",
+     "after": " di Apple era avanti anni luce forse neanche non c'era machine Learning quando dietro…"
+    }
+   ]
+  },
+  "68": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 6103,
+     "time": "1:41:43",
+     "chapter": "Efficienza energetica, Java e IA",
+     "before": "…potente per cui c'è qualcosa ovviamente come sappiamo tutti il mondo ",
+     "match": "machine Learning",
+     "after": " llm cioè fondamentalmente il mondo Python però Eh non cioè no no ma infatti è è è più o…"
+    },
+    {
+     "t": 6289,
+     "time": "1:44:49",
+     "chapter": "Efficienza energetica, Java e IA",
+     "before": "…funzioni in linguaggi più più efficienti ok cio Diciamo per fare ",
+     "match": "data Science",
+     "after": " con Java non è facile quello che si chiama data Science no manipolazione di ma ma anche…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1905,
+     "time": "0:31:45",
+     "chapter": "iOS contro Android, Apple e il nuovo corso di Microsoft",
+     "before": "…soprattutto per quanto riguarda per esempio sviluppo di progetti di ",
+     "match": "Machine Learning",
+     "after": " dove ti serve Sì non riesco a usarlo come se fosse una macchina Linux e vabbè non è però…"
+    },
+    {
+     "t": 7586,
+     "time": "2:06:26",
+     "chapter": "Observability, Cursor e startup AI fuffa",
+     "before": "…di ai però il 99% delle soluzioni network Security erano basate su ",
+     "match": "machine Learning",
+     "after": " Quindi tutto analisi del traffico in entrata sul tuo Sul tuo Cluster ti analizzavano…"
+    }
+   ]
+  },
+  "95": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4300,
+     "time": "1:11:40",
+     "chapter": "Agenti, reliability e futuro degli LLM",
+     "before": "…che secondo me sì ci saranno ancora credo che per quanto riguarda il ",
+     "match": "machine learning",
+     "after": " poi ci sono delle cose che io non farei mai con un LLM che farei con modelli tradizione…"
+    },
+    {
+     "t": 4455,
+     "time": "1:14:15",
+     "chapter": "Da Transformer a ChatGPT: scala e DeepSeek",
+     "before": "…fare non era costruire chat GPT loro volevano avere un sistema di ",
+     "match": "machine learning",
+     "after": " più classico dove per esempio potevi prendere le review dei prodotti su Amazon passarli…"
+    },
+    {
+     "t": 6558,
+     "time": "1:49:18",
+     "chapter": "Modelli locali, quantizzazione e hardware",
+     "before": "…fa, ha visto già GPT e ha pensato che approfondire come funziona ",
+     "match": "machine learning",
+     "after": " e intelligenza artificiale fosse interessante e si è fatto tutto un percorso. Ti direi,…"
+    }
+   ]
+  },
+  "99": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 417,
+     "time": "0:06:57",
+     "chapter": "Dalla vecchia AI alla generativa: cosa resta valido",
+     "before": "…miei tempi e ci si, come dire, ci si faceva le ossa su algoritmi di ",
+     "match": "machine learning",
+     "after": ". Adesso è tutto facile che un clic, no? Quando dice ai miei tempi vuol dire che sei già…"
+    },
+    {
+     "t": 712,
+     "time": "0:11:52",
+     "chapter": "Machine learning e le tribù di Pedro Domingos",
+     "before": "…e poi quando da lì siamo passati a quello che dopo abbiamo chiamato ",
+     "match": "machine learning",
+     "after": ", abbiamo buttato via il abbiamo detto \"No, quella roba là è vecchia, è brutta, puzza,…"
+    },
+    {
+     "t": 1115,
+     "time": "0:18:35",
+     "chapter": "Agenti: cosa sono e cosa non sono",
+     "before": "…non usano nemmeno la PT visual transformer, ma usano dei modelli di ",
+     "match": "machine learning",
+     "after": " o usano dei modelli eh diversi, usano dei sistemi e regole. Sì, si sta cercando di…"
+    }
+   ]
+  },
+  "103": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3781,
+     "time": "1:03:01",
+     "chapter": "Domanda dalla chat: determinismo e quantizzazione",
+     "before": "…il fatto che le le auto a guida autonoma già lo fanno e usano il ",
+     "match": "deep learning",
+     "after": " e lì anche se non è deterministico comunque, anzi quello è un un ambito in cui il…"
+    },
+    {
+     "t": 3953,
+     "time": "1:05:53",
+     "chapter": "Domanda dalla chat: determinismo e quantizzazione",
+     "before": "…non determinismo. Allora, il punto è che lei hai eh sotto ha il ",
+     "match": "deep learning",
+     "after": " che è basato su moltiplicazione di matrici, quindi in assoluto lei ha è perfettamente…"
+    }
+   ]
+  },
+  "110": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 3826,
+     "time": "1:03:46",
+     "chapter": "Hyperscaler, Cloud Act e ML Ops",
+     "before": "…dalla chat. Cosa si intende per ML Ops? e Mop sono diverse pratiche ",
+     "match": "machine learning",
+     "after": ", quindi tutte le operation per gestire machine learning e operation che vanno, ripeto,…"
+    },
+    {
+     "t": 4072,
+     "time": "1:07:52",
+     "chapter": "Hyperscaler, Cloud Act e ML Ops",
+     "before": "…si può fermare prima di andare sul generativo, ci si può fermare sul ",
+     "match": "machine learning",
+     "after": ", quello tradizionale e comunque anche lì tutte le pratiche sono le stesse. Certo, certo,…"
+    },
+    {
+     "t": 4207,
+     "time": "1:10:07",
+     "chapter": "Il futuro del DevOps: Kubernetes e VM",
+     "before": "…dei container, delle virtual machine e anche magari dei processi ",
+     "match": "MLOPS",
+     "after": ", perché ci sono di le MOPS che sono basate su Cubernetes, ad esempio, no? Quindi, ehm,…"
+    }
+   ]
+  },
+  "116": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 6700,
+     "time": "1:51:40",
+     "chapter": "Inferenza locale: hardware, architetture e consulenza",
+     "before": "…il cioè anche semplicemente dire non ti serve inferenza, ti serve ",
+     "match": "machine learning",
+     "after": " quello vecchio che viene fatto perché perché Hai dei dati, ti devi hai dei dati di…"
+    },
+    {
+     "t": 6831,
+     "time": "1:53:51",
+     "chapter": "Inferenza locale: hardware, architetture e consulenza",
+     "before": "…il il ciclo di creazione, sviluppo e gestione e feedback su modelli ",
+     "match": "machine learning",
+     "after": ", automazione, ma alla fine i principi sono ancora quelli, no? È sempre quello, sempre…"
+    }
+   ]
+  },
+  "122": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 4964,
+     "time": "1:22:44",
+     "chapter": "Come hanno imparato: curiosità, esperienza e ossessione",
+     "before": "…una domanda? Dunque, se non sbaglio, tu hai lavorato a lungo creando ",
+     "match": "reti neurali",
+     "after": " in C per la vision. È corretto? Sì, anche eh io mi ricordo anni fa che c'era e che…"
+    },
+    {
+     "t": 5706,
+     "time": "1:35:06",
+     "chapter": "Domande dal pubblico: modelli, sicurezza e prompt injection",
+     "before": "…pensi che in futuro vedremo una ricompilazione totale autonoma delle ",
+     "match": "reti neurali",
+     "after": "? Beh, penso proprio di sì. penso che si riferisca a Str ad Astra lui per la modifica dei…"
+    }
+   ]
+  },
+  "123": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 3097,
+     "time": "0:51:37",
+     "chapter": "I libri di Claudio: dall'IA alla tecnocrazia",
+     "before": "…Cova. Vabbè, ma quello è perché ognuno si lo sai ognuno c'ha la sua ",
+     "match": "rete neurale",
+     "after": " e fa il match con quello che gli dice la sua rete neurale. Quindi è una questione…"
+    },
+    {
+     "t": 6016,
+     "time": "1:40:16",
+     "chapter": "Le AI hanno autoconsapevolezza?",
+     "before": "…domanda. Ma allora io sono convinto di no, perché come dire senò le ",
+     "match": "reti neurali",
+     "after": " farebbero emergere la cosciente, torniamoci. Invece, come dire, al massimo la rete…"
+    },
+    {
+     "t": 6493,
+     "time": "1:48:13",
+     "chapter": "Le AI hanno autoconsapevolezza?",
+     "before": "…base di quello che abbiamo assimilato prima, sulla base della della ",
+     "match": "rete neurale",
+     "after": " che abbiamo. E a quel punto non è che c'è molto non è tanto diverso se non fosse la…"
+    },
+    {
+     "t": 6717,
+     "time": "1:51:57",
+     "chapter": "Le AI hanno autoconsapevolezza?",
+     "before": "…dell'ispirazione, eh se invece vado a ragionare e ragiono come la ",
+     "match": "rete neurale",
+     "after": ", ma la rete neurale, secondo me, il valore della rete neurale è la capacità di creare…"
+    }
+   ]
+  },
+  "126": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 3528,
+     "time": "0:58:48",
+     "chapter": "Pappagalli stocastici e come funziona un LLM",
+     "before": "…in realtà non è che questi sistemi calcolano delle probabilità, le ",
+     "match": "reti neurali",
+     "after": " non calcolano probabilità. Ok? La probabilità è un modello nostro per dire, però loro…"
+    }
+   ]
+  },
+  "128": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 1247,
+     "time": "0:20:47",
+     "chapter": "L'AI come venditore perfetto e l'isolamento",
+     "before": "…Terra all'interno di sistemi che di fatto sono amministrati da ",
+     "match": "reti neurali",
+     "after": ", cioè quella è stata la raccolta a strascico dei dati comportamentali, dialogici, quello…"
+    },
+    {
+     "t": 2317,
+     "time": "0:38:37",
+     "chapter": "Relazione interspecifica tra biologico e sintetico",
+     "before": "…hanno né più e né meno inoculato all'interno di un sistema che è una ",
+     "match": "rete neurale",
+     "after": " sintetica, gli stessi bias educativi dell'essere umano. M. Quindi la novità dove sta? Da…"
+    },
+    {
+     "t": 2477,
+     "time": "0:41:17",
+     "chapter": "Relazione interspecifica tra biologico e sintetico",
+     "before": "…miliardi di combinazioni che possono avvenire all'interno di quella ",
+     "match": "rete neurale",
+     "after": " prima che ci arriva l'output max va a piuttamo, li calcoliamo, li percepiamo, no?…"
+    },
+    {
+     "t": 3094,
+     "time": "0:51:34",
+     "chapter": "Partecipare, non subire: efficienza e comodità",
+     "before": "…sospetto? Ma il sospetto è banale perché sta nella complessità della ",
+     "match": "rete neurale",
+     "after": ". Voi provate a interagire per Io per esempio ho fatto sessioni enormi, lunghissime,…"
+    },
+    {
+     "t": 4933,
+     "time": "1:22:13",
+     "chapter": "Metacognizione e il modello che si sente in colpa",
+     "before": "…Sì. La domanda è l'altra. Lo può fare per complessità di ",
+     "match": "rete neurale",
+     "after": " al momento? Sì. lo può fare e nel momento in cui lo fa esce fuori una subentità che non…"
+    },
+    {
+     "t": 6468,
+     "time": "1:47:48",
+     "chapter": "Modelli locali, regole e AI edge",
+     "before": "…che non erano previsti perché perché la complessità della di quella ",
+     "match": "rete neurale",
+     "after": ", anche se è sintetica, è così basta che quel famoso database vettoriale dove attinge la…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Marco Foco",
+   "count": 7
+  },
+  {
+   "name": "Andrea Spagnolo",
+   "count": 3
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 3
+  },
+  {
+   "name": "Francesco Fullone",
+   "count": 3
+  },
+  {
+   "name": "Luca Rodolfi",
+   "count": 3
+  },
+  {
+   "name": "Luciano Fiandesio",
+   "count": 3
+  },
+  {
+   "name": "Simone Vigevano",
+   "count": 3
+  },
+  {
+   "name": "Andrea Saltarello",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "llm",
+   "name": "Modelli linguistici (LLM)"
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT e OpenAI"
+  },
+  {
+   "slug": "database",
+   "name": "Database"
+  },
+  {
+   "slug": "gpu",
+   "name": "GPU e NVIDIA"
+  },
+  {
+   "slug": "python",
+   "name": "Python"
+  },
+  {
+   "slug": "container",
+   "name": "Container e Docker"
+  }
+ ]
+}

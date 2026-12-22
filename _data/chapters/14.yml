@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazioni"
+- t: 151
+  time: "0:02:31"
+  title: "KubeCon, crescita ed edizioni"
+- t: 593
+  time: "0:09:53"
+  title: "Platform engineering, DevOps e Open Source"
+- t: 1241
+  time: "0:20:41"
+  title: "Sui business che sfruttano l'Open Source"
+- t: 1496
+  time: "0:24:56"
+  title: "Breve storia di Kubernetes e l'Orchestrators war"
+- t: 2160
+  time: "0:36:00"
+  title: "Performance di Kubernetes vs bare metal"
+- t: 2646
+  time: "0:44:06"
+  title: "Dalla chat: 900 cluster e Cluster API"
+- t: 2910
+  time: "0:48:30"
+  title: "Estendibilità: il vantaggio di Kubernetes"
+- t: 3330
+  time: "0:55:30"
+  title: "Come scegliere i plugin Kubernetes?"
+- t: 3836
+  time: "1:03:56"
+  title: "Architetture cloud native distribuite: pro e contro"
+- t: 4291
+  time: "1:11:31"
+  title: "Storage e database su Kubernetes"
+- t: 5131
+  time: "1:25:31"
+  title: "Gli stand italiani al KubeCon"
+- t: 5352
+  time: "1:29:12"
+  title: "I party intorno alla conferenza"
+- t: 5655
+  time: "1:34:15"
+  title: "Considerazioni finali"
+- t: 6098
+  time: "1:41:38"
+  title: "Saluti"

@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazioni"
+- t: 232
+  time: "0:03:52"
+  title: "Il mondo AWS visto dal Summit"
+- t: 445
+  time: "0:07:25"
+  title: "Complessità e competenze nel cloud"
+- t: 1278
+  time: "0:21:18"
+  title: "I costi e il valore del cloud"
+- t: 1911
+  time: "0:31:51"
+  title: "Il lock-in sui servizi cloud"
+- t: 2310
+  time: "0:38:30"
+  title: "Costi variabili e scelte di architettura"
+- t: 2865
+  time: "0:47:45"
+  title: "Al Summit: Red Hat, IBM e OpenShift"
+- t: 3218
+  time: "0:53:38"
+  title: "Sorgenti di Red Hat e licenze open source"
+- t: 4163
+  time: "1:09:23"
+  title: "ARM nel cloud"
+- t: 5065
+  time: "1:24:25"
+  title: "Dal Summit: networking e Leapp"
+- t: 5412
+  time: "1:30:12"
+  title: "AWS fra cinque anni: serverless ed edge"
+- t: 5738
+  time: "1:35:38"
+  title: "AI generativa e Copilot"
+- t: 6535
+  time: "1:48:55"
+  title: "AWS DeepRacer"
+- t: 6871
+  time: "1:54:31"
+  title: "Il cloud fra 5-10 anni e l'Europa"
+- t: 7466
+  time: "2:04:26"
+  title: "Saluti"

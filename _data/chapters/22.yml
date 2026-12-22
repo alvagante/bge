@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazioni"
+- t: 133
+  time: "0:02:13"
+  title: "L'evento KCD Italy 2023"
+- t: 437
+  time: "0:07:17"
+  title: "La maturità di Kubernetes"
+- t: 570
+  time: "0:09:30"
+  title: "La selezione dei talk e la community italiana"
+- t: 824
+  time: "0:13:44"
+  title: "Il talk di Martino: i costi di Kubernetes"
+- t: 1315
+  time: "0:21:55"
+  title: "Tendenze emergenti"
+- t: 1703
+  time: "0:28:23"
+  title: "Costi del cloud: esperienze e risorse da spegnere"
+- t: 2189
+  time: "0:36:29"
+  title: "La scelta di linguaggi e framework"
+- t: 2562
+  time: "0:42:42"
+  title: "Gli speaker stranieri al KCD Italy"
+- t: 2848
+  time: "0:47:28"
+  title: "I talk preferiti: Postgres su Kubernetes"
+- t: 3220
+  time: "0:53:40"
+  title: "Kubernetes per gestire ogni oggetto IT"
+- t: 3702
+  time: "1:01:42"
+  title: "Talk su gender gap, community, operator, SBOM e telemetria"
+- t: 4443
+  time: "1:14:03"
+  title: "Sui costi della conferenza"
+- t: 4745
+  time: "1:19:05"
+  title: "Socialità e partecipazione alle community"
+- t: 5506
+  time: "1:31:46"
+  title: "Ultime note, nuove idee e saluti"

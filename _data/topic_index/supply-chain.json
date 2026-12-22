@@ -1,0 +1,340 @@
+{
+ "name": "Supply chain, SBOM e vulnerabilità",
+ "area": "Sicurezza",
+ "dedicated": 2,
+ "others": 8,
+ "episodes": {
+  "32": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 8757,
+     "time": "2:25:57",
+     "chapter": "Infrastruttura, SBOM e supply chain",
+     "before": "…su tutti tutte le applicazioni tutti Esatto E aggiungerei senza uno ",
+     "match": "sbom",
+     "after": " a questo punto senza uno sbom cos'è software Bill of materials è una nuova B cioè non è…"
+    },
+    {
+     "t": 8921,
+     "time": "2:28:41",
+     "chapter": "Infrastruttura, SBOM e supply chain",
+     "before": "…gestite la sicurezza del software in fase di sviluppo cioè quello lo ",
+     "match": "sbom",
+     "after": " Come minchia l'ho chiamato Ale adesso mi sfugge che è un aspetto no che il gestire la…"
+    }
+   ]
+  },
+  "34": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 3990,
+     "time": "1:06:30",
+     "chapter": "DevSecOpsDay: SBOM e supply chain",
+     "before": "…abbiamo visto come come speaker e tendenze della sicurezza adesso ",
+     "match": "sbom",
+     "after": " ormai è St ragazzi sbom 2 anni fa non esisteva non esisteva neanche la parola quasi non…"
+    },
+    {
+     "t": 5483,
+     "time": "1:31:23",
+     "chapter": "La sicurezza nel lavoro di tutti i giorni",
+     "before": "…che consentono di analizzare il proprio codice nei confronti delle ",
+     "match": "cve",
+     "after": " più comuni quelle del database presente su internet e quindi da quel punto di vista…"
+    }
+   ]
+  },
+  "43": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 272,
+     "time": "0:04:32",
+     "chapter": "Il 2023: supply chain e la CVE di ActiveMQ in Alfresco",
+     "before": "…l'argomento più ricorrente di tutto l'anno è stato ovviamente la ",
+     "match": "supply chain",
+     "after": " Attack ed è una cosa che alla fine all'inizio era una roba di cui non si era mai parlato…"
+    },
+    {
+     "t": 560,
+     "time": "0:09:20",
+     "chapter": "Il 2023: supply chain e la CVE di ActiveMQ in Alfresco",
+     "before": "…ho capito Eh bello dai E quindi allora primo mega tema sicurezza ",
+     "match": "supply chain",
+     "after": " supply chain sbom che che però come come sempre non basta no si sta a coprire tutte le…"
+    },
+    {
+     "t": 996,
+     "time": "0:16:36",
+     "chapter": "Layoff, mercato del lavoro IT e stipendi",
+     "before": "…Ciao Come sai E dai Intanto Beh allora abbiamo parlato di suly Chain ",
+     "match": "sbom",
+     "after": " sicurezza un po' scenario generale Abbiamo parlato un po' di crypto tu cosa ci metti nel…"
+    }
+   ]
+  },
+  "64": {
+   "dedicated": true,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 1898,
+     "time": "0:31:38",
+     "chapter": "Quali lezioni? Log4j, SBOM e il caso xz",
+     "before": "…il futuro se ci pensate giusto per fare una citazione dopo il casino ",
+     "match": "log forj",
+     "after": " che è nulla rispetto a questo e si è creato tutto il mondo dello sbom e tutto quella…"
+    },
+    {
+     "t": 2081,
+     "time": "0:34:41",
+     "chapter": "Quali lezioni? Log4j, SBOM e il caso xz",
+     "before": "…misei più lento Perché Esatto cioè non perché Ah abbiamo imparato da ",
+     "match": "log 4j",
+     "after": " abbiamo imparato da shellshock abbiamo imparato da SSL bleed abbiamo imparato da ultime…"
+    }
+   ]
+  },
+  "82": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1407,
+     "time": "0:23:27",
+     "chapter": "Timbri e burocrazia: il rischio dell'adempimento",
+     "before": "…for ha l'obbligo per determinate tipologie di aziende per la ",
+     "match": "supply chain",
+     "after": " di di essere sempre operativi non puoi più permetterti di non essere operativo Cioè In…"
+    },
+    {
+     "t": 2506,
+     "time": "0:41:46",
+     "chapter": "Supply chain, fornitori e partite IVA",
+     "before": "…con N2 perché perché qualcuno si è reso conto che l'attacco alla ",
+     "match": "supply chain",
+     "after": " oggi è la norma E allora io mi sono trovato eh l'altro giorno ad andare a parlare di Nis…"
+    },
+    {
+     "t": 3218,
+     "time": "0:53:38",
+     "chapter": "Supply chain, fornitori e partite IVA",
+     "before": "…io a Nis 2 sono sottoposto a niss 2 perché io faccio parte della ",
+     "match": "supply chain",
+     "after": " di un'azienda sottoposta a n 2 e quindi cambia completamente la logica Ok devo avere La…"
+    }
+   ]
+  },
+  "92": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 1055,
+     "time": "0:17:35",
+     "chapter": "Sai, il nuovo progetto di Alessandro Franceschi",
+     "before": "…avere qualsiasi probabilità cioè uno dei comandi che puoi lanciare è ",
+     "match": "sbom",
+     "after": " che potrai lanciare cioè tu ottieni lo sbom del tuo software ottenendo, interrogando,…"
+    }
+   ]
+  },
+  "97": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 408,
+     "time": "0:06:48",
+     "chapter": "Lo scenario attuale: superficie d'attacco e supply chain",
+     "before": "…manager, quanto registro di pacchetti, la sua settimana scorsa. ",
+     "match": "Supply chain",
+     "after": " è un tema che oramai viene discusso in tutte le salse. L'utage degli aeroporti di questo…"
+    },
+    {
+     "t": 620,
+     "time": "0:10:20",
+     "chapter": "Lo scenario attuale: superficie d'attacco e supply chain",
+     "before": "…modulo che dova fare una semplice funzione. Quindi tutto il tema ",
+     "match": "supply chain",
+     "after": " è molto attuale, di nuovo non deve essere la scusa però per dire colpa dell'open source…"
+    },
+    {
+     "t": 1365,
+     "time": "0:22:45",
+     "chapter": "Shadow IT, codice dell'AI, autenticazione",
+     "before": "…Ehm altre cose che hai cit Allora, hai citato il problema su vabbè ",
+     "match": "supply chain",
+     "after": " di NPM recente e il casino con gli aeroporti com'era la situazione lì? Il casino per gli…"
+    },
+    {
+     "t": 5365,
+     "time": "1:29:25",
+     "chapter": "AI, lavoro in security e futuro",
+     "before": "…prima, però con Lord for J è venuto fuori tutto il cinema della ",
+     "match": "supply chain",
+     "after": ", lo sbom e tutt'altro e hai prompt e injection e poi didattiche a cui accedi, quelle che…"
+    }
+   ]
+  },
+  "99": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2421,
+     "time": "0:40:21",
+     "chapter": "Un caso pratico: generare metadati con agenti",
+     "before": "…se sta funzionando, vedere i file di configurazione e vai vedere lo ",
+     "match": "sbom",
+     "after": " di questa cosa. Vabbè, è una cosa piuttosto complessa. Per questa cosa io ho bisogno dei…"
+    },
+    {
+     "t": 2632,
+     "time": "0:43:52",
+     "chapter": "Un caso pratico: generare metadati con agenti",
+     "before": "…sta correttamente funzionando, ti mh ti fa quello è il mio sogno, lo ",
+     "match": "sbom",
+     "after": ", fai sai sbom ready e lui genera magicamente non so come allora specie di di anzi un…"
+    }
+   ]
+  },
+  "112": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 537,
+     "time": "0:08:57",
+     "chapter": "Dark AI e le quattro famiglie",
+     "before": "…quindi qui entriamo in un mondo veramente pesante tanto quanto nella ",
+     "match": "supply chain",
+     "after": " del criminale perché ci ha dato un'opportunità, ci ha dato un parter, una nuova…"
+    },
+    {
+     "t": 4204,
+     "time": "1:10:04",
+     "chapter": "Accesso fisico, perimetro e NIS 2",
+     "before": "…quello ormai non si può più fare. Sì, però restermeno stare dietro i ",
+     "match": "CVE",
+     "after": ", allora ce la fatta stare dietro tutti i CVE che vengono fuori e peciarli velocemente…"
+    }
+   ]
+  },
+  "120": {
+   "dedicated": true,
+   "mentions": 14,
+   "moments": [
+    {
+     "t": 537,
+     "time": "0:08:57",
+     "chapter": "PHP2Shell: cos'è, PHP Foundation e risorse limitate",
+     "before": "…Ehm quello che è emerso sono emersi alcuni bug, tra cui questi due ",
+     "match": "CVE",
+     "after": ", e che però non si riusciva a riprodurre da zero. Nel senso, il tema dei CVE è che se tu…"
+    },
+    {
+     "t": 755,
+     "time": "0:12:35",
+     "chapter": "PHP2Shell: cos'è, PHP Foundation e risorse limitate",
+     "before": "…parte c'è il mondo node che è nella stessa situazione con due ",
+     "match": "CVE",
+     "after": " critiche che stanno correndo da che si chiamano allo stesso modo, no? Node to shell,…"
+    },
+    {
+     "t": 860,
+     "time": "0:14:20",
+     "chapter": "Mitigazione di PHP2Shell, sistemi legacy e Cloudflare",
+     "before": "…per intenderci, e una quella la dovresti togliere che è la seconda ",
+     "match": "cve",
+     "after": ". E la prima è che devi abbassare di molto il limite massimo di upload a file. Perché?…"
+    },
+    {
+     "t": 1667,
+     "time": "0:27:47",
+     "chapter": "Node2Shell: l'altra vulnerabilità critica",
+     "before": "…tra l'altro, Nod, da ha problemi di, come dire, eh, attacchi alla ",
+     "match": "supply chain",
+     "after": " incredibilmente peggiori, insomma, no, come credo eh potete confermarmi. Vabbè, quindi…"
+    },
+    {
+     "t": 1934,
+     "time": "0:32:14",
+     "chapter": "Node2Shell: l'altra vulnerabilità critica",
+     "before": "…Ora torniamo a ai CBA di Nodes tol e PHP to Shell e a tutti quei ",
+     "match": "CVE",
+     "after": " che stanno saltando fuori come funghi comunque perché è un periodo particolarmente…"
+    },
+    {
+     "t": 2065,
+     "time": "0:34:25",
+     "chapter": "L'onda d'urto dei CVE 2026 e IA tra attaccanti e difensori",
+     "before": "…intanto può sta, come vedete, io ho condiviso questa statistiche sui ",
+     "match": "CVE",
+     "after": " e, come vedete, insomma, c'è veramente una crescita esponenziale nell'ultimo anno, gli…"
+    },
+    {
+     "t": 2482,
+     "time": "0:41:22",
+     "chapter": "L'onda d'urto dei CVE 2026 e IA tra attaccanti e difensori",
+     "before": "…se beh, sì, però potresti fare il contrario, cioè se ti arriva la ",
+     "match": "CVE",
+     "after": " la fai controllare all'intelligenza artificiale Intanto sì, però però la responsabilità…"
+    },
+    {
+     "t": 4699,
+     "time": "1:18:19",
+     "chapter": "Buona Fede: segnalare vulnerabilità senza rischi legali",
+     "before": "…anche se a livello pubblico vai a dire \"Ho trovato questa ",
+     "match": "CVE",
+     "after": "\", ti becchi eh dai 5 ai 10 anni così. Beh, però ho trovato perché hai fatto un tentativo…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Antonio Liccardi",
+   "count": 2
+  },
+  {
+   "name": "Giovanni Toraldo",
+   "count": 2
+  },
+  {
+   "name": "Marco Foco",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "cybersecurity",
+   "name": "Cybersecurity"
+  },
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  },
+  {
+   "slug": "cloud-native",
+   "name": "Cloud native e CNCF"
+  },
+  {
+   "slug": "nis2",
+   "name": "NIS2 e DORA"
+  },
+  {
+   "slug": "container",
+   "name": "Container e Docker"
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT e OpenAI"
+  }
+ ]
+}

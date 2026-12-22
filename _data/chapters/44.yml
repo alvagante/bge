@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro"
+- t: 135
+  time: "0:02:15"
+  title: "Filippo Rigoni: dai data center all'Austria"
+- t: 347
+  time: "0:05:47"
+  title: "Il quantum computer in un rack: la trappola di ioni"
+- t: 704
+  time: "0:11:44"
+  title: "Quantum nel 2024: biomedica, cybersecurity e crittografia"
+- t: 1369
+  time: "0:22:49"
+  title: "Standard e regole per il quantum computing"
+- t: 1629
+  time: "0:27:09"
+  title: "Qubit, correzione degli errori ed Europa"
+- t: 2092
+  time: "0:34:52"
+  title: "Come si programma un computer quantistico"
+- t: 2580
+  time: "0:43:00"
+  title: "Il quantum in Italia: ha senso partecipare?"
+- t: 3045
+  time: "0:50:45"
+  title: "Apple Vision Pro e realtà virtuale"
+- t: 3849
+  time: "1:04:09"
+  title: "Bot e finti clienti creati dall'IA"
+- t: 4269
+  time: "1:11:09"
+  title: "LLM e codice: come cambierà il lavoro nel 2024"
+- t: 4970
+  time: "1:22:50"
+  title: "IA, junior e mercato del lavoro IT"
+- t: 5971
+  time: "1:39:31"
+  title: "Big data, platform engineering e il ruolo del sistemista"
+- t: 6723
+  time: "1:52:03"
+  title: "Linux sul desktop, Steam Deck e WSL"
+- t: 6974
+  time: "1:56:14"
+  title: "Saluti"

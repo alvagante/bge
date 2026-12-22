@@ -1,0 +1,338 @@
+{
+ "name": "Rust",
+ "area": "Software",
+ "dedicated": 0,
+ "others": 9,
+ "episodes": {
+  "32": {
+   "dedicated": false,
+   "mentions": 44,
+   "moments": [
+    {
+     "t": 1214,
+     "time": "0:20:14",
+     "chapter": "I linguaggi più pagati: remoto e Stack Overflow",
+     "before": "…punto di vista nel senso come System programming è grande assente a ",
+     "match": "Rust",
+     "after": " finora è vero Sì perché tanti parlano di Rust non so quanti abbiano progetti seri in…"
+    },
+    {
+     "t": 5297,
+     "time": "1:28:17",
+     "chapter": "La bomba: Rust, community e Foundation",
+     "before": "…importanti Ma infatti inizierei con le bombe qua perché vai bomba ",
+     "match": "Rust",
+     "after": " cacata Allora Rust Prima parlavamo della comunità rumorosa Rust effettivamente è una…"
+    },
+    {
+     "t": 7594,
+     "time": "2:06:34",
+     "chapter": "Linguaggi esotici: Zig, Mojo, Svelte, Flutter",
+     "before": "…genera dei tipi ti genera delle cose molto carino Cosa ne pensi di ",
+     "match": "Rust",
+     "after": " Rust ne stavo tirato la bomba Prima no teoricamente Rust è un linguaggio molto bello non…"
+    },
+    {
+     "t": 8254,
+     "time": "2:17:34",
+     "chapter": "Linguaggi esotici: Zig, Mojo, Svelte, Flutter",
+     "before": "…pagata su questo progetto però è un progetto che il creatore di ",
+     "match": "Rust",
+     "after": " ha detto questo è il linguaggio che mi sarebbe piaciuto scrivere Ammazza Ma scusa Ball…"
+    }
+   ]
+  },
+  "53": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 5301,
+     "time": "1:28:21",
+     "chapter": "eBPF contro WebAssembly, e la storia dei container",
+     "before": "…se vuoi applicare dei filtri tuoi infatti ho fatto un filtro in in ",
+     "match": "Rust",
+     "after": " lo scrivi e lo metti nella Chain e viene deploy dentro web assembly quindi Eny ti ti…"
+    },
+    {
+     "t": 5411,
+     "time": "1:30:11",
+     "chapter": "eBPF contro WebAssembly, e la storia dei container",
+     "before": "…in diversi linguaggi in web assembly viene compilato tipo da ",
+     "match": "Rust",
+     "after": " da Java Script se se non sbaglio e gira su un V8 un Engine V8 Infatti tipo S si chiama è…"
+    },
+    {
+     "t": 5568,
+     "time": "1:32:48",
+     "chapter": "eBPF contro WebAssembly, e la storia dei container",
+     "before": "…per wasm dove puoi compilare come target cio se c'hai un progetto ",
+     "match": "Rust",
+     "after": " o GO Lo compili col target wasm no così il l'artifice di essere un binario per Linux per…"
+    }
+   ]
+  },
+  "68": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 1896,
+     "time": "0:31:36",
+     "chapter": "I framework: Spring, Quarkus e gli altri",
+     "before": "…anche un limite perché alla fine i linguaggi più recenti tipo ",
+     "match": "Rust",
+     "after": " golang Legacy che si portano dietro e quindi riescono a essere più più coerenti più…"
+    },
+    {
+     "t": 3021,
+     "time": "0:50:21",
+     "chapter": "Performance e benchmark",
+     "before": "…Java è sicuramente più lento sul di rispetto a C c+ Plus sul e ",
+     "match": "Rust",
+     "after": " ora più di recente Sulla Sulle esecuzioni successive quando ormai ha allocato gli…"
+    },
+    {
+     "t": 4355,
+     "time": "1:12:35",
+     "chapter": "Programmare in Java: divertimento, tool e diffusione",
+     "before": "…l'età Cerco ancora di di imparare qualcosa di nuovo Ecco e Go e ",
+     "match": "Rust",
+     "after": " sono nel mirino Però diciamo che la stratificazione di Java ogni tanto si fa sentire…"
+    },
+    {
+     "t": 5510,
+     "time": "1:31:50",
+     "chapter": "Il futuro di Java e dei linguaggi",
+     "before": "…non credo non vedo una Price una banca che si mette a sviluppare il ",
+     "match": "Rust",
+     "after": " cioè la vedo molto no cioè non credo No però ecco dall'altra parte faccio un passo…"
+    },
+    {
+     "t": 5829,
+     "time": "1:37:09",
+     "chapter": "Efficienza energetica, Java e IA",
+     "before": "…tantissimo m eh Per esempio c'è un 33% mi sembra che eh C sia 1 ",
+     "match": "Rust",
+     "after": " sia 1,03 e c+ Plus mi sembra che vada già sopra non mi ricordo se il 30% o o il 15%…"
+    }
+   ]
+  },
+  "107": {
+   "dedicated": false,
+   "mentions": 17,
+   "moments": [
+    {
+     "t": 987,
+     "time": "0:16:27",
+     "chapter": "Token bruciati e costi: da Claude a Kimi",
+     "before": "…va bene, poi li hanno scritti nel frattempo qualcuno l'ha scritto il ",
+     "match": "Rust",
+     "after": ", una cosa si fa la stessa cosa, quindi non è che ci vuole chissà quanto a scriverlo che…"
+    },
+    {
+     "t": 3214,
+     "time": "0:53:34",
+     "chapter": "Use case: standard o fiammata?",
+     "before": "…nel giro di una settimana è uscito una stessa versione scritta in ",
+     "match": "Rust",
+     "after": " che che è più veloce ne è uscita un'altra che fa delle cose leggermente, quindi…"
+    },
+    {
+     "t": 3658,
+     "time": "1:00:58",
+     "chapter": "Come si scrive codice oggi: vibe coding e costi",
+     "before": "…con Cloud Code nuovo, no? Abbiamo fatto Allora, intanto è fatto in ",
+     "match": "Rust",
+     "after": ", cioè è un compilatore sì, ma è fatto in Rust, quindi non possono dire che ha copiato il…"
+    },
+    {
+     "t": 3800,
+     "time": "1:03:20",
+     "chapter": "Come si scrive codice oggi: vibe coding e costi",
+     "before": "…comunque meno, no? Chi è che te lo fa per 20k? un compilatore no in ",
+     "match": "Rust",
+     "after": ", però non non è neanche chiunque ha l'idea di f qualcosa e con 100 K, cioè con 100 basta…"
+    },
+    {
+     "t": 4116,
+     "time": "1:08:36",
+     "chapter": "Come si scrive codice oggi: vibe coding e costi",
+     "before": "…tanto dai no costa a parte i €20.000 per fare il compilatore C in ",
+     "match": "Rust",
+     "after": ". Ma dico io il mio caso personale di un centinaio di dollari spesi in Kiro per fare la…"
+    },
+    {
+     "t": 4388,
+     "time": "1:13:08",
+     "chapter": "SaaS Apocalypse e valore del software",
+     "before": "…sì, riscriverli ora diventa più facile, vedi? rifan tutto in ",
+     "match": "rust",
+     "after": ", la qualsiasi la rifanno in rust e farla prima a mano sarebbe, cioè fare un porting a…"
+    },
+    {
+     "t": 5480,
+     "time": "1:31:20",
+     "chapter": "Futuro del codice, Rust e LLM locali",
+     "before": "…genere, quindi non mi stupirei a un certo punto, per esempio, il ",
+     "match": "Rust",
+     "after": ", il Rust è piuttosto difficile da programmare, no? Ma non perché è difficile, cioè io…"
+    }
+   ]
+  },
+  "114": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 5423,
+     "time": "1:30:23",
+     "chapter": "Domande dalla chat",
+     "before": "…Due giorni dopo un altro ha detto: \"Guarda, ho fatto colibr ma in ",
+     "match": "Rust",
+     "after": ". Perfetto. Un altro mi ha detto: \"Ho fatto colibrì con questo modello qui, ho fatto…"
+    },
+    {
+     "t": 6837,
+     "time": "1:53:57",
+     "chapter": "Vincenzo si racconta: errori, community e Rust",
+     "before": "…come perché, per esempio, ti hanno proposto di riscrivere un ",
+     "match": "rust",
+     "after": " e tu non hai voluto sapere. Assolutamente no. Ma non ha Ma sai, ehm, Rassa è un…"
+    }
+   ]
+  },
+  "117": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4185,
+     "time": "1:09:45",
+     "chapter": "MCP scritto dall'AI, infrastruttura e competenze",
+     "before": "…appici \"Ah, ma questa cosa non è efficiente, eh, la scrivo tutta in ",
+     "match": "Rust",
+     "after": ", eh, ah, questa cosa non è efficiente, la faccio fare in C++, no? E un tempo avevi…"
+    }
+   ]
+  },
+  "120": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 5441,
+     "time": "1:30:41",
+     "chapter": "Scrivere codice con l'IA e l'AGI già raggiunta",
+     "before": "…Ah, PHP è morto. Poi Giango, Ruby e quant'altro. 2027. Adesso c'è ",
+     "match": "Rust",
+     "after": ". Adesso adesso fanno tutto con Rust. Sì, che ancora non ho provato, ma fanno tutto con…"
+    }
+   ]
+  },
+  "122": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 4474,
+     "time": "1:14:34",
+     "chapter": "La community, il codice in C e le quantizzazioni",
+     "before": "…la prima cosa che ci chiesero era se volevamo trasportare tutto il ",
+     "match": "Rust",
+     "after": " è stato un categorico No, perché nonostante sì potevamo risparmiare in memoria quello…"
+    }
+   ]
+  },
+  "124": {
+   "dedicated": false,
+   "mentions": 16,
+   "moments": [
+    {
+     "t": 3930,
+     "time": "1:05:30",
+     "chapter": "Demo di TokenSave",
+     "before": "…triggerare una chiamata token save. Intanto l'hai fatto in in ",
+     "match": "Rust",
+     "after": ". M Sì. Perché Rust non altri linguaggi? Tipo boh, Go o altri anche come dire più eh…"
+    },
+    {
+     "t": 4358,
+     "time": "1:12:38",
+     "chapter": "Demo di KiroGraph",
+     "before": "…vabbè, Chirograf è fatto in Typescript, eh ha dei dei pezzi fatti in ",
+     "match": "Rust",
+     "after": " che sono eh però relativi a parti che devono essere più veloci. Eh perché è fatto così?…"
+    },
+    {
+     "t": 5104,
+     "time": "1:25:04",
+     "chapter": "Demo di KiroGraph",
+     "before": "…stavo dicendo. Alcuni pezzi li ho spostati volontariamente adesso su ",
+     "match": "Rust",
+     "after": " perché sì, tipo ehm il parsing, ok? Perché lì sì ci guadagni tantissimo, altri pezzi non…"
+    },
+    {
+     "t": 6652,
+     "time": "1:50:52",
+     "chapter": "Saluti, inviti finali e collaboratori open source",
+     "before": "…Save e che usi Token Save così o perché è più veloce, perché il ",
+     "match": "Rust",
+     "after": ", perché si fida di più della community che c'è dietro, cioè i motivi possono essere…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Cosimo Streppone",
+   "count": 2
+  },
+  {
+   "name": "Francesco Fullone",
+   "count": 2
+  },
+  {
+   "name": "Luciano Fiandesio",
+   "count": 2
+  },
+  {
+   "name": "Marco Foco",
+   "count": 2
+  },
+  {
+   "name": "Michele Sciabarrà",
+   "count": 2
+  },
+  {
+   "name": "Vincenzo Fornaro",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "claude",
+   "name": "Claude e Anthropic"
+  },
+  {
+   "slug": "llm",
+   "name": "Modelli linguistici (LLM)"
+  },
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  },
+  {
+   "slug": "agenti-ai",
+   "name": "Agenti IA"
+  },
+  {
+   "slug": "php",
+   "name": "PHP e WordPress"
+  },
+  {
+   "slug": "gpu",
+   "name": "GPU e NVIDIA"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazioni degli ospiti"
+- t: 260
+  time: "0:04:20"
+  title: "Le professioni nel mondo della sicurezza"
+- t: 742
+  time: "0:12:22"
+  title: "Le competenze di base per iniziare"
+- t: 1473
+  time: "0:24:33"
+  title: "Passione, professionalità e improvvisati"
+- t: 1855
+  time: "0:30:55"
+  title: "Cosa serve studiare oggi: cloud e nuove competenze"
+- t: 2155
+  time: "0:35:55"
+  title: "Passione, CTF e metodologia nel lavoro"
+- t: 2468
+  time: "0:41:08"
+  title: "Intelligenza artificiale, WormGPT e rischi"
+- t: 3331
+  time: "0:55:31"
+  title: "Cosa studiare: basi e certificazioni"
+- t: 3911
+  time: "1:05:11"
+  title: "Associazioni, eventi e community"
+- t: 4675
+  time: "1:17:55"
+  title: "Firewall, vendor e competenze"
+- t: 4954
+  time: "1:22:34"
+  title: "Difendere la media azienda: phishing e buone pratiche"
+- t: 5932
+  time: "1:38:52"
+  title: "Le specializzazioni più richieste e i SOC"
+- t: 6284
+  time: "1:44:44"
+  title: "Strumenti per micro aziende e professionisti"
+- t: 7173
+  time: "1:59:33"
+  title: "Considerazioni finali e saluti"

@@ -1,0 +1,208 @@
+{
+ "name": "NIS2 e DORA",
+ "area": "Sicurezza",
+ "dedicated": 1,
+ "others": 3,
+ "episodes": {
+  "69": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 2185,
+     "time": "0:36:25",
+     "chapter": "NIS2, decriptazione e anonimato con Tor",
+     "before": "…ma da questo mese che poi vero che entra a marzo ma abbiamo la ",
+     "match": "Nis 2",
+     "after": " che se qualcuno ne sa qualcosa sono capperi Amari A partire dagli amministratori…"
+    },
+    {
+     "t": 2305,
+     "time": "0:38:25",
+     "chapter": "NIS2, decriptazione e anonimato con Tor",
+     "before": "…che GL ha detto guarda proprio ieri parlavo con un Prospect no di ",
+     "match": "Nis 2",
+     "after": " tanto tu ti occupi di security detto no aspetta prima iniziamo a parlare di processi e…"
+    },
+    {
+     "t": 2629,
+     "time": "0:43:49",
+     "chapter": "Non solo ransomware: manuali e attivismo",
+     "before": "…un attimino cioè nel senso 20 minuti siamo arrivati anche fino alla ",
+     "match": "Nis 2",
+     "after": " Ma perché ovviamente sono delle Trend Union che ti portano no Certo ci mancherebbe però…"
+    },
+    {
+     "t": 5997,
+     "time": "1:39:57",
+     "chapter": "Sanità, NIS2, fattore umano e password manager",
+     "before": "…blowing è un pochino che è stata avviata ok e adesso siamo con la ",
+     "match": "Nis 2",
+     "after": " e ancora dobbiamo finire con la gdpr Apro Apro una piccola parentesi perché io come…"
+    }
+   ]
+  },
+  "76": {
+   "dedicated": false,
+   "mentions": 15,
+   "moments": [
+    {
+     "t": 1121,
+     "time": "0:18:41",
+     "chapter": "NIS2: compliance e confusione normativa",
+     "before": "…insomma in un minuto quello che è quindi si è detto si è parlato di ",
+     "match": "Nis 2",
+     "after": " soprattutto nella parte della nella giornata del business e credo che n 2 sta diventando…"
+    },
+    {
+     "t": 1541,
+     "time": "0:25:41",
+     "chapter": "NIS2: compliance e confusione normativa",
+     "before": "…tutto quasi tutto il budget per per acquistare prodotto quando Eh la ",
+     "match": "Nis 2",
+     "after": " non è prodotto usa i prodotti usa i prodotti usa dei prodotti ma non è di per sé…"
+    },
+    {
+     "t": 1959,
+     "time": "0:32:39",
+     "chapter": "Articolo 23, comma 22 e DORA",
+     "before": "…ma quello che ti chiede il Dora in realtà è molto compatibile con la ",
+     "match": "Nis 2",
+     "after": " La La Dora è Scusate magari faccio Scusate ma perché noi siamo qui stiamo facciamo ci…"
+    },
+    {
+     "t": 2203,
+     "time": "0:36:43",
+     "chapter": "Articolo 23, comma 22 e DORA",
+     "before": "…o impresa importante E cioè un impresa grande diciamo e nel ",
+     "match": "Nis 2",
+     "after": " un po' esiste questa cosa lo stesso che la divisione fra l'impresa critica e l'impresa…"
+    },
+    {
+     "t": 3809,
+     "time": "1:03:29",
+     "chapter": "Come è cambiato il lavoro di chi fa sicurezza",
+     "before": "…mia è responsabilità è quella del cliente può darsi che la ",
+     "match": "nis2",
+     "after": " abbia un pochino rivoluzionato questa cosa perché mi sembra che adesso anche il…"
+    }
+   ]
+  },
+  "82": {
+   "dedicated": true,
+   "mentions": 34,
+   "moments": [
+    {
+     "t": 138,
+     "time": "0:02:18",
+     "chapter": "Intro e presentazioni: Legolas e il Digital Security Festival",
+     "before": "…82 della Brigata di gck estinti finalmente parliamo della Ferata ",
+     "match": "Nis 2",
+     "after": " Croce delizia credo per parecchia gente e che probabilmente riguarda molte più persone…"
+    },
+    {
+     "t": 627,
+     "time": "0:10:27",
+     "chapter": "Cos'è la NIS2: resilienza, non informatica",
+     "before": "…per come dire e Pietro stavi iniziando la introduzione adesso ",
+     "match": "Nis 2",
+     "after": " a uno che non sa niente di Nis 2 Che cos'è Oh allora purtroppo io devo dire che Ruberò…"
+    },
+    {
+     "t": 830,
+     "time": "0:13:50",
+     "chapter": "Cos'è la NIS2: resilienza, non informatica",
+     "before": "…è affrontabile in questo modo non tutte affrontabile in questo modo ",
+     "match": "Nis 2",
+     "after": " ci prende in pieno da questo punto di vista perché mentre il gdpr si poneva il problema…"
+    },
+    {
+     "t": 1517,
+     "time": "0:25:17",
+     "chapter": "Timbri e burocrazia: il rischio dell'adempimento",
+     "before": "…per legge e sta qui un po' diciamolo siamo in Italia all'italiana la ",
+     "match": "nis2",
+     "after": " rischia di trasformare la Sicurezza Informatica che non è solo quello per semplificare…"
+    },
+    {
+     "t": 2373,
+     "time": "0:39:33",
+     "chapter": "Chi ci rientra: accountability, legge 231 e CdA",
+     "before": "…pubblici sparsi in chilometri enormi quindi un po' le accorpano la ",
+     "match": "Nis 2",
+     "after": " per strutture del genere così strategiche o per quello che può essere l'acqua ad esempio…"
+    },
+    {
+     "t": 4103,
+     "time": "1:08:23",
+     "chapter": "Chi è già a posto e il cloud: se il provider brucia",
+     "before": "…rientrare tranquillamente in una certificazione chiamiamola così ",
+     "match": "Nis 2",
+     "after": " perché gli strumenti ce li ha già perché rischio informatico gdpr privacy Cioè ha già…"
+    },
+    {
+     "t": 4375,
+     "time": "1:12:55",
+     "chapter": "Chi è già a posto e il cloud: se il provider brucia",
+     "before": "…sempre da non da legale o da White hat Ma che si capisca che la ",
+     "match": "Nis 2",
+     "after": " non introduce cose cioè non introduce cose nuove nella tua azienda molto probabilmente…"
+    },
+    {
+     "t": 5382,
+     "time": "1:29:42",
+     "chapter": "Domande dalla chat: DoS, SLA e sindaci revisori",
+     "before": "…ci siamo benissimo domanda fondamentale Entro quando le aziende di ",
+     "match": "Nis 2",
+     "after": " non di Nis di Nis 2 devono registrarsi al database di ACN risposta l'8 di febbraio…"
+    }
+   ]
+  },
+  "97": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3395,
+     "time": "0:56:35",
+     "chapter": "NIS 2 e DORA",
+     "before": "…permette di rispondere. Ma senti, ma sotto questo punto di vista con ",
+     "match": "NIS 2",
+     "after": " è cambiato qualcosa, no? Con la responsabilizzazione dei sea level e quant'altro o in…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Domenico Martini",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "password",
+   "name": "Password e autenticazione"
+  },
+  {
+   "slug": "ransomware",
+   "name": "Ransomware"
+  },
+  {
+   "slug": "privacy",
+   "name": "Privacy e GDPR"
+  },
+  {
+   "slug": "cybersecurity",
+   "name": "Cybersecurity"
+  },
+  {
+   "slug": "criptovalute",
+   "name": "Criptovalute e blockchain"
+  },
+  {
+   "slug": "supply-chain",
+   "name": "Supply chain, SBOM e vulnerabilità"
+  }
+ ]
+}

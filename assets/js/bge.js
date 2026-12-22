@@ -7,6 +7,34 @@
     window.addEventListener('scroll', onScroll, { passive: true });
   }
 
+  // Player della puntata: parte dal minuto scelto con un capitolo o con #t=<secondi>.
+  // Se non è attivo (es. bloccato dal consenso cookie) i capitoli restano link a YouTube.
+  const player = document.querySelector('.detail-hero iframe.video');
+  const chapters = [...document.querySelectorAll('[data-chapter]')];
+  const playFrom = seconds => {
+    if (!player || !player.src.startsWith('https://www.youtube.com/embed/')) return false;
+    const url = new URL(player.src);
+    url.searchParams.set('start', seconds);
+    url.searchParams.set('autoplay', '1');
+    // replace() evita di aggiungere una voce alla cronologia a ogni salto
+    player.contentWindow.location.replace(url.href);
+    chapters.forEach(c => c.removeAttribute('aria-current'));
+    const current = chapters.filter(c => Number(c.dataset.chapter) <= seconds).pop();
+    if (current) current.setAttribute('aria-current', 'true');
+    player.closest('.video-frame').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    return true;
+  };
+  chapters.forEach(link => link.addEventListener('click', e => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    if (playFrom(Number(link.dataset.chapter))) e.preventDefault();
+  }));
+  const playFromHash = () => {
+    const match = location.hash.match(/^#t=(\d+)$/);
+    if (match) playFrom(Number(match[1]));
+  };
+  playFromHash();
+  window.addEventListener('hashchange', playFromHash);
+
   // Filtro testuale per le liste (episodi, geek)
   const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 

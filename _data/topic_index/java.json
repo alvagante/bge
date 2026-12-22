@@ -1,0 +1,954 @@
+{
+ "name": "Java e JVM",
+ "area": "Software",
+ "dedicated": 1,
+ "others": 24,
+ "episodes": {
+  "8": {
+   "dedicated": false,
+   "mentions": 41,
+   "moments": [
+    {
+     "t": 2632,
+     "time": "0:43:52",
+     "chapter": "Evoluzione delle architetture software",
+     "before": "…detto, eh sistemi ad oggetti, quindi i vari eh Smalltalk, C++, ",
+     "match": "Java",
+     "after": ", eccetera. E quindi con eh classi, con oggetti e chi più ne ha più ne metta, quindi lì…"
+    },
+    {
+     "t": 2752,
+     "time": "0:45:52",
+     "chapter": "Evoluzione delle architetture software",
+     "before": "…ed esperienze, io ho iniziato a lavorare nel 2001 ehm si parlava di ",
+     "match": "Java",
+     "after": " 1.2, ehm ehm ho iniziato come sviluppatore Java e e praticamente inizialmente ehm si…"
+    },
+    {
+     "t": 3171,
+     "time": "0:52:51",
+     "chapter": "Java, JVM e linguaggi di scripting",
+     "before": "…di vista, quindi eh io ho visto una parte forse un po' prima di ",
+     "match": "Java",
+     "after": " eh, perché nel 2001 avevo praticamente finito di lavorare in Java eh e il ho visto da…"
+    },
+    {
+     "t": 3418,
+     "time": "0:56:58",
+     "chapter": "Java, JVM e linguaggi di scripting",
+     "before": "…era fatto client server, applet sul sul client e server scritto in ",
+     "match": "Java",
+     "after": " pure quello, quindi una roba eh Diciamo che è un'evoluzione che oramai è assodata,…"
+    },
+    {
+     "t": 4260,
+     "time": "1:11:00",
+     "chapter": "Carriera da programmatore: da dove iniziare",
+     "before": "…linguaggio non ho mai avuto problemi. Pascal a C, a C++, C++ a ",
+     "match": "Java",
+     "after": ", eh Java ancora dietro a C++, poi C#, eh Python, come ho visto l'ho l'ho fatto. Poi a un…"
+    },
+    {
+     "t": 5734,
+     "time": "1:35:34",
+     "chapter": "Il futuro delle architetture",
+     "before": "…nei nei primi anni 2000 si diceva \"Ah, qui si fa tutto in ",
+     "match": "Java",
+     "after": "\". Eh Adesso deve essere tutto serverless, oppure c'è stato il wave dei microservice,…"
+    }
+   ]
+  },
+  "12": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 278,
+     "time": "0:04:38",
+     "chapter": "Strumenti e metodi: dal bytecode all'assembly",
+     "before": "…invece se devi fare reverso in genere In D per esempio totnet oppure ",
+     "match": "Java",
+     "after": " quello che devi andare a invertire il processo che deve andare a invertire è il processo…"
+    },
+    {
+     "t": 2264,
+     "time": "0:37:44",
+     "chapter": ".NET, Java, decompilatori e offuscamento",
+     "before": "…da da utilizzare e le utilizzate basta però dot Net e come dicevo ",
+     "match": "Java",
+     "after": " sono molto più semplici rispetto ai linguaggi compilati per macchine Native Sì già Vale…"
+    },
+    {
+     "t": 2465,
+     "time": "0:41:05",
+     "chapter": ".NET, Java, decompilatori e offuscamento",
+     "before": "…parti dell'applicazione che distribuiamo a un tennis scritto in ",
+     "match": "Java",
+     "after": " e mi piaceva anche andare a vedere il prodotto generato dalla conquistatore anche quello…"
+    },
+    {
+     "t": 4412,
+     "time": "1:13:32",
+     "chapter": "Reverse engineering del web e WebAssembly",
+     "before": "…inventato ok Bene bene alla fine anche le varie Virtual machines e ",
+     "match": "Java",
+     "after": " sono degli assembly loro a più o meno alto livello con funzione di tutti più o meno…"
+    }
+   ]
+  },
+  "14": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 293,
+     "time": "0:04:53",
+     "chapter": "KubeCon, crescita ed edizioni",
+     "before": "…Io credo che principalmente comunemente se sarà il nuovo ",
+     "match": "Java",
+     "after": " che vediamo adesso Ciao JavaScript da una vita e cubernets ci sarà altrettanto per una…"
+    },
+    {
+     "t": 494,
+     "time": "0:08:14",
+     "chapter": "KubeCon, crescita ed edizioni",
+     "before": "…che con coobernets non è soltanto una tecnologia che potrebbe essere ",
+     "match": "Java",
+     "after": " cioè lo spettro di cubernets È gigantesco Perché passi dallo storage al network a…"
+    },
+    {
+     "t": 1895,
+     "time": "0:31:35",
+     "chapter": "Breve storia di Kubernetes e l'Orchestrators war",
+     "before": "…che ci lavoriamo fino alla pensione non Concorezzo quindi il nuovo ",
+     "match": "Java",
+     "after": " il nuovo s400 Vedilo Come vuoi È una piattaforma alla fine come dire faccio girare le…"
+    },
+    {
+     "t": 4174,
+     "time": "1:09:34",
+     "chapter": "Architetture cloud native distribuite: pro e contro",
+     "before": "…ammonita perché potevi fare il liechtenshift prendo questi ",
+     "match": "Java",
+     "after": " da 30 gigabyte e metterlo in un container sparare sul coupets e poi da lì cominci il tuo…"
+    }
+   ]
+  },
+  "22": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2365,
+     "time": "0:39:25",
+     "chapter": "La scelta di linguaggi e framework",
+     "before": "…in un ambito in cui ho lavorato negli ultimi anni in cui c'era molto ",
+     "match": "Java",
+     "after": " e si arriva allo scudetto su cui ci si trova un problema che alcuni frame orgiava penso…"
+    },
+    {
+     "t": 2460,
+     "time": "0:41:00",
+     "chapter": "La scelta di linguaggi e framework",
+     "before": "…quello che poi sono venuti fuori i cosiddetti framework cose come ",
+     "match": "quarkus",
+     "after": " in Java che sono degli oggetti che invece vanno a ottimizzare questa cosa qua quindi…"
+    }
+   ]
+  },
+  "23": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4223,
+     "time": "1:10:23",
+     "chapter": "ARM nel cloud",
+     "before": "…arm su in stanza arm ne abbiamo un altro che l'altro che è fatto in ",
+     "match": "Java",
+     "after": " e salvo ricompilare magari con qualche aggiornamento offerta fatta per necessità diciamo…"
+    },
+    {
+     "t": 4338,
+     "time": "1:12:18",
+     "chapter": "ARM nel cloud",
+     "before": "…c'è anche di l'azienda per quello rendono S Service anche di tutto ",
+     "match": "Java",
+     "after": " una volta avevamo messo anche un test per due cose diciamo che vediamo si parte così per…"
+    },
+    {
+     "t": 4928,
+     "time": "1:22:08",
+     "chapter": "ARM nel cloud",
+     "before": "…ha preso molta attrazione oggigiorno Sì però voglio dire metti lì ",
+     "match": "Java",
+     "after": " Python top Net che comunque va sulla clr tutta la famiglia adornetto e via dicendo hai…"
+    }
+   ]
+  },
+  "25": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 870,
+     "time": "0:14:30",
+     "chapter": "Terraform, CloudFormation e uno strumento per ogni scopo",
+     "before": "…Il problema è proprio questo spesso non lo so se avete conoscenza ",
+     "match": "Java",
+     "after": " even io in uno dei miei primi lavori ho trovato un disastro fatto perché potevi fare…"
+    },
+    {
+     "t": 2028,
+     "time": "0:33:48",
+     "chapter": "Pulumi, CDK e idempotenza",
+     "before": "…un linguaggio mainstream tipo JavaScript o Type script oppure ",
+     "match": "Java",
+     "after": " o golang per fare provisioning infrastructure quindi è proprio la festa per gli…"
+    }
+   ]
+  },
+  "30": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 191,
+     "time": "0:03:11",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…e a livello tecnico sempre lavorando nel campo jpm e quindi da ",
+     "match": "Java",
+     "after": " copie in scala grumi poi adesso più che altro Cloud My Creation cose del genere quindi…"
+    },
+    {
+     "t": 456,
+     "time": "0:07:36",
+     "chapter": "Recruiter e candidati: simbiosi o conflitto?",
+     "before": "…hai idea vi glielo darebbe meno il culo perché non confonderemmo più ",
+     "match": "Java",
+     "after": " con JavaScript Insomma una delle cose classiche no che succedono non faremmo pesca…"
+    },
+    {
+     "t": 2071,
+     "time": "0:34:31",
+     "chapter": "Com'è cambiato il recruiting e il lavoro del recruiter",
+     "before": "…cosa ci sia scritto sul tuo profilo anche se tu hai scritto ",
+     "match": "Java",
+     "after": " mi fa cagare però c'è scritto Java Quindi è una parola chiave io ti mando il messaggio è…"
+    },
+    {
+     "t": 4285,
+     "time": "1:11:25",
+     "chapter": "Parliamo dei developer: colloqui e preparazione",
+     "before": "…non sapeva proprio male proprio non gli dici fammi un for Loop in ",
+     "match": "Java",
+     "after": " in scala in quello che è a parte l'ho vista proprio cose incredibili però diciamo quindi…"
+    }
+   ]
+  },
+  "32": {
+   "dedicated": false,
+   "mentions": 24,
+   "moments": [
+    {
+     "t": 185,
+     "time": "0:03:05",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…a quello che adesso un attimino il mio ambiente che è l'ambiente ",
+     "match": "Java",
+     "after": " Enterprise e mi occupo di e per intendi dgli Insta message delle dei bonifici in tempo…"
+    },
+    {
+     "t": 500,
+     "time": "0:08:20",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…che creo associazioni seriali per i linguaggi perché nel 97 9697 ",
+     "match": "Java",
+     "after": " italian Association per intelligenza artificiale ne avevo fatta una a Zurigo che poi…"
+    },
+    {
+     "t": 726,
+     "time": "0:12:06",
+     "chapter": "TIOBE Index e popolarità dei linguaggi",
+     "before": "…questo Index assolutamente primo Python poi C c+ Plus a ruota ",
+     "match": "Java",
+     "after": " che insomma l'ha fatta da padrone per tanti anni csharp Ovviamente se fai dnet è…"
+    },
+    {
+     "t": 985,
+     "time": "0:16:25",
+     "chapter": "I linguaggi più pagati: remoto e Stack Overflow",
+     "before": "…PHP insomma più o meno ci potrebbe anche stare grande assente ",
+     "match": "Java",
+     "after": " che non so come Ruby Eh no Ruby al primo posto è veramente curioso come Forse in base…"
+    },
+    {
+     "t": 1143,
+     "time": "0:19:03",
+     "chapter": "I linguaggi più pagati: remoto e Stack Overflow",
+     "before": "…quello che che abbiamo già visto prima sul T Index Python primo ",
+     "match": "Java",
+     "after": " risalito un po' JavaScript probabilmente in una posizione un po' più interessante poi c…"
+    },
+    {
+     "t": 3277,
+     "time": "0:54:37",
+     "chapter": "Cosa imparare: popolarità e longevità dei linguaggi",
+     "before": "…siano tanti in Italia quindi e però il discorso è cioè io scelgo ",
+     "match": "Java",
+     "after": " oggi Io sono sicuro che tra 10 anni Java sarà ancora lì Cioè ha senso oggi imparare Java…"
+    },
+    {
+     "t": 3511,
+     "time": "0:58:31",
+     "chapter": "Cosa imparare: popolarità e longevità dei linguaggi",
+     "before": "…aspetti da da considerare Veramente io pur essendo dire amando molto ",
+     "match": "Java",
+     "after": " con tutte le le sue tutto quello che si può fare l'ho usato per fare qualsiasi cosa però…"
+    },
+    {
+     "t": 4004,
+     "time": "1:06:44",
+     "chapter": "Un progetto da zero: che cosa scegliereste?",
+     "before": "…usano react di frontend ad esempio nell'ambito dove sono io si usa ",
+     "match": "Java",
+     "after": " per qualsiasi ragione e la cosa più dura non è usare Java ma è passare all'ultima…"
+    }
+   ]
+  },
+  "34": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 2858,
+     "time": "0:47:38",
+     "chapter": "Operator: usi, abusi e persistenza dei dati",
+     "before": "…scalabilità lì altrimenti non la raggiungeresti con il monolite ",
+     "match": "Java",
+     "after": " che che deploy su Tomcat no che si deploy Ava su Tom file War e Paradossalmente questa…"
+    },
+    {
+     "t": 5201,
+     "time": "1:26:41",
+     "chapter": "La sicurezza nel lavoro di tutti i giorni",
+     "before": "…Dove hai sia i possibili problemi di sicurezza legati al tuo codice ",
+     "match": "Java",
+     "after": " che è scritto male che è prono a bug sicurezza sia tendenze Open Source che magari sono…"
+    }
+   ]
+  },
+  "36": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1909,
+     "time": "0:31:49",
+     "chapter": "Uscire dalla comfort zone",
+     "before": "…Ma poi il terzo non sarà poi così problematico Mentre se uno fa ",
+     "match": "Java",
+     "after": " tutta la vita rimani lì no c'è una cosa che potrei raccontare A questo proposito un…"
+    },
+    {
+     "t": 2112,
+     "time": "0:35:12",
+     "chapter": "Uscire dalla comfort zone",
+     "before": "…è molto difficile a meno che tu non fai una cosa tipo Evergreen tipo ",
+     "match": "Java",
+     "after": " Vabbè comunque Java vabbè non è sì V benè Diciamo che non è il mio ideale comunque…"
+    }
+   ]
+  },
+  "37": {
+   "dedicated": false,
+   "mentions": 14,
+   "moments": [
+    {
+     "t": 871,
+     "time": "0:14:31",
+     "chapter": "Software a eventi e linguaggi",
+     "before": "…e JavaScript che chiaramente dei vantaggi in termini di startup Time ",
+     "match": "Java",
+     "after": " ma in realtà sì e no nel senso perché adesso con la gr VM cioè hanno fatto parecchie…"
+    },
+    {
+     "t": 976,
+     "time": "0:16:16",
+     "chapter": "Software a eventi e linguaggi",
+     "before": "…anni fa qualcosa del genere avevamo un'applicazione sviluppata in ",
+     "match": "Java",
+     "after": " e uno l'applicazione veniva alimentata tramite che cosa dei file che venivano messi su…"
+    },
+    {
+     "t": 1309,
+     "time": "0:21:49",
+     "chapter": "Microservizi, complessità e tracing",
+     "before": "…delle Fat lambda Cioè tu prendi una un Express piuttosto che uno ",
+     "match": "Spring Boot",
+     "after": " No Lo metti dentro e quindi utilizzi il Front controller classico http per esporre più…"
+    },
+    {
+     "t": 1426,
+     "time": "0:23:46",
+     "chapter": "Microservizi, complessità e tracing",
+     "before": "…la gente Ci ha deploy anche come dire un bel il corrispettivo di uno ",
+     "match": "Spring Boot",
+     "after": " Cioè comunque con tutto dentro e sfruttando Che cosa il costo capito usarla come…"
+    },
+    {
+     "t": 1622,
+     "time": "0:27:02",
+     "chapter": "Microservizi, complessità e tracing",
+     "before": "…and Finance e fargli fare fare un'applicazione serverless con ",
+     "match": "Java",
+     "after": " che veniva poi da Gral VM trasformato in eseguibile e quindi tendenzialmente potevano…"
+    },
+    {
+     "t": 2963,
+     "time": "0:49:23",
+     "chapter": "Debugging, controllo e sicurezza",
+     "before": "…Node che cos dicevi prima giustamente c'è qualche altro linguaggio ",
+     "match": "Java",
+     "after": " che c'ha un po' il discorso di dipendenze un po' JavaScript diciamo mi hanno raccontato…"
+    },
+    {
+     "t": 4440,
+     "time": "1:14:00",
+     "chapter": "Portabilità e lock-in",
+     "before": "…me neanche perché in realtà lokin ce l'hai anche quando scegli ",
+     "match": "Java",
+     "after": " piuttosto che JavaScript Hai già fatto un lokin non lo so cioè Purtroppo ogni scelta in…"
+    },
+    {
+     "t": 6415,
+     "time": "1:46:55",
+     "chapter": "Consigli finali e saluti",
+     "before": "…il diavolo sta nei dettagli e io vengo dallesperienza diciamo di ",
+     "match": "Java",
+     "after": " non tanto Price ma Java Spring No cioè dei tempi d'oro e ovviamente cioè delle volte…"
+    }
+   ]
+  },
+  "46": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 1189,
+     "time": "0:19:49",
+     "chapter": "Precedenti: Java e la vTax",
+     "before": "…ne può soffrire chi è che si ricorda Cosa è successo a ",
+     "match": "Java",
+     "after": " con Oracle ragazzi da un giorno all da un giorno quell'altro a un certo punto oracol ha…"
+    },
+    {
+     "t": 4209,
+     "time": "1:10:09",
+     "chapter": "Ancora su Tanzu e il Cloud Native",
+     "before": "…non ci vado delicato i dico anche Sì è bello però investi troppo su ",
+     "match": "Java",
+     "after": " quando ci sono altre tecnologie in giro Ah ok L'ho detta PJ l'ai detto l'hai detto l'ho…"
+    }
+   ]
+  },
+  "50": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3026,
+     "time": "0:50:26",
+     "chapter": "Testing e validazione del codice",
+     "before": "…test che verificano che effettivamente il il tuo postgress il tuo ",
+     "match": "Java",
+     "after": " il tuo acq configurati tutti tramite loro ruoli poi alla fine riescono a fare qualcosa…"
+    },
+    {
+     "t": 5437,
+     "time": "1:30:37",
+     "chapter": "Gestire la complessità: variabili, inventory e Hiera",
+     "before": "…è che ci siano diversi Team che so Linux Team il database Team ",
+     "match": "Java",
+     "after": " team e così via Ognuno di questi va a creare delle Collection in modo simile a a come al…"
+    },
+    {
+     "t": 8294,
+     "time": "2:18:14",
+     "chapter": "Fra 10 anni: AI, resilienza e competenze",
+     "before": "…programmano in cobble imparano cobble hanno nuovi linguaggi hanno ",
+     "match": "Java",
+     "after": " hanno tante altre nuove robe e alla fine cioè vivono felicemente nel nel nel loro…"
+    }
+   ]
+  },
+  "53": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 5398,
+     "time": "1:29:58",
+     "chapter": "eBPF contro WebAssembly, e la storia dei container",
+     "before": "…che gira su un V8 Cioè quindi è tipo una nel senso è tipo una ",
+     "match": "jvm",
+     "after": " diciamo no giusto dentro ci puoi far girare applicazioni in diversi linguaggi in web…"
+    },
+    {
+     "t": 5587,
+     "time": "1:33:07",
+     "chapter": "eBPF contro WebAssembly, e la storia dei container",
+     "before": "…e lo devi far girare col One Time che è un runtime è come il ",
+     "match": "Java",
+     "after": " come fai Java e poi il nome del programma e Stessa stessa idea gira nella Java VM e…"
+    }
+   ]
+  },
+  "58": {
+   "dedicated": false,
+   "mentions": 27,
+   "moments": [
+    {
+     "t": 867,
+     "time": "0:14:27",
+     "chapter": "Competenze richieste e colloqui di lavoro",
+     "before": "…cose di riuscire a fare qualcosa devi conoscere WS devi conoscere ",
+     "match": "Java",
+     "after": " super quello che vuoi devi fare un po' di frontend cioè sì qu Come on diventa cioè…"
+    },
+    {
+     "t": 1668,
+     "time": "0:27:48",
+     "chapter": "Docker, linguaggi, framework e version control",
+     "before": "…un'opinione diverso per docker No cioè io come come programmatore ",
+     "match": "Java",
+     "after": " non è che lo vedo come una necessità anche se lo in alcune cose però per me non è una…"
+    },
+    {
+     "t": 4001,
+     "time": "1:06:41",
+     "chapter": "DevOps, deploy frequenti e passaggio a Java 17",
+     "before": "…quando ci siamo andati coi piedi di piombo quando siamo passati da ",
+     "match": "Java",
+     "after": " 8 a Java 17 ok c ha richiesto dei mesi fare un un rollout completo piccolo salto di…"
+    }
+   ]
+  },
+  "68": {
+   "dedicated": true,
+   "mentions": 184,
+   "moments": [
+    {
+     "t": 106,
+     "time": "0:01:46",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…puntata 68 della Brigata di gic estinti e ci ritroviamo a parlare di ",
+     "match": "Java",
+     "after": " questo linguaggio che arriva dal passato remoto almeno dal punto di vista informatico…"
+    },
+    {
+     "t": 1348,
+     "time": "0:22:28",
+     "chapter": "I linguaggi sulla JVM e Java nativo",
+     "before": "…Cioè era era un disastro all'inizio una cosa vorrei dire anche su ",
+     "match": "Java",
+     "after": " a livello di sviluppo degli Pro tempi più recenti è che sono stati per me molto bravi a…"
+    },
+    {
+     "t": 2063,
+     "time": "0:34:23",
+     "chapter": "Licenze e governance di Java",
+     "before": "…si torna sull'enterprise ha delle applicazioni Legacy su che ne so ",
+     "match": "Java",
+     "after": " 8 e non ha la possibilità di fare quegli incrementi di versione che sarebbero…"
+    },
+    {
+     "t": 3360,
+     "time": "0:56:00",
+     "chapter": "Da WS-Transaction alle architetture moderne",
+     "before": "…e però in questo in questo senso vuo dire il linguaggio ",
+     "match": "Java",
+     "after": " e anche poi con cotlin eccetera tutti questi paradigmi nuovi vengono supportati…"
+    },
+    {
+     "t": 4224,
+     "time": "1:10:24",
+     "chapter": "Programmare in Java: divertimento, tool e diffusione",
+     "before": "…a te No no guarda è che sono un po' di due cuori Ammetto che su ",
+     "match": "Java",
+     "after": " veramente ho fatto 30 anni è molto bello l'ecosistema di Java cioè i tool il tooling che…"
+    },
+    {
+     "t": 4925,
+     "time": "1:22:05",
+     "chapter": "Il futuro di Java e dei linguaggi",
+     "before": "…oracol e quindi è un casino È un casino Bene bene allora e futuro di ",
+     "match": "Java",
+     "after": " Cosè cosa sarà di Java fra 5-10 anni sempre in giro sempre ovunque sempre si è tenuto…"
+    },
+    {
+     "t": 6210,
+     "time": "1:43:30",
+     "chapter": "Efficienza energetica, Java e IA",
+     "before": "…Key queste libreria Cioè in 2 secondi lo fai diciamo più o meno in ",
+     "match": "Java",
+     "after": " non francamente non ci sono so che ci sono delle librerie però è così naturale con…"
+    },
+    {
+     "t": 8031,
+     "time": "2:13:51",
+     "chapter": "Chiusura e saluti",
+     "before": "…studia computer Science adesso entra nel mondo del lavoro comunque ",
+     "match": "Java",
+     "after": " al di là di tutto per me ancora ti dà un Edge da un punto di vista professionale e…"
+    }
+   ]
+  },
+  "75": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 2944,
+     "time": "0:49:04",
+     "chapter": "Accelerare l'apprendimento: piano tecnico e tecnologico",
+     "before": "…contiguo se devi allocare tanta roba e questa roba su linguaggi tipo ",
+     "match": "Java",
+     "after": " o ssh.net o Java può far partire il Garbage collector prima perché non trovi uno spazio…"
+    },
+    {
+     "t": 6089,
+     "time": "1:41:29",
+     "chapter": "La voce di Joshua, bootcamper di 23 anni",
+     "before": "…stati più piccoli e appunto per questo e sono finito nel discord di ",
+     "match": "Java",
+     "after": " di JavaScript Italia cioè js Italia e appunto alla ricerca di persone più competenti di…"
+    },
+    {
+     "t": 7314,
+     "time": "2:01:54",
+     "chapter": "Giro finale di considerazioni",
+     "before": "…nel senso allora che tu abbia JavaScript che tu abbia T script PHP ",
+     "match": "Java",
+     "after": " C sharp hanno tutta una serie di concetti dietro che fondamentalmente sono gli stessi…"
+    }
+   ]
+  },
+  "93": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 2605,
+     "time": "0:43:25",
+     "chapter": "Liste di tool e reverse shell",
+     "before": "…non è facilissimo da usare, però è molto potente. credo che sia in ",
+     "match": "java",
+     "after": " e quindi si porta dietro un po' di questa si si è un javone che ti installi ma l'ho…"
+    },
+    {
+     "t": 4055,
+     "time": "1:07:35",
+     "chapter": "Aprire una shell dove non si può",
+     "before": "…lanciare Windows duemila dentro a browser con l'emulatore scritto in ",
+     "match": "Java",
+     "after": ". Esatto. Quello secondo me è un vettore estremamente interessante. e tu puoi scrivere…"
+    }
+   ]
+  },
+  "98": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1973,
+     "time": "0:32:53",
+     "chapter": "AI e infrastruttura: System Initiative",
+     "before": "…i linguaggi di programmazione Smalltalk era comparato per esempio a ",
+     "match": "Java",
+     "after": " che è venuto molto dopo ma hanno due paradigmi completamente diversi in Smalltalk tutto…"
+    },
+    {
+     "t": 5892,
+     "time": "1:38:12",
+     "chapter": "Programmare con gli LLM e impatto sul lavoro",
+     "before": "…se anche i linguaggi di programmazione diciamo classici Python, Go, ",
+     "match": "Java",
+     "after": " diciamo sono le cose di programmazione che tu puoi scrivere codici in tanti modi…"
+    }
+   ]
+  },
+  "99": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 3755,
+     "time": "1:02:35",
+     "chapter": "Sandbox per eseguire codice: E2B e Firecracker",
+     "before": "…eseguire codice Python senza nessun problema, puoi seguire codice ",
+     "match": "Java",
+     "after": ", puoi seguire ehm JVM dentro del del a microvm, quindi si possono fare un sacco di cose.…"
+    },
+    {
+     "t": 4007,
+     "time": "1:06:47",
+     "chapter": "Sandbox per eseguire codice: E2B e Firecracker",
+     "before": "…di programmazione basato su Gruvi che chi se lo ricorda eh Gruvi è ",
+     "match": "Java",
+     "after": " senza i punti i punti e virgole e però che ha permesso di costruire questa eh questo…"
+    },
+    {
+     "t": 5819,
+     "time": "1:36:59",
+     "chapter": "Agno e LangGraph, modelli locali e costi",
+     "before": "…Python di primo pelo, visto che lavoro quasi esclusivamente sulla ",
+     "match": "JVM",
+     "after": ", però insomma, diciamo, ehm riesco a tenere più il codice sotto controllo eh con…"
+    }
+   ]
+  },
+  "107": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 225,
+     "time": "0:03:45",
+     "chapter": "Sigla e introduzione di Fabio Ciucci",
+     "before": "…no? Io comunque il background mio è programmazione AS, assembly, ",
+     "match": "Java",
+     "after": ", videogiochi, software anche per le banche, cose eccetera. Quindi, però eh diciamo eh la…"
+    },
+    {
+     "t": 3400,
+     "time": "0:56:40",
+     "chapter": "Come si scrive codice oggi: vibe coding e costi",
+     "before": "…Sì, io tra l'altro l'ultimo codice che ho scritto era un 40K di ",
+     "match": "JVM",
+     "after": " dentro un Nokia perché io quando vai sopra i 100k c'è troppo c'è troppa memoria e quindi…"
+    },
+    {
+     "t": 5890,
+     "time": "1:38:10",
+     "chapter": "Futuro del codice, Rust e LLM locali",
+     "before": "…faceva andava bene i download, eccetera, no? Feci le app, le Apple ",
+     "match": "Java",
+     "after": " con gli effetti speciali che ho convertito quelli della Miga in Java, no? E vendeva $20…"
+    }
+   ]
+  },
+  "113": {
+   "dedicated": false,
+   "mentions": 17,
+   "moments": [
+    {
+     "t": 1223,
+     "time": "0:20:23",
+     "chapter": "Videogiochi, deploy e tooling di Elixir",
+     "before": "…che lo faccio? Com'è che non lo faccio? inizio a programmarlo in ",
+     "match": "Java",
+     "after": " usando i framework con il New IO che era venuto fuori non tanto tempo prima con mi…"
+    },
+    {
+     "t": 1480,
+     "time": "0:24:40",
+     "chapter": "Videogiochi, deploy e tooling di Elixir",
+     "before": "…codice è come i vari linguaggi che vengono supportati dalla dalla ",
+     "match": "Java",
+     "after": " virtual machine. È lo stesso lo stesso concetto pure pure DNET. Ecco, sì, sì, lo lo…"
+    },
+    {
+     "t": 1918,
+     "time": "0:31:58",
+     "chapter": "Let it crash, gradual typing e la BEAM",
+     "before": "…ecco, ma no, è è un un ecosistema esattamente come DNET o come ",
+     "match": "Java",
+     "after": ", eh come l'ecosistema Java, dove ecco ci sono un totale una io direi un 35 linguaggi di…"
+    },
+    {
+     "t": 2783,
+     "time": "0:46:23",
+     "chapter": "Phoenix, Plug, Ecto e 2 milioni di connessioni",
+     "before": "…detto una cosa. La grossa differenza, la grossa differenza con ",
+     "match": "Java",
+     "after": " è che ogni web socket è un processo e che la tiene finché questo processo invito questo…"
+    },
+    {
+     "t": 2876,
+     "time": "0:47:56",
+     "chapter": "Phoenix, Plug, Ecto e 2 milioni di connessioni",
+     "before": "…Nicola Fiorillo scrive dalla chat, vabbè, una differenza pratica fra ",
+     "match": "Java",
+     "after": " Java net ed Erlang possibilità di osservare in questo istante all'interno dello stato la…"
+    },
+    {
+     "t": 4741,
+     "time": "1:19:01",
+     "chapter": "Messaggi, mailbox e location transparency",
+     "before": "…questa cosa che si chiamava location transparency, cioè soprattutto ",
+     "match": "Java",
+     "after": " era nato, il progetto Green era nato con il nel tentativo, no, di mettere queste piccole…"
+    },
+    {
+     "t": 5519,
+     "time": "1:31:59",
+     "chapter": "Erlang o Elixir? Chi li usa davvero",
+     "before": "…mondo in tutti airline. cercano volta dopo volta a riscriverli in ",
+     "match": "Java",
+     "after": " e questo è un po' tutti e ma non riescono mai a a ad arrivare gli stessi livelli di…"
+    },
+    {
+     "t": 5855,
+     "time": "1:37:35",
+     "chapter": "Elixir e coding agents",
+     "before": "…ma mi pare era Rubi Rub Elixir. Ecco, era il 97,5% a confronto di ",
+     "match": "Java",
+     "after": ", per esempio, che è al 78, iPhone al 63, quindi si presta bene a essere scritto dalla…"
+    }
+   ]
+  },
+  "116": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1087,
+     "time": "0:18:07",
+     "chapter": "Evoluzione del lavoro IT: l'AI in azienda e debito tecnico",
+     "before": "…cioè a me servono una funzione na po venga scritta in Python, in ",
+     "match": "Java",
+     "after": ", in questo questo pattern con questa architettura e io penso che questa sia la strada…"
+    },
+    {
+     "t": 5049,
+     "time": "1:24:09",
+     "chapter": "Nuove figure professionali e il ruolo del dev",
+     "before": "…che ti esce dall'università e dice \"Ah, basta, ho smesso di studiare ",
+     "match": "Java",
+     "after": "\", Java è vecchio, non lo voglio più fare, studio Angular, studio React, studio l'aravel…"
+    }
+   ]
+  },
+  "119": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 622,
+     "time": "0:10:22",
+     "chapter": "SaaS sempre più cari: rifarselo in casa",
+     "before": "…diversa o seguendo le mie la mia il mio mondo nativo che è quello ",
+     "match": "Java",
+     "after": ", no? Quindi ancora ancora i classici Spring Boot eccetera, però eh Python HTMX, tutta…"
+    },
+    {
+     "t": 2471,
+     "time": "0:41:11",
+     "chapter": "Copyright, brevetti, abbonamenti e trademark",
+     "before": "…non mettevo l'ho scritto nella chat. Io avevo il il sito con le aple ",
+     "match": "Java",
+     "after": ", no? già nel 96 eccetera e avevo scritto Java, cioè nei testi nel mio sito c'era scritto…"
+    },
+    {
+     "t": 3910,
+     "time": "1:05:10",
+     "chapter": "L'AI per capire il codice: dal crackme alle demo Amiga",
+     "before": "…poi dopo ho avuto subito il PC e l'amica era vecchio. Poi uscì il ",
+     "match": "Java",
+     "after": " e il C era vecchio, poi è uscito, cioè io sono io sono sempre stato futurizzato, mai…"
+    }
+   ]
+  },
+  "121": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 755,
+     "time": "0:12:35",
+     "chapter": "ITS, stage e primi passi in azienda",
+     "before": "…mondo su su cos'è l'informatica veramente, cioè per esempio imparare ",
+     "match": "Java",
+     "after": ", imparare Io mi ricordo la prima lezione di base di dati quando visto SQL all'inizio ero…"
+    },
+    {
+     "t": 1146,
+     "time": "0:19:06",
+     "chapter": "ITS, stage e primi passi in azienda",
+     "before": "…facevo, sono passato dal primo anno a fare qualche esercizio di di ",
+     "match": "Java",
+     "after": ", appunto, ma la cosa più complicata che facevo magari era, non lo so, polimorfismo,…"
+    },
+    {
+     "t": 2767,
+     "time": "0:46:07",
+     "chapter": "Che ruolo nei prossimi anni, tra AI e principi SOLID",
+     "before": "…in più di astrazione. Poi c'è stato il C++, ulteriore passaggio, poi ",
+     "match": "Java",
+     "after": ", poi cosè? Se vedete nella storia c'è sempre stato questa cosa qua di continuare ad…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Luciano Fiandesio",
+   "count": 6
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 5
+  },
+  {
+   "name": "Andrea Spagnolo",
+   "count": 4
+  },
+  {
+   "name": "Marco Foco",
+   "count": 4
+  },
+  {
+   "name": "Andrea Saltarello",
+   "count": 3
+  },
+  {
+   "name": "Alessandro Vozza",
+   "count": 2
+  },
+  {
+   "name": "Christian Nastasi",
+   "count": 2
+  },
+  {
+   "name": "Fabio Ciucci",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "python",
+   "name": "Python"
+  },
+  {
+   "slug": "frontend",
+   "name": "Frontend e JavaScript"
+  },
+  {
+   "slug": "database",
+   "name": "Database"
+  },
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  },
+  {
+   "slug": "container",
+   "name": "Container e Docker"
+  },
+  {
+   "slug": "kubernetes",
+   "name": "Kubernetes"
+  }
+ ]
+}

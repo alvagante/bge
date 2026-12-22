@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 308
+  time: "0:05:08"
+  title: "Intro e presentazioni"
+- t: 450
+  time: "0:07:30"
+  title: "AGNTCon, MCPCon e il nuovo MCP stateless"
+- t: 1157
+  time: "0:19:17"
+  title: "Server MCP: chi li usa, chi paga"
+- t: 1435
+  time: "0:23:55"
+  title: "MCP Apps: interfacce per umani dentro gli agent"
+- t: 1724
+  time: "0:28:44"
+  title: "MCP è una commodity?"
+- t: 2602
+  time: "0:43:22"
+  title: "Nuovi tool, bolla e l'onda agentica"
+- t: 2969
+  time: "0:49:29"
+  title: "MCP e utenti finali: standard de facto?"
+- t: 3260
+  time: "0:54:20"
+  title: "Marketplace, plugin e gatekeeping"
+- t: 3960
+  time: "1:06:00"
+  title: "MCP scritto dall'AI, infrastruttura e competenze"
+- t: 4428
+  time: "1:13:48"
+  title: "Sicurezza degli MCP server e MCP gateway"
+- t: 4882
+  time: "1:21:22"
+  title: "Startup di nicchia per gli agenti"
+- t: 5336
+  time: "1:28:56"
+  title: "Agenti che consumano il web: blocchi, pagamenti, Context7"
+- t: 5715
+  time: "1:35:15"
+  title: "Orca, agent orchestrator e modelli locali"
+- t: 6419
+  time: "1:46:59"
+  title: "Saluti"

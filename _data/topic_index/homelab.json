@@ -1,0 +1,248 @@
+{
+ "name": "Homelab",
+ "area": "Cloud e infrastrutture",
+ "dedicated": 1,
+ "others": 5,
+ "episodes": {
+  "46": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2574,
+     "time": "0:42:54",
+     "chapter": "Le alternative: Proxmox, Nutanix, OpenShift, OpenStack",
+     "before": "…essere i competitor che da questo o i insomma i progetti alternativi ",
+     "match": "proxmox",
+     "after": " nel mondo Open Source e anche Vabbè progetti commerciali che da questa situazione…"
+    }
+   ]
+  },
+  "76": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4443,
+     "time": "1:14:03",
+     "chapter": "Le vignette di Franco e le infrastrutture di attacco",
+     "before": "…della tuo range di lavoro quindi Io per esempio ho una mia struttura ",
+     "match": "proxmox",
+     "after": " in iperconvergenza distribuita inability che che uso per le mie robe che poi faccio con…"
+    },
+    {
+     "t": 5571,
+     "time": "1:32:51",
+     "chapter": "AI, vendor e cybercrime: le prove con ChatGPT",
+     "before": "…delle guide ho scritto qualcosa relativo a PF sense in in ambiente ",
+     "match": "proxmox",
+     "after": " quindi accoppiato con quello perché ultimamente visto che sto lavorando molto con…"
+    }
+   ]
+  },
+  "93": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 6997,
+     "time": "1:56:37",
+     "chapter": "Wazuh, XDR e SIEM",
+     "before": "…la licenza è open source e basta, e compri il support. Ah ok, tipo ",
+     "match": "Proxmox",
+     "after": ". Oppure te lo puoi far dare, oppure puoi comprarlo o stato da Proxmox, non ricordo male.…"
+    }
+   ]
+  },
+  "104": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 6293,
+     "time": "1:44:53",
+     "chapter": "Licenze open source e il valore della subscription",
+     "before": "…Per esempio, vabbè, adesso per citare anche altri, per esempio, con ",
+     "match": "Proxmox",
+     "after": " alto sto vedendo che sta che è un po' la lo so Daria che però sto vedendo un po'…"
+    },
+    {
+     "t": 6410,
+     "time": "1:46:50",
+     "chapter": "Licenze open source e il valore della subscription",
+     "before": "…per gestirti l'infrastruttura. Lì sì che allora soluzioni come ",
+     "match": "Proxmox",
+     "after": ", come Cubern da tutte le parti, realtà come quella di Antonio, altre realtà possono…"
+    },
+    {
+     "t": 6559,
+     "time": "1:49:19",
+     "chapter": "Licenze open source e il valore della subscription",
+     "before": "…era VM, tutto quello che era il loro mondo conosciuto. proprio su ",
+     "match": "Proxmox",
+     "after": ", prima di tutto investendo sono gli unici, un'azienda esterna che gli ha fatto tutto e…"
+    },
+    {
+     "t": 6654,
+     "time": "1:50:54",
+     "chapter": "Licenze open source e il valore della subscription",
+     "before": "…E quindi creiamo su questo e avevamo fin dal primo momento l'opzione ",
+     "match": "Proxmox",
+     "after": " e eh VMR. A me non piacevano nessuno dei due, però con BMR pensavamo di fare più…"
+    },
+    {
+     "t": 6945,
+     "time": "1:55:45",
+     "chapter": "Licenze open source e il valore della subscription",
+     "before": "…la stessa cosa, nel senso che non penso che dal momento in cui poi ",
+     "match": "Proxmox",
+     "after": " da community è andato sotto sottoscrizione non non era cambiato niente di vista…"
+    },
+    {
+     "t": 7942,
+     "time": "2:12:22",
+     "chapter": "Considerazioni finali e Cluster API",
+     "before": "…quello che vai a creare. Con tutto il rispetto, quando penso a ",
+     "match": "Proxmox",
+     "after": ", quando penso a BMW, tu hai la necessità di avere due figure, il che è forse anche…"
+    }
+   ]
+  },
+  "115": {
+   "dedicated": true,
+   "mentions": 77,
+   "moments": [
+    {
+     "t": 1316,
+     "time": "0:21:56",
+     "chapter": "Proxmox, Docker, un Synology da recuperare e Talos",
+     "before": "…vedere questa NASB dashboard. Facciela vedere, faccela tocca il mio ",
+     "match": "homelab",
+     "after": ". Eh, boh, mi anch'io una volta avevo anche i microtic, una volta, vi ricordate, c'erano…"
+    },
+    {
+     "t": 2413,
+     "time": "0:40:13",
+     "chapter": "Pabawi e l'infrastruttura di Andrea Spagnolo",
+     "before": "…eccetera. Papawi è l'ultima test che sto facendo dove ho messo ",
+     "match": "Proxmox",
+     "after": " e ovviamente ho fatto l'integrazione SSH che è un attimo out of the box. Non l'ho ancora…"
+    },
+    {
+     "t": 2903,
+     "time": "0:48:23",
+     "chapter": "Kubernetes in homelab, GitOps e automazione",
+     "before": "…domanda da ignorante, ma Kubernetes non è un po' overkill per un ",
+     "match": "Homelab",
+     "after": "? Non sarebbe meglio una roba tipo Doc Swarm? Allora, Doc Sworm è morto sepolto. Sa che…"
+    },
+    {
+     "t": 4442,
+     "time": "1:14:02",
+     "chapter": "Guida pratica: rete, costi e da dove iniziare",
+     "before": "…però ho fatto un ragionamento diverso. Io ho detto, dunque, il primo ",
+     "match": "Sinology",
+     "after": " che ho comprato quanto mi è durato? 10 anni, quindi vuol dire che l'ho pagato €600 e…"
+    },
+    {
+     "t": 4686,
+     "time": "1:18:06",
+     "chapter": "NAS e virtualizzazione: Synology, Proxmox, Hyper-V",
+     "before": "…e così via fanno un po' la differenza. NAS. Allora, io da utente ",
+     "match": "sinology",
+     "after": ", vabbè, a parte mi è capitato anche usare un Western Digital, ma mi fa cagare il…"
+    },
+    {
+     "t": 5267,
+     "time": "1:27:47",
+     "chapter": "NAS e virtualizzazione: Synology, Proxmox, Hyper-V",
+     "before": "…fare un cluster da 32 nodi, io lo farei con Iberché se lo faccio con ",
+     "match": "Proxmox",
+     "after": " con sottocoro, sync io non mi fido. Infatti Proxmox proprio oggi ho fatto una disamina…"
+    },
+    {
+     "t": 6951,
+     "time": "1:55:51",
+     "chapter": "Fibra, modem libero, firewall, NAS e ad blocking",
+     "before": "…è questa è una rottura di scatole, vero? Però alla fine un disco ",
+     "match": "Sinology",
+     "after": " non ti costa un 10 più di un 10% in più di un disco normale, per cui alla fine non è…"
+    },
+    {
+     "t": 7110,
+     "time": "1:58:30",
+     "chapter": "Fibra, modem libero, firewall, NAS e ad blocking",
+     "before": "…quindi fa una specie di PS aumenta le firme DPS che vengono date da ",
+     "match": "Sinology",
+     "after": " con tutta una serie di ulteriori eh sistemi che vengono forniti direttamente da…"
+    }
+   ]
+  },
+  "121": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 844,
+     "time": "0:14:04",
+     "chapter": "ITS, stage e primi passi in azienda",
+     "before": "…che sto ricoprendo adesso. Un po' dopo io ho la fortuna di avere un ",
+     "match": "homelab",
+     "after": " e quindi semplicemente anche quando avevo capito più o meno in fase di colloquio dove…"
+    },
+    {
+     "t": 1024,
+     "time": "0:17:04",
+     "chapter": "ITS, stage e primi passi in azienda",
+     "before": "…comunque un po' di gestione di architettura e però vabbè utilizzando ",
+     "match": "Proxmox",
+     "after": ". Eh, quello appunto non l'abbiamo visto, però vabbè, ce lo siamo recuperati facilmente.…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Alessandro Vozza",
+   "count": 2
+  },
+  {
+   "name": "Andrea Spagnolo",
+   "count": 2
+  },
+  {
+   "name": "Andrea Urbani",
+   "count": 2
+  },
+  {
+   "name": "Maurizio Siracusa",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "vmware",
+   "name": "VMware e Broadcom"
+  },
+  {
+   "slug": "phishing",
+   "name": "Phishing e truffe"
+  },
+  {
+   "slug": "container",
+   "name": "Container e Docker"
+  },
+  {
+   "slug": "data-center",
+   "name": "Data center e bare metal"
+  },
+  {
+   "slug": "java",
+   "name": "Java e JVM"
+  },
+  {
+   "slug": "database",
+   "name": "Database"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 190
+  time: "0:03:10"
+  title: "Intro e presentazione di Vincenzo Fornaro"
+- t: 305
+  time: "0:05:05"
+  title: "Come nasce Colibrì: un gioco diventato progetto"
+- t: 740
+  time: "0:12:20"
+  title: "Che cos'è Colibrì"
+- t: 995
+  time: "0:16:35"
+  title: "Esperti MoE: dalla RAM al disco"
+- t: 1445
+  time: "0:24:05"
+  title: "Hardware dedicato: SSD, NPU e colli di bottiglia"
+- t: 2005
+  time: "0:33:25"
+  title: "Altri modelli, fiducia nei pesi aperti e quantizzazioni"
+- t: 2930
+  time: "0:48:50"
+  title: "Integrazioni, supporto hardware e prova di Michele"
+- t: 3595
+  time: "0:59:55"
+  title: "Prospettive, ottimizzazioni ed economia dei token"
+- t: 3965
+  time: "1:06:05"
+  title: "Supercalcolo, AI locale e uso asincrono"
+- t: 4640
+  time: "1:17:20"
+  title: "Domande dalla chat"
+- t: 5485
+  time: "1:31:25"
+  title: "Gestire la community e lo spirito open source"
+- t: 6455
+  time: "1:47:35"
+  title: "Vincenzo si racconta: errori, community e Rust"
+- t: 7240
+  time: "2:00:40"
+  title: "Saluti"

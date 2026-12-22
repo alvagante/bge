@@ -1,0 +1,812 @@
+{
+ "name": "Data center e bare metal",
+ "area": "Cloud e infrastrutture",
+ "dedicated": 1,
+ "others": 23,
+ "episodes": {
+  "7": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 751,
+     "time": "0:12:31",
+     "chapter": "Il Site Reliability Engineer: figura e definizione",
+     "before": "…già e funzionano abbastanza bene io mi ricordo che ancora in ",
+     "match": "data center",
+     "after": " quindi già eoni ere geologiche fa potevi mantenere uptain più che seri Difatti erano le…"
+    },
+    {
+     "t": 967,
+     "time": "0:16:07",
+     "chapter": "Esistono ancora sistemi da gestire?",
+     "before": "…Secondo voi Oddio Secondo me nel sistema cioè dal punto di vista ",
+     "match": "Data Center",
+     "after": " Linux o cose di questo tipo è una figura che è stata un po' convertita non so se l'S3 o…"
+    },
+    {
+     "t": 5213,
+     "time": "1:26:53",
+     "chapter": "Cloud, costi e ritorno on premise",
+     "before": "…troppe risorse su Accademy diventa più come Internet Almeno il mio ",
+     "match": "Data Center",
+     "after": " da qualche parte inizia a esserci secondo questa cosa secondo voi questa Cosa resterà un…"
+    },
+    {
+     "t": 5589,
+     "time": "1:33:09",
+     "chapter": "Cloud, costi e ritorno on premise",
+     "before": "…di tirar fuori quello che è CPU bounded in hessner perché tanto il ",
+     "match": "Data Center",
+     "after": " al lato di quello di Amazon all'atto di quello di Google non vai a perdere tantissimo in…"
+    },
+    {
+     "t": 6164,
+     "time": "1:42:44",
+     "chapter": "Infrastrutture e sistemi fra 10 anni",
+     "before": "…o come saranno il suo tempo perché comunque i CSP Ma qualcuno nei ",
+     "match": "Data Center",
+     "after": " continua cambiando rischi sì a dependere da che servizio state usando il problema è se i…"
+    },
+    {
+     "t": 6406,
+     "time": "1:46:46",
+     "chapter": "Infrastrutture e sistemi fra 10 anni",
+     "before": "…del dell'ingegnere che sa che se dichiari spot subnet in un Virtual ",
+     "match": "Data Center",
+     "after": " e non limiti gli IP che si mangia la cni di covenete sei finito gli IP Giusto giusto con…"
+    }
+   ]
+  },
+  "9": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1990,
+     "time": "0:33:10",
+     "chapter": "Migrazioni verso il cloud e ritorno, FinOps",
+     "before": "…replicabilità del dato perché comunque quel rack lo metto in altri 3 ",
+     "match": "Data Center",
+     "after": " e in un anno ho praticamente speso quello che spenderei permettono di dargli qualcuno…"
+    },
+    {
+     "t": 2736,
+     "time": "0:45:36",
+     "chapter": "Sistemisti e vita in data center",
+     "before": "…universitario che andrebbe di fare il sistemista e andare ancora in ",
+     "match": "data Center",
+     "after": " a raccare roba se io sento uno che vuole fare il sistema dico no Senti vai in…"
+    },
+    {
+     "t": 3045,
+     "time": "0:50:45",
+     "chapter": "Ritorno on premises, grandi provider e pratiche",
+     "before": "…la situazione Cioè oggi si parla di governitis versus pm-wear versus ",
+     "match": "Data Center",
+     "after": " vs Cloud una volta si parlava di riproducibilità delle Infrastrutture una volta si…"
+    },
+    {
+     "t": 3319,
+     "time": "0:55:19",
+     "chapter": "Backup, restore e metodo",
+     "before": "…CTO dell'azienda è un'azienda de logistica e mi fece progettare il ",
+     "match": "Data Center",
+     "after": " il rack con quello che ci andava dentro prendemmo un sistema di backup a nastro quello…"
+    }
+   ]
+  },
+  "13": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 49,
+     "time": "0:00:49",
+     "chapter": "Intro e presentazioni",
+     "before": "…cosa insomma e diciamo iniziato poi la professione nell'89 sempre in ",
+     "match": "data Center",
+     "after": " comeinframe e poi come programmatore C poi sono entrato dato dalla parte d'Europa e poi…"
+    },
+    {
+     "t": 162,
+     "time": "0:02:42",
+     "chapter": "Intro e presentazioni",
+     "before": "…più il vero Ferro bello come una volta che andavi lì a coccolare in ",
+     "match": "data Center",
+     "after": " e tutto Adesso devo che l'attrazione un po' più diversa però ci si diverte lo stesso…"
+    },
+    {
+     "t": 1427,
+     "time": "0:23:47",
+     "chapter": "Stiamo perdendo le competenze di un DBA?",
+     "before": "…sulla patch sul backup slide perché se ne occuperà qualcuno o ",
+     "match": "Data Center",
+     "after": " via di Amazon però diventa una specie di Bayern di un servizio specializzato secondo me…"
+    },
+    {
+     "t": 4369,
+     "time": "1:12:49",
+     "chapter": "Backup, e quando Kubernetes non è la risposta",
+     "before": "…RDS Custom in cui praticamente l'ombra di mais si trasferisce nel ",
+     "match": "Data Center",
+     "after": " di Amazon in cui effettivamente va poi sul dpak va sullo S sulla configurazione Tale…"
+    }
+   ]
+  },
+  "26": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 2132,
+     "time": "0:35:32",
+     "chapter": "DLSS, GPU NVIDIA e Colab",
+     "before": "…una scheda su un desktop le limitazioni ci sono se vuoi metterla nel ",
+     "match": "Data Center",
+     "after": " in un Data Center noi ovviamente non autorizziamo le forze la classe già forse è ex In…"
+    },
+    {
+     "t": 2559,
+     "time": "0:42:39",
+     "chapter": "DLSS, GPU NVIDIA e Colab",
+     "before": "…se devi metterlo in produzione Devi sapere che se vai in una ",
+     "match": "data Center",
+     "after": " deve essere una di classe quadro oppure dei classici server che erano le vecchie Tesla…"
+    }
+   ]
+  },
+  "37": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 336,
+     "time": "0:05:36",
+     "chapter": "Che cosa significa serverless",
+     "before": "…su cloud che prendeva le macchine se le installava e faceva il ",
+     "match": "Data Center",
+     "after": " su cloud di no guarda che però non è che dovrebbe essere così quindi fondamentalmente il…"
+    },
+    {
+     "t": 4897,
+     "time": "1:21:37",
+     "chapter": "Pro e contro, ambienti e monitoraggio",
+     "before": "…a partire ok oviamente Ancora più complicato è se collegasse al tuo ",
+     "match": "Data Center",
+     "after": " via qualche VPN immagin all Allora in realtà in realtà allora Quella è la cosa…"
+    }
+   ]
+  },
+  "44": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 211,
+     "time": "0:03:31",
+     "chapter": "Filippo Rigoni: dai data center all'Austria",
+     "before": "…lì poi ho avuto la fortuna sostanzialmente di entrare in un grosso ",
+     "match": "Data Center",
+     "after": " come consulente informatico per una grossa società qua si possono dire anche i nomi…"
+    },
+    {
+     "t": 434,
+     "time": "0:07:14",
+     "chapter": "Il quantum computer in un rack: la trappola di ioni",
+     "before": "…E a che temperatura scende temperatura normalissima di un ",
+     "match": "Data Center",
+     "after": " Quindi no no dico vabbè ma non c'è mica la questione che devi essere a temperature…"
+    },
+    {
+     "t": 722,
+     "time": "0:12:02",
+     "chapter": "Quantum nel 2024: biomedica, cybersecurity e crittografia",
+     "before": "…di Amazon ma qualcosa che in teoria può iniziare a metterti nel tuo ",
+     "match": "Data Center",
+     "after": " che tecnicamente Sì tecnicamente Sì e poi chiaramente i costi andranno a a diminuire col…"
+    }
+   ]
+  },
+  "46": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 453,
+     "time": "0:07:33",
+     "chapter": "Il punto di vista di un partner",
+     "before": "…l'idea proprio di diventare un'azienda di riferimento nel mondo del ",
+     "match": "Data Center",
+     "after": " virtuale e da lì poi ho conosciuto anche grazie a vmware grazie al vmware vnw che era un…"
+    },
+    {
+     "t": 1671,
+     "time": "0:27:51",
+     "chapter": "Domande dalla chat: licenze perpetue e free",
+     "before": "…magari girare cioè mettere due raddrizzatori di potenza Perché un ",
+     "match": "datacenter",
+     "after": " nor male o un ched meglio non ci stava dietro e a quel punto lì Avevi ben quattro lame…"
+    },
+    {
+     "t": 3541,
+     "time": "0:59:01",
+     "chapter": "End user computing, Horizon e VDI",
+     "before": "…workload Enterprise che invece sono più server centrici data server ",
+     "match": "Data Center",
+     "after": " ma proprio in termini di work club di tipo server chiaro che quella roba lì insomma un…"
+    },
+    {
+     "t": 5850,
+     "time": "1:37:30",
+     "chapter": "Cloud repatriation",
+     "before": "…quello che ne sarà ma ti Ti aspetto a braccia aperte eri fuggito dal ",
+     "match": "Data Center",
+     "after": " e e poi tornare qui Se non l'avevi ancora spento non avevi ancora svuotato i locali io…"
+    },
+    {
+     "t": 5982,
+     "time": "1:39:42",
+     "chapter": "Cloud repatriation",
+     "before": "…nel senso stretto ma un costo di migrazione con riattivazione di ",
+     "match": "Data Center",
+     "after": " colo o con riattivazione di quelli che non avevano ancora dismesso perché le proiezioni…"
+    }
+   ]
+  },
+  "48": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2595,
+     "time": "0:43:15",
+     "chapter": "Modellare il tempo, reconciliation loop e Kubernetes",
+     "before": "…one errors and and type errors could take out a whole like you know ",
+     "match": "data center",
+     "after": " a whole zone or whatever so this is this is what I'm working towards yeah I mean to be…"
+    },
+    {
+     "t": 2713,
+     "time": "0:45:13",
+     "chapter": "Modellare il tempo, reconciliation loop e Kubernetes",
+     "before": "…pters like it's essentially the same pattern that we were running in ",
+     "match": "data centers",
+     "after": " before it existed um and the and I'm not saying it's not cool or useful but is it the…"
+    },
+    {
+     "t": 3743,
+     "time": "1:02:23",
+     "chapter": "AI e operations",
+     "before": "…that we were um a year ago not able to run in unless we're in a big ",
+     "match": "data center",
+     "after": " are currently running on our laptop right with similar quality and results that that's a…"
+    }
+   ]
+  },
+  "49": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1544,
+     "time": "0:25:44",
+     "chapter": "Il framework FinOps",
+     "before": "…al cloud si poteva fare cost optimization anche prima anche col ",
+     "match": "Data Center",
+     "after": " on prem solo che la la scala temporale era molto diversa tu prima facevi un Saving e il…"
+    },
+    {
+     "t": 3494,
+     "time": "0:58:14",
+     "chapter": "Cloud repatriation, on-prem e costi nascosti",
+     "before": "…l'om No io cioè abbiamo passato 10 anni ne nei corridoi freddi dei ",
+     "match": "Data Center",
+     "after": " ad attaccare cavi a a imprecare per i dischi rotti per ehm la corrente che va via anche…"
+    },
+    {
+     "t": 4611,
+     "time": "1:16:51",
+     "chapter": "Tag delle risorse e GreenOps",
+     "before": "…le emissioni sono scese quindi evidentemente hanno investito in ",
+     "match": "data Center",
+     "after": " più Green o energia rinnovabili confermo Perfetto poi vabbè segnala sempre Eddy che non…"
+    }
+   ]
+  },
+  "50": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 5373,
+     "time": "1:29:33",
+     "chapter": "Gestire la complessità: variabili, inventory e Hiera",
+     "before": "…con diverse configurazioni con diversi parametri con diversi ",
+     "match": "Data Center",
+     "after": " diversi ambienti e così via e quindi intrinsecamente tante cose diverse a configurare e…"
+    },
+    {
+     "t": 5788,
+     "time": "1:36:28",
+     "chapter": "Gestire la complessità: variabili, inventory e Hiera",
+     "before": "…di evitarti di avere dentro il codice puppet se sono in questo ",
+     "match": "datacenter",
+     "after": " Questo è il valore dntp server se sono in quest'altro dat Center questo valore ntp…"
+    },
+    {
+     "t": 8048,
+     "time": "2:14:08",
+     "chapter": "Quando conviene l'Infrastructure as Code",
+     "before": "…eccetera eccetera non possono o il cloud ti fornisce un una sala in ",
+     "match": "data Center",
+     "after": " che Gestisci tu che però è connessa ai sistemi un po' come fa già Amazon mi sembra che…"
+    }
+   ]
+  },
+  "52": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4071,
+     "time": "1:07:51",
+     "chapter": "Cosa può cambiare le cose: educazione, costi e società",
+     "before": "…Moore quindi vuol dire che prima algoritmi che dovevano girare in un ",
+     "match": "Data Center",
+     "after": " adesso sul mio iPhone giusto per fare un'estremizzazione non è così il discorso però è…"
+    }
+   ]
+  },
+  "58": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1291,
+     "time": "0:21:31",
+     "chapter": "In Norvegia con Opera: milioni di utenti",
+     "before": "…praticamente prima dell'acquisizione di piano Loro avevano alcuni ",
+     "match": "Data Center",
+     "after": " Penso quattro e quando c'erano dei problemi su Data Center semplicemente da slack…"
+    },
+    {
+     "t": 2448,
+     "time": "0:40:48",
+     "chapter": "Infrastruttura, costi del cloud e sistemisti",
+     "before": "…richiesta al nostro team di sistemisti per avere server fisici in un ",
+     "match": "Data Center",
+     "after": " nostro e e loro voleva eh quanto ci voleva doverne uno se lo doveva comprare Eh ci…"
+    }
+   ]
+  },
+  "64": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3571,
+     "time": "0:59:31",
+     "chapter": "Il futuro di CrowdStrike e i dati nel cloud",
+     "before": "…esempio banche Assicurazioni non essere sicure che il dato sia in un ",
+     "match": "Data Center",
+     "after": " in Italia e Sol Adesso vedi ews vedi Google stanno creando i nuovi le prime Azi In…"
+    },
+    {
+     "t": 5276,
+     "time": "1:27:56",
+     "chapter": "AI e machine learning nella sicurezza",
+     "before": "…analisi dei Big data non te la puoi avere tu un prem ce l'hai il Big ",
+     "match": "Data Center",
+     "after": " dellazienda Cloud perché ovviamente tutti i dati come dicevo prima Domenico arrivano a…"
+    }
+   ]
+  },
+  "65": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1435,
+     "time": "0:23:55",
+     "chapter": "Armadi di strada e vendita della rete TIM a KKR",
+     "before": "…che invece rimane eh alel controllo di Team così come tutti i ",
+     "match": "Data Center",
+     "after": " che abbiamo citato Prima diciamo quando abbiamo parlato più che altro di internet ma…"
+    },
+    {
+     "t": 3986,
+     "time": "1:06:26",
+     "chapter": "Scavi, infrastrutture esistenti e Internet Exchange Point",
+     "before": "…c'era lo streaming dei flussi dati a parte il disastro a livello di ",
+     "match": "Data Center",
+     "after": " ai tempi era jumpi un provider di Mediaset in cui lavoravo come consulente e con a…"
+    },
+    {
+     "t": 4780,
+     "time": "1:19:40",
+     "chapter": "Rete mobile: da 2G a 5G, latenza e gaming",
+     "before": "…sta da un'altra parte col tuo Magari dove la scheda video è in un ",
+     "match": "Data Center",
+     "after": " e lì le latenze sono fondamentali per cui se e come dire di gente che fa gaming ce n'è…"
+    }
+   ]
+  },
+  "69": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 4274,
+     "time": "1:11:14",
+     "chapter": "Siti nascosti, giurisdizioni e blacklist DNS",
+     "before": "…da qualche parte i miei sistemi i miei dati saranno su qualche o ",
+     "match": "Data Center",
+     "after": " o stanzino privato e però insomma il traffico per esempio che esce da quel Data Center…"
+    },
+    {
+     "t": 6397,
+     "time": "1:46:37",
+     "chapter": "Sanità, NIS2, fattore umano e password manager",
+     "before": "…un'azienda che fa produzione che comunque fa anche un servizio di ",
+     "match": "Data Center",
+     "after": " che fa per esempio produzione di Acciai allumini eccetera eccetera che comunque in caso…"
+    }
+   ]
+  },
+  "87": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 2065,
+     "time": "0:34:25",
+     "chapter": "Cloud sovrano, Proton Mail e compliance",
+     "before": "…Sovereign Cloud, il rischio che dall'estero dicano, va bene, i ",
+     "match": "datacenter",
+     "after": " sono da voi, i dati li avete criptati, però le API sono tutte quante nella East Zone,…"
+    },
+    {
+     "t": 2247,
+     "time": "0:37:27",
+     "chapter": "Cloud sovrano, Proton Mail e compliance",
+     "before": "…dei dischi senza notificare l'ente che aveva quei server nel ",
+     "match": "data center",
+     "after": ". Finché abbiamo robe del genere la vedo difficile avere una proton mail in Italia. Una…"
+    }
+   ]
+  },
+  "100": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 2451,
+     "time": "0:40:51",
+     "chapter": "IA privata, open source e dipendenza dal cloud",
+     "before": "…nelle. Non vogliamo dipendere dalle inferenze fatte in quei quattro ",
+     "match": "data center",
+     "after": " o in quei data center controllati da quei quattro. Ecco, scusa, quello che sarà il…"
+    },
+    {
+     "t": 5102,
+     "time": "1:25:02",
+     "chapter": "Data center da 120 kW per rack",
+     "before": "…dei mostri di consumo. Eh, adesso si stanno, Io sempre lavorato nei ",
+     "match": "data center",
+     "after": " fino a pochi anni fa, la potenza per RAC era nei RAC grandi, boh, 7 kW. Mh. Adesso si…"
+    }
+   ]
+  },
+  "101": {
+   "dedicated": false,
+   "mentions": 17,
+   "moments": [
+    {
+     "t": 650,
+     "time": "0:10:50",
+     "chapter": "L'acqua dei data center",
+     "before": "…ho imparato ho imparato pensavo che il problema dell'acqua nel ",
+     "match": "data center",
+     "after": " fosse importante. In realtà non è così importante. È vero che i data center consumano…"
+    },
+    {
+     "t": 932,
+     "time": "0:15:32",
+     "chapter": "Smaltimento, RAEE e terre rare",
+     "before": "…dalle dalle falle. Per esempio, non ne parla nessuno. Ma vicino ",
+     "match": "data center",
+     "after": " è impossibile vivere, soprattutto gli scaler e distruggono anche quelli la la fale,…"
+    },
+    {
+     "t": 2405,
+     "time": "0:40:05",
+     "chapter": "Il ritorno del nucleare",
+     "before": "…che ha comprato una centrale nucleare per farci il prossimo ",
+     "match": "data center",
+     "after": " in America. Addirittura Mic vuole riaprire, il famoso Tree Miles Island, quello del…"
+    },
+    {
+     "t": 2498,
+     "time": "0:41:38",
+     "chapter": "Il ritorno del nucleare",
+     "before": "…ci questo c'è più più richiesta di energia per per il cloud, il ",
+     "match": "data center",
+     "after": ", ritorniamo nucleare, magari salv tamponiamo un po' il problema. Speriamo che Sì, però…"
+    },
+    {
+     "t": 4091,
+     "time": "1:08:11",
+     "chapter": "On-prem o cloud?",
+     "before": "…per carità io lavorando per un hyper scale, però sempre il cuore nel ",
+     "match": "data center",
+     "after": ", no? Nel sono sempre stato uno vicino a al dat poi ci sono considerazioni di soverein e…"
+    },
+    {
+     "t": 4329,
+     "time": "1:12:09",
+     "chapter": "Liquid cooling e calore riutilizzato",
+     "before": "…oggigiorno le alcchi, in termini di tecnologia, anche se sì, anche i ",
+     "match": "data center",
+     "after": " più locali fanno fanno pass gigante per c'era questo Meetuppa ad Amsterdam un po' di…"
+    },
+    {
+     "t": 4478,
+     "time": "1:14:38",
+     "chapter": "Sistemi effimeri e migrazioni green",
+     "before": "…gestire tutti i processi di migrazione. Cioè voglio migrare da un ",
+     "match": "data center",
+     "after": " all'altro migrando sul data center che in quel momento è più green. Ottimo. ottima…"
+    },
+    {
+     "t": 4715,
+     "time": "1:18:35",
+     "chapter": "L'IT e l'attenzione alla sostenibilità",
+     "before": "…semplicissimo mettere una pinza amperometrica grande davanti al mio ",
+     "match": "data center",
+     "after": " con un po' più complesso metterlo davanti ai service provider o agli scaler dove ogni…"
+    }
+   ]
+  },
+  "104": {
+   "dedicated": true,
+   "mentions": 29,
+   "moments": [
+    {
+     "t": 180,
+     "time": "0:03:00",
+     "chapter": "Intro e presentazioni",
+     "before": "…ci ritroviamo a parlare di ferro, ferro vecchi, ferri nuovi, il ",
+     "match": "bare metal",
+     "after": " e lo stato dell'arte nei insomma di questi tempi, 2025, inizio 2026, cosa si trova nei…"
+    },
+    {
+     "t": 411,
+     "time": "0:06:51",
+     "chapter": "Intro e presentazioni",
+     "before": "…per dire qualcosa, ma comunque perché mi mi interessa la parte del ",
+     "match": "bare metal",
+     "after": " legata a Kubernetes. Quindi magari magari poi farò qualche domanda a Dario su questa…"
+    },
+    {
+     "t": 591,
+     "time": "0:09:51",
+     "chapter": "Il mercato dei server per data center",
+     "before": "…ma anche in realtà per come dire l'offerta hardware attuale per ",
+     "match": "data center",
+     "after": ". Cosa Oh! Oh! Aspetta, aspetta che non ti sentiamo. Eh, sei muto, Antonio? Sì, colpa…"
+    },
+    {
+     "t": 1609,
+     "time": "0:26:49",
+     "chapter": "GPU, raffreddamento a liquido, HBM e server DGX",
+     "before": "…che altro una roba di marketing, no? Però quando Microsoft fece il ",
+     "match": "data center",
+     "after": " da andare a immergere sott'acqua, no? Lei una delle polemiche più grosse dice \"Eh, però…"
+    },
+    {
+     "t": 2345,
+     "time": "0:39:05",
+     "chapter": "Speculazione: GPU sul mercato secondario",
+     "before": "…chi di voi ha seguito la cosa, ha detto dice \"Adesso faremo grandi ",
+     "match": "data center",
+     "after": ", però hanno capito che un conto è lanciare un pod dietes, un conto è costruire un data…"
+    },
+    {
+     "t": 5077,
+     "time": "1:24:37",
+     "chapter": "Kubernetes sul bare metal: DPU e Mistral",
+     "before": "…si chiama Mistral Compute, il cui obiettivo è quello di realizzare ",
+     "match": "data center",
+     "after": " altamente performanti per le GPU per offrire eh servizi di AI machine learning, ovvero…"
+    },
+    {
+     "t": 5184,
+     "time": "1:26:24",
+     "chapter": "Kubernetes sul bare metal: DPU e Mistral",
+     "before": "…il mio bias ma ho visto sempre più casi in cui utilizzare ",
+     "match": "bare metal",
+     "after": " ha senso soprattutto nel game industry questo l'ho visto, ma soprattutto con questa…"
+    },
+    {
+     "t": 7333,
+     "time": "2:02:13",
+     "chapter": "Domande dalla chat: GPU inutilizzate, GTA 6, bare metal",
+     "before": "…la GPU e mi sono permesso di andare a vedere quanto consumano i loro ",
+     "match": "data center",
+     "after": ", perché se tu vuoi far funzionare 300.000 GPU devi dargli un certo numero di megawatt…"
+    }
+   ]
+  },
+  "107": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3944,
+     "time": "1:05:44",
+     "chapter": "Come si scrive codice oggi: vibe coding e costi",
+     "before": "…hanno il budget, no? In un momento Ora stanno facendo un trilion di ",
+     "match": "data center",
+     "after": ", no? Eh eh ma poi il prezzo, cioè come funziona? Perché se se si abbassa il prezzo di di…"
+    },
+    {
+     "t": 6921,
+     "time": "1:55:21",
+     "chapter": "Futuro del codice, Rust e LLM locali",
+     "before": "…la RAM costa più che dell'oro. Esatto. Quindi proprio per via de dei ",
+     "match": "data center",
+     "after": " che la pagano la pagano tre volte il prezzo e han portato via tutta la RAM dal mercato…"
+    }
+   ]
+  },
+  "114": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4001,
+     "time": "1:06:41",
+     "chapter": "Supercalcolo, AI locale e uso asincrono",
+     "before": "…una porzione del dell'architettura più vecchia, diciamo così, del ",
+     "match": "data center",
+     "after": ", quella che ha 3 anni e che ha delle che ha delle schede a a 100 ha ad accesso, diciamo,…"
+    }
+   ]
+  },
+  "115": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1337,
+     "time": "0:22:17",
+     "chapter": "Proxmox, Docker, un Synology da recuperare e Talos",
+     "before": "…nessuno, cioè. Eh, l'altro giorno qualcuno sta perché stamendo sul ",
+     "match": "data center",
+     "after": ", no? Qualcuno mi ha detto \"Ma ah, ci compriamo due bei Switch UniFi e li mettiamo nel…"
+    },
+    {
+     "t": 2272,
+     "time": "0:37:52",
+     "chapter": "Pabawi e l'infrastruttura di Andrea Spagnolo",
+     "before": "…dietro, tra l'altro quel computer là perché ecco questo qua è il mio ",
+     "match": "data center",
+     "after": " sostanzialmente tutto qui. Non non ho purtroppo il progetto di spostarlo da altre parti…"
+    },
+    {
+     "t": 5211,
+     "time": "1:26:51",
+     "chapter": "NAS e virtualizzazione: Synology, Proxmox, Hyper-V",
+     "before": "…volevano risparmiare un po' di soldi. Io gli ho preso due licenze di ",
+     "match": "data center",
+     "after": " perché alla fine, diciamoci la verità, le licenze di data center le trovi anche a poco…"
+    }
+   ]
+  },
+  "119": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 4466,
+     "time": "1:14:26",
+     "chapter": "Costi dell'AI, token e bolla dei data center",
+     "before": "…loro sì, perché quelli rivendono proprio loro se loro affittano il ",
+     "match": "data center",
+     "after": ", si comprano le le i server, ce li buttano dentro, però l'affittano già per tanti anni e…"
+    },
+    {
+     "t": 4679,
+     "time": "1:17:59",
+     "chapter": "Costi dell'AI, token e bolla dei data center",
+     "before": "…al 2008, il danno finanziario perché stanno costruendo tutti questi ",
+     "match": "data center",
+     "after": " e comprando tutte queste queste robe coi bond, cioè solamente sono mutui, invece che…"
+    },
+    {
+     "t": 5459,
+     "time": "1:30:59",
+     "chapter": "Agenti, AI locale, modelli cinesi e hardware",
+     "before": "…sarà venduto farà sì che ci sarà un bello schianto di tutti questi ",
+     "match": "data center",
+     "after": " e di tutti questi, cioè, ma uno schianto totale, no, perché comunque tante aziende…"
+    }
+   ]
+  },
+  "123": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3513,
+     "time": "0:58:33",
+     "chapter": "Stati Uniti e Cina: i veri colli di bottiglia dell'IA",
+     "before": "…va a vincere MD, se va a vincere Nvidia, se vanno a vincere i Mega ",
+     "match": "Data Center",
+     "after": ", se va a vincere. Io tanto so che per sia perché la demografia sta andando giù e dunque…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Andrea Spagnolo",
+   "count": 5
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 4
+  },
+  {
+   "name": "Alessandro Vozza",
+   "count": 3
+  },
+  {
+   "name": "Marco Guardigli",
+   "count": 3
+  },
+  {
+   "name": "Domenico Martini",
+   "count": 2
+  },
+  {
+   "name": "Fabio Ciucci",
+   "count": 2
+  },
+  {
+   "name": "Francesco Fullone",
+   "count": 2
+  },
+  {
+   "name": "Lino Telera",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "database",
+   "name": "Database"
+  },
+  {
+   "slug": "devops",
+   "name": "DevOps"
+  },
+  {
+   "slug": "container",
+   "name": "Container e Docker"
+  },
+  {
+   "slug": "aws",
+   "name": "AWS"
+  },
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  },
+  {
+   "slug": "python",
+   "name": "Python"
+  }
+ ]
+}

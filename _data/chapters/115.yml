@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla, intro e presentazione di Andrea Ghirardini"
+- t: 334
+  time: "0:05:34"
+  title: "La rete di casa con UniFi, dashboard e alternative"
+- t: 1320
+  time: "0:22:00"
+  title: "Proxmox, Docker, un Synology da recuperare e Talos"
+- t: 1803
+  time: "0:30:03"
+  title: "Backup e storage: Synology o TrueNAS"
+- t: 2069
+  time: "0:34:29"
+  title: "Pabawi e l'infrastruttura di Andrea Spagnolo"
+- t: 2440
+  time: "0:40:40"
+  title: "LackRack, TrueNAS, Netboot.XYZ e monitoraggio"
+- t: 2819
+  time: "0:46:59"
+  title: "Kubernetes in homelab, GitOps e automazione"
+- t: 3184
+  time: "0:53:04"
+  title: "DNS interno, LanCache e un server NTP con GPS"
+- t: 3917
+  time: "1:05:17"
+  title: "Guida pratica: rete, costi e da dove iniziare"
+- t: 4688
+  time: "1:18:08"
+  title: "NAS e virtualizzazione: Synology, Proxmox, Hyper-V"
+- t: 5488
+  time: "1:31:28"
+  title: "Container, sicurezza e DevOps"
+- t: 6248
+  time: "1:44:08"
+  title: "Fibra, modem libero, firewall, NAS e ad blocking"
+- t: 7155
+  time: "1:59:15"
+  title: "VLAN, IoT e IPv6"
+- t: 7870
+  time: "2:11:10"
+  title: "UPS, pannelli solari e videosorveglianza"
+- t: 8357
+  time: "2:19:17"
+  title: "Saluti"

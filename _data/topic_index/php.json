@@ -1,0 +1,422 @@
+{
+ "name": "PHP e WordPress",
+ "area": "Software",
+ "dedicated": 1,
+ "others": 10,
+ "episodes": {
+  "24": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 5974,
+     "time": "1:39:34",
+     "chapter": "La scena demo",
+     "before": "…dovevi lanciare il comodino ad44k quindi per togliere un display ",
+     "match": "Wordpress",
+     "after": " per poter partire ma le regole per gli dicevano che deve partire da Wordpress da…"
+    }
+   ]
+  },
+  "32": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 340,
+     "time": "0:05:40",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…web quindi piccoli siti e sono partito come tanti ovviamente da ",
+     "match": "Wordpress",
+     "after": " il dio della programmazione web se vogliamo chiamarla programmazione Ma poi comunque PHP…"
+    },
+    {
+     "t": 744,
+     "time": "0:12:24",
+     "chapter": "TIOBE Index e popolarità dei linguaggi",
+     "before": "…l'assembly al nono posto mi sembra ruard Beh un po' un po' così ",
+     "match": "PHP",
+     "after": " un Evergreen voglio dire Visual Basic Settimo non è male eh Visual Basic eh VB ma VB è…"
+    },
+    {
+     "t": 979,
+     "time": "0:16:19",
+     "chapter": "I linguaggi più pagati: remoto e Stack Overflow",
+     "before": "…i vari full Stack avs e così via Python appena sotto typescript ",
+     "match": "PHP",
+     "after": " insomma più o meno ci potrebbe anche stare grande assente Java che non so come Ruby Eh…"
+    },
+    {
+     "t": 1150,
+     "time": "0:19:10",
+     "chapter": "I linguaggi più pagati: remoto e Stack Overflow",
+     "before": "…in una posizione un po' più interessante poi c c+ pass CSP ",
+     "match": "PHP",
+     "after": " insomma più o meno qualcosa che che ci aspettiamo Però anche qui diciamo che nelle prime…"
+    }
+   ]
+  },
+  "50": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 4785,
+     "time": "1:19:45",
+     "chapter": "Codice pubblico e codice interno: ruoli e profili",
+     "before": "…tu magari puoi avere il profilo generico che ti che installa un ",
+     "match": "Wordpress",
+     "after": " per la tua azienda però esponi divers parametri per avere diverse configurazioni per non…"
+    },
+    {
+     "t": 5601,
+     "time": "1:33:21",
+     "chapter": "Gestire la complessità: variabili, inventory e Hiera",
+     "before": "…per tutti i tuoi nodi quindi il nodo che usa una classe il profilo ",
+     "match": "Wordpress",
+     "after": " Avranno tutti i nodi avranno lo stesso profilo però poi avranno diversi parametri…"
+    }
+   ]
+  },
+  "56": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 6823,
+     "time": "1:53:43",
+     "chapter": "Il web fra dieci anni",
+     "before": "…però io una cosa ne sono sicuro JavaScript ci sarà anche già anche ",
+     "match": "PHP",
+     "after": " direi Sì ma anche HTML C prima alla Fist e a meno che non cambia completamente il mondo…"
+    },
+    {
+     "t": 6994,
+     "time": "1:56:34",
+     "chapter": "Quale strumento per un sito, e gli aggiornamenti",
+     "before": "…de G estinti e non so programmare cioè l'ultima cosa programmo in ",
+     "match": "PHP",
+     "after": " però poi quando Perti Gi scr già vado in difficoltà che cosa potrei usare io pensavo…"
+    },
+    {
+     "t": 7216,
+     "time": "2:00:16",
+     "chapter": "Quale strumento per un sito, e gli aggiornamenti",
+     "before": "…markdown e te ne sei uscito anche Ja gestiva il markdown gasby RIP ",
+     "match": "Wordpress",
+     "after": " Effettivamente può essere v0 by verel non lo conosco invece è un altro Builder credo…"
+    }
+   ]
+  },
+  "58": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 1772,
+     "time": "0:29:32",
+     "chapter": "Docker, linguaggi, framework e version control",
+     "before": "…ma non fartela neanche domande da Livio la domanda fatidica meglio ",
+     "match": "PHP",
+     "after": " JavaScript Java Ruby Per me dipende cioè Sicuramente dipende e direi che forse è meglio…"
+    },
+    {
+     "t": 4670,
+     "time": "1:17:50",
+     "chapter": "Full stack e microservizi",
+     "before": "…programmatori elixer non li trovi Io ne conosco uno del Codice in ",
+     "match": "PHP",
+     "after": " cioè perché lo fai Io ho provato un po' in erl però alla fine sono Gio la conclusione…"
+    }
+   ]
+  },
+  "61": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 2656,
+     "time": "0:44:16",
+     "chapter": "Arriva Livio: regole comuni e interessi contrastanti",
+     "before": "…progetto è importante gli spiega benissimo tutto ma devi usare ",
+     "match": "PHP",
+     "after": " dico una roba forse non molto sexy perché perché Il cliente ha già tutto in PHP lui c'ha…"
+    },
+    {
+     "t": 2892,
+     "time": "0:48:12",
+     "chapter": "Saper dire di no e rapporti nel team",
+     "before": "…detto guarda Ah voi siete nell e-commerce c' abbiamo questa cosa in ",
+     "match": "PHP",
+     "after": " E ora io io col PHP ho fatto ho fatto una figura di merda con con fullone tantissimo…"
+    },
+    {
+     "t": 3213,
+     "time": "0:53:33",
+     "chapter": "Saper dire di no e rapporti nel team",
+     "before": "…se tornando al cliente di prima qui ha detto no perché voi non fate ",
+     "match": "PHP",
+     "after": " e lui cercava gente che faceva PHP Se però il tuo valore fosse proprio questo approccio…"
+    },
+    {
+     "t": 3374,
+     "time": "0:56:14",
+     "chapter": "Saper dire di no e rapporti nel team",
+     "before": "…È ovvio che se tu invece mi dici no vieni a fare lo specialista ",
+     "match": "PHP",
+     "after": " secondo me è un problema C ne sono tanti in giro bravi è un paio te li presento io un…"
+    }
+   ]
+  },
+  "75": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 3882,
+     "time": "1:04:42",
+     "chapter": "Soglia d'attenzione, motivazioni e microlearning",
+     "before": "…e devi Sarti un video di 30 minuti come scrivo una funzione in ",
+     "match": "PHP",
+     "after": " che mi fa questo guardati il video ma no non voglio guardare un quarto d'ora di video…"
+    },
+    {
+     "t": 4887,
+     "time": "1:21:27",
+     "chapter": "Se aveste 18 anni: università, bootcamp o autodidatta",
+     "before": "…un piccolo esempio la nel caso di improve non stiamo usando una ",
+     "match": "Wordpress",
+     "after": " con dei plugin o qualcosa ci stiamo facendo Noi la piattaforma ok E personalmente provo…"
+    },
+    {
+     "t": 5122,
+     "time": "1:25:22",
+     "chapter": "Se aveste 18 anni: università, bootcamp o autodidatta",
+     "before": "…i linguaggi diciamo web quindi quello che può essere Python Perl ",
+     "match": "PHP",
+     "after": " Ruby adesso c'è Go eccetera Eh devo fare una una certa cosa mi cerco la funzione che c'è…"
+    },
+    {
+     "t": 7265,
+     "time": "2:01:05",
+     "chapter": "Giro finale di considerazioni",
+     "before": "…cui si stanno imparando perché effettivamente noi in volan impariamo ",
+     "match": "PHP",
+     "after": " laravel però poco tocchiamo typescript per esempio e anzi non lo tocchiamo quasi nemmeno…"
+    }
+   ]
+  },
+  "93": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 1892,
+     "time": "0:31:32",
+     "chapter": "Shodan, VirusTotal e Netcraft",
+     "before": "…ti tira fuori tutte le informazioni, quindi server, versioni di ",
+     "match": "PHP",
+     "after": ", versioni di librerie, versioni di tutta una serie di informazioni. E questo, scusami,…"
+    },
+    {
+     "t": 3008,
+     "time": "0:50:08",
+     "chapter": "Nikto contro il sito di prova",
+     "before": "…faccio guardare openskiss.info che tra l'altro è un vecchio sito in ",
+     "match": "PHP",
+     "after": ", vecchissimo, su una macchina virtuale che ogni tanto mi casca e temo, credo, che c'è…"
+    },
+    {
+     "t": 4187,
+     "time": "1:09:47",
+     "chapter": "Aprire una shell dove non si può",
+     "before": "…beh sì In effetti ci sono un po' di pagine, c'è un XML. Ci sono ",
+     "match": "PHP",
+     "after": ". Sì, le pagine PHP. Che però non interpreta, o sì? No, non le sta interpretando perché…"
+    },
+    {
+     "t": 5132,
+     "time": "1:25:32",
+     "chapter": "CrowdSec, Security Onion e honeypot",
+     "before": "…può essere sì ero io che stavo facendo però sulla pagina blog.",
+     "match": "php",
+     "after": " quindi la pagina è quella WP Admin stai facendo uno scan generale no? o a parte in…"
+    },
+    {
+     "t": 5555,
+     "time": "1:32:35",
+     "chapter": "Nmap, sqlmap e Cloudflare",
+     "before": "…quei parametri. Poi magari se è stato bravo l'hai fatto anche se è ",
+     "match": "PHP",
+     "after": " cinque. Ma è una cosa che non è così data per ascoltato, c'è la sanificazione e la base…"
+    },
+    {
+     "t": 5726,
+     "time": "1:35:26",
+     "chapter": "Nmap, sqlmap e Cloudflare",
+     "before": "…un problema che hanno tante aziende questo che magari mettono delle ",
+     "match": "wordpress",
+     "after": " vecchi davanti che fanno chiamate a cazzo che fanno vecchi davanti e ti dicono eh ma sì…"
+    },
+    {
+     "t": 6705,
+     "time": "1:51:45",
+     "chapter": "Evilginx e MFA",
+     "before": "…Sì, intanto credo che il tuo SQL Map continui a richiedermi blog ",
+     "match": "PHP",
+     "after": ", DUNO, senza passare a Parano, che ragazzo vuole. Dove lo rimasti? Ma aspetta che devo…"
+    }
+   ]
+  },
+  "117": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1727,
+     "time": "0:28:47",
+     "chapter": "MCP è una commodity?",
+     "before": "…commodizzato. Faccio un esempio banalissimo. E se non ricordo male ",
+     "match": "WordPress",
+     "after": " ha messo il suo MCP, quindi tu prend installi l'applicazione Open Source a pagamento del…"
+    },
+    {
+     "t": 1891,
+     "time": "0:31:31",
+     "chapter": "MCP è una commodity?",
+     "before": "…che eh integrava tra l'altro altro periodo oscuro dell'informatica e ",
+     "match": "PHP",
+     "after": " su AS400 e che emetteva delle PI XRML RPC su PHP per poter integrarsi e tirar fuori…"
+    }
+   ]
+  },
+  "120": {
+   "dedicated": true,
+   "mentions": 48,
+   "moments": [
+    {
+     "t": 17,
+     "time": "0:00:17",
+     "chapter": "Sigla di apertura",
+     "before": "…in fiamme. Nessuno al sicuro. So con me. Una stringa nel codice, un ",
+     "match": "PHP",
+     "after": " Dell trasforma il tuo server nell'ingresso per l'el. Ruth non risponde, la porta è già…"
+    },
+    {
+     "t": 269,
+     "time": "0:04:29",
+     "chapter": "Intro: Michel Morelli e il suo lungo rapporto con PHP",
+     "before": "…usi lei come di fatto ormai parecchi programmatori e tu su ",
+     "match": "PHP",
+     "after": " ci hai fatto un sacco di cose, giusto? Eh ah io su PHP c'ho fatto dal piccolo progettino…"
+    },
+    {
+     "t": 708,
+     "time": "0:11:48",
+     "chapter": "PHP2Shell: cos'è, PHP Foundation e risorse limitate",
+     "before": "…Tra l'altro hanno pubblicato o stamattina o ieri sul sul blog della ",
+     "match": "PHP",
+     "after": " Foundation tutta la parte tecnica, la spiegazione, cosa è successo, cosa non è successo…"
+    },
+    {
+     "t": 1201,
+     "time": "0:20:01",
+     "chapter": "Mitigazione di PHP2Shell, sistemi legacy e Cloudflare",
+     "before": "…non disastro recovery easy. Esatto. Eh eh sai però se compili il ",
+     "match": "PHP",
+     "after": " da zero o lo installi senza una repos senza una repo tipo Remi così, l'unica è veramente…"
+    },
+    {
+     "t": 1658,
+     "time": "0:27:38",
+     "chapter": "Node2Shell: l'altra vulnerabilità critica",
+     "before": "…Sì, il 21. Ok. Beh, comunque 5 ore per Node è molto più giovane di ",
+     "match": "PHP",
+     "after": ", ragazzi. Cioè, sì. Eh, tra l'altro, Nod, da ha problemi di, come dire, eh, attacchi…"
+    },
+    {
+     "t": 4500,
+     "time": "1:15:00",
+     "chapter": "Attacchi DDoS e strumenti per monitorare la rete",
+     "before": "…E ci vediamo come al solito. È stato un piacere e rimanendo in tema ",
+     "match": "PHP",
+     "after": " c'è la col for paper il PHP day aperto. Ah beh, giustamente. Fullo, quand'è che è?…"
+    },
+    {
+     "t": 5269,
+     "time": "1:27:49",
+     "chapter": "Scrivere codice con l'IA e l'AGI già raggiunta",
+     "before": "…fa fin di bene. Va bene. Ehm, Michelle, continuerai a scrivere in ",
+     "match": "PHP",
+     "after": " nonostante il il PHP Tusel e tutto il casilo che starà venuto fuori, ovviamente. Sì,…"
+    },
+    {
+     "t": 5426,
+     "time": "1:30:26",
+     "chapter": "Scrivere codice con l'IA e l'AGI già raggiunta",
+     "before": "…guarda, lo dicevo prima ad Alessandro è morto, è morto da 15 anni il ",
+     "match": "PHP",
+     "after": ", ogni anno muore PH PHP è morto, poi ancora Sì, sì, c'è la guignetta quella che dice…"
+    }
+   ]
+  },
+  "123": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 391,
+     "time": "0:06:31",
+     "chapter": "La nascita di Docebo: Spaghetti Learning e l'open source",
+     "before": "…c'erano i progetti open source di content management system prima di ",
+     "match": "WordPress",
+     "after": " e il programma che era più utilizzato ai tempi era PHP Nuk, mitico PHP qualcosa. E ed…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Cosimo Streppone",
+   "count": 3
+  },
+  {
+   "name": "Francesco Fullone",
+   "count": 2
+  },
+  {
+   "name": "Maurizio Siracusa",
+   "count": 2
+  },
+  {
+   "name": "Simone Torrisi",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "elixir",
+   "name": "Erlang ed Elixir"
+  },
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  },
+  {
+   "slug": "formazione-junior",
+   "name": "Formazione e junior"
+  },
+  {
+   "slug": "rust",
+   "name": "Rust"
+  },
+  {
+   "slug": "java",
+   "name": "Java e JVM"
+  },
+  {
+   "slug": "videogiochi",
+   "name": "Videogiochi"
+  }
+ ]
+}

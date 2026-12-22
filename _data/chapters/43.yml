@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro"
+- t: 225
+  time: "0:03:45"
+  title: "Il 2023: supply chain e la CVE di ActiveMQ in Alfresco"
+- t: 605
+  time: "0:10:05"
+  title: "Attacco a Ledger e il 2023 delle criptovalute"
+- t: 990
+  time: "0:16:30"
+  title: "Layoff, mercato del lavoro IT e stipendi"
+- t: 1625
+  time: "0:27:05"
+  title: "Open source, licenze e il caso HashiCorp"
+- t: 3020
+  time: "0:50:20"
+  title: "Platform engineering e internal developer platform"
+- t: 3855
+  time: "1:04:15"
+  title: "Con Dario: platform engineering e modello open source"
+- t: 4475
+  time: "1:14:35"
+  title: "IA generativa: ChatGPT al lavoro e policy aziendali"
+- t: 5315
+  time: "1:28:35"
+  title: "I giovani e la paura che l'IA rubi il lavoro"
+- t: 6205
+  time: "1:43:25"
+  title: "Dune, rischi dell'IA e velocità del progresso"
+- t: 6770
+  time: "1:52:50"
+  title: "Burnout, stress e lavoro non pagato"
+- t: 7630
+  time: "2:07:10"
+  title: "Marco Foco: il suo 2023 tra IA e programmazione"
+- t: 7880
+  time: "2:11:20"
+  title: "Talos Linux, sicurezza e Kubeflow"
+- t: 9050
+  time: "2:30:50"
+  title: "Progetti per le feste"
+- t: 9265
+  time: "2:34:25"
+  title: "Saluti"

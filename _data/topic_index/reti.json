@@ -1,0 +1,159 @@
+{
+ "name": "Reti, fibra e 5G",
+ "area": "Cloud e infrastrutture",
+ "dedicated": 1,
+ "others": 3,
+ "episodes": {
+  "19": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3165,
+     "time": "0:52:45",
+     "chapter": "Quanto valgono i vecchi computer",
+     "before": "…fai questo discorso di soldi quotata in borsa fa le antenne per il ",
+     "match": "5G",
+     "after": " l'unica il fuori dalla Cina quindi la Nokia non puoi dire che non esiste più Perdonami…"
+    },
+    {
+     "t": 5549,
+     "time": "1:32:29",
+     "chapter": "Solar flare e resilienza di internet",
+     "before": "…che diceva l'infrastruttura reggerebbe Perché quasi su fibre la ",
+     "match": "fibra ottica",
+     "after": " però riesce a illuminarla coi falò una lente davanti e poi col foglio possiamo zero uno…"
+    },
+    {
+     "t": 8225,
+     "time": "2:17:05",
+     "chapter": "Preservare la storia dell'informatica italiana",
+     "before": "…perché è vicino al viaggiatore è un'ampiezza di Bango superiore alla ",
+     "match": "fibra ottica",
+     "after": " lo trasporta avete fatto passare la stampante dalla porta infatti io non c'ero Allora la…"
+    }
+   ]
+  },
+  "65": {
+   "dedicated": true,
+   "mentions": 113,
+   "moments": [
+    {
+     "t": 2192,
+     "time": "0:36:32",
+     "chapter": "Fibra: operatori, arrivo in casa e rete ottica passiva",
+     "before": "…quindi l'utente quando vuole un collegamento in fibra che sia in ",
+     "match": "ftth",
+     "after": " in fttc poi Questo dipende chiaramente dalla copertura che che ha la la la la la casa…"
+    },
+    {
+     "t": 3170,
+     "time": "0:52:50",
+     "chapter": "Saturazione della banda, Wi-Fi e FWA",
+     "before": "…parte ehm questo è dovuto al fatto che noi abbiamo delle connessioni ",
+     "match": "5G",
+     "after": " molto veloci che sono molto capacitive e al momento non sono ancora molto utilizzate E…"
+    },
+    {
+     "t": 4095,
+     "time": "1:08:15",
+     "chapter": "Rete mobile: da 2G a 5G, latenza e gaming",
+     "before": "…aspetta aspetta eh chiedeva Arturo se al momento presenta rete ",
+     "match": "5G",
+     "after": " su qualche tratta ferroviaria penso che è presente sull'alta velocità sull'alta velocità…"
+    },
+    {
+     "t": 5068,
+     "time": "1:24:28",
+     "chapter": "Il futuro: 6G ed efficienza del 5G",
+     "before": "…E va bene allora poi ho visto un po' di Vabbè followup sul discorso ",
+     "match": "5G",
+     "after": " Eh ma la mia domanda è a questo punto è ma visto che già il 5G basta e avanza e non lo…"
+    },
+    {
+     "t": 6661,
+     "time": "1:51:01",
+     "chapter": "Antenne, spettro, frequenze 5G e digitale terrestre",
+     "before": "…non è una cosa non so se sai quanto hanno speso per le frequenze ",
+     "match": "5G",
+     "after": " gli operatori che è una cifra e Dicci dicci Io mi ricordo numeri ir ragguardevoli già…"
+    },
+    {
+     "t": 7171,
+     "time": "1:59:31",
+     "chapter": "Antenne, spettro, frequenze 5G e digitale terrestre",
+     "before": "…riguardo invece al dbdb T2 quindi il nuovo digitale terrestre e ",
+     "match": "5G",
+     "after": " miranno entrambi con i vari cambiamenti che stanno avvenendo Fra Questi due perché a…"
+    },
+    {
+     "t": 7383,
+     "time": "2:03:03",
+     "chapter": "Antenne, spettro, frequenze 5G e digitale terrestre",
+     "before": "…o lo vedremo quando ma poi immagino C'erano certe Fre Cioè per il ",
+     "match": "5G",
+     "after": " dove hanno attinto per le frequenze del 5G In quali allora le frequenze dedicate al 5G…"
+    },
+    {
+     "t": 7710,
+     "time": "2:08:30",
+     "chapter": "Antenne, spettro, frequenze 5G e digitale terrestre",
+     "before": "…puoi fare connettività volendo anche mobile ineso con standard 4G ",
+     "match": "5G",
+     "after": " indoor quindi senza usare il WiFi ma utilizzi le frequenze appunto delle delle reti…"
+    }
+   ]
+  },
+  "100": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 3715,
+     "time": "1:01:55",
+     "chapter": "Neuralink e Starlink",
+     "before": "…cosa che è passata molto sordine è l'altra creazione di Elon Musk è ",
+     "match": "Starlink",
+     "after": " che ha cambiato il l'accesso alle informazione anche da posti in mezzo al mare, in…"
+    }
+   ]
+  },
+  "115": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3854,
+     "time": "1:04:14",
+     "chapter": "DNS interno, LanCache e un server NTP con GPS",
+     "before": "…non sono in un bunker, ma qua ho seri problemi a prendere il backup ",
+     "match": "5G",
+     "after": ". Eh, infatti ho dovuto togliere sto crocchio qui che doveva essere il mio backup 5G e ho…"
+    }
+   ]
+  }
+ },
+ "guests": [],
+ "related": [
+  {
+   "slug": "arduino",
+   "name": "Arduino e maker"
+  },
+  {
+   "slug": "data-center",
+   "name": "Data center e bare metal"
+  },
+  {
+   "slug": "apple",
+   "name": "Apple"
+  },
+  {
+   "slug": "linux",
+   "name": "Linux"
+  },
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazione degli ospiti"
+- t: 305
+  time: "0:05:05"
+  title: "Storia e versioni di Java"
+- t: 840
+  time: "0:14:00"
+  title: "GraalVM e vitalità dell'ecosistema"
+- t: 990
+  time: "0:16:30"
+  title: "Java Enterprise e l'eredità del COBOL"
+- t: 1350
+  time: "0:22:30"
+  title: "I linguaggi sulla JVM e Java nativo"
+- t: 1756
+  time: "0:29:16"
+  title: "I framework: Spring, Quarkus e gli altri"
+- t: 2034
+  time: "0:33:54"
+  title: "Licenze e governance di Java"
+- t: 2600
+  time: "0:43:20"
+  title: "Compatibilità, desktop e lo stigma nelle startup"
+- t: 2939
+  time: "0:48:59"
+  title: "Performance e benchmark"
+- t: 3179
+  time: "0:52:59"
+  title: "Da WS-Transaction alle architetture moderne"
+- t: 3434
+  time: "0:57:14"
+  title: "Programmare in Java: divertimento, tool e diffusione"
+- t: 4930
+  time: "1:22:10"
+  title: "Il futuro di Java e dei linguaggi"
+- t: 5772
+  time: "1:36:12"
+  title: "Efficienza energetica, Java e IA"
+- t: 6333
+  time: "1:45:33"
+  title: "Consigli a chi inizia e mentorship"
+- t: 7962
+  time: "2:12:42"
+  title: "Chiusura e saluti"

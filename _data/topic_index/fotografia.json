@@ -1,0 +1,302 @@
+{
+ "name": "Fotografia",
+ "area": "Storia e cultura geek",
+ "dedicated": 1,
+ "others": 6,
+ "episodes": {
+  "6": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 880,
+     "time": "0:14:40",
+     "chapter": "Il futuro degli strumenti è già presente",
+     "before": "…suggerimento perché l'azienda per cui lavora gli ha fatto avere la ",
+     "match": "fotografia",
+     "after": " di un marmo rosa con una serie di venature Questo doveva farci un intero pavimento Mi…"
+    },
+    {
+     "t": 1328,
+     "time": "0:22:08",
+     "chapter": "L'artista digitale e gli strumenti",
+     "before": "…degli altri come i calciatori con il pallone e come che ne so i ",
+     "match": "fotografi",
+     "after": " con gli obiettivi quindi i robot almeno come si suol dire Lei ha fanno bene il lavoro…"
+    },
+    {
+     "t": 4535,
+     "time": "1:15:35",
+     "chapter": "La digitalizzazione della realtà e la fotogrammetria",
+     "before": "…ci sono più procedure nella chirurgia plastica Perché prevedono la ",
+     "match": "fotografia",
+     "after": " credo che sia il futuro dei modelli 3D non c'è niente da fare cioè io nel 2010-2011…"
+    },
+    {
+     "t": 5452,
+     "time": "1:30:52",
+     "chapter": "NeRF, tempi di rendering e di training",
+     "before": "…che in futuro abbinato magari a tecniche che sono proprio della ",
+     "match": "fotografia",
+     "after": " non possa migliorare non possa andare in direzione completamente diverse È una tecnica…"
+    }
+   ]
+  },
+  "16": {
+   "dedicated": true,
+   "mentions": 97,
+   "moments": [
+    {
+     "t": 0,
+     "time": "0:00:00",
+     "chapter": "Intro e presentazioni",
+     "before": "Ed eccoci qui sedicesima volta puntata dei chicchistinti sulla ",
+     "match": "fotografia",
+     "after": " perché come ogni buon week gli interessi sono vari sono diversi e ci interessa un po'…"
+    },
+    {
+     "t": 307,
+     "time": "0:05:07",
+     "chapter": "Fotografia oggi: mercato, stock e web",
+     "before": "…volta che lo dico per me questa è un'esperienza ci saranno mille ",
+     "match": "fotografi",
+     "after": " e diranno No non è vero però l'esperienza Alberto Fumagalli è questa adesso non mi…"
+    },
+    {
+     "t": 628,
+     "time": "0:10:28",
+     "chapter": "Fotografia oggi: mercato, stock e web",
+     "before": "…quindi Marco quando riesci di qualcosa e noi Ti marco bene anche lui ",
+     "match": "fotografo",
+     "after": " adesso non so esattamente Di cosa ti occupi però appena potrei parlare Probabilmente…"
+    },
+    {
+     "t": 1577,
+     "time": "0:26:17",
+     "chapter": "Come ha iniziato Roberto",
+     "before": "…di esperienza sul campo l'hai fatta No ero secondo assistente del ",
+     "match": "fotografo",
+     "after": " fotografo no video fotografo più pubblicato di Penthouse Pearl Miller e quindi ecco ne…"
+    },
+    {
+     "t": 2558,
+     "time": "0:42:38",
+     "chapter": "Le foto di via De Amicis",
+     "before": "…ho quindi Marco l'ha detto anche lui con altre parole allucinante il ",
+     "match": "fotografo",
+     "after": " di Vogue o sennò è dura se non impossibile Ecco domanda Barbara suggerimento non…"
+    },
+    {
+     "t": 3270,
+     "time": "0:54:30",
+     "chapter": "La foto da amatore e la pianificazione",
+     "before": "…anche lì come la tua sensibilità migliore capisci che il livello di ",
+     "match": "fotografi",
+     "after": " come voi per esempio è molto più alto di quello che pensavi anche c'è quel doppio…"
+    },
+    {
+     "t": 3528,
+     "time": "0:58:48",
+     "chapter": "Fotografia di guerra e grandi fotografi",
+     "before": "…solo ma ehm più libertà Perché per come io mi sento più vicino a una ",
+     "match": "fotografia",
+     "after": " come quella che diceva Marco io non ho mai fatto guerra è sempre stata una cosa che mi…"
+    },
+    {
+     "t": 6950,
+     "time": "1:55:50",
+     "chapter": "Prove con Bing Image Creator e discussione",
+     "before": "…di immagine che già come dire ce ne abbiamo di nostro con tutta la ",
+     "match": "fotografia",
+     "after": " digitale tutti che possono far foto foto sempre più sofisticate per perché le macchine…"
+    }
+   ]
+  },
+  "20": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 375,
+     "time": "0:06:15",
+     "chapter": "Roberto e il Micro Museo della Nostalgia",
+     "before": "…di vista adesso ci vediamo ci sentiamo un po' più spesso Io sono un ",
+     "match": "fotografo",
+     "after": " e un video operatore come lavoro però di passione una delle mie passioni più grandi è…"
+    },
+    {
+     "t": 5683,
+     "time": "1:34:43",
+     "chapter": "Speculazione, fisco e vendita online",
+     "before": "…tipo se compri un gioco con la spine card o con la Costa se manca la ",
+     "match": "fotografia",
+     "after": " della costa chiedila sempre perché spesso arriva il gioco che effettivamente Anche a me…"
+    },
+    {
+     "t": 6496,
+     "time": "1:48:16",
+     "chapter": "Riviste di videogiochi e cartoni di una volta",
+     "before": "…di mamme che buttano il mio non c'è più però ho recuperato una ",
+     "match": "fotografia",
+     "after": " del natale del 72 che è nella mia pagina Instagram e nella pagina Instagram del museo…"
+    }
+   ]
+  },
+  "26": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 3636,
+     "time": "1:00:36",
+     "chapter": "Artisti, AI art e mercato del lavoro",
+     "before": "…artificiale diventa come uno strumento come Photoshop per i ",
+     "match": "fotografi",
+     "after": " che sembravano imbrogliare quando uno Sarà photoshoppava come la fotografia prima ancora…"
+    },
+    {
+     "t": 5468,
+     "time": "1:31:08",
+     "chapter": "MidJourney in diretta e un cenno alle regole europee",
+     "before": "…c'è stato un caso in caso del genere che una presentato l'opera una ",
+     "match": "fotografia",
+     "after": " fatta da una cosa artificiale e poi ha detto Guardate io ho imparato che ho fatto con…"
+    }
+   ]
+  },
+  "27": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 2463,
+     "time": "0:41:03",
+     "chapter": "Dalla fotografia al retrocomputing e agli speciali",
+     "before": "…Però vabbè cosa possiamo farci questo è Roberto Fumagalli che è un ",
+     "match": "fotografo",
+     "after": " professionista con e Cosimo streppone che da eclettico come non poteva che anche su…"
+    },
+    {
+     "t": 2970,
+     "time": "0:49:30",
+     "chapter": "Dalla fotografia al retrocomputing e agli speciali",
+     "before": "…al mondo del Collection e Roberto Fumagalli che oltre a essere ",
+     "match": "fotografo",
+     "after": " e anche fondatore del micro museo nostalgia che è un'idea folle che solo uno come…"
+    }
+   ]
+  },
+  "74": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 4904,
+     "time": "1:21:44",
+     "chapter": "Scuole e consapevolezza digitale",
+     "before": "…che la figlia non ha mai fatto L'ho fatte io cioè mi è bastata una ",
+     "match": "fotografia",
+     "after": " è partito un film ok com'è rimasta la mamma così non è possibile no Signore è possibile…"
+    },
+    {
+     "t": 5175,
+     "time": "1:26:15",
+     "chapter": "Scuole e consapevolezza digitale",
+     "before": "…mise che lo dice chiusa la parentesi Apriamo la parentesi più blanda ",
+     "match": "fotografia",
+     "after": " di gruppo in classe caso che è capitato a me un bambino che dentro casa ha sentito certi…"
+    },
+    {
+     "t": 6901,
+     "time": "1:55:01",
+     "chapter": "Google, licenze universali e Google Foto",
+     "before": "…ricordate benissimo sapete benissimo che ci che quando io scatto la ",
+     "match": "fotografia",
+     "after": " lo diciamo per semplicità per quelli che guarderanno io scatto la fotografia con lo…"
+    },
+    {
+     "t": 7001,
+     "time": "1:56:41",
+     "chapter": "Google, licenze universali e Google Foto",
+     "before": "…tutto quello che gli pare si piglia i Brand che ti circondano nella ",
+     "match": "fotografia",
+     "after": " si piglia i biometrici se prende tutto quello che vuoi Ok chiedo amente perché è…"
+    }
+   ]
+  },
+  "77": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 5720,
+     "time": "1:35:20",
+     "chapter": "Watermark e realtà mediata dagli schermi",
+     "before": "…cioè sono i passaggi che ci sono stati dalla eh dipinto alla ",
+     "match": "fotografia",
+     "after": " la fotografia al a Photoshop da Photoshop all ai adesso eh cioè eh no però attenzione La…"
+    },
+    {
+     "t": 5884,
+     "time": "1:38:04",
+     "chapter": "Watermark e realtà mediata dagli schermi",
+     "before": "…Eh sì A me fa impazzire quando vedo non so su Facebook io seguo la ",
+     "match": "fotografia",
+     "after": " C sono questi gruppi di fotografia ogni tanto spesso spesso e di questi post aurora…"
+    },
+    {
+     "t": 5996,
+     "time": "1:39:56",
+     "chapter": "Watermark e realtà mediata dagli schermi",
+     "before": "…Photoshop ha generato migliaia di ragazze con disturbi alimentari la ",
+     "match": "fotografia",
+     "after": " pubblicitaria ha generato lo stesso e non ero presente ma vorrei sapere se i dipinti…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Marco Foco",
+   "count": 3
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 2
+  },
+  {
+   "name": "Federico Cito",
+   "count": 2
+  },
+  {
+   "name": "Roberto Fumagalli",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "ai-art",
+   "name": "Arte generata dall'IA"
+  },
+  {
+   "slug": "social-network",
+   "name": "Social network"
+  },
+  {
+   "slug": "amiga",
+   "name": "Amiga"
+  },
+  {
+   "slug": "videogiochi",
+   "name": "Videogiochi"
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT e OpenAI"
+  },
+  {
+   "slug": "database",
+   "name": "Database"
+  }
+ ]
+}

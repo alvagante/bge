@@ -1,0 +1,102 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 115
+  time: "0:01:55"
+  title: "Intro: Green IT con Francesco Fullone e Alessandro Vozza"
+- t: 200
+  time: "0:03:20"
+  title: "La sostenibilità è un mito?"
+- t: 330
+  time: "0:05:30"
+  title: "GreenOps e carbon accounting"
+- t: 495
+  time: "0:08:15"
+  title: "Greenwashing e carbon credit"
+- t: 645
+  time: "0:10:45"
+  title: "L'acqua dei data center"
+- t: 705
+  time: "0:11:45"
+  title: "Smaltimento, RAEE e terre rare"
+- t: 1095
+  time: "0:18:15"
+  title: "Serve un'agenzia internazionale per il clima"
+- t: 1185
+  time: "0:19:45"
+  title: "Le emissioni dell'IT"
+- t: 1275
+  time: "0:21:15"
+  title: "Sostenibilità nelle community e alle conferenze"
+- t: 1485
+  time: "0:24:45"
+  title: "Fra 50 anni: scenari climatici"
+- t: 1905
+  time: "0:31:45"
+  title: "Ondate di calore e innalzamento dei mari"
+- t: 2025
+  time: "0:33:45"
+  title: "Cina, Europa e ipocrisia"
+- t: 2380
+  time: "0:39:40"
+  title: "Il ritorno del nucleare"
+- t: 2505
+  time: "0:41:45"
+  title: "Crypto e tragedia dei beni comuni"
+- t: 2645
+  time: "0:44:05"
+  title: "Le buone notizie: il solare"
+- t: 2700
+  time: "0:45:00"
+  title: "Il simulatore En-ROADS"
+- t: 2995
+  time: "0:49:55"
+  title: "Il paradosso di Jevons"
+- t: 3060
+  time: "0:51:00"
+  title: "Caldo estremo e mappa delle alluvioni"
+- t: 3240
+  time: "0:54:00"
+  title: "Sostenibilità e PIL"
+- t: 3535
+  time: "0:58:55"
+  title: "Popolazione e i tre pilastri della sostenibilità"
+- t: 3750
+  time: "1:02:30"
+  title: "Green IT in pratica: FinOps e GreenOps"
+- t: 3850
+  time: "1:04:10"
+  title: "Cluster Kubernetes sottoutilizzati"
+- t: 3925
+  time: "1:05:25"
+  title: "Server all'80% e uscita dal cloud"
+- t: 4065
+  time: "1:07:45"
+  title: "On-prem o cloud?"
+- t: 4210
+  time: "1:10:10"
+  title: "La CO2 incorporata nell'hardware"
+- t: 4315
+  time: "1:11:55"
+  title: "Liquid cooling e calore riutilizzato"
+- t: 4410
+  time: "1:13:30"
+  title: "Sistemi effimeri e migrazioni green"
+- t: 4525
+  time: "1:15:25"
+  title: "Standard: W3C, Green Software Foundation, IETF"
+- t: 4595
+  time: "1:16:35"
+  title: "L'IT e l'attenzione alla sostenibilità"
+- t: 4740
+  time: "1:19:00"
+  title: "Prossimi incontri e meetup"
+- t: 4860
+  time: "1:21:00"
+  title: "Domande dalla chat"
+- t: 4950
+  time: "1:22:30"
+  title: "Saluti"
+- t: 5035
+  time: "1:23:55"
+  title: "Sigla finale"

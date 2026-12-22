@@ -1,0 +1,1830 @@
+{
+ "name": "Container e Docker",
+ "area": "Cloud e infrastrutture",
+ "dedicated": 1,
+ "others": 38,
+ "episodes": {
+  "1": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 1312,
+     "time": "0:21:52",
+     "chapter": "Come sono cambiate le professioni IT",
+     "before": "…al sistema operativo no ci sono immagini ci sono funzioni ci sono ",
+     "match": "container",
+     "after": " E tutto quello che ci sta intorno per cui il sistema nativo diventa quasi irrilevante e…"
+    },
+    {
+     "t": 2625,
+     "time": "0:43:45",
+     "chapter": "Development nel mondo dei videogiochi",
+     "before": "…che poi alla fine gli Android anche questo accade a livello di ",
+     "match": "container",
+     "after": " però e invece invece a gaming quando fai il gioco che poi hai le diverse piattaforme…"
+    },
+    {
+     "t": 3043,
+     "time": "0:50:43",
+     "chapter": "Il futuro delle nostre professioni",
+     "before": "…Sì è vero C'è una progressissima domani come potrebbe parliamo di ",
+     "match": "container",
+     "after": " sono ragionamenti Certo che ne parlai in qualche modo sulla piattaforma Si parlava di…"
+    },
+    {
+     "t": 5171,
+     "time": "1:26:11",
+     "chapter": "Singolarità, fantascienza e presente",
+     "before": "…cipriarsi c'è uno che fa una coda del genere quindi vabbè da un ",
+     "match": "container",
+     "after": " cioè una cosa che però non è una cosa diffusa No perché non sono neanche programmatori…"
+    }
+   ]
+  },
+  "2": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 5192,
+     "time": "1:26:32",
+     "chapter": "Platform engineering e stato delle infrastrutture",
+     "before": "…da fare Non esci fuori i numeri sono comunque contro cioè che siano ",
+     "match": "container",
+     "after": " vi m macchine fisiche o processi su mainframe le controparti che devi soddisfare Fino a…"
+    },
+    {
+     "t": 5529,
+     "time": "1:32:09",
+     "chapter": "Configuration management e anticipazione Puppet vs Ansible",
+     "before": "…perché serve o il DB e via dicendo allora dice ok va bene usiamo il ",
+     "match": "container",
+     "after": " Sì ma non è solo la pacchettizzazione dell'applicazione è anche il deployment scritto…"
+    },
+    {
+     "t": 5754,
+     "time": "1:35:54",
+     "chapter": "Configuration management e anticipazione Puppet vs Ansible",
+     "before": "…sono cominciamo prima immutabili perché li trasformi perché no in ",
+     "match": "container",
+     "after": " in Pod per cui descrivi tutta la loro vita e lì è facile tra virgolette No è finito dove…"
+    },
+    {
+     "t": 5934,
+     "time": "1:38:54",
+     "chapter": "Configuration management e anticipazione Puppet vs Ansible",
+     "before": "…desiderato lo Stato desiderato può essere anche Comunque ripeto un ",
+     "match": "container",
+     "after": " immutabile è uno stato desiderato non usi parte tu usi uno yarmole che definisce come…"
+    },
+    {
+     "t": 6139,
+     "time": "1:42:19",
+     "chapter": "Configuration management e anticipazione Puppet vs Ansible",
+     "before": "…totalmente vero che il mondo con te non abbia sopportato perché quel ",
+     "match": "container",
+     "after": " in realtà è l'evoluzione ad altro un ordine di dimensione molto grande del package…"
+    }
+   ]
+  },
+  "3": {
+   "dedicated": false,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 5088,
+     "time": "1:24:48",
+     "chapter": "Le infrastrutture dietro l'IA",
+     "before": "…è un mondo, quindi c'è chi dice \"Ah, io mi faccio il mio ",
+     "match": "Docker",
+     "after": " container, funziona tutto\". Ehm però in realtà ehm anche lì, no? Se vuoi utilizzare la…"
+    },
+    {
+     "t": 5209,
+     "time": "1:26:49",
+     "chapter": "Le infrastrutture dietro l'IA",
+     "before": "…E quindi alla fine eh, ho fatto il deploy di queste cose in un ",
+     "match": "container",
+     "after": " di Kubernetes senza usare la GPU. Quindi fa, diciamo, il training l'ho fatto sul su GPU,…"
+    },
+    {
+     "t": 5400,
+     "time": "1:30:00",
+     "chapter": "Le infrastrutture dietro l'IA",
+     "before": "…tuo storage Omniverse. Eh noi abbiamo un'architettura che tutta a ",
+     "match": "container",
+     "after": ", container che come come diceva Cosimo, uno dei problemi è lo spin up e down di queste…"
+    },
+    {
+     "t": 5533,
+     "time": "1:32:13",
+     "chapter": "Le infrastrutture dietro l'IA",
+     "before": "…punto di vista di containerizzazione, di come sono sono gestiti i ",
+     "match": "container",
+     "after": " semplicemente e poi ci sono i container GPU, quello sì. Eh, container GPU io non non è…"
+    },
+    {
+     "t": 5737,
+     "time": "1:35:37",
+     "chapter": "Le infrastrutture dietro l'IA",
+     "before": "…sistema qua, molto comodo perché per aggiornare i driver hai un ",
+     "match": "container",
+     "after": " che tiri giù e ritiri su. E tutto il resto container anche anche quello. Comunque…"
+    }
+   ]
+  },
+  "4": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 546,
+     "time": "0:09:06",
+     "chapter": "Impressioni a caldo su FOSDEM e Config Management Camp",
+     "before": "…e se mi posso permettere ho visto alcuni Talk soprattutto in ambito ",
+     "match": "container",
+     "after": " che che è un po' l'ultimo Trend degli ultimi anni un po' troppo basici o comunque troppo…"
+    },
+    {
+     "t": 752,
+     "time": "0:12:32",
+     "chapter": "Impressioni a caldo su FOSDEM e Config Management Camp",
+     "before": "…dei Talk magnifici e mi ricordo di essere stato nel nella room di ",
+     "match": "docker",
+     "after": " quando è stato presentato 1.0 e un evento assoluto e altre volte capite che entrare non…"
+    },
+    {
+     "t": 1674,
+     "time": "0:27:54",
+     "chapter": "Nuovi trend: OpenStack, SBOM ed eBPF",
+     "before": "…però visto un bellissimo tolc su Live 3 Working quindi gestire dei ",
+     "match": "container",
+     "after": " Comunque due applicativi delle applicativi e avere metà del traffico e traffico…"
+    }
+   ]
+  },
+  "7": {
+   "dedicated": false,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 183,
+     "time": "0:03:03",
+     "chapter": "Intro e presentazioni",
+     "before": "…E vabbè non si non dire mai è mai dire mai bene allora pizzoccheri e ",
+     "match": "container",
+     "after": " Allora abbiamo intanto Cosimo che c'è non c'è lui è in giro a cercare errore per cui a…"
+    },
+    {
+     "t": 1194,
+     "time": "0:19:54",
+     "chapter": "Esistono ancora sistemi da gestire?",
+     "before": "…non avere delle nozioni minime di qualcosa che che vada nel mondo ",
+     "match": "container",
+     "after": " che non va del mondo di dei sistemi in generale invece magari prima secondo me c'era una…"
+    },
+    {
+     "t": 3906,
+     "time": "1:05:06",
+     "chapter": "Sicurezza: meglio pervasiva e non invasiva",
+     "before": "…una cosa con almeno libreria che non siano basate profondamente o ",
+     "match": "container",
+     "after": " che giri come non è assurdo pretenderlo poco perché possiamo leggere tutti in Internet…"
+    },
+    {
+     "t": 4244,
+     "time": "1:10:44",
+     "chapter": "Hai bisogno di Kubernetes senza i numeri di Google?",
+     "before": "…Come si dice semplice in quel nei servizi di Amazon perché alla fine ",
+     "match": "container",
+     "after": " li metti dove vuoi nel servizio che più ti piace però io in questi ultimi anni sono più…"
+    },
+    {
+     "t": 4356,
+     "time": "1:12:36",
+     "chapter": "Hai bisogno di Kubernetes senza i numeri di Google?",
+     "before": "…va a vietare di mettere un un Pod con più di un servizio dentro un ",
+     "match": "docker",
+     "after": " confido una cosa che corre dentro nessuno te lo vieta è una best practice Secondo alcuni…"
+    },
+    {
+     "t": 4535,
+     "time": "1:15:35",
+     "chapter": "Hai bisogno di Kubernetes senza i numeri di Google?",
+     "before": "…che soprattutto le nuove leve non possono non lavorare con i ",
+     "match": "container",
+     "after": " quindi quello cioè è un dato di fatto cioè quante cose riusciamo oggi di togliere fuori…"
+    },
+    {
+     "t": 4829,
+     "time": "1:20:29",
+     "chapter": "Hai bisogno di Kubernetes senza i numeri di Google?",
+     "before": "…il vendor che non è Prontissimo ad andare a mettere i software in ",
+     "match": "container",
+     "after": " oppure dei casi limite perché comunque il mondo di container ancora da raffinarsi quindi…"
+    },
+    {
+     "t": 6067,
+     "time": "1:41:07",
+     "chapter": "Infrastrutture e sistemi fra 10 anni",
+     "before": "…dal 30 Beh però un'altra cosa è vero che virtualizzazione Cloud ",
+     "match": "container",
+     "after": " Non è che poi puoi andare all'infinito a spaccare l'atomo e a prendere le risorse di un…"
+    }
+   ]
+  },
+  "9": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 227,
+     "time": "0:03:47",
+     "chapter": "Intro e presentazioni",
+     "before": "…i livelli da dal servers a quello meno serverless diciamo mondo ",
+     "match": "container",
+     "after": " e recuperi fino anche scendendo al livello un po' più basso a livello IAS e oltre a al…"
+    },
+    {
+     "t": 1402,
+     "time": "0:23:22",
+     "chapter": "Strumenti, tendenze e idee emerse nell'evento",
+     "before": "…un po' quello di utilizzo copernetics non solo come orchestratore di ",
+     "match": "container",
+     "after": " ma più che altro come uno i piedi un po' avanzato No cioè mi dà la mia interfaccia DPI e…"
+    },
+    {
+     "t": 1598,
+     "time": "0:26:38",
+     "chapter": "Strumenti, tendenze e idee emerse nell'evento",
+     "before": "…sta diventando appunto qualcosa di più dell'occhio di estrazione di ",
+     "match": "container",
+     "after": " e basta no e anche sul discorso dei temi nuovi che poi appunto nuovi non nuovi però…"
+    },
+    {
+     "t": 2639,
+     "time": "0:43:59",
+     "chapter": "Il mondo legacy e le sue opportunità",
+     "before": "…10 anni e ancora i mainframe di vedere cubernetsk virtuali fisiche ",
+     "match": "container",
+     "after": " funzioni tutto quanto ci sarà tutto ancora di tutto magari Ovviamente con popolazione…"
+    },
+    {
+     "t": 5614,
+     "time": "1:33:34",
+     "chapter": "I prossimi eventi in calendario",
+     "before": "…Used lo facciamo a Faenza e poi si va si riparte da ottobre con il ",
+     "match": "container",
+     "after": " Day Il 12 il del Sec Ops Day il 13 tra l'altro vedo che il 13 hanno appena ho il…"
+    },
+    {
+     "t": 5851,
+     "time": "1:37:31",
+     "chapter": "I prossimi eventi in calendario",
+     "before": "…Però anche la data stiamo facendo in modo di non incrociarci con il ",
+     "match": "container",
+     "after": " Day perché tengo anche a venire a contenere Days Perché escono praticamente non è una…"
+    }
+   ]
+  },
+  "13": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 130,
+     "time": "0:02:10",
+     "chapter": "Intro e presentazioni",
+     "before": "…fare e negli ultimi sei sette anni mi sono spostato più sulla parte ",
+     "match": "container",
+     "after": " prima sulla vecchissimo mese of Marathon contenerturo mesos Marathon i primi…"
+    },
+    {
+     "t": 2128,
+     "time": "0:35:28",
+     "chapter": "Architetture più snelle e database più piccoli",
+     "before": "…conto di sviluppatori è anche i sistemisti perché lavorano con i ",
+     "match": "container",
+     "after": " quindi proprio considerando il tutto quindi Qua abbiamo solo nemici e nessun soffitto…"
+    },
+    {
+     "t": 2551,
+     "time": "0:42:31",
+     "chapter": "Database e Kubernetes",
+     "before": "…ho fatto installare faccio girare Le istanze di postgress sotto ",
+     "match": "docker",
+     "after": " o sotto e proprio parlando con i ragazzi di edibi abbiamo parlato perché comunque nel…"
+    },
+    {
+     "t": 2736,
+     "time": "0:45:36",
+     "chapter": "Database su macchine virtuali, container e operator",
+     "before": "…per esempio composti non vedo problemi si può girare sotto il ",
+     "match": "container",
+     "after": " può girare anche sotto la macchina virtuale e mi sono preso invece visto che comunque la…"
+    },
+    {
+     "t": 2849,
+     "time": "0:47:29",
+     "chapter": "Database su macchine virtuali, container e operator",
+     "before": "…permettesse quindi tutto quello che gira dopo nella strategia come ",
+     "match": "container",
+     "after": " Quindi avrai il tuo il tuo bel Pod il tuo creato dal tuo statefulset per gestire il lo…"
+    },
+    {
+     "t": 4081,
+     "time": "1:08:01",
+     "chapter": "Backup, e quando Kubernetes non è la risposta",
+     "before": "…unix USB esattamente sotto la parte di unix morto che già il ",
+     "match": "container",
+     "after": " lo vede come fosse la morte e c'è Invece tutta la parte ehm dove c'è la gente che…"
+    },
+    {
+     "t": 4499,
+     "time": "1:14:59",
+     "chapter": "Sul futuro dell'IT",
+     "before": "…sistema che per te è importante che è un up Time più che non sia un ",
+     "match": "container",
+     "after": " un po' dopo che ha una più di 30 giorni e quindi non è infrastruttura immutabile ma è…"
+    },
+    {
+     "t": 6978,
+     "time": "1:56:18",
+     "chapter": "Il futuro della professione del DBA",
+     "before": "…l'informatica è esattamente uguale basti vedere anche solo per metal ",
+     "match": "container",
+     "after": " e Virtual machine credo abbastanza nella ciclicità delle cose Adesso si sta andando…"
+    }
+   ]
+  },
+  "14": {
+   "dedicated": false,
+   "mentions": 20,
+   "moments": [
+    {
+     "t": 477,
+     "time": "0:07:57",
+     "chapter": "KubeCon, crescita ed edizioni",
+     "before": "…ciononostante ci sono persone che vanno lì per poter parlare con i ",
+     "match": "Container",
+     "after": " per poter seguire i talk e ci sono anche persone che vanno di principalmente per poter…"
+    },
+    {
+     "t": 2191,
+     "time": "0:36:31",
+     "chapter": "Performance di Kubernetes vs bare metal",
+     "before": "…da zero è la stessa la stessa perdita di di performance di un ",
+     "match": "container",
+     "after": " né più né meno cioè recuperare non si mette in mezzo al data Pat o non si mette in mezzo…"
+    },
+    {
+     "t": 2529,
+     "time": "0:42:09",
+     "chapter": "Performance di Kubernetes vs bare metal",
+     "before": "…dei giustamente l'idea del alla fine è il fatto che comunque è il ",
+     "match": "container",
+     "after": " gira come container nel Real Time che hai e quindi con le velocità che puoi avere e poi…"
+    },
+    {
+     "t": 3112,
+     "time": "0:51:52",
+     "chapter": "Estendibilità: il vantaggio di Kubernetes",
+     "before": "…il CSI e la gente si si fa il suo il suo storage compatibile con CSI ",
+     "match": "docker",
+     "after": " shame non casino di docker con tecnologia han detto sai che c'è facciamo un'interfaccia…"
+    },
+    {
+     "t": 3312,
+     "time": "0:55:12",
+     "chapter": "Estendibilità: il vantaggio di Kubernetes",
+     "before": "…è stato il primo ad avere proprio il concetto di Pod nativo di ",
+     "match": "container",
+     "after": " al posto di docker Principalmente perché docker is spawn ha soltanto i container però il…"
+    },
+    {
+     "t": 3730,
+     "time": "1:02:10",
+     "chapter": "Come scegliere i plugin Kubernetes?",
+     "before": "…non ricordo su Go del binario epitebos che c'è all'interno del ",
+     "match": "container",
+     "after": " Cioè è proprio una soluzione che dice sì funziona magari poteva essere fatta un pochino…"
+    },
+    {
+     "t": 4177,
+     "time": "1:09:37",
+     "chapter": "Architetture cloud native distribuite: pro e contro",
+     "before": "…il liechtenshift prendo questi Java da 30 gigabyte e metterlo in un ",
+     "match": "container",
+     "after": " sparare sul coupets e poi da lì cominci il tuo viaggio nel mondo del microservice Magari…"
+    },
+    {
+     "t": 4493,
+     "time": "1:14:53",
+     "chapter": "Storage e database su Kubernetes",
+     "before": "…aumentare questo il volume principale senza o facendo riavviare il ",
+     "match": "container",
+     "after": " Però il problema è più grosso è che secondo me queste logiche sono in parte ancora un…"
+    }
+   ]
+  },
+  "17": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 3505,
+     "time": "0:58:25",
+     "chapter": "Competenze in continuo cambiamento",
+     "before": "…in salsa nuova degli stessi concetti no Noi oggi siamo dominati dai ",
+     "match": "container",
+     "after": " Ma i container intesi come processi isolati ci sono da sempre cioè queste fanciu World…"
+    },
+    {
+     "t": 3689,
+     "time": "1:01:29",
+     "chapter": "Competenze in continuo cambiamento",
+     "before": "…pieno 2012-2018 più o meno no 6 7 6 7 anni ha esagerato cubernets in ",
+     "match": "container",
+     "after": " sembrano essere qualcosa di più però alla fine della fiera si ritorna sempre lì no Ai…"
+    },
+    {
+     "t": 4390,
+     "time": "1:13:10",
+     "chapter": "Monoliti, microservizi e Kubernetes",
+     "before": "…lo vedo lo vedo in questo non so sarà il punto Cooper Net so che ",
+     "match": "container",
+     "after": " basato su docker o su altre Open standard ma sicuramente la direzione la vedo la vedo…"
+    }
+   ]
+  },
+  "22": {
+   "dedicated": false,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 116,
+     "time": "0:01:56",
+     "chapter": "Intro e presentazioni",
+     "before": "…formazione su una serie di tecnologie molto richieste coobernet ",
+     "match": "container",
+     "after": " uso del kit quindi cerco di portare Mario Team a un livello di base su questo tipo di…"
+    },
+    {
+     "t": 1142,
+     "time": "0:19:02",
+     "chapter": "Il talk di Martino: i costi di Kubernetes",
+     "before": "…metriche Quindi vanno a finire quanto si più usa ogni singolo ",
+     "match": "container",
+     "after": " che nasce anche per un secondo Quanta RAM i volumi utilizzati quindi lì i dati ci sono…"
+    },
+    {
+     "t": 1841,
+     "time": "0:30:41",
+     "chapter": "Costi del cloud: esperienze e risorse da spegnere",
+     "before": "…di Excel in cui spaccava per nodo per namespace per applicazione per ",
+     "match": "container",
+     "after": " e l'uso di risorse poi sono i costi no e già questa cosa qua sembra la cavolata ma ha…"
+    },
+    {
+     "t": 2518,
+     "time": "0:41:58",
+     "chapter": "La scelta di linguaggi e framework",
+     "before": "…scegliere un framework linguaggio da adottare per Per gli ambienti ",
+     "match": "container",
+     "after": " e forse poi anche il motivo per cui anche Go è inizialmente sempre stato molto avuto…"
+    },
+    {
+     "t": 3274,
+     "time": "0:54:34",
+     "chapter": "Kubernetes per gestire ogni oggetto IT",
+     "before": "…ha detto che cubernets è una un sistema di epay che per caso anche i ",
+     "match": "container",
+     "after": " di mezzo non c'è la provocazione vorrebbe dire per il frizione è dentro la cosa che il…"
+    },
+    {
+     "t": 3566,
+     "time": "0:59:26",
+     "chapter": "Kubernetes per gestire ogni oggetto IT",
+     "before": "…me ha l'opportunità di diventare anche modo di più anche fuori dei ",
+     "match": "container",
+     "after": " insomma so che c'è c'è cross Plain che un progetto noto che fa qualsiasi che va in…"
+    },
+    {
+     "t": 4212,
+     "time": "1:10:12",
+     "chapter": "Talk su gender gap, community, operator, SBOM e telemetria",
+     "before": "…demo molto interessante veloce in cui si è girato lo sbomma di un ",
+     "match": "container",
+     "after": " base per atterralpine con un'applicazione minima e già quello in se con un comunicato…"
+    }
+   ]
+  },
+  "23": {
+   "dedicated": false,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 1512,
+     "time": "0:25:12",
+     "chapter": "I costi e il valore del cloud",
+     "before": "…tiriamo giù le package o di yamol buttiamo cioè facciamo le immagini ",
+     "match": "container",
+     "after": " peggio dei sandwich americani e cose del genere perché probabilmente non abbiamo come…"
+    },
+    {
+     "t": 3259,
+     "time": "0:54:19",
+     "chapter": "Sorgenti di Red Hat e licenze open source",
+     "before": "…di Linux o di qualsiasi sia il sistema operativo Io faccio il ",
+     "match": "container",
+     "after": " lo faccio il sorgente che viene auto blindato da dal servizio etables Pinco Pallo…"
+    },
+    {
+     "t": 4845,
+     "time": "1:20:45",
+     "chapter": "ARM nel cloud",
+     "before": "…concentrarti sull'esecuzione in sé penso dal punto di vista del il ",
+     "match": "docker",
+     "after": " container che ti torna indietro che devi poter testare di nuovo sul letto perché ha dei…"
+    },
+    {
+     "t": 5043,
+     "time": "1:24:03",
+     "chapter": "ARM nel cloud",
+     "before": "…e non stiamo a darci una relazione la mia aspettativa che tu è un ",
+     "match": "docker",
+     "after": " container che parte dal letto per arriva in produzione ritorna indietro con la stessa…"
+    },
+    {
+     "t": 5238,
+     "time": "1:27:18",
+     "chapter": "Dal Summit: networking e Leapp",
+     "before": "…a più consolle separateli da 2S nel caso di Firefox usando Firefox ",
+     "match": "container",
+     "after": " non ti fa lasciare credenziali Long lead in chiaro nella tua in diretta in basso le…"
+    },
+    {
+     "t": 5961,
+     "time": "1:39:21",
+     "chapter": "AI generativa e Copilot",
+     "before": "…l2f2 è parte il cardellino cioè due termini vanno specificati siamo ",
+     "match": "docker",
+     "after": " docker ti chiede 2 usa il kernel di Linux davvero non mancava questa Chicca non so cioè…"
+    },
+    {
+     "t": 6206,
+     "time": "1:43:26",
+     "chapter": "AI generativa e Copilot",
+     "before": "…retata fuori vsl2 non è perfetto ma ti fa girare doc e adesso di ",
+     "match": "container",
+     "after": " che può essere L2 virtualizzano anche la gpu per esempio quindi sai dei container con…"
+    }
+   ]
+  },
+  "25": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4927,
+     "time": "1:22:07",
+     "chapter": "Pet, cattle, silos e gestione del cambiamento",
+     "before": "…di tutti i colori eh da Ma sì prendi la macchina virtuale in un ",
+     "match": "container",
+     "after": " era schianti su un cluster cubernetici potrei dire cose che non posso dire perché…"
+    },
+    {
+     "t": 5574,
+     "time": "1:32:54",
+     "chapter": "CI/CD, testing e ambienti per l'infrastruttura",
+     "before": "…che mi piace fare pacchettizzare le infrastrutture quindi creare dei ",
+     "match": "container",
+     "after": " che contengono terrafon e le execute il modulo che vai a usare in modo tale che è…"
+    }
+   ]
+  },
+  "32": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 8809,
+     "time": "2:26:49",
+     "chapter": "Infrastruttura, SBOM e supply chain",
+     "before": "…che un qualsiasi pezzo di codice ha ma anche un'immagine di un ",
+     "match": "container",
+     "after": " o altra cosa e uno dice vabbè l'immagine del container cos'è l'elenco de pacchetti…"
+    },
+    {
+     "t": 9602,
+     "time": "2:40:02",
+     "chapter": "Test, ambienti e infrastructure as code",
+     "before": "…in cui ti tiri sulla macchinetta virtuale o anche l'immaginetta il ",
+     "match": "container",
+     "after": " che simula una macchina virtuale su cui fai tutte le tue configurazioni e verifichi che…"
+    },
+    {
+     "t": 11052,
+     "time": "3:04:12",
+     "chapter": "Consigli finali e saluti",
+     "before": "…partner comun i partner dei vari eventi del grus quindi devop Days ",
+     "match": "container",
+     "after": " Days e così via il devops Days che ci sarà l'anno prossimo così come della Cloud Conf a…"
+    }
+   ]
+  },
+  "34": {
+   "dedicated": true,
+   "mentions": 20,
+   "moments": [
+    {
+     "t": 97,
+     "time": "0:01:37",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…34 della Brigata de gck estinti E questa puntata è uno speciale sui ",
+     "match": "container",
+     "after": " Day e devs cops Days conferenze a cui abbiamo assistito settimana scorsa a Bologna e con…"
+    },
+    {
+     "t": 302,
+     "time": "0:05:02",
+     "chapter": "Com'è andata: ContainerDay e DevSecOpsDay",
+     "before": "…prima in assoluto Allora sono andate bene sono andate bene c'è stato ",
+     "match": "container",
+     "after": " Day e siamo molto felici ha avuto 250 partecipanti in presenza online ne ha fatti molti…"
+    },
+    {
+     "t": 577,
+     "time": "0:09:37",
+     "chapter": "Com'è andata: ContainerDay e DevSecOpsDay",
+     "before": "…Ah ecco bene ehm Antonio Liccardi anche tu presentatore alla Ali ",
+     "match": "container",
+     "after": " Day e visto che stavamo Abbiamo da poco finito le presentazioni e sei appena arrivato…"
+    },
+    {
+     "t": 898,
+     "time": "0:14:58",
+     "chapter": "Operator, over-engineering e quickstart",
+     "before": "…una certezza Ah beh certo rato di capire cioè nel senso il mio primo ",
+     "match": "container",
+     "after": " Day ma quello che sentivo dire Era questo insomma eh Grazie ehm abbiamo intravisto…"
+    },
+    {
+     "t": 1392,
+     "time": "0:23:12",
+     "chapter": "Operator, over-engineering e quickstart",
+     "before": "…di turno ultima Release 4.0 han deciso di tornare a fare un ",
+     "match": "container",
+     "after": " senza kubernet sotto e potrebbe anche essere un RPM che secondo me non cambierebbe molto…"
+    },
+    {
+     "t": 2680,
+     "time": "0:44:40",
+     "chapter": "Operator: usi, abusi e persistenza dei dati",
+     "before": "…livello di integrazione che va oltre il creami un Pod con dentro un ",
+     "match": "container",
+     "after": " con dentro questa applicazione ma dichiaro in modo dichiarativo mi ripeto ma non so come…"
+    },
+    {
+     "t": 5260,
+     "time": "1:27:40",
+     "chapter": "La sicurezza nel lavoro di tutti i giorni",
+     "before": "…nella nella conferenza quindi che ne so l'integrità delle immagini ",
+     "match": "docker",
+     "after": " la firma il fatto di avere la pipeline pollin per essere Insomma con la provenienza…"
+    },
+    {
+     "t": 5440,
+     "time": "1:30:40",
+     "chapter": "La sicurezza nel lavoro di tutti i giorni",
+     "before": "…ci sono una Var una serie di strumenti tra cui il lo scanning dei ",
+     "match": "container",
+     "after": " che ti aiuta a identificare se nelle tue immagini questo va in abbinamento appunto alla…"
+    }
+   ]
+  },
+  "37": {
+   "dedicated": false,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 397,
+     "time": "0:06:37",
+     "chapter": "Che cosa significa serverless",
+     "before": "…Hanno introdotto fargate quindi serverless a livello di di ",
+     "match": "container",
+     "after": " poi chiaramente Google ha detto ma scusa anche noi facevamo serverless con con i nostri…"
+    },
+    {
+     "t": 792,
+     "time": "0:13:12",
+     "chapter": "Software a eventi e linguaggi",
+     "before": "…scusa curiosità Imp passante alla fine sul sotto lambda ci sono dei ",
+     "match": "container",
+     "after": " che girano no O qualcosa di sì sono Sì sono dei micro container con Insomma micro…"
+    },
+    {
+     "t": 1452,
+     "time": "0:24:12",
+     "chapter": "Microservizi, complessità e tracing",
+     "before": "…il fatto che fare Lift e shift su cloud per qualunque cosa che sia ",
+     "match": "container",
+     "after": " o altre cose secondo me non non è una strategia vincente in generale Cioè comunque un…"
+    },
+    {
+     "t": 1860,
+     "time": "0:31:00",
+     "chapter": "Infrastructure as Code e test in locale",
+     "before": "…delle per esempio delle step function o della del diciamo dell http ",
+     "match": "container",
+     "after": " diciamo delp gateway in locale per fare delle prove mentre con cdk non è così con cdk…"
+    },
+    {
+     "t": 2748,
+     "time": "0:45:48",
+     "chapter": "Debugging, controllo e sicurezza",
+     "before": "…applicazioni di in produzione e tutto il resto quando tu hai lì il ",
+     "match": "container",
+     "after": " fai Memory Memory Dump via e sono finiti i pezzi quando sei su queste architetture qua…"
+    },
+    {
+     "t": 3009,
+     "time": "0:50:09",
+     "chapter": "Debugging, controllo e sicurezza",
+     "before": "…È lì la complessità che dico Capito che magari in un in un ",
+     "match": "container",
+     "after": " docker lo sviluppatore non deve sapere tutto la parte di kubernetes su come la deploy…"
+    },
+    {
+     "t": 5509,
+     "time": "1:31:49",
+     "chapter": "Cosa non fare in serverless",
+     "before": "…rocc Insomma robe qua no cioè quindi il senso è probabilmente un ",
+     "match": "container",
+     "after": " dedicato magari anche con sfruttando o una PR allocazione o le spot instances quindi…"
+    }
+   ]
+  },
+  "39": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 5018,
+     "time": "1:23:38",
+     "chapter": "WebAssembly, mentorship e blocchi dell'agenda",
+     "before": "…può utilizzare web assembly non al posto di come in tanti ne parlano ",
+     "match": "docker",
+     "after": " ma magari per ora Almeno finché è ancora così in neanche Beta direi quasi Alfa eh in…"
+    },
+    {
+     "t": 6084,
+     "time": "1:41:24",
+     "chapter": "Evoluzione del cloud e piccole imprese",
+     "before": "…di girare monolitica monolitica dentro una Virtual machine che un ",
+     "match": "container",
+     "after": " Manco sanno quelli che hanno sviluppato l'applicativo Che roba è figuriamoci pensare di…"
+    },
+    {
+     "t": 7035,
+     "time": "1:57:15",
+     "chapter": "Cloud nelle PMI, multicloud e server in casa",
+     "before": "…alla scena con Lorenzo mettere in sicurezza un app Service o una ",
+     "match": "container",
+     "after": " app ok È sicuramente più facile e banale Passami il termine rispetto a mettere in…"
+    },
+    {
+     "t": 7429,
+     "time": "2:03:49",
+     "chapter": "Cloud nelle PMI, multicloud e server in casa",
+     "before": "…Quello che compri a scaffale è una scatola è una è una scatola è un ",
+     "match": "container",
+     "after": " un software in scatola che gira dentro un container Beh non è che ne ho visti tanti…"
+    }
+   ]
+  },
+  "43": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 2700,
+     "time": "0:45:00",
+     "chapter": "Open source, licenze e il caso HashiCorp",
+     "before": "…tutto e più o meno ci siamo fatti il nostro orchestratore di ",
+     "match": "container",
+     "after": " in casa adesso poi è un po' cosid Deta così molto semplicemente Però più o meno quello…"
+    },
+    {
+     "t": 8146,
+     "time": "2:15:46",
+     "chapter": "Talos Linux, sicurezza e Kubeflow",
+     "before": "…un Pod mi monto tutto quanto lo sp esatto e mi faccio partire il ",
+     "match": "container",
+     "after": " con la Shell e ho la Shell però non so se sono però la Shell poi devi Eh però in realtà…"
+    },
+    {
+     "t": 8419,
+     "time": "2:20:19",
+     "chapter": "Talos Linux, sicurezza e Kubeflow",
+     "before": "…di Eh tu puoi intendi sminchiare la configurazione del dei singoli ",
+     "match": "container",
+     "after": " dei singoli Pod allora che vanno io mi immagino che questa distribuzione che su cui gira…"
+    },
+    {
+     "t": 8575,
+     "time": "2:22:55",
+     "chapter": "Talos Linux, sicurezza e Kubeflow",
+     "before": "…coreos principalmente era tutto quanto System D non esiste e usiamo ",
+     "match": "docker",
+     "after": " e quindi quello era un approccio già abbastanza estremo e utilizzato per essere…"
+    }
+   ]
+  },
+  "46": {
+   "dedicated": false,
+   "mentions": 18,
+   "moments": [
+    {
+     "t": 1996,
+     "time": "0:33:16",
+     "chapter": "Domande dalla chat: licenze perpetue e free",
+     "before": "…pare che non so redat regali de subscription o avs regali le VM o i ",
+     "match": "container",
+     "after": " tutti stanno tutti stanno continuamente Alzando il prezzo dei prodotti Sì poi che anche…"
+    },
+    {
+     "t": 2924,
+     "time": "0:48:44",
+     "chapter": "Le alternative: Proxmox, Nutanix, OpenShift, OpenStack",
+     "before": "…macchina virtuale con macchina virtuale non dire macchina virtuale e ",
+     "match": "container",
+     "after": " sul fisico per esempio cioè perché poi si fa presto a a come dire buttare dentro nella…"
+    },
+    {
+     "t": 3146,
+     "time": "0:52:26",
+     "chapter": "Le alternative: Proxmox, Nutanix, OpenShift, OpenStack",
+     "before": "…architetture e arriviamo ancora a parlare del del Cloud Native dei ",
+     "match": "container",
+     "after": " che hanno delle caratteristiche intrinseche che li rendono ben più ibridi di quanto non…"
+    },
+    {
+     "t": 3399,
+     "time": "0:56:39",
+     "chapter": "Le alternative: Proxmox, Nutanix, OpenShift, OpenStack",
+     "before": "…serve ancora più un hypervisor piuttosto che un un orchestratore di ",
+     "match": "container",
+     "after": " posto che non fai Comunque in ogni caso non fare copia incolla di una VM da Vis sfira…"
+    },
+    {
+     "t": 4163,
+     "time": "1:09:23",
+     "chapter": "Ancora su Tanzu e il Cloud Native",
+     "before": "…proponevano semplicemente come unch come l'ennesimo orchestratore di ",
+     "match": "container",
+     "after": " Secondo me avrebbero fallito ancora prima di iniziare perché comunque la competition in…"
+    },
+    {
+     "t": 4356,
+     "time": "1:12:36",
+     "chapter": "Ancora su Tanzu e il Cloud Native",
+     "before": "…quanto era la virtualizzazione e c'era qualcun altro che parlava di ",
+     "match": "container",
+     "after": " e cominciava a fare le cose sempre più seriamente c'è stato un anno che avevo chiamato…"
+    },
+    {
+     "t": 4540,
+     "time": "1:15:40",
+     "chapter": "Ancora su Tanzu e il Cloud Native",
+     "before": "…l'ha vista e l'ha fatta quella legata alla virtualizzazione ai ",
+     "match": "container",
+     "after": " poi in quest'ambito qua veramente giù il cappello davanti al grande Fabio eh voi Scusate…"
+    },
+    {
+     "t": 5696,
+     "time": "1:34:56",
+     "chapter": "Previsioni: intelligenza artificiale e AIOps",
+     "before": "…di quello che è successo più o meno con tanzo l'avventura dei ",
+     "match": "container",
+     "after": " dove tutti Sì anche vmw era partita però era troppo timida aveva sempre il mercato…"
+    }
+   ]
+  },
+  "48": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 787,
+     "time": "0:13:07",
+     "chapter": "Come è cambiato il config management in dieci anni",
+     "before": "…and puppet and CF engine were like were more like leading the edge ",
+     "match": "Docker",
+     "after": " not a thing yet right still a couple years away uh kubernetes for sure not a thing right…"
+    },
+    {
+     "t": 1479,
+     "time": "0:24:39",
+     "chapter": "Nuove scintille: LLM, grafo di configurazione, modello dichiarativo",
+     "before": "…the same way that we all fell into like convergent systems and then ",
+     "match": "Docker",
+     "after": " punched us all in the face with a congruent one and was like hey actually you know…"
+    }
+   ]
+  },
+  "49": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 2562,
+     "time": "0:42:42",
+     "chapter": "Consigli pratici per risparmiare su AWS",
+     "before": "…lo stesso vale anche per icr per il Repo i repository delle immagini ",
+     "match": "docker",
+     "after": " anche quello alla fine è basato su S3 e anche lì con l'S3 and Point e curandosi di avere…"
+    },
+    {
+     "t": 3156,
+     "time": "0:52:36",
+     "chapter": "Come diffondere il FinOps, e altri casi di risparmio",
+     "before": "…in modo abbastanza facile perché con aws Batch lui si tira su il ",
+     "match": "container",
+     "after": " Dove Gira Whisper e quindi non non c'è neanche questo grosso effort di maintenance e fra…"
+    },
+    {
+     "t": 5330,
+     "time": "1:28:50",
+     "chapter": "Istanze, container, lock-in e sconti",
+     "before": "…la configurazione dell'istanza is tu allora sulle le C2 ci girano i ",
+     "match": "container",
+     "after": " gestiti o tramite ecs l' orchestratore Elastic gira solo non ci gira nulla nativamente…"
+    }
+   ]
+  },
+  "50": {
+   "dedicated": false,
+   "mentions": 40,
+   "moments": [
+    {
+     "t": 2814,
+     "time": "0:46:54",
+     "chapter": "Testing e validazione del codice",
+     "before": "…e la configurazione di default di eh molecule È m ti utilizza ",
+     "match": "docker",
+     "after": " quindi crea un container docker con un'immagine che decidi tu crea il container deve…"
+    },
+    {
+     "t": 3401,
+     "time": "0:56:41",
+     "chapter": "Testing e validazione del codice",
+     "before": "…reali come diceva Giovanni quindi macchine virtuali ambienti ",
+     "match": "container",
+     "after": " docker un po' fatti come se fossero macchine virtuali e macchine poi anche lì il test…"
+    },
+    {
+     "t": 3653,
+     "time": "1:00:53",
+     "chapter": "L'esperienza di Andrea: idempotenza, DSL e YAML",
+     "before": "…dal prendo il singolo apci prendo il singolo ngin prendo il singolo ",
+     "match": "container",
+     "after": " kubernetes o Cosa vuoi Cosa vuoi utilizzare e configuro solo quello cioè meno voglia di…"
+    },
+    {
+     "t": 5218,
+     "time": "1:26:58",
+     "chapter": "Codice pubblico e codice interno: ruoli e profili",
+     "before": "…cioè Dipende da come vuoi vedere la cosa perché per esempio lato ",
+     "match": "container",
+     "after": " tu in realtà o lato kubernetes non funziona così cioè lato kubernetes il come tu ragioni…"
+    },
+    {
+     "t": 6254,
+     "time": "1:44:14",
+     "chapter": "Cloud, immagini immutabili e container",
+     "before": "…diciamo gestita più dal dal dai team di sviluppo è basata tutta su ",
+     "match": "docker",
+     "after": " quindi immagini docker poi kubernetes eccetera quindi è un un ambiente separato rispetto…"
+    },
+    {
+     "t": 6591,
+     "time": "1:49:51",
+     "chapter": "Cloud, immagini immutabili e container",
+     "before": "…ti posso buttare un altro punto di discussione che tu in realtà un ",
+     "match": "container",
+     "after": " al netto del docker file potresti anche utiliz nel senso il docker file non sempre è la…"
+    },
+    {
+     "t": 6736,
+     "time": "1:52:16",
+     "chapter": "Cloud, immagini immutabili e container",
+     "before": "…5 anni potremmo dire il 100% della nostra roba Gir in function o in ",
+     "match": "container",
+     "after": " ma speriamo di no ma l'informatica tende a stratificarsi Cioè ci sono ancora i main…"
+    },
+    {
+     "t": 8867,
+     "time": "2:27:47",
+     "chapter": "Fra 10 anni: AI, resilienza e competenze",
+     "before": "…invece perché tu puoi scrivere quello che vuoi però se il tuo ",
+     "match": "container",
+     "after": " Eh il tuo Health check del container cade quando la connessione a postgress si…"
+    }
+   ]
+  },
+  "53": {
+   "dedicated": false,
+   "mentions": 21,
+   "moments": [
+    {
+     "t": 365,
+     "time": "0:06:05",
+     "chapter": "Kubernetes oggi: dieci anni di evoluzione",
+     "before": "…un solo vendor a parte forse ashcorp ma e forse un po' Ma neanche ",
+     "match": "docker",
+     "after": " swor non esiste più quindi non c'è un altro orchestrator all'in fuori di kubernetes e…"
+    },
+    {
+     "t": 608,
+     "time": "0:10:08",
+     "chapter": "Kubernetes oggi: dieci anni di evoluzione",
+     "before": "…con con Cub birt adesso tema molto forte quello dei Confidential ",
+     "match": "containers",
+     "after": " quindi il fatto di poter cifrare la memoria per impedire in caso di hacking del del Lost…"
+    },
+    {
+     "t": 2154,
+     "time": "0:35:54",
+     "chapter": "Il futuro a due anni e il ritorno on prem",
+     "before": "…prendo quella più facile qua a 2 anni Eh no eo prima il Confidential ",
+     "match": "containers",
+     "after": " attualmente e qua Purtroppo a ad oggi cozza un po' con lei quando le schede video…"
+    },
+    {
+     "t": 3221,
+     "time": "0:53:41",
+     "chapter": "Quanti cluster, quanti nodi e alta disponibilità",
+     "before": "…si potrebbe guardare una volta c'era Insomma gira con le immagini ",
+     "match": "docker",
+     "after": " anche eh Però una volta si Si tirava giù tutto da docker docker Hub ma per esempio oggi…"
+    },
+    {
+     "t": 3556,
+     "time": "0:59:16",
+     "chapter": "Stato, storage e persistenza dei dati",
+     "before": "…ne ambienti containerizzati e tutte le evoluzioni del caso da ",
+     "match": "docker",
+     "after": " dentro docker e poi con kubernetes c'è uno stand una de facto un modo sano giusto è…"
+    },
+    {
+     "t": 4544,
+     "time": "1:15:44",
+     "chapter": "Cosa ci appassiona: FOMO, eBPF, Linux ed Envoy",
+     "before": "…di basso livello per cui già D parecchio studio eh i Linux ",
+     "match": "container",
+     "after": " senza kubernetes senza docker senza niente di niente quindi tutto il mondo legato…"
+    },
+    {
+     "t": 5231,
+     "time": "1:27:11",
+     "chapter": "eBPF contro WebAssembly, e la storia dei container",
+     "before": "…anche lì abbiamo appena convertito tutte le applicazioni a dock a ",
+     "match": "containers",
+     "after": " adesso che fare Dobbiamo passare tutti a web assembly con calma un po' alla volta a chi…"
+    },
+    {
+     "t": 5645,
+     "time": "1:34:05",
+     "chapter": "eBPF contro WebAssembly, e la storia dei container",
+     "before": "…in modo sicuro più veloce Tutto bello tutto più figo de dei dei ",
+     "match": "container",
+     "after": " ovviamente in cene sono ormai 2014 voglio dire Ormai che fai allora Vora successivo al…"
+    }
+   ]
+  },
+  "58": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 1644,
+     "time": "0:27:24",
+     "chapter": "Docker, linguaggi, framework e version control",
+     "before": "…se vuoi fare Vuoi fare quella roba lì no Sì e poi sicuramente ",
+     "match": "docker",
+     "after": " ha avuto un impatto molto potente da questo punto di vista e magari ha aiutato la…"
+    },
+    {
+     "t": 3828,
+     "time": "1:03:48",
+     "chapter": "DevOps, deploy frequenti e passaggio a Java 17",
+     "before": "…Ecco perché c'è il Meme Works on my laptop oppure was working in ",
+     "match": "docker",
+     "after": " ship computer e e questo è il problema no ehm finché non c'è quel contatto diretto eh…"
+    }
+   ]
+  },
+  "68": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 1292,
+     "time": "0:21:32",
+     "chapter": "Java Enterprise e l'eredità del COBOL",
+     "before": "…hai sostituito l'application server con l'orchestrina laddove il ",
+     "match": "container",
+     "after": " Alla fine per definizione deve essere un processo singolo e prima era la tua Web…"
+    },
+    {
+     "t": 3344,
+     "time": "0:55:44",
+     "chapter": "Da WS-Transaction alle architetture moderne",
+     "before": "…de impotenti Rest Esatto soprattutto perché adesso ormai deploy in ",
+     "match": "container",
+     "after": " che che nascono e muoiono e non sai mai chi stai parlando non sai mai con chi stai…"
+    },
+    {
+     "t": 4149,
+     "time": "1:09:09",
+     "chapter": "Programmare in Java: divertimento, tool e diffusione",
+     "before": "…di Shell qua è quarto typescript ben in crescendo Comunque vabbè ",
+     "match": "docker",
+     "after": " file questo si parla di github quindi va da sé che poi usa fa riferimento ai suoi le sue…"
+    },
+    {
+     "t": 5223,
+     "time": "1:27:03",
+     "chapter": "Il futuro di Java e dei linguaggi",
+     "before": "…oggi perché domani potrebbe tranquillamente montare che ne so la ",
+     "match": "docker",
+     "after": " image con Java 23 e il problema va via Insomma l' TS o non è l' TS va via il problema ce…"
+    },
+    {
+     "t": 5750,
+     "time": "1:35:50",
+     "chapter": "Il futuro di Java e dei linguaggi",
+     "before": "…e provare a usare una immagine x86 di Oracle per farla girare dentro ",
+     "match": "docker",
+     "after": " sul Mac vedere se funziona lui ha detto che non ha provato con oracol ma con sequel ser…"
+    }
+   ]
+  },
+  "70": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 4418,
+     "time": "1:13:38",
+     "chapter": "Docker e i container come abilitatori",
+     "before": "…a usare doc per automatizzare O anche no anche sì Io penso che i ",
+     "match": "container",
+     "after": " sia stato l' abilitatore container docker ma anche kubernetes o comunque queste cose qua…"
+    }
+   ]
+  },
+  "71": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 340,
+     "time": "0:05:40",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…parte d'Italia è fuori e per per un buon motivo insomma in realtà il ",
+     "match": "container",
+     "after": " Day è stata la mia prima conferenza del 2024 attenzione con me quest nonp non me…"
+    },
+    {
+     "t": 4088,
+     "time": "1:08:08",
+     "chapter": "Perché andare a una conferenza, anche da junior",
+     "before": "…che vi chiede cose Beh sì quest'anno ha fatto pure i selfie al al ",
+     "match": "container",
+     "after": " dayi gli autografi c'è gente che mti selfie Allora ehm Secondo me vabbè cioè la…"
+    },
+    {
+     "t": 4731,
+     "time": "1:18:51",
+     "chapter": "Chi non dovrebbe andare alle conferenze",
+     "before": "…veramente molto molto molto molto tempo l'ultimo Talk ho fatto al ",
+     "match": "container",
+     "after": " da letteralmente ci ho lavorato 6 mesi per farlo Eh sì 6 mesi eh E quindi vedere…"
+    },
+    {
+     "t": 5221,
+     "time": "1:27:01",
+     "chapter": "Lo stesso talk proposto a più eventi",
+     "before": "…potevo parlare delle cose che volevo parlare come ti ho detto qu al ",
+     "match": "container",
+     "after": " Day letteralmente 6 mesi C certo Gabri Gabri aspetta quello che ti voglio dire è che la…"
+    },
+    {
+     "t": 6336,
+     "time": "1:45:36",
+     "chapter": "Come si selezionano i talk e il peso del nome",
+     "before": "…per che c'è quella persona ci sono quelle persone a me il ",
+     "match": "container",
+     "after": " Day ci sono mi sono venute delle persone mi detto son venuto alla conferenza per…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 745,
+     "time": "0:12:25",
+     "chapter": "Geek code: Vim, Commodore 64, monoliti e Master vs main",
+     "before": "…decoupling verso microservizi e verso kuber più che verso i ",
+     "match": "container",
+     "after": " eh rimango su master perché non non sono Pro schiavitù in nessun modo e quindi non…"
+    },
+    {
+     "t": 8663,
+     "time": "2:24:23",
+     "chapter": "Basi che mancano, fail fast e post-mortem",
+     "before": "…ormai si parla del 2015 2016 cuber non c'era ancora c'era ancora ",
+     "match": "docker",
+     "after": " openvz era ancora più su container puri casini con l'applicazione sviluppata da questo…"
+    }
+   ]
+  },
+  "83": {
+   "dedicated": false,
+   "mentions": 50,
+   "moments": [
+    {
+     "t": 301,
+     "time": "0:05:01",
+     "chapter": "Hashiqube, Dev Container e Codespaces",
+     "before": "…adesso andiamo anche a vedere, di fatto fa girare tutto dentro un ",
+     "match": "container",
+     "after": ", con un systemd, dentro il quale poi può girarci tutti questi software, può anche…"
+    },
+    {
+     "t": 831,
+     "time": "0:13:51",
+     "chapter": "Hashiqube, Dev Container e Codespaces",
+     "before": "…un contenerone. Allora, giusto per darvi un'idea. spese se io questo ",
+     "match": "container",
+     "after": " ma si possono anche configurare le risorse questo è un due core l'otto giga si può anche…"
+    },
+    {
+     "t": 950,
+     "time": "0:15:50",
+     "chapter": "Hashiqube, Dev Container e Codespaces",
+     "before": "…così come avevi tanti da Minikube, e quindi qua c'è un bellissimo ",
+     "match": "docker",
+     "after": " in docker con cui si possono creare container o pod dentro il nostro container docker, e…"
+    },
+    {
+     "t": 1092,
+     "time": "0:18:12",
+     "chapter": "Hashiqube, Dev Container e Codespaces",
+     "before": "…che permette di esportare la porta è una funzionalità di... di dev ",
+     "match": "container",
+     "after": " mixato con... di dev container, credo, però mixato con GitHub. Cioè, tu hai queste…"
+    },
+    {
+     "t": 1292,
+     "time": "0:21:32",
+     "chapter": "Hashiqube, Dev Container e Codespaces",
+     "before": "…Uno è il code spaces di GitHub, che poi c'è la componente dev ",
+     "match": "container",
+     "after": ", che è questa feature, se vogliamo, di Visual Studio Code, ma anche di altri editor, che…"
+    }
+   ]
+  },
+  "89": {
+   "dedicated": false,
+   "mentions": 52,
+   "moments": [
+    {
+     "t": 770,
+     "time": "0:12:50",
+     "chapter": "Header e menù: container Bootstrap e breakpoint",
+     "before": "…Sì, sì. Mi fa scrivere, sì. Allora, anzitutto io vedo che qua c'è un ",
+     "match": "container",
+     "after": " e se vado, aspetta un attimo, perché io purtroppo non lo sto facendo girare in locale,…"
+    },
+    {
+     "t": 1354,
+     "time": "0:22:34",
+     "chapter": "Header e menù: container Bootstrap e breakpoint",
+     "before": "…determinata risoluzione scatta una media query scatta un cambio di ",
+     "match": "container",
+     "after": " e delle relative appunto classiche che ne sono connesse l'abbiamo visto prima con il…"
+    },
+    {
+     "t": 1848,
+     "time": "0:30:48",
+     "chapter": "Area cliccabile: 44 o 48 pixel",
+     "before": "…bene, per quanto vedi che oscilla, si sposta, perché chiaramente il ",
+     "match": "container",
+     "after": " fa sto giochetto qui. purtroppo però diciamo che comunque così mi sembra che stiamo uno…"
+    },
+    {
+     "t": 3263,
+     "time": "0:54:23",
+     "chapter": "Branch e Codespaces: lavorare in pubblico",
+     "before": "…sul branch e poi fai direttamente... E poi esporto la porta del ",
+     "match": "container",
+     "after": " pubblica. E qua c'è una figata pazzesca che viene fatta con... è la cigina sulla torta…"
+    },
+    {
+     "t": 3523,
+     "time": "0:58:43",
+     "chapter": "Branch e Codespaces: lavorare in pubblico",
+     "before": "…è sta cosa qui? Vabbè, detto questo, quello che c'è dentro il dev ",
+     "match": "container",
+     "after": ", tutte le porte aperte nel dev container possono essere esposte e possono anche essere…"
+    },
+    {
+     "t": 6061,
+     "time": "1:41:01",
+     "chapter": "Header sistemato e home: H1, contrasto, spaziatura",
+     "before": "…più. Eh, c'è il padding. Ma ce lo puoi mettere. Ok. Diciamo che il ",
+     "match": "container",
+     "after": ", volendolo, puoi anche lasciare, ma il container lo puoi anche mettere qui. Nessuno te…"
+    },
+    {
+     "t": 6685,
+     "time": "1:51:25",
+     "chapter": "Header sistemato e home: H1, contrasto, spaziatura",
+     "before": "…Ci siamo un po' di più sulla parte sotto, però ovviamente non c'è il ",
+     "match": "container",
+     "after": ", quindi questo sarà il nostro container. E abbiamo già il container questo. Dopodiché…"
+    },
+    {
+     "t": 10574,
+     "time": "2:56:14",
+     "chapter": "Blockquote, carousel e video",
+     "before": "…realtà poi non sono due, però ce n'è uno attivo con dentro il video ",
+     "match": "container",
+     "after": " e poi delle raw con le quote. Ok? E il discorso è che le quote sono legate al video.…"
+    }
+   ]
+  },
+  "92": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 1443,
+     "time": "0:24:03",
+     "chapter": "Sai, il nuovo progetto di Alessandro Franceschi",
+     "before": "…di tutto, puoi fare building di software, puoi buildare immagini ",
+     "match": "container",
+     "after": ", puoi dire questo è il pezzo di testo YAML con cui ti fai il setup del tuo desktop o…"
+    },
+    {
+     "t": 2640,
+     "time": "0:44:00",
+     "chapter": "Progetti CNCF e manutentori open source",
+     "before": "…alcuni progetti fanno fatica anche a trovare dei maintainers, etcd, ",
+     "match": "containerd",
+     "after": ", progetti importantissimi, senza i quali non ci sarebbe Kubernetes. Le basi, che però…"
+    },
+    {
+     "t": 2886,
+     "time": "0:48:06",
+     "chapter": "Alternative a Kubernetes: Nomad, Cloud Foundry, Swarm",
+     "before": "…Kubernetes, a quel punto l'orchestra con Kubernetes è finita lì. Ma ",
+     "match": "Docker",
+     "after": " Swarm è morto? Morto? Morto, morto, non so. Se è morto o morente, diciamo lasciato…"
+    }
+   ]
+  },
+  "93": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 1165,
+     "time": "0:19:25",
+     "chapter": "WSL: Linux dentro Windows",
+     "before": "…abbastanza complesse in cui all'interno della VSL ho montato ",
+     "match": "Docker",
+     "after": " e ho montato anche la visibilità della CUDA con tutte le librerie dell'Invidia. Ok, ho…"
+    },
+    {
+     "t": 2046,
+     "time": "0:34:06",
+     "chapter": "Shodan, VirusTotal e Netcraft",
+     "before": "…quello più comune. Perché secondo me i siti sono diventati tutti a ",
+     "match": "container",
+     "after": " e di conseguenza troverai degli altri web server tipo... Sì, ma anche in Jigs, che mi…"
+    }
+   ]
+  },
+  "95": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1598,
+     "time": "0:26:38",
+     "chapter": "MCP o semplici API?",
+     "before": "…mettere l'indirizzo del mio server dentro, o si può anche fare con i ",
+     "match": "container",
+     "after": " Docker, ma la maggior parte della gente lo fa in locale con quello, Però non hai dovuto…"
+    },
+    {
+     "t": 6003,
+     "time": "1:40:03",
+     "chapter": "Shell all'LLM, Devin e Manus",
+     "before": "…che sta in esecuzione su un sistema, un sistema operativo, un ",
+     "match": "container",
+     "after": " o un qualcosa. E... vabbè questo prende esegue comandi prende l'auto ti rimanda indietro…"
+    }
+   ]
+  },
+  "97": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1963,
+     "time": "0:32:43",
+     "chapter": "Token, scope e vecchie vulnerabilità",
+     "before": "…di nuovo 5-7 anni proprio CCD CCD dove abbiamo imparato a ogni ",
+     "match": "docker",
+     "after": " file preso da una qualsiasi fonte è trusted perché boh, è lì è lì qualcuno l'ha…"
+    },
+    {
+     "t": 2201,
+     "time": "0:36:41",
+     "chapter": "Open source, maintainer e package manager",
+     "before": "…limitando il più possibile la superficie d'attacco se pensiamo al ",
+     "match": "container",
+     "after": ". penso all l'Alpine di turno o a tutti i contain dove si stuppano binari, librerie,…"
+    },
+    {
+     "t": 5599,
+     "time": "1:33:19",
+     "chapter": "AI, lavoro in security e futuro",
+     "before": "…tutta questa superficie d'attacco, secondo me, i prossimi 5 anni ",
+     "match": "container",
+     "after": " abbiamo fatto tantissimi progressi, prova del software, come vengono deployati, come…"
+    }
+   ]
+  },
+  "99": {
+   "dedicated": false,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 2541,
+     "time": "0:42:21",
+     "chapter": "Un caso pratico: generare metadati con agenti",
+     "before": "…però vuol dire magari lanciare una macchina virtuale, un ",
+     "match": "container",
+     "after": " su quello, testare se esiste quel pacchetto su quella distribuzione, quindi una cosa un…"
+    },
+    {
+     "t": 2669,
+     "time": "0:44:29",
+     "chapter": "Un caso pratico: generare metadati con agenti",
+     "before": "…che mi prenda e mi dica qual è l'elm da usare la il oppure il ",
+     "match": "container",
+     "after": " se usi un container singolo, quello è già previsto. Lista il running via doc. E no, una…"
+    },
+    {
+     "t": 3476,
+     "time": "0:57:56",
+     "chapter": "Sandbox per eseguire codice: E2B e Firecracker",
+     "before": "…e capire meglio perché effettivamente eseguire i codici dentro un ",
+     "match": "container",
+     "after": ", una macchina virtuale o un container un po' stile macchina virtuale o una cioè e poi…"
+    },
+    {
+     "t": 3647,
+     "time": "1:00:47",
+     "chapter": "Sandbox per eseguire codice: E2B e Firecracker",
+     "before": "…fa IB è che utilizza Firecracker che è una tecnologia per fare dei ",
+     "match": "container",
+     "after": " molto molto piccoli. in realtà non sono neanche container, sono micro VM e quindi tu gli…"
+    },
+    {
+     "t": 3838,
+     "time": "1:03:58",
+     "chapter": "Sandbox per eseguire codice: E2B e Firecracker",
+     "before": "…verificare un po' di cose, quindi qualcosa di che va oltre un ",
+     "match": "container",
+     "after": " semplificato, come dire, deve essere qualcosa un pochino più Ci sono ci sono due…"
+    }
+   ]
+  },
+  "104": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 536,
+     "time": "0:08:56",
+     "chapter": "Intro e presentazioni",
+     "before": "…5-10 anni specializzato faccio solo Kubernetes sostanzialmente ",
+     "match": "container",
+     "after": " Kubernetes tutto il mondo, passando da quello che era Met tanti tanti tanti anni fa che…"
+    },
+    {
+     "t": 4353,
+     "time": "1:12:33",
+     "chapter": "Perché i provider abbandonano il bare metal",
+     "before": "…riesci a gestire tutti i carichi di lavoro di cui tu hai bisogno dal ",
+     "match": "container",
+     "after": " più parzializzato eccetera eccetera fino alla macchina virtuale con un mapping uno a uno…"
+    },
+    {
+     "t": 4656,
+     "time": "1:17:36",
+     "chapter": "Perché i provider abbandonano il bare metal",
+     "before": "…automatizzato in un unico punto se poi offre altre soluzioni come ",
+     "match": "containers",
+     "after": ", eh standalone, chiamiamoli così. Quindi da questo punto di vista è un ottimo punto per…"
+    },
+    {
+     "t": 5486,
+     "time": "1:31:26",
+     "chapter": "Kubernetes sul bare metal: DPU e Mistral",
+     "before": "…utilizza per utilizzare per isolare i i i come si chiamano? I ",
+     "match": "container",
+     "after": ", cioè concettualmente è un jail un po' più evoluto per fa quello. Per me anche quello è…"
+    },
+    {
+     "t": 5625,
+     "time": "1:33:45",
+     "chapter": "OpenStack, VMware e Broadcom",
+     "before": "…Open Stack un orchestrator per KVM, come orchestrator per ",
+     "match": "containers",
+     "after": ". Ehm, non so, però c'è gente che ci sta rimettendo le mani su Open Stack, v dire, non è…"
+    },
+    {
+     "t": 5792,
+     "time": "1:36:32",
+     "chapter": "OpenStack, VMware e Broadcom",
+     "before": "…avere un unico control plane per gestire sia workload VM sia ",
+     "match": "container",
+     "after": " che poi dopo si è voluto n ab eccetera eccetera, però l'idea è sempre stata questa, è…"
+    },
+    {
+     "t": 5979,
+     "time": "1:39:39",
+     "chapter": "OpenStack, VMware e Broadcom",
+     "before": "…di macchine, quindi cercare anche di portare tutto quello che è ",
+     "match": "container",
+     "after": ", cubernetes anche in un mondo legacy, chiamiamolo così, di macchine un po' particolari e…"
+    }
+   ]
+  },
+  "108": {
+   "dedicated": false,
+   "mentions": 22,
+   "moments": [
+    {
+     "t": 168,
+     "time": "0:02:48",
+     "chapter": "Sigla della puntata",
+     "before": "…E nuove building with public. Microfoni aperti tra bran ribelli e ",
+     "match": "container",
+     "after": " esperti. Pavai, ora gira versione nuova introduzione, review collettiva pura evoluzione.…"
+    },
+    {
+     "t": 2102,
+     "time": "0:35:02",
+     "chapter": "Il modulo Puppet per installare Pabawi e il test Docker",
+     "before": "…lavora, quindi io sto occupando il tempo. Volevo installarla usando ",
+     "match": "Docker",
+     "after": ", l'immagine Docker invece che eh npm in locale che si deve scaricare il coso, cioè i…"
+    },
+    {
+     "t": 2370,
+     "time": "0:39:30",
+     "chapter": "Il modulo Puppet per installare Pabawi e il test Docker",
+     "before": "…de comunque devo correggere. Lui si è installato con il modulo ",
+     "match": "Docker",
+     "after": " Docker che però fallisce. Maledetto! Cos'è che succede qua? Ah, no, forse però Allora,…"
+    },
+    {
+     "t": 2777,
+     "time": "0:46:17",
+     "chapter": "Il modulo Puppet per installare Pabawi e il test Docker",
+     "before": "…c'è un altro problema che dipende da un modulo terzo, questo modulo ",
+     "match": "Docker",
+     "after": ", che è una dipendenza che io ho deciso di usare perché non volevo farla tutto da zero,…"
+    },
+    {
+     "t": 2875,
+     "time": "0:47:55",
+     "chapter": "Si riprova su un'altra macchina: Forge e nginx",
+     "before": "…e qui si possono cercare i moduli per un sacco di robe. Se uno cerca ",
+     "match": "Docker",
+     "after": ", cosa trova? trova il primo modulo Pappet Labs module Docker che poi è quello che ho…"
+    },
+    {
+     "t": 3594,
+     "time": "0:59:54",
+     "chapter": "Si riprova su un'altra macchina: Forge e nginx",
+     "before": "…funziona. Solo che non sto andando tramite NGXi e ho direttamente il ",
+     "match": "container",
+     "after": " che non volevo in ascolto sono 3000 pubblica. Io volevo ascoltare in local host e poi…"
+    },
+    {
+     "t": 6507,
+     "time": "1:48:27",
+     "chapter": "Copilot, merge e pubblicazione della 0.7",
+     "before": "…me lo fa su registry ufficiale. U io volevo anche pubblicare su su ",
+     "match": "Docker",
+     "after": ". È questo in teoria, però non me lo fa. Lui dovrebbe dovrebbe pubblicarmi, mi aspetto…"
+    },
+    {
+     "t": 6709,
+     "time": "1:51:49",
+     "chapter": "Copilot, merge e pubblicazione della 0.7",
+     "before": "…Questa è la 7.0 0 e però non mi pubblica automaticamente suab di ",
+     "match": "Docker",
+     "after": " l'immagine del mio container. Quindi cosa faccio? Normalmente, anche se una cosa…"
+    }
+   ]
+  },
+  "110": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4202,
+     "time": "1:10:02",
+     "chapter": "Il futuro del DevOps: Kubernetes e VM",
+     "before": "…Kubernetes come control plane della dei carichi cubernetes, dei ",
+     "match": "container",
+     "after": ", delle virtual machine e anche magari dei processi MLOPS, perché ci sono di le MOPS che…"
+    },
+    {
+     "t": 4715,
+     "time": "1:18:35",
+     "chapter": "Saluti e appuntamenti",
+     "before": "…risolvila così. Abbiamo appena aperto la call for paper sia del ",
+     "match": "Container",
+     "after": " Day che sarà a novembre che di ML Ops che sarà il 29 di ottobre. Vieni a parlare? No,…"
+    }
+   ]
+  },
+  "115": {
+   "dedicated": false,
+   "mentions": 48,
+   "moments": [
+    {
+     "t": 1364,
+     "time": "0:22:44",
+     "chapter": "Proxmox, Docker, un Synology da recuperare e Talos",
+     "before": "…hai l'UDM lo Switch ha bisogno del suo controller che deve girare in ",
+     "match": "docker",
+     "after": " container, magari in Proxmox. insomma, abbiamo lasciamo stare, no? Allora, però a casa…"
+    },
+    {
+     "t": 1533,
+     "time": "0:25:33",
+     "chapter": "Proxmox, Docker, un Synology da recuperare e Talos",
+     "before": "…e il man tutto tutto quello che vedi è praticamente eh gira sotto ",
+     "match": "Docker",
+     "after": " eh Docker Compose eh Docker che gira uno dei due uno dei due server e vedi che ci sono…"
+    },
+    {
+     "t": 1982,
+     "time": "0:33:02",
+     "chapter": "Backup e storage: Synology o TrueNAS",
+     "before": "…Tronas che faceva girare direttamente VM, Tronas che faceva girare ",
+     "match": "container",
+     "after": ". Poi ho deciso, separiamo tutto, poi ho capito che è meglio che il dato sia vicino a chi…"
+    },
+    {
+     "t": 2722,
+     "time": "0:45:22",
+     "chapter": "LackRack, TrueNAS, Netboot.XYZ e monitoraggio",
+     "before": "…console con un bel headlamp. Dovresti metterci. Ma hai così tanti ",
+     "match": "container",
+     "after": " da usare Kubernetes? Come? Scusa, hai così tanti container da usare Cubernetes?…"
+    },
+    {
+     "t": 4842,
+     "time": "1:20:42",
+     "chapter": "NAS e virtualizzazione: Synology, Proxmox, Hyper-V",
+     "before": "…via dal Sinogicuto su ZFS è miuta anche l'idea, l'ho provato, è un ",
+     "match": "Docker",
+     "after": " container fa girare DSM 7.0 Zer a quel punto li puoi da Linux perché do con li puoi…"
+    },
+    {
+     "t": 5490,
+     "time": "1:31:30",
+     "chapter": "Container, sicurezza e DevOps",
+     "before": "…io mi occupo di cyb seccurity da da sempre. Eh, i non mi fido dei ",
+     "match": "container",
+     "after": " perché condividono il kernel con Lost, perché condividono parte del file system con…"
+    },
+    {
+     "t": 6012,
+     "time": "1:40:12",
+     "chapter": "Container, sicurezza e DevOps",
+     "before": "…Cioè tendenzialmente ho visto meno disastri con le VM che con i ",
+     "match": "container",
+     "after": " e io vorrei che usassero container perché sono molto più efficienti. Tendenzialmente…"
+    },
+    {
+     "t": 7132,
+     "time": "1:58:52",
+     "chapter": "Fibra, modem libero, firewall, NAS e ad blocking",
+     "before": "…se vuoi qualcosa di, anche perché sia Piol che Adeguard li trovi in ",
+     "match": "container",
+     "after": ", li trovi da scaricare, li trovi su Trunas, praticamente qualsiasi distribuzione o…"
+    }
+   ]
+  },
+  "123": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 540,
+     "time": "0:09:00",
+     "chapter": "La nascita di Docebo: Spaghetti Learning e l'open source",
+     "before": "…che avevamo scritto noi. Fai il conto che avevamo iniziato a usare ",
+     "match": "Docker",
+     "after": " per Dockerizzare, rendere standard, una roba tipo con Docker 0.1 roba in produzione. Sì,…"
+    },
+    {
+     "t": 2241,
+     "time": "0:37:21",
+     "chapter": "Dall'on-premise al SaaS: prezzi e clienti enterprise",
+     "before": "…Per noi ogni cliente era un'istanza, all'inizio era un'istanza ",
+     "match": "Docker",
+     "after": ", poi dopo diventava un'istanza multiigio ridondata, coordinata su Redis e ecc. ero molto…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Andrea Spagnolo",
+   "count": 6
+  },
+  {
+   "name": "Alessandro Vozza",
+   "count": 5
+  },
+  {
+   "name": "Marco Foco",
+   "count": 5
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 4
+  },
+  {
+   "name": "Ervis Jace",
+   "count": 4
+  },
+  {
+   "name": "Martino Fornasa",
+   "count": 4
+  },
+  {
+   "name": "Andrea Saltarello",
+   "count": 3
+  },
+  {
+   "name": "Carlo Sacchi",
+   "count": 3
+  }
+ ],
+ "related": [
+  {
+   "slug": "kubernetes",
+   "name": "Kubernetes"
+  },
+  {
+   "slug": "database",
+   "name": "Database"
+  },
+  {
+   "slug": "devops",
+   "name": "DevOps"
+  },
+  {
+   "slug": "linux",
+   "name": "Linux"
+  },
+  {
+   "slug": "configuration-management",
+   "name": "Configuration management"
+  },
+  {
+   "slug": "infrastructure-as-code",
+   "name": "Infrastructure as Code"
+  }
+ ]
+}

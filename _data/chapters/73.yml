@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 90
+  time: "0:01:30"
+  title: "Intro: gli anni 80 e i ricordi di Valerio"
+- t: 240
+  time: "0:04:00"
+  title: "Il primo Apple 2 e il mondo analogico"
+- t: 450
+  time: "0:07:30"
+  title: "Musica: Duran Duran, metal e Pink Floyd"
+- t: 1170
+  time: "0:19:30"
+  title: "Radio, mix tape e primo lettore CD"
+- t: 1530
+  time: "0:25:30"
+  title: "Primi computer: Commodore, Amiga e PC standard"
+- t: 2130
+  time: "0:35:30"
+  title: "Atari, MSX, Sinclair QL e i fallimenti 8 bit"
+- t: 3120
+  time: "0:52:00"
+  title: "Copie pirata, copyright e riviste con cassetta"
+- t: 3870
+  time: "1:04:30"
+  title: "Cinema: WarGames, Tron e i film cult"
+- t: 4590
+  time: "1:16:30"
+  title: "Biodiversità culturale e MTV"
+- t: 5320
+  time: "1:28:40"
+  title: "Salute, fumo e giocattoli pericolosi"
+- t: 6000
+  time: "1:40:00"
+  title: "Libri, fumetti e anime"
+- t: 7530
+  time: "2:05:30"
+  title: "Televisione e musica dei videogiochi"
+- t: 8400
+  time: "2:20:00"
+  title: "Sale giochi e gioco d'azzardo in Italia"
+- t: 9330
+  time: "2:35:30"
+  title: "Gli anni 2020 e saluti"

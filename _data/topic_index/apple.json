@@ -1,0 +1,1226 @@
+{
+ "name": "Apple",
+ "area": "Storia e cultura geek",
+ "dedicated": 1,
+ "others": 32,
+ "episodes": {
+  "10": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 947,
+     "time": "0:15:47",
+     "chapter": "Spirito hacker: curiosità contro lucro",
+     "before": "…sono quelli che ti cascano nella truffa via Social hai vinto l'",
+     "match": "iPhone",
+     "after": " scaricano La Qualunque sul computer che usano anche per lavorare e ti saluto saluto…"
+    },
+    {
+     "t": 2758,
+     "time": "0:45:58",
+     "chapter": "Una campagna di informazione sulla sicurezza",
+     "before": "…come ci siano persone che riescono a credere che si possa vincere un ",
+     "match": "iPhone",
+     "after": " capisci che ti regalano un iPhone se tu li lasci il numero di telefono Cioè costa 1000€…"
+    }
+   ]
+  },
+  "18": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 2198,
+     "time": "0:36:38",
+     "chapter": "Fragilità dei prodotti e IA come insegnante",
+     "before": "…che sia un problema di prodotto vi faccio l'esempio banale della ",
+     "match": "Apple",
+     "after": " quando Steve Jobs si divide che era prossimo alla sua dipartita diciamo sette terrena…"
+    },
+    {
+     "t": 3367,
+     "time": "0:56:07",
+     "chapter": "Sud Italia, modelli LLM e libri scolastici",
+     "before": "…mondiale prima di lasciarli in Italia come sia accaduto con l'",
+     "match": "iPhone",
+     "after": " dagli italiani dicono che laicos è sfigata andrò a trovare che non ci provi e invece…"
+    },
+    {
+     "t": 3543,
+     "time": "0:59:03",
+     "chapter": "Sud Italia, modelli LLM e libri scolastici",
+     "before": "…fine operano ft prima o poi Google Recupera il terreno perduto alla ",
+     "match": "Apple",
+     "after": " non serve che stiamo dormendo negli Allori sugli Allori perché sennò rischiano diciamo…"
+    },
+    {
+     "t": 3850,
+     "time": "1:04:10",
+     "chapter": "I modelli di business open source",
+     "before": "…e poi monetizzo prendendo assistenza Ma scusa lei come se l'hai ",
+     "match": "Apple",
+     "after": " fai il telefono e poi monetizza con il genius non è un modello perseguibile è un modello…"
+    }
+   ]
+  },
+  "19": {
+   "dedicated": false,
+   "mentions": 19,
+   "moments": [
+    {
+     "t": 626,
+     "time": "0:10:26",
+     "chapter": "Intro e presentazioni",
+     "before": "…iniziato tutto la fortuna di poter iniziare nella mia scuola che non ",
+     "match": "Apple",
+     "after": " 2 va bene speziato programmare poi sono andato avanti e adesso faccio appunto…"
+    },
+    {
+     "t": 1282,
+     "time": "0:21:22",
+     "chapter": "C'è un business dietro il retrocomputing?",
+     "before": "…dagli Stati Uniti e anche e il fortunato possessore di ",
+     "match": "Apple",
+     "after": " 1 che domen di cui parlava domenica e mi ricordo molto bene di quella serata sì…"
+    },
+    {
+     "t": 1791,
+     "time": "0:29:51",
+     "chapter": "C'è un business dietro il retrocomputing?",
+     "before": "…nella PMI nelle piccole aziende delle scuole eccetera insieme alla ",
+     "match": "Apple",
+     "after": " 2 Insomma avrebbe potuto avere dato Stefania spiega Size e capacità di quello che stai e…"
+    },
+    {
+     "t": 2818,
+     "time": "0:46:58",
+     "chapter": "Quanto valgono i vecchi computer",
+     "before": "…dei computer invece molto particolari Andiamo su l'estremo opposto ",
+     "match": "Apple",
+     "after": " 1 ce ne sono stati prodotti 200 quasi tutti esseri umani dal primo punto della Apple…"
+    },
+    {
+     "t": 3072,
+     "time": "0:51:12",
+     "chapter": "Quanto valgono i vecchi computer",
+     "before": "…reale Secondo me più valore questa storicamente parlando che l'",
+     "match": "iPhone",
+     "after": " 1 eh Ma certo assolutamente sì Assolutamente no sono un valore dal punto di vista del…"
+    }
+   ]
+  },
+  "23": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 829,
+     "time": "0:13:49",
+     "chapter": "Complessità e competenze nel cloud",
+     "before": "…computing lo si trova dappertutto Spreaker Spotify Google podcast ",
+     "match": "Apple",
+     "after": " Amazon Music cercando Cloud Champions un ruolo un po' pomposo d'accordo mi scrive non me…"
+    },
+    {
+     "t": 1207,
+     "time": "0:20:07",
+     "chapter": "Complessità e competenze nel cloud",
+     "before": "…nel 2011 c'è chi realizza invece Cloud di Katy nei famosi Pet versus ",
+     "match": "Apple",
+     "after": " Cioè il famoso macchina virtuale che viene coccolata all'estrema in ogni possibile modo…"
+    },
+    {
+     "t": 4613,
+     "time": "1:16:53",
+     "chapter": "ARM nel cloud",
+     "before": "…da adesso mi stupisce Beh io immagino che con tutti portatili ",
+     "match": "Apple",
+     "after": " stanno guidando fuori e che è una delle piattaforme preferita da tanti sviluppatori Mi…"
+    },
+    {
+     "t": 5382,
+     "time": "1:29:42",
+     "chapter": "Dal Summit: networking e Leapp",
+     "before": "…link sulla chat e sono anche a vedere Mozilla Public licences 2.0 l'",
+     "match": "iPhone",
+     "after": " Stasera magari Alessandro sarà da copiare nella descrizione del video perché immagino…"
+    }
+   ]
+  },
+  "24": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 2667,
+     "time": "0:44:27",
+     "chapter": "Amiga oggi: nuovi giochi e aggiornamenti",
+     "before": "…comprano a 39 € piuttosto che fare un gioco per mobile buttarlo nel ",
+     "match": "Apple",
+     "after": " Store e sperare che qualcuno si sbagli e lo comp ri Insomma quindi per amica sta uscendo…"
+    },
+    {
+     "t": 3646,
+     "time": "1:00:46",
+     "chapter": "Stefania: la presentazione e la magia dell'Amiga",
+     "before": "…sia per il Commodore 64 batteria Tari per i grandi ma anche gli ",
+     "match": "Apple",
+     "after": " non è che fossero delle schegge Già caricati tre volte più veloce anche in quello cioè…"
+    },
+    {
+     "t": 3792,
+     "time": "1:03:12",
+     "chapter": "Stefania: la presentazione e la magia dell'Amiga",
+     "before": "…interdetto è stato il trendy Blue di taschino del web Bridge che ",
+     "match": "Apple",
+     "after": " non aveva Perché molti tasti indietro era un caso o l'impasto con il tasto non tutti e…"
+    },
+    {
+     "t": 4695,
+     "time": "1:18:15",
+     "chapter": "Il declino: CDTV, bancarotta e Walker",
+     "before": "…e anche il problema della customizzazione componentistica anche ",
+     "match": "Apple",
+     "after": " stava morendo Ecco la stessa stava morendo Ha dovuto adeguarsi a metter degli Intel Per…"
+    },
+    {
+     "t": 5007,
+     "time": "1:23:27",
+     "chapter": "I chip custom dell'Amiga",
+     "before": "…del backup dei Chipmunks questo fantastiglione no E quindi anche ",
+     "match": "Apple",
+     "after": " sta accadendo Il sistema è messa a usare componenti sulla spalla Quindi oggi non abbiamo…"
+    }
+   ]
+  },
+  "28": {
+   "dedicated": false,
+   "mentions": 13,
+   "moments": [
+    {
+     "t": 137,
+     "time": "0:02:17",
+     "chapter": "Apertura: cos'è il web marketing, budget e SEO",
+     "before": "…così la mettiamo in mezzo direttamente all'inizio Questo è come ",
+     "match": "Apple",
+     "after": " probabilmente secondo la mia umilissimo opinione ci troviamo in una situazione Perdona…"
+    },
+    {
+     "t": 324,
+     "time": "0:05:24",
+     "chapter": "Privacy, tracciamento, GDPR e banner",
+     "before": "…fatto non si è capito Poi tra l'altro su questa piccola faccenda di ",
+     "match": "Apple",
+     "after": " che decide di impedire la profilazione proprio così a basso livello ma nel momento in…"
+    },
+    {
+     "t": 3645,
+     "time": "1:00:45",
+     "chapter": "Vendere con l'intrattenimento e comprare dalle facce",
+     "before": "…negozio anzi il concetto di evangelist che è diventato famoso con ",
+     "match": "Apple",
+     "after": " eravamo tutti Evangelista Perché parlavamo tutti bene di Apple e consigliavamo a tutti…"
+    },
+    {
+     "t": 4126,
+     "time": "1:08:46",
+     "chapter": "Vendere con l'intrattenimento e comprare dalle facce",
+     "before": "…in questo In questo quadro proprio cercando la barca è chiaro che ",
+     "match": "Apple",
+     "after": " non lo farà mai Apple ti sparo non scrive neanche Apple ma è un esempio la catena di…"
+    }
+   ]
+  },
+  "33": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1985,
+     "time": "0:33:05",
+     "chapter": "Un modem fatto in casa e come ci si collegava",
+     "before": "…uno che praticamente vendeva nelle fiere vendeva schede piratate di ",
+     "match": "Apple",
+     "after": " Quello era il periodo in cui si facevano ancora i cloni dell'Apple 2 e quindi erano…"
+    },
+    {
+     "t": 2571,
+     "time": "0:42:51",
+     "chapter": "Le BBS riaccese e FidoNet oggi",
+     "before": "…di raccontare quel poco che avete fatto a brusaport conid live G su ",
+     "match": "Apple",
+     "after": " CPM che si cavano FR di loro Com'è che è stata sta Ma dunque Allora Brusaporto che è…"
+    }
+   ]
+  },
+  "34": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1613,
+     "time": "0:26:53",
+     "chapter": "Il prossimo hype: IA e metaverso",
+     "before": "…metaverso secondo me a cui Però anche lì quando ci metterà i piedi ",
+     "match": "Apple",
+     "after": " con la sua versione del metaverso tra virgolette e sai che quando arriva Apple con…"
+    },
+    {
+     "t": 4523,
+     "time": "1:15:23",
+     "chapter": "L'IA ruberà il lavoro agli sviluppatori?",
+     "before": "…sulle sue posizioni e non è andato avanti un giorno si presenta l'",
+     "match": "iPhone",
+     "after": " pom ha spazzato via tutto quanto perché gliel'avevano detto detto facciamo il…"
+    }
+   ]
+  },
+  "42": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 2946,
+     "time": "0:49:06",
+     "chapter": "Memoria storica: verificare le fonti",
+     "before": "…come corretta per cui erano due giochi di ruolo usciti uno per ",
+     "match": "Apple",
+     "after": " 2 l'altro per trs 80 la stessa estate uno con una tiratura un po' più grande e una…"
+    },
+    {
+     "t": 3947,
+     "time": "1:05:47",
+     "chapter": "Digitalizzazione e preservazione",
+     "before": "…usciva il primo fumetto al mondo realizzato al computer con un ",
+     "match": "Apple",
+     "after": " 2 e si chiama giovanotti mondani meccanici e solo che se tu vai a cercare tutti gli…"
+    },
+    {
+     "t": 7647,
+     "time": "2:07:27",
+     "chapter": "La rivista Retro Computer e domande dalla chat",
+     "before": "…ISU 1 con Jetpack Eh bello Jetpack E io invece opterei per un ",
+     "match": "Apple",
+     "after": " 2 perché comunque il quando si guarda il gioco su computer l'Apple 2 Eh per le…"
+    },
+    {
+     "t": 7814,
+     "time": "2:10:14",
+     "chapter": "La rivista Retro Computer e domande dalla chat",
+     "before": "…dell'avanguardia e ciò che è successo dopo perché comunque l'",
+     "match": "Apple",
+     "after": " 2 con quel che ha venduto è stato un computer di Massa No benché costasse fior di…"
+    }
+   ]
+  },
+  "44": {
+   "dedicated": false,
+   "mentions": 17,
+   "moments": [
+    {
+     "t": 3089,
+     "time": "0:51:29",
+     "chapter": "Apple Vision Pro e realtà virtuale",
+     "before": "…anche l'anno SC Allora sono due cose la prima la realtà virtuale di ",
+     "match": "Apple",
+     "after": " che sono rimasto mi è caduta la mandibola come mi era caduta 20 anni fa per altre cose e…"
+    },
+    {
+     "t": 3461,
+     "time": "0:57:41",
+     "chapter": "Apple Vision Pro e realtà virtuale",
+     "before": "…me da un punto di vista informatico mi mi mi interessava capire come ",
+     "match": "Apple",
+     "after": " vuole portare avanti questo discorso come diceva anche Alessandro se se poi lo sarà il…"
+    },
+    {
+     "t": 3682,
+     "time": "1:01:22",
+     "chapter": "Apple Vision Pro e realtà virtuale",
+     "before": "…l'impressione che forse potrebbe capitare che Boh anche questa volta ",
+     "match": "Apple",
+     "after": " la faccia giusta anche senza Steve Jobs dietro Vedremo vedremo eh comunque si può ci…"
+    }
+   ]
+  },
+  "45": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 187,
+     "time": "0:03:07",
+     "chapter": "Intro e presentazioni degli ospiti",
+     "before": "…il videogioco partendo dalla sua storia ha dimenticato l'",
+     "match": "Apple",
+     "after": " 2 che è una delle cose che abbiamo scoperto di avere in io sono Michele Ciao a tutti…"
+    },
+    {
+     "t": 579,
+     "time": "0:09:39",
+     "chapter": "I videogiochi nei contesti educativi",
+     "before": "…vita cioè mi trovavo a casa mia coi miei amici di pomeriggio e sull'",
+     "match": "apple",
+     "after": " 2 giocavamo karateka in tre facendo i turni a chi toccava Eh dopo un po' l'altro toccava…"
+    },
+    {
+     "t": 1761,
+     "time": "0:29:21",
+     "chapter": "Kerbal, Factorio, FPS e Fortnite",
+     "before": "…che di Herbal Space program esiste una versione fatta in casa per l'",
+     "match": "Apple",
+     "after": " 2 uh questo è da provare eh domanda impossibile ma riusciamo a tirarci fuori qualcosa di…"
+    },
+    {
+     "t": 3406,
+     "time": "0:56:46",
+     "chapter": "Informatica a scuola: Papert e la gabbia delle materie",
+     "before": "…la foto di questo signore uno per questo signore due perché c'ha un ",
+     "match": "Apple",
+     "after": " 2gs sullo sfondo e tre perché c'ha davanti del Lego Eh questo signore è seur papert sì…"
+    },
+    {
+     "t": 6114,
+     "time": "1:41:54",
+     "chapter": "Videogiochi del passato e gamification",
+     "before": "…nuovo titolo di di questa di questa Saga che ha radici illustri sull'",
+     "match": "apple",
+     "after": " 2 non a caso e e quindi possiamo dire usiamo a volte quello che ci piaceva a noi un…"
+    }
+   ]
+  },
+  "51": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 106,
+     "time": "0:01:46",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…e quindi e quindi e quindi parliamo del tuo garage di macchina ",
+     "match": "Apple",
+     "after": " e quindi siamo arrivati alla puntata 51 la Brigata di gck estinti non parleremo dei…"
+    },
+    {
+     "t": 6691,
+     "time": "1:51:31",
+     "chapter": "Sistemi complessi, perdita di controllo, AI e visori",
+     "before": "…pessimismo hanno un un impatto Incredibile è vero che sono peggio di ",
+     "match": "Vision Pro",
+     "after": " sicuramente Però ragazzi per il prezzo che valgono hanno veramente un impatto notevole…"
+    },
+    {
+     "t": 6901,
+     "time": "1:55:01",
+     "chapter": "Modello di business, dati e potere politico",
+     "before": "…in realtà dei proventi quando arriva lo Smartphone quando arriva l'",
+     "match": "iPhone",
+     "after": " quando arriva lo smartphone più generico più popolare più il cerchio si chiude il…"
+    }
+   ]
+  },
+  "56": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 345,
+     "time": "0:05:45",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…E nel frattempo ho anche pubblicato dei libri con con apo geo e ",
+     "match": "Apple",
+     "after": " su diversi argomenti da qua Sì forse questa multis sfaccettatura di argomenti che tratto…"
+    },
+    {
+     "t": 3548,
+     "time": "0:59:08",
+     "chapter": "WebAssembly, WebGL e WebGPU",
+     "before": "…che è stato fatto da i grandi vendor che conosciamo già quindi ",
+     "match": "Apple",
+     "after": " Google Mozilla che si sono uniti e hanno lavorato un po' questo progetto avendo come…"
+    },
+    {
+     "t": 3954,
+     "time": "1:05:54",
+     "chapter": "WebAssembly, WebGL e WebGPU",
+     "before": "…proibito dai da m non mi pare siano in circolazione ancora delle ",
+     "match": "Apple",
+     "after": " Anche perché non è più supportata No in molti dai certi dai grossi vend quindi la…"
+    },
+    {
+     "t": 6844,
+     "time": "1:54:04",
+     "chapter": "Il web fra dieci anni",
+     "before": "…internet sarà veramente tutt'altra roba Boh eh Guardate leggevo che ",
+     "match": "Apple",
+     "after": " ha spostato stanno valutando di spostare la nuova Release del visore dell'Apple Vision…"
+    }
+   ]
+  },
+  "64": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2940,
+     "time": "0:49:00",
+     "chapter": "Educazione informatica e sistemi da ripristinare",
+     "before": "…fa s la gente di solito Cosa fa si basa sull' iCloud Ah il mio ",
+     "match": "iPhone",
+     "after": " lo fa in automatico Ah il mio Google lo fa in automatico Ma nessuno ci mette attivamente…"
+    },
+    {
+     "t": 5294,
+     "time": "1:28:14",
+     "chapter": "AI e machine learning nella sicurezza",
+     "before": "…Learning non serve a niente se non hai i dati Esatto so Adesso anche ",
+     "match": "Apple",
+     "after": " se pensi che ha fatto l'annuncio che il nuovo sistema operativo C la Beta che già…"
+    }
+   ]
+  },
+  "66": {
+   "dedicated": true,
+   "mentions": 241,
+   "moments": [
+    {
+     "t": 117,
+     "time": "0:01:57",
+     "chapter": "Sigla, intro e presentazione degli ospiti",
+     "before": "…siamo alla puntata 66 della G estinti reduci dall'ennesimo evento ",
+     "match": "Apple",
+     "after": " e siamo qui per commentare questo nuovo evento ma anche soprattutto per parlare un po'…"
+    },
+    {
+     "t": 1011,
+     "time": "0:16:51",
+     "chapter": "Apple Intelligence per utenti e sviluppatori",
+     "before": "…che l'utente ha fatto viene la richiesta mandata al server di ",
+     "match": "Apple",
+     "after": " privato per quello che dicono loro se questo server di Apple privato non è abbastanza…"
+    },
+    {
+     "t": 1353,
+     "time": "0:22:33",
+     "chapter": "Privacy, ChatGPT e il ritardo di Apple sull'AI",
+     "before": "…appunto sul discorso privacy certo sì ma tra l'altro Scusate se ",
+     "match": "Apple",
+     "after": " insiste così tanto su questo private Cloud dove non vengono salvati dati tutto in memory…"
+    },
+    {
+     "t": 2260,
+     "time": "0:37:40",
+     "chapter": "Vision Pro e realtà virtuale",
+     "before": "…quello anche il problema quindi ancora una volta mi tocca difendere ",
+     "match": "Apple",
+     "after": " perché se diciamo che in questi ultimi anni segue il mercato piuttosto che crearlo èi…"
+    },
+    {
+     "t": 2821,
+     "time": "0:47:01",
+     "chapter": "Vision Pro e realtà virtuale",
+     "before": "…che vomitiamo l'anima dopo mezz'ora che siamo totalmente fuori ",
+     "match": "Apple",
+     "after": " ce la fa a non avere questo effetto un po' però è mista Anzi quasi quasi aumentata è una…"
+    },
+    {
+     "t": 3309,
+     "time": "0:55:09",
+     "chapter": "Occhiali leggeri e interfacce vocali",
+     "before": "…sotto questo punto di vista che si nota e io mi auguro con ",
+     "match": "Apple",
+     "after": " intelligence finalmente riescano a portarla a un livello effettivamente decente e…"
+    },
+    {
+     "t": 4624,
+     "time": "1:17:04",
+     "chapter": "Cosa bolle in pentola: AirPods, robotica e Apple Car",
+     "before": "…genere hardware software che tipo di innovazione può buttare dentro ",
+     "match": "Apple",
+     "after": " che per me arriverà qualcosa di hardware Pietro tu annuisci Io sono d'accordo Il fatto è…"
+    },
+    {
+     "t": 5887,
+     "time": "1:38:07",
+     "chapter": "Salute: AirPods, Apple Watch e accessibilità",
+     "before": "…video poi c'è un influencer cieco che seguo ma potrei immaginarmi l'",
+     "match": "iPhone",
+     "after": " come occhi con i feedback nell'orecchio potrebbe essere veramente una super mega svolta…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 17,
+   "moments": [
+    {
+     "t": 1539,
+     "time": "0:25:39",
+     "chapter": "iOS contro Android, Apple e il nuovo corso di Microsoft",
+     "before": "…suggerire iOS contro Android non uso iOS Alessandro io io ho mollato ",
+     "match": "iPhone",
+     "after": " col 5S quando Avo introdotto apposta era stato uno dei primi casi grossi di obsolescenza…"
+    },
+    {
+     "t": 5608,
+     "time": "1:33:28",
+     "chapter": "Windows 11 senza bloat e monitor ultrawide",
+     "before": "…è sta cosa dell'account online ma cioè proprio sono queste cose alla ",
+     "match": "Apple",
+     "after": " no che mi mi fanno ribollire il sangue diciamo Mi sa che siato anche elon musk di sta…"
+    },
+    {
+     "t": 6380,
+     "time": "1:46:20",
+     "chapter": "Windows 11 senza bloat e monitor ultrawide",
+     "before": "…però uno solo con il Mac Book e collegato a quell'affare lì sotto il ",
+     "match": "MacBook",
+     "after": " sopra l'affare lì eh quello veramente Secondo me hanno fatto un bel lavoro eh Con quello…"
+    },
+    {
+     "t": 9282,
+     "time": "2:34:42",
+     "chapter": "Codemotion, Talos e monoliti contro microservizi",
+     "before": "…Zed Gary Io sono un po' occupato 300 editor sul mio cacchio di ",
+     "match": "MacBook",
+     "after": " alla fine ne uso malapena un o due che è CSO viso studio Cod eh È un po' la frustrazione…"
+    },
+    {
+     "t": 10846,
+     "time": "3:00:46",
+     "chapter": "Dark mode e saluti",
+     "before": "…c'è il Dark Mode Che bello Cioè abbiamo il Dark Mode vabbè eh utente ",
+     "match": "Apple",
+     "after": " automod Esatto Vabbè una bombetta Cosimo finita così è stato un petardino proprio una…"
+    }
+   ]
+  },
+  "73": {
+   "dedicated": false,
+   "mentions": 15,
+   "moments": [
+    {
+     "t": 272,
+     "time": "0:04:32",
+     "chapter": "Il primo Apple 2 e il mondo analogico",
+     "before": "…Patti perché nel tipo 7980 mi ricordo che mi regalarono il l'",
+     "match": "Apple",
+     "after": " 2 e che era in realtà credo si chiamasse era una versione europea che arrivava ad…"
+    },
+    {
+     "t": 2425,
+     "time": "0:40:25",
+     "chapter": "Atari, MSX, Sinclair QL e i fallimenti 8 bit",
+     "before": "…tutti fino alla morte della Tari stessa perché poi è arrivata la ",
+     "match": "Apple",
+     "after": " con il Power PC e mentre Comunque era parallela in quel momento Apple e Atari facevano…"
+    },
+    {
+     "t": 2669,
+     "time": "0:44:29",
+     "chapter": "Atari, MSX, Sinclair QL e i fallimenti 8 bit",
+     "before": "…lì purtroppo non poteva più entrare in un mercato già occupato da ",
+     "match": "Apple",
+     "after": " e altri che comunque lavoravano già con i floppi quindi cioè andavi già a farlo pagare…"
+    },
+    {
+     "t": 2855,
+     "time": "0:47:35",
+     "chapter": "Atari, MSX, Sinclair QL e i fallimenti 8 bit",
+     "before": "…appunto standard bte e che fu utilizzato appunto da tutti dalla ",
+     "match": "Apple",
+     "after": " dalla Commodor dalla Sinclair tutti quanti cominciarono ad usare sto sistema che era…"
+    },
+    {
+     "t": 3045,
+     "time": "0:50:45",
+     "chapter": "Atari, MSX, Sinclair QL e i fallimenti 8 bit",
+     "before": "…che è testuale Ah figur quindi come vedi Valerio è Pro subito su ",
+     "match": "Apple",
+     "after": " 2 Scusate ma Valerio miente Wow come ai tempi si fruiva del come dire porno o comunque…"
+    },
+    {
+     "t": 3815,
+     "time": "1:03:35",
+     "chapter": "Copie pirata, copyright e riviste con cassetta",
+     "before": "…AV visto trist il film Sì Bellissimo Bello Veramente bello Sì sta su ",
+     "match": "Apple",
+     "after": " TV eh per chi rag 833 bellissima Ah pure quella molto bella Tra l'altro bella girata qui…"
+    },
+    {
+     "t": 8278,
+     "time": "2:17:58",
+     "chapter": "Televisione e musica dei videogiochi",
+     "before": "…RPG moderni e ha iniziato anche lui all'inizio degli anni 80 su ",
+     "match": "Apple",
+     "after": " 2 facendo il suo primo che si chiamava ha a qualcosa qua Ci vorrebbe il mio amico che sa…"
+    },
+    {
+     "t": 9514,
+     "time": "2:38:34",
+     "chapter": "Gli anni 2020 e saluti",
+     "before": "…tanti anni fa Se avessi saputo dove sarebbero finite le azioni di ",
+     "match": "Apple",
+     "after": " Nel 1987 avrei preso la cariola per andarla a comprare quando stava fallendo la Apple…"
+    }
+   ]
+  },
+  "77": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1555,
+     "time": "0:25:55",
+     "chapter": "Modelli in locale: Ollama, LM Studio, llamafile",
+     "before": "…Perché Vabbè abbiamo visto che un po' Windows un po' Macos ma ",
+     "match": "Apple",
+     "after": " e Microsoft Apple entrambi si sono hanno iniziato a pensare i 100 modi non solo loro…"
+    },
+    {
+     "t": 3942,
+     "time": "1:05:42",
+     "chapter": "Colossi, startup e wrapper",
+     "before": "…sottolinea un fenomeno che è successo anche in altri campi come l'",
+     "match": "iPhone",
+     "after": " stesso dove AG Gli inizi tu magari avevi questo hype con un sacco di di applicazioni…"
+    }
+   ]
+  },
+  "83": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 3206,
+     "time": "0:53:26",
+     "chapter": "Screenshot e iPad come secondo monitor",
+     "before": "…l'altro questa possibilità è nativa, la puoi fare direttamente con ",
+     "match": "Apple",
+     "after": " aggiornati. Se hai un MacBook, sì, se hai un MacBook, ma io ho un PC Windows, capito? ah…"
+    },
+    {
+     "t": 3438,
+     "time": "0:57:18",
+     "chapter": "LLM in locale, Continue e LSP",
+     "before": "…e molto però è veloce questo è un essenziale questo è un m uno ",
+     "match": "macbook",
+     "after": " quindi va abbastanza in fretta momento in cui si inizia a usare modelli un pochino più…"
+    },
+    {
+     "t": 7418,
+     "time": "2:03:38",
+     "chapter": "Video editing, Malwarebytes e CCleaner",
+     "before": "…Questo è riferito al discorso della mail di prima. Va bene, dai. ",
+     "match": "Apple",
+     "after": " ti fornisce, anche nel caso di fare la registrazione tramite Apple, una fake email, così…"
+    }
+   ]
+  },
+  "85": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3611,
+     "time": "1:00:11",
+     "chapter": "Regole europee e concorrenza globale",
+     "before": "…Act e si incazzano tutti, si incazzano gli utenti perché non c'è l'",
+     "match": "Apple",
+     "after": " Intelligence ancora sul nostro cellulare, si incazzano le aziende perché non possono…"
+    },
+    {
+     "t": 6425,
+     "time": "1:47:05",
+     "chapter": "Imparare a fare domande",
+     "before": "…ti tiro fuori. Questo è un M.II, Alessandro. Com'è? È un M.II, è un ",
+     "match": "Apple",
+     "after": " M.II. Allora, questo è un M.I. Max. Con un lama e ho sessantaquattro giga di RAM. no ma…"
+    },
+    {
+     "t": 6747,
+     "time": "1:52:27",
+     "chapter": "Imparare a fare domande",
+     "before": "…è un'interfaccia un'internet communication device un telefono è un ",
+     "match": "iphone",
+     "after": " è un ipad però scusate non hai quello che era insomma il concetto è ci sono state certe…"
+    }
+   ]
+  },
+  "87": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 637,
+     "time": "0:10:37",
+     "chapter": "Sovranità tecnologica, Paragon e WhatsApp",
+     "before": "…da Paragon o da NSO per fare tipo l'intrusione nei cellulari tipo ",
+     "match": "iPhone",
+     "after": " perché non abbiamo noi facciamo gli zero day magari in Italia abbiamo della gente…"
+    },
+    {
+     "t": 3761,
+     "time": "1:02:41",
+     "chapter": "Compliance, portatili e intercettazioni",
+     "before": "…uno zero day, mettiamo, o anche malware nel tuo Android, visto che l'",
+     "match": "iPhone",
+     "after": " non ce l'abbiamo, o nel tuo computer, gli paghi duecentocinquanta euro al giorno di…"
+    },
+    {
+     "t": 4141,
+     "time": "1:09:01",
+     "chapter": "Paragon, telefoni infettati e bug bounty",
+     "before": "…delle cose interne cioè io lo spegnevo lo resettavo, riapprivo l'",
+     "match": "iphone",
+     "after": " quindici porca puttana cazzo e dopo un minuto avevo la telecamera accesa col microfono e…"
+    },
+    {
+     "t": 4329,
+     "time": "1:12:09",
+     "chapter": "Paragon, telefoni infettati e bug bounty",
+     "before": "…col calascnico. come è che ti sei accorto che ti avevano bucato l'",
+     "match": "iPhone",
+     "after": "? quello ve lo chiedo anch'io si accendeva il puntino verde sull'iPhone è vero è questo…"
+    }
+   ]
+  },
+  "90": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4971,
+     "time": "1:22:51",
+     "chapter": "Login Google, EULA e mail personali",
+     "before": "…nel rifarlo ho detto vabbè scusate un'altra domanda nell'ecosistema ",
+     "match": "Apple",
+     "after": " il private relay è affidabile? oppure l'intero ecosistema Apple non è affidabile e basta…"
+    }
+   ]
+  },
+  "91": {
+   "dedicated": false,
+   "mentions": 23,
+   "moments": [
+    {
+     "t": 871,
+     "time": "0:14:31",
+     "chapter": "Wi-Fi pubblico e reti malevole",
+     "before": "…di Android in questo caso, vabbè. Parlo di Android, non è così per ",
+     "match": "iPhone",
+     "after": ", non è così per Windows, non è così per altri sistemi. Adesso, siccome stanno cercando…"
+    },
+    {
+     "t": 1128,
+     "time": "0:18:48",
+     "chapter": "Truffe via SMS e WhatsApp, voice cloning",
+     "before": "…ed è a tutti gli effetti un SMS di Ubi. Tra l'altro io ho un ",
+     "match": "iPhone",
+     "after": ", lui ha un Android, quindi non riesco ad accorgermi che non è un iMessage, perché iPhone…"
+    },
+    {
+     "t": 2965,
+     "time": "0:49:25",
+     "chapter": "NextDNS, VPN e controllo dei contenuti",
+     "before": "…importante o meno un ecosistema omogeneo, un ecosistema uniforme, l'",
+     "match": "iPhone",
+     "after": " per i genitori e Android per i figli, abominio. secondo me non è così fondamentale avere…"
+    },
+    {
+     "t": 3787,
+     "time": "1:03:07",
+     "chapter": "Password manager",
+     "before": "…di utilizzare gli strumenti che oggi ci sono. Parliamo dell'",
+     "match": "iPhone",
+     "after": ", ne parlavamo prima, per esempio il fatto che ogni volta che mi registro mi crea…"
+    },
+    {
+     "t": 3885,
+     "time": "1:04:45",
+     "chapter": "Password manager",
+     "before": "…un po'. Scusate la domanda, tutto il sistema di gestione password di ",
+     "match": "Apple",
+     "after": " invece com'è? Ah, stavo dicendo proprio quello credo, in realtà stavo parlando anche di…"
+    },
+    {
+     "t": 4159,
+     "time": "1:09:19",
+     "chapter": "Password manager",
+     "before": "…scusate su one password però per esempio io one password lo uso sull'",
+     "match": "iphone",
+     "after": " privato dicendogli che non deve far uscire le password dal cellulare No, certo, ok. E…"
+    },
+    {
+     "t": 5352,
+     "time": "1:29:12",
+     "chapter": "Domande dalla chat e scelta della VPN",
+     "before": "…fine ragazzi ma prendiamo il caso cioè prendiamo il caso anche di ",
+     "match": "Apple",
+     "after": " per una volta a volte cioè Apple cifratura dei backup in tutto il mondo ha sempre dato…"
+    }
+   ]
+  },
+  "94": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 727,
+     "time": "0:12:07",
+     "chapter": "Cassette in edicola e software piratato",
+     "before": "…erano per il Commodore Santa Quattro, il VIC-Venti, l'Atari, l'",
+     "match": "Apple",
+     "after": ", eccetera. Lo Spectrum. Lo Spectrum, esattamente. Invece il software commerciale, e…"
+    },
+    {
+     "t": 2772,
+     "time": "0:46:12",
+     "chapter": "L'impatto sulle persone e sui sequestri",
+     "before": "…che erano una cosa assolutamente illegale fin da sempre e loro la ",
+     "match": "Apple",
+     "after": " nacque così L'autore del software di Fidon, un personaggio piuttosto strong come…"
+    },
+    {
+     "t": 3218,
+     "time": "0:53:38",
+     "chapter": "La memoria storica e gli archivi",
+     "before": "…è stato l'ultimo innovazione in questo genere forse il CPM della ",
+     "match": "Apple",
+     "after": " forse molto. Quindi si correva, corriamo continuamente, la cosa nuova, il sistema…"
+    }
+   ]
+  },
+  "96": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 6846,
+     "time": "1:54:06",
+     "chapter": "La vera difficoltà: guadagnarci",
+     "before": "…dei videogiochi dove fra dieci anni non sai neanche, questo lo dice ",
+     "match": "Apple",
+     "after": ", se ci sarà un iPhone. Quindi prima di dire ci metto così tanti soldi, perché a forza di…"
+    },
+    {
+     "t": 8623,
+     "time": "2:23:43",
+     "chapter": "Il futuro: realtà virtuale e aumentata",
+     "before": "…che un po' di anni fa immaginai il contesto per cui prima o poi ",
+     "match": "Apple",
+     "after": " ci avrebbe provato e confidavo sul fatto che se ci sarebbe l'uscita Apple, allora bene,…"
+    }
+   ]
+  },
+  "103": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2038,
+     "time": "0:33:58",
+     "chapter": "GPU, memoria unificata, NPU e TPU",
+     "before": "…poco. Tantoè vero che Warren Buffett ha venduto tutte le sue azioni ",
+     "match": "Apple",
+     "after": " e ha comprato quelle di Google e secondo me quello che in questo momento è il vantaggio…"
+    },
+    {
+     "t": 2195,
+     "time": "0:36:35",
+     "chapter": "GPU, memoria unificata, NPU e TPU",
+     "before": "…i ridotti consumi che si vedono anche per esempio nelle architetture ",
+     "match": "Apple",
+     "after": " che riescono ad usare lo stesso processore sia sui laptop che sulle workstation. Ehm, la…"
+    }
+   ]
+  },
+  "104": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1890,
+     "time": "0:31:30",
+     "chapter": "Crucial, TSMC e carenza di chip",
+     "before": "…esigenze. Intel sono un po' fuori da questi discorsi, anche perché ",
+     "match": "Apple",
+     "after": " si produce il 99% da solo, ma se non ti ricordo male utilizza Samsung per la parte RAM e…"
+    },
+    {
+     "t": 2301,
+     "time": "0:38:21",
+     "chapter": "Speculazione: GPU sul mercato secondario",
+     "before": "…parlando non è manc, ecco, non è però per dire in questo momento ",
+     "match": "Apple",
+     "after": " ha 41, cioè il più sfigato di tutti in questo momento è Meta che c'ha 27, quindi per…"
+    },
+    {
+     "t": 2561,
+     "time": "0:42:41",
+     "chapter": "Speculazione: GPU sul mercato secondario",
+     "before": "…vicenda. Ecco, diciamo che un po' come quando Microsoft sovvenziono ",
+     "match": "Apple",
+     "after": " per avere un minimo di concorrenza. Esat esattamente. Quindi diciamo che in tutto questo…"
+    }
+   ]
+  },
+  "107": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 346,
+     "time": "0:05:46",
+     "chapter": "Cos'è OpenClaw: nomi, stelle e agenti always-on",
+     "before": "…dicono che doveva essere quello che Siri che le hai le hai di di ",
+     "match": "Apple",
+     "after": " avrebbe dovuto diventare, no? se se avessero fatto le cose per bene. Ehm, quindi diciamo…"
+    },
+    {
+     "t": 2411,
+     "time": "0:40:11",
+     "chapter": "Demo dal vivo: la VPS di Luciano",
+     "before": "…dove ehm lui c'ha una serie di builds in skill che sono molto ",
+     "match": "Apple",
+     "after": " centrici, perché un sacco di queste cose qui sono le perché appunto l'idea era che boh,…"
+    },
+    {
+     "t": 2603,
+     "time": "0:43:23",
+     "chapter": "Sicurezza: account dedicati e Mac Mini",
+     "before": "…quello.\" E poi gli danno l'acconto suo di Google, l'acconto suo di ",
+     "match": "Apple",
+     "after": ", l'acconto suo di ogni cosa e quindi poi in realtà, cioè sì, gira sul Mac Mini, però ha…"
+    },
+    {
+     "t": 5889,
+     "time": "1:38:09",
+     "chapter": "Futuro del codice, Rust e LLM locali",
+     "before": "…magari faceva andava bene i download, eccetera, no? Feci le app, le ",
+     "match": "Apple",
+     "after": " Java con gli effetti speciali che ho convertito quelli della Miga in Java, no? E vendeva…"
+    },
+    {
+     "t": 6470,
+     "time": "1:47:50",
+     "chapter": "Futuro del codice, Rust e LLM locali",
+     "before": "…ho comprato a un certo punto un anno e mezzo fa ho comprato questa ",
+     "match": "MacBook",
+     "after": " Pro con 128 GB M3, no? perché avevo questa idea di far girare locale e e purtroppo…"
+    }
+   ]
+  },
+  "114": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2963,
+     "time": "0:49:23",
+     "chapter": "Integrazioni, supporto hardware e prova di Michele",
+     "before": "…Allora, in questo momento sono l'azienda che fa LM Studio, quando ",
+     "match": "Apple",
+     "after": " l'ha rilasciato MLX. Loro han detto ha senso ed esattamente come supportano Vulcan e o…"
+    },
+    {
+     "t": 3470,
+     "time": "0:57:50",
+     "chapter": "Integrazioni, supporto hardware e prova di Michele",
+     "before": "…quanto a supporto Vincenzo, che allora chiedono anche nella chat su ",
+     "match": "Apple",
+     "after": " Silicon. Eh sì, c'è stanno sopportando, c'è Metal di riferimento. Eh, lo è totalmente…"
+    },
+    {
+     "t": 4898,
+     "time": "1:21:38",
+     "chapter": "Domande dalla chat",
+     "before": "…punto di vista o persone ho una tantissime persone che utilizzano ",
+     "match": "Apple",
+     "after": " ehm e baso NP NP Atlas hai qualcuno? No, nessuno, nessuno e chiunque voglia e questo.…"
+    }
+   ]
+  },
+  "115": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 746,
+     "time": "0:12:26",
+     "chapter": "La rete di casa con UniFi, dashboard e alternative",
+     "before": "…ti do un token che scade dopo 8 ore limitato in banda. Te il tuo ",
+     "match": "iPhone",
+     "after": " maledetto. Poi ho DMZ che è quello che mi serve. Questa è una rete che ho temporanea che…"
+    },
+    {
+     "t": 4086,
+     "time": "1:08:06",
+     "chapter": "Guida pratica: rete, costi e da dove iniziare",
+     "before": "…normale. E domanda secondo quanti quanti oggetti attaccate a un ",
+     "match": "Apple",
+     "after": "? Allora, per chi non lo sapesse, puover Ethernet o attacca il cavo di rete e tramite…"
+    },
+    {
+     "t": 4679,
+     "time": "1:17:59",
+     "chapter": "Guida pratica: rete, costi e da dove iniziare",
+     "before": "…e cont, però una bella interfaccia unificata, l'app magari sull'",
+     "match": "iPhone",
+     "after": " di di un vender e così via fanno un po' la differenza. NAS. Allora, io da utente…"
+    }
+   ]
+  },
+  "116": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 985,
+     "time": "0:16:25",
+     "chapter": "Evoluzione del lavoro IT: l'AI in azienda e debito tecnico",
+     "before": "…diciamo che adesso ce ne accorgiamo tutti perché adesso con gli ",
+     "match": "Apple",
+     "after": " Silicon e la moda dell'AI locale, cioè adesso non voglio dire che sei diventata…"
+    },
+    {
+     "t": 6355,
+     "time": "1:45:55",
+     "chapter": "Inferenza locale: hardware, architetture e consulenza",
+     "before": "…ci reggi neanche un dipartimento. Sì, ma costa 18.000 perché è un ",
+     "match": "Apple",
+     "after": ". Cioè, adesso iniziamo a guardare il problema. Asp, aspetta, aspetta. Però, però avendo…"
+    },
+    {
+     "t": 6488,
+     "time": "1:48:08",
+     "chapter": "Inferenza locale: hardware, architetture e consulenza",
+     "before": "…un sacco di sviluppatori magari mettersi eh un piccolo veramente un ",
+     "match": "Apple",
+     "after": " una volta che gli studio te li vendevano con la RAM che potevi scegliere tu e non 96 e…"
+    },
+    {
+     "t": 7394,
+     "time": "2:03:14",
+     "chapter": "Ransomware a Berlino, RAM introvabile e mercato hardware",
+     "before": "…il mercato interno, quindi bisogna vedere perché perché ",
+     "match": "Apple",
+     "after": " stato 3-4 mesi fa è andata in Cina notoriamente a provare a negoziare e è stato detto la…"
+    }
+   ]
+  },
+  "119": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 1900,
+     "time": "0:31:40",
+     "chapter": "Copyright, brevetti, abbonamenti e trademark",
+     "before": "…sopra è soggetta a copyright e c'è stata una una causa con con la ",
+     "match": "Apple",
+     "after": " che gliel'ha fatto spostare sotto. Poi ci sono tanti altri elementi perché i bottoni…"
+    },
+    {
+     "t": 2688,
+     "time": "0:44:48",
+     "chapter": "Copyright, brevetti, abbonamenti e trademark",
+     "before": "…nuove cose che usciranno che che ti potranno dire, no, che so se la ",
+     "match": "Apple",
+     "after": " o qualcuno esce con un'interfaccia stranissima, dice non la devi fare, però non è detto…"
+    },
+    {
+     "t": 7481,
+     "time": "2:04:41",
+     "chapter": "Software su misura, interfacce al volo e agenti locali",
+     "before": "…da premere, a volte con interfacce utenti terribili. È arrivato l'",
+     "match": "iPhone",
+     "after": " e ha spazzato via tutto, no? e ha un po' replicato quello che il computer, il…"
+    }
+   ]
+  },
+  "124": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2568,
+     "time": "0:42:48",
+     "chapter": "Benchmark: stime, determinismo e uso dell'harness",
+     "before": "…ok? Ehm, dimmi, non lo so, se c'è qualche riferimento a a ad ",
+     "match": "Apple",
+     "after": ", ok, nel codice, magari una ricerca più generica possibile. I file li devi fare greppare…"
+    },
+    {
+     "t": 5918,
+     "time": "1:38:38",
+     "chapter": "Sync, demo di TokenSave su Smack e qualità del codice",
+     "before": "…volevo sperimentare tutto quello che c'era da sperimentare ed è un ",
+     "match": "MacBook",
+     "after": " Pro, è il massimo che si può avere. Non mi voglio portare in giro un un Mac Studio. Eh,…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Marco Guardigli",
+   "count": 6
+  },
+  {
+   "name": "Andrea Spagnolo",
+   "count": 5
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 5
+  },
+  {
+   "name": "Domenico Martini",
+   "count": 5
+  },
+  {
+   "name": "Carlo Santagostino",
+   "count": 4
+  },
+  {
+   "name": "Jurij Gianluca Ricotti",
+   "count": 4
+  },
+  {
+   "name": "Andrea Saltarello",
+   "count": 3
+  },
+  {
+   "name": "Carlo Sacchi",
+   "count": 3
+  }
+ ],
+ "related": [
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT e OpenAI"
+  },
+  {
+   "slug": "social-network",
+   "name": "Social network"
+  },
+  {
+   "slug": "spectrum",
+   "name": "ZX Spectrum e Sinclair"
+  },
+  {
+   "slug": "gpu",
+   "name": "GPU e NVIDIA"
+  },
+  {
+   "slug": "llm",
+   "name": "Modelli linguistici (LLM)"
+  }
+ ]
+}

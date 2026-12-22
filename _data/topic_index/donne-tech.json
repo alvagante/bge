@@ -1,0 +1,48 @@
+{
+ "name": "Donne nel tech",
+ "area": "Lavoro e società",
+ "dedicated": 1,
+ "others": 0,
+ "episodes": {
+  "111": {
+   "dedicated": true,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 536,
+     "time": "0:08:56",
+     "chapter": "Perché parlare di donne nel tech nel 2026",
+     "before": "…di divulgazione nello specifico proprio sulla eh presenza delle ",
+     "match": "donne nel tech",
+     "after": " e mi sono di nuovo frizzata, però non sto capendo perché sta cosa sentiamo, ti sentiamo…"
+    },
+    {
+     "t": 3842,
+     "time": "1:04:02",
+     "chapter": "Il gioco dell'oca Women in Tech",
+     "before": "…gioco dell'Oca, un semplice gioco dell'Oca, però fatto in versione ",
+     "match": "donne nel tech",
+     "after": ". E sostanzialmente tu arrivavi alla fine del gioco, cioè il l'ultima casellina era la…"
+    },
+    {
+     "t": 4130,
+     "time": "1:08:50",
+     "chapter": "Domande dalla chat e doppio standard",
+     "before": "…un parere delle ospiti. In Norvegia c'è molta attenzione verso le ",
+     "match": "women in tech",
+     "after": ", ma in genere focalizzata su figure non tecniche, manager, PM, eccetera. Una mia ex…"
+    },
+    {
+     "t": 5701,
+     "time": "1:35:01",
+     "chapter": "Il futuro e gli esempi",
+     "before": "…gli uomini sono i primi a venirmi a dire \"Vuoi venire a parlare di ",
+     "match": "Women in Tech",
+     "after": " al mio podcast, al mio mio eh uno non mi ha detto mia moglie fa questa cosa e vuoi vuoi…"
+    }
+   ]
+  }
+ },
+ "guests": [],
+ "related": []
+}

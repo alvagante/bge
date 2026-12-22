@@ -1,0 +1,579 @@
+{
+ "name": "Formazione e junior",
+ "area": "Lavoro e società",
+ "dedicated": 4,
+ "others": 12,
+ "episodes": {
+  "7": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 880,
+     "time": "0:14:40",
+     "chapter": "Il Site Reliability Engineer: figura e definizione",
+     "before": "…dove tutti si buttavano tutti si lanciavano e dove il programmatore ",
+     "match": "Junior",
+     "after": " era strapagato perché nessuno sapeva cosa fare e come fare certe cose io i pacchi…"
+    },
+    {
+     "t": 1976,
+     "time": "0:32:56",
+     "chapter": "Selezione e ricerca di personale IT",
+     "before": "…devi mantenere il racchio di 2 a 1 quindi noi per poter prendere due ",
+     "match": "Junior",
+     "after": " abbiamo bisogno almeno di quattro assegni per farli crescere perché è ovvio Potresti…"
+    },
+    {
+     "t": 2126,
+     "time": "0:35:26",
+     "chapter": "Selezione e ricerca di personale IT",
+     "before": "…che voi ritenete necessarie per uno che assumete magari sia per lo ",
+     "match": "Junior",
+     "after": " e per un segno Diciamo che cosa vi aspettate che debba sapere minimo poi per poter…"
+    },
+    {
+     "t": 2272,
+     "time": "0:37:52",
+     "chapter": "Selezione e ricerca di personale IT",
+     "before": "…è lì che escono le cose top te cosa dici Ruggero io fino a ",
+     "match": "Junior",
+     "after": " te lo compro e fino ai Middle perché l'ultima cosa che ho fatto Senior dipende un po'…"
+    },
+    {
+     "t": 2378,
+     "time": "0:39:38",
+     "chapter": "Selezione e ricerca di personale IT",
+     "before": "…blameless e tante altre cose no guarda ormai da noi si fa così per i ",
+     "match": "junior",
+     "after": " si tira da soft Skills Quindi da come si dice per attitudini e della voglia che hanno di…"
+    },
+    {
+     "t": 3002,
+     "time": "0:50:02",
+     "chapter": "L'ineffabile e controverso \"DevOps Engineer\"",
+     "before": "…a un discorso di prima Insomma Ionio va bene e Ma fino cioè ",
+     "match": "Junior",
+     "after": " con attitudini ma senza skill va bene ma fino a un certo punto perché poi quando sei in…"
+    }
+   ]
+  },
+  "17": {
+   "dedicated": true,
+   "mentions": 1,
+   "moments": [
+    {
+     "t": 2734,
+     "time": "0:45:34",
+     "chapter": "Contenuti generati dall'intelligenza artificiale",
+     "before": "…miei e pensare di essere arrivati alla fine del corso Ci sono tanti ",
+     "match": "Junior",
+     "after": " che si approcciano alla programmazione per la prima volta fanno il corso Ok sul…"
+    }
+   ]
+  },
+  "30": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 749,
+     "time": "0:12:29",
+     "chapter": "Job hopping e carriere",
+     "before": "…esiste un vero e proprio per il fatto di tipo ok Mi hai assunto come ",
+     "match": "Junior",
+     "after": " domani centomila tra tre anni diventa signor diventato staff di vento TAC leader Anche…"
+    },
+    {
+     "t": 3374,
+     "time": "0:56:14",
+     "chapter": "Freelance, flessibilità e partite IVA",
+     "before": "…ok Quindi tu mi dai un gettone che io te lo trovo biondo signor ",
+     "match": "Junior",
+     "after": " bello brutto bravo Non bravo Tu mi hai dato il mandato Mi dai un gettone una tantum e…"
+    },
+    {
+     "t": 3999,
+     "time": "1:06:39",
+     "chapter": "Parliamo dei developer: colloqui e preparazione",
+     "before": "…che sia uscita dall'università che sia uscita da una da una scuola ",
+     "match": "bootcamp",
+     "after": " che adesso è diventato il nuovo demonio tanto di moda poiché non abbia proprio fatto…"
+    },
+    {
+     "t": 4563,
+     "time": "1:16:03",
+     "chapter": "Domande dalla chat: punti di contatto e spocchia",
+     "before": "…incredibili visti Dev che chiedevano l'al mostruose o anche lì il ",
+     "match": "junior",
+     "after": " magari appena uscito dall'università o dalla coding School perché ha visto il marketing…"
+    },
+    {
+     "t": 5901,
+     "time": "1:38:21",
+     "chapter": "Burnout, lavoro nero, consulenza e junior",
+     "before": "…la mia compagna per il mio stesso lavoro lei lavora proprio con i ",
+     "match": "junior",
+     "after": " con i neo laureati tantissimi si fanno perdere opportunità di lavoro estremamente più…"
+    }
+   ]
+  },
+  "32": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 1735,
+     "time": "0:28:55",
+     "chapter": "I ruoli IT più pagati: manager, security, junior",
+     "before": "…c'è un sacco anche di diciamo gente un po' più di basso Livia il ",
+     "match": "junior",
+     "after": " Almeno da quello che vedo io nella Security magari appiattisce su larga scala potrebbe…"
+    },
+    {
+     "t": 1992,
+     "time": "0:33:12",
+     "chapter": "Frontend o backend?",
+     "before": "…perdonare un po' di più no di conseguenza il fatto che tu prendi un ",
+     "match": "Junior",
+     "after": " e lo metti a fare frontend è abbastanza comune rispetto a prendere un Junior e fargli…"
+    },
+    {
+     "t": 2104,
+     "time": "0:35:04",
+     "chapter": "Frontend o backend?",
+     "before": "…mia sensazione che sia più che le aziende effettivamente è vero un ",
+     "match": "Junior",
+     "after": " è più facile che lo butti su un frontend ma la mia impressione è che che a chi inizia…"
+    },
+    {
+     "t": 6456,
+     "time": "1:47:36",
+     "chapter": "Lavoro remoto e vita da nomade digitale",
+     "before": "…Si può si può trovare tanto sicuramente tanto da Senior cioè uno ",
+     "match": "Junior",
+     "after": " ovviamente fa più fatica per per tanti motivi un'azienda magari vuole fare un periodo di…"
+    },
+    {
+     "t": 10978,
+     "time": "3:02:58",
+     "chapter": "Consigli finali e saluti",
+     "before": "…una cosa che così non è mi capita spesso di ripetere soprattutto gli ",
+     "match": "Junior",
+     "after": " chi sta iniziando a studiare e a parte tutto quello che è già stato detto anche sullo…"
+    }
+   ]
+  },
+  "36": {
+   "dedicated": true,
+   "mentions": 0,
+   "moments": []
+  },
+  "41": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 1345,
+     "time": "0:22:25",
+     "chapter": "Nuove leve, junior e ricambio alle conferenze",
+     "before": "…nuovi Eh però forse si può tradurre dalla scarsissima presenza di ",
+     "match": "Junior",
+     "after": " quindi sono pochi almeno scarsa Comunque sono pochi i junior che partecipano alle…"
+    }
+   ]
+  },
+  "44": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 4988,
+     "time": "1:23:08",
+     "chapter": "IA, junior e mercato del lavoro IT",
+     "before": "…artificiale parlo di mercato globale Ok sì sì sì certo cioè un ",
+     "match": "Junior",
+     "after": " oggi che esce dall'università e che si trova con il fatto che ciò che riesce a fare lui…"
+    },
+    {
+     "t": 5521,
+     "time": "1:32:01",
+     "chapter": "IA, junior e mercato del lavoro IT",
+     "before": "…non posso che essere d'accordo ma secondo me comunque il discorso ",
+     "match": "Junior",
+     "after": " è molto relativo lo Junior bravo che capisce come usare questi strumenti diventa molto…"
+    }
+   ]
+  },
+  "50": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 8945,
+     "time": "2:29:05",
+     "chapter": "Fra 10 anni: AI, resilienza e competenze",
+     "before": "…uno uscito dal liceo che 6 mesi di corso sarà sempre ancora uno ",
+     "match": "Junior",
+     "after": " però quello Junior se è un po' sveglio ha gli strumenti e le possibilità di F un codice…"
+    },
+    {
+     "t": 9068,
+     "time": "2:31:08",
+     "chapter": "Fra 10 anni: AI, resilienza e competenze",
+     "before": "…persone che che sono appena entrate nel settore arrivano e sono non ",
+     "match": "Junior",
+     "after": " o comunque che velocemente passano da Junior a Senior a me sembra che più o meno i tempi…"
+    }
+   ]
+  },
+  "56": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 4753,
+     "time": "1:19:13",
+     "chapter": "Cosa studiare e come orientarsi",
+     "before": "…riflessioni tanti anche bias Probabilmente oggi fare qualcosa da ",
+     "match": "autodidatta",
+     "after": " e completamente immensamente più complicato di di quanto poteva essere una volta che poi…"
+    },
+    {
+     "t": 5122,
+     "time": "1:25:22",
+     "chapter": "Basi o framework? Junior e colloqui",
+     "before": "…una delle domande che mi hanno fatto è Ma come devo valutare un uno ",
+     "match": "Junior",
+     "after": " che non mi sa definire la differenza tra framework e linguaggio Mh e io ho detto Ma…"
+    }
+   ]
+  },
+  "63": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4330,
+     "time": "1:12:10",
+     "chapter": "L'AI e il futuro del lavoro",
+     "before": "…esempio di Devin no l'i che dovrebbe sostituire uno sviluppatore ",
+     "match": "Junior",
+     "after": " loro nel loro diciamo nella loro campagna pubblicitaria hanno fatto questo video dove…"
+    }
+   ]
+  },
+  "75": {
+   "dedicated": true,
+   "mentions": 63,
+   "moments": [
+    {
+     "t": 426,
+     "time": "0:07:06",
+     "chapter": "L'IA e il lavoro dei Junior",
+     "before": "…cose che si suol dire è che si fa dura la vita soprattutto per chi ",
+     "match": "Junior",
+     "after": " cosiddetti chi arriva e entra nel mondo del del Lavoro informatico questi tempi i vostri…"
+    },
+    {
+     "t": 2148,
+     "time": "0:35:48",
+     "chapter": "Bootcamp: in 6 mesi si è pronti?",
+     "before": "…lavoro e dopo magari 6 mesi sono già pronti per almeno come figure ",
+     "match": "Junior",
+     "after": " ad entrare in questo mondo io personalmente ho anche un'idea abbastanza precisa a…"
+    },
+    {
+     "t": 3075,
+     "time": "0:51:15",
+     "chapter": "Junior senza curiosità e aspettative sul lavoro IT",
+     "before": "…oltre il tutorial del linguaggio Non è semplice e E questa cosa un ",
+     "match": "bootcamp",
+     "after": " può iniziare a scalfire però comunque è sempre la esperien l'ambito lavorativo la…"
+    },
+    {
+     "t": 4220,
+     "time": "1:10:20",
+     "chapter": "Se aveste 18 anni: università, bootcamp o autodidatta",
+     "before": "…superiori e università corsi post diploma ma corsi di formazione ",
+     "match": "bootcamp",
+     "after": " direttamente andare a buttarsi n mondo lavoro che cosa fareste Che consiglio se per…"
+    },
+    {
+     "t": 4433,
+     "time": "1:13:53",
+     "chapter": "Se aveste 18 anni: università, bootcamp o autodidatta",
+     "before": "…termine però senza mai prescindere dal Dalla Dalla Dalla parte di di ",
+     "match": "autodidatta",
+     "after": " dovessi aggiungerci un' altro percorso che non è né autodidatta né ehm diciamo…"
+    },
+    {
+     "t": 4662,
+     "time": "1:17:42",
+     "chapter": "Se aveste 18 anni: università, bootcamp o autodidatta",
+     "before": "…Secondo me avanti il prossimo ci provo io allora Io ho iniziato da ",
+     "match": "autodidatta",
+     "after": " Nel senso che alle superiori io avevo scelto appito elettronico quindi non qualcosa che…"
+    },
+    {
+     "t": 6178,
+     "time": "1:42:58",
+     "chapter": "La voce di Joshua, bootcamper di 23 anni",
+     "before": "…ed è per questo poi nascono magari le recensioni negative sui sui ",
+     "match": "bootcamp",
+     "after": " perché moltissime persone che vengono e magari senza anche passione appunto come abbiamo…"
+    },
+    {
+     "t": 6760,
+     "time": "1:52:40",
+     "chapter": "La voce di Joshua, bootcamper di 23 anni",
+     "before": "…se so che magari non verrò preso o attualmente sto ancora facendo il ",
+     "match": "bootcamp",
+     "after": " facendo un po' magari delle delle delle dei colloqui posso imparare anche a gestirmi…"
+    }
+   ]
+  },
+  "92": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2347,
+     "time": "0:39:07",
+     "chapter": "Tassi zero, startup e mercato del lavoro",
+     "before": "…cinquantenne, vabbè, a parte parte, è una... Il problema sono i ",
+     "match": "junior",
+     "after": ", no? Con le AI che avanzano. Eh, quello sì, lo vedo anch'io. Sì, il junior developer non…"
+    }
+   ]
+  },
+  "100": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 1660,
+     "time": "0:27:40",
+     "chapter": "Job apocalypse e il paradosso dei junior",
+     "before": "…cosa che è espandibile, no, mantenere i senior per non far entrare i ",
+     "match": "junior",
+     "after": " al lavoro, visto che i senior adesso gli junior ce li hanno. L'intelligenza artificiale,…"
+    }
+   ]
+  },
+  "110": {
+   "dedicated": false,
+   "mentions": 14,
+   "moments": [
+    {
+     "t": 99,
+     "time": "0:01:39",
+     "chapter": "Sigla della puntata",
+     "before": "…qualcuno abbarricato. I senior hanno paura di sembrare lenti, ",
+     "match": "Junior",
+     "after": " pensano che basti il copilot. Cultura di team dicono nei convegni, poi tornano in…"
+    },
+    {
+     "t": 986,
+     "time": "0:16:26",
+     "chapter": "L'AI nel DevOps: il caso Amazon, IaC e debug",
+     "before": "…all'evoluzione di di un di una figura tecnica, cosa succederà ai ",
+     "match": "junior",
+     "after": ", come faranno a diventare senior, come faranno queste cose qua e non ho una risposta, ci…"
+    },
+    {
+     "t": 1508,
+     "time": "0:25:08",
+     "chapter": "La velocità dell'AI e il futuro dei junior",
+     "before": "…niente di niente dell'argomento. Ecco. Ma si dice tanto allora dei ",
+     "match": "junior",
+     "after": " che Ma cioè io inizio a pensare che uno junior super skillato in AI development e che ha…"
+    }
+   ]
+  },
+  "116": {
+   "dedicated": false,
+   "mentions": 35,
+   "moments": [
+    {
+     "t": 493,
+     "time": "0:08:13",
+     "chapter": "Evoluzione del lavoro IT: l'AI in azienda e debito tecnico",
+     "before": "…positivissimo. Eh, ambiente con sviluppatori middle senior, pochi ",
+     "match": "junior",
+     "after": ", chi usava l'AI la utilizzava in affiancamento e non in sostituzione, quindi scriveva…"
+    },
+    {
+     "t": 1420,
+     "time": "0:23:40",
+     "chapter": "Evoluzione del lavoro IT: l'AI in azienda e debito tecnico",
+     "before": "…quel qualcosa in più. Eh, e poi vabbè, si parte sul tema degli ",
+     "match": "Junior",
+     "after": " che magari affrontiamo dopo, perché questa è la cosa che mi spaventa davvero, però non…"
+    },
+    {
+     "t": 1587,
+     "time": "0:26:27",
+     "chapter": "Il paradosso dei junior",
+     "before": "…ma il pensiero ed è quello il problema. Quindi non è il problema nel ",
+     "match": "junior",
+     "after": ", non è che non c'ha più una mentorship, perché negli ultimi 20 anni ho sempre visto meno…"
+    },
+    {
+     "t": 1844,
+     "time": "0:30:44",
+     "chapter": "Il paradosso dei junior",
+     "before": "…andando sta scemando e sta cosa anche per Sì. Poi invece parlando di ",
+     "match": "Junior",
+     "after": ", io ho un mio tutto concetto particolare sui Junior che magari trova tante volte…"
+    },
+    {
+     "t": 2223,
+     "time": "0:37:03",
+     "chapter": "Il paradosso dei junior",
+     "before": "…lavoro. Qual è il nostro lavoro developer engineer programmatore? ",
+     "match": "junior",
+     "after": " e l'impatto sul lavoro, quello che abbiamo oggi è da senior perché è terribilmente…"
+    },
+    {
+     "t": 2535,
+     "time": "0:42:15",
+     "chapter": "Il paradosso dei junior",
+     "before": "…qualcuno ne pagherà un po' le spese. Sì, poi io aggiungerei non solo ",
+     "match": "Junior",
+     "after": ", credo che ormai i modelli di frontiera più evoluti sono più capaci di programmare di…"
+    },
+    {
+     "t": 2922,
+     "time": "0:48:42",
+     "chapter": "Lavori a rischio, nuovi lavori e opportunità di mercato",
+     "before": "…di di e due temi. Il primo è una una abbiamo tante definizioni di ",
+     "match": "junior",
+     "after": ". Per me una definizione di junior che funziona bene è la differenza che passa tra una…"
+    },
+    {
+     "t": 3450,
+     "time": "0:57:30",
+     "chapter": "Lavori a rischio, nuovi lavori e opportunità di mercato",
+     "before": "…relativamente e tra l'altro non è una questione di server di ",
+     "match": "junior",
+     "after": ", è un problema. Io su questo sono d'accordo con te Andrea, ne abbiamo già parlato, tra…"
+    }
+   ]
+  },
+  "121": {
+   "dedicated": true,
+   "mentions": 17,
+   "moments": [
+    {
+     "t": 5,
+     "time": "0:00:05",
+     "chapter": "Sigla: Junior a Chi",
+     "before": "Due schermi accesi, la tazza di caffè, un ",
+     "match": "junior",
+     "after": " disperato che si chiede il perché. Ho studiato per anni algoritmi e Rai. Il futuro è nel…"
+    },
+    {
+     "t": 1463,
+     "time": "0:24:23",
+     "chapter": "Consigli per chi entra: AI, basi, networking e progetti",
+     "before": "…momento storico, sinceramente, dovessi mi dovessi collaborare con un ",
+     "match": "junior",
+     "after": ", gli direi, \"Senti, prenditi un libro tipo artigiano del web, quello che ti fa capire…"
+    },
+    {
+     "t": 3953,
+     "time": "1:05:53",
+     "chapter": "Senior e junior con l'AI: si può colmare l'esperienza?",
+     "before": "…a a magari a sfruttarli bene, a usarli bene e a quel punto il ",
+     "match": "junior",
+     "after": " cosiddetto che magari ti usa come un drago, agenti loop, e quant'altro e e gli manca…"
+    },
+    {
+     "t": 4342,
+     "time": "1:12:22",
+     "chapter": "Come farsi assumere: progetti, filtri ATS e networking",
+     "before": "…esempio Giulio che al momento no non hanno nemmeno una posizione da ",
+     "match": "junior",
+     "after": ", che che cos'è che possono fare effettivamente per aumentare il loro probabilità di di…"
+    },
+    {
+     "t": 4467,
+     "time": "1:14:27",
+     "chapter": "Come farsi assumere: progetti, filtri ATS e networking",
+     "before": "…arrivare a quel confronto con Recruiter perché ormai cioè Figure ",
+     "match": "Junior",
+     "after": " ne stan chiedendo sempre meno o perlomeno ne chiedono, ma ma filtrano un sacco. Questo è…"
+    },
+    {
+     "t": 5267,
+     "time": "1:27:47",
+     "chapter": "Entusiasmo e ansia: come si sentono i ragazzi",
+     "before": "…cioè all'inizio, cioè sì, all'inizio perché comunque figura ",
+     "match": "junior",
+     "after": " c'è sembra sempre che appunto c'è sempre meno spazio e cioè quindi boh, cioè ovvio si va…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Andrea Spagnolo",
+   "count": 3
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 3
+  },
+  {
+   "name": "Andrea Saltarello",
+   "count": 2
+  },
+  {
+   "name": "Christian Nastasi",
+   "count": 2
+  },
+  {
+   "name": "Francesco Fullone",
+   "count": 2
+  },
+  {
+   "name": "Livio Francisconi",
+   "count": 2
+  },
+  {
+   "name": "Luciano Fiandesio",
+   "count": 2
+  },
+  {
+   "name": "Simone Torrisi",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "java",
+   "name": "Java e JVM"
+  },
+  {
+   "slug": "python",
+   "name": "Python"
+  },
+  {
+   "slug": "frontend",
+   "name": "Frontend e JavaScript"
+  },
+  {
+   "slug": "gpu",
+   "name": "GPU e NVIDIA"
+  },
+  {
+   "slug": "kubernetes",
+   "name": "Kubernetes"
+  },
+  {
+   "slug": "vibe-coding",
+   "name": "Vibe coding e IA per il codice"
+  }
+ ]
+}

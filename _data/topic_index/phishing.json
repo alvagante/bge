@@ -1,0 +1,276 @@
+{
+ "name": "Phishing e truffe",
+ "area": "Sicurezza",
+ "dedicated": 1,
+ "others": 7,
+ "episodes": {
+  "10": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 777,
+     "time": "0:12:57",
+     "chapter": "Spirito hacker: curiosità contro lucro",
+     "before": "…adesso ci sono degli scanner su sui social E sono disposti a fare ",
+     "match": "Social Engineering",
+     "after": " Brutale sulle persone più indifese quella è una minaccia che usa il veicolo informatico…"
+    },
+    {
+     "t": 7468,
+     "time": "2:04:28",
+     "chapter": "Bilanciare sicurezza e produttività",
+     "before": "…ci chiedeva anzi suggeriva quando vi aspettavate i primi attacchi di ",
+     "match": "social Engineering",
+     "after": " basati su intelligenza artificiale tipo i modelli di large language Model come chat gbt…"
+    }
+   ]
+  },
+  "74": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1688,
+     "time": "0:28:08",
+     "chapter": "Aggregazione dei dati e anello debole",
+     "before": "…a andare lì all'interno dei sistemi entrare correre muoversi no ",
+     "match": "ingegneria sociale",
+     "after": " cioè far credere a tizio di una cosa che in realtà non c'è sulla base di alcuni…"
+    }
+   ]
+  },
+  "76": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 2398,
+     "time": "0:39:58",
+     "chapter": "AI e ingegneria sociale",
+     "before": "…etico E a questo punto tutta una tutta una serie di tecniche di di ",
+     "match": "ingegneria sociale",
+     "after": " sono state applicate alla formulazione della domanda per riuscire in qualche modo a a…"
+    },
+    {
+     "t": 2724,
+     "time": "0:45:24",
+     "chapter": "AI e ingegneria sociale",
+     "before": "…che sarà sempre più potente difficile anche identificare attacchi ",
+     "match": "Social Engineering",
+     "after": " facciamo un break un attimo perché so io vedo Mario che lo conosco si sta stancando…"
+    },
+    {
+     "t": 5258,
+     "time": "1:27:38",
+     "chapter": "Sicurezza nel codice e code review",
+     "before": "…quello che si farà a livello di Appunto quello che si parlava prima ",
+     "match": "Social Engineering",
+     "after": " e come dire simulazioni di video audio e e anche testi e di persone che non devono…"
+    }
+   ]
+  },
+  "81": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1882,
+     "time": "0:31:22",
+     "chapter": "Red teaming statistico e scanner come garak",
+     "before": "…strumenti e ci vorrà sempre di più è interessante sto aspetto del ",
+     "match": "social Engineering",
+     "after": " fatto con le macchine in qualche modo di fatto Stiamo arrivando a questo no quando con…"
+    },
+    {
+     "t": 3911,
+     "time": "1:05:11",
+     "chapter": "Esperimenti dal vivo: Grok e ingegneria sociale",
+     "before": "…abbiamo una dimostrazione come dal vivo di prompt eh anche di come ",
+     "match": "Social Engineering",
+     "after": " legata all ai Forse con Croc Si si cade facili però non lo so Diciamo che mi aspettavo…"
+    },
+    {
+     "t": 4153,
+     "time": "1:09:13",
+     "chapter": "Esperimenti dal vivo: Grok e ingegneria sociale",
+     "before": "…quindi c'è questa sza di e quindi diciamo che siamo ancora a livello ",
+     "match": "Social Engineering",
+     "after": " È abbastanza facile tra virgolette Sì sì siamo ancora a livello base Sì sì beh è anche…"
+    }
+   ]
+  },
+  "84": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1620,
+     "time": "0:27:00",
+     "chapter": "Bufale, phishing e truffe",
+     "before": "…gruppi sono predisposti su queste parti qua. Non chiedi dati poi, il ",
+     "match": "phishing",
+     "after": " chiede dati, carte di credito, nome, cognome, uso utente, un nome utente, password. Ma…"
+    }
+   ]
+  },
+  "87": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 279,
+     "time": "0:04:39",
+     "chapter": "Intro: Cyber Warfare con Orlowski, Guardigli e Serra",
+     "before": "…security io mi considero più un esperto di cyber intelligence e e di ",
+     "match": "social engineering",
+     "after": " noi abbiamo una piattaforma nostra un sistema proprio di analisi di social engineering…"
+    },
+    {
+     "t": 803,
+     "time": "0:13:23",
+     "chapter": "Sovranità tecnologica, Paragon e WhatsApp",
+     "before": "…mi considero un hacker sono un po' un grandissimo esperto proprio di ",
+     "match": "social engineering",
+     "after": " cioè E l'unico modo è di evitare tutti i download in automatico, ma quello sicuramente…"
+    },
+    {
+     "t": 1346,
+     "time": "0:22:26",
+     "chapter": "Social engineering e perimetro aziendale",
+     "before": "…in un mondo in cui si dice in realtà ormai la difesa è più da ",
+     "match": "social engineering",
+     "after": " quasi che da gli strumenti classici di attacco informatico che ci sono sempre però poi…"
+    },
+    {
+     "t": 1610,
+     "time": "0:26:50",
+     "chapter": "Social engineering e perimetro aziendale",
+     "before": "…più illegali le mie tecniche diciamo che erano investigative di ",
+     "match": "social engineering",
+     "after": " per poi arrivare a bloccare esattamente la fonte, che quello di bloccare l'IP diretto.…"
+    },
+    {
+     "t": 5023,
+     "time": "1:23:43",
+     "chapter": "DDoS, WAF e fiducia nei fornitori",
+     "before": "…attacco paragonabile ad un attacco mirato specifico che fa uno spear ",
+     "match": "phishing",
+     "after": " su un bersaglio estremamente selezionato. Quindi io lo considero come un attacco fammi…"
+    }
+   ]
+  },
+  "91": {
+   "dedicated": true,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 1667,
+     "time": "0:27:47",
+     "chapter": "Truffe via SMS e WhatsApp, voice cloning",
+     "before": "…tu ti devi fermare perché lo sappiamo, lo vediamo nelle campagne di ",
+     "match": "phishing",
+     "after": ", quando facciamo le mail e quant'altro, è sempre al cellulare. Però se ci pensi,…"
+    },
+    {
+     "t": 3191,
+     "time": "0:53:11",
+     "chapter": "Phishing, domini ingannevoli e link sospetti",
+     "before": "…che è un salvataggio, un freno a mano sulle mail di ",
+     "match": "phishing",
+     "after": "... È incredibile, che dopo spiegheremo, sono le mail difficili, che vi arrivano con la…"
+    },
+    {
+     "t": 3461,
+     "time": "0:57:41",
+     "chapter": "Phishing, domini ingannevoli e link sospetti",
+     "before": "…chi non ha detto i lavori, a discernere se la mail era una mail, di ",
+     "match": "phishing",
+     "after": " oppure no per i gravi errori grammaticali o per come era scritta perché era scritta male…"
+    },
+    {
+     "t": 5962,
+     "time": "1:39:22",
+     "chapter": "Demo: la pagina di login clonata",
+     "before": "…che è questa. Quello che abbiamo visto è una classica schermata di ",
+     "match": "phishing",
+     "after": ", quindi pagina creata per andare a modificare. Ho fatto un disastro. Hai rotto tutto. Ho…"
+    }
+   ]
+  },
+  "93": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 3723,
+     "time": "1:02:03",
+     "chapter": "Nikto contro il sito di prova",
+     "before": "…te lo dà. Infatti è uno dei più utilizzati adesso per gli attacchi ",
+     "match": "phishing",
+     "after": ", per esempio. l'ho analizzato ed è uno strumento molto valido altri tool del genere,…"
+    },
+    {
+     "t": 6000,
+     "time": "1:40:00",
+     "chapter": "Red, blue e purple team",
+     "before": "…figurati i certificati. Figuriamoci i certificati. Stanno facendo un ",
+     "match": "phishing",
+     "after": " nel nostro dominio, come mai? Ma... già che ci siamo chiariamo un attimo tutta questa…"
+    },
+    {
+     "t": 6625,
+     "time": "1:50:25",
+     "chapter": "Evilginx e MFA",
+     "before": "…Diciamo che c'è un tool da remoto, sì, facendo un po' di lavoro di ",
+     "match": "ingegneria sociale",
+     "after": ", mettendo su un tool Evil Engineering, puoi creare una sorta di proxy e praticamente tu…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Domenico Martini",
+   "count": 4
+  },
+  {
+   "name": "Maurizio Siracusa",
+   "count": 4
+  },
+  {
+   "name": "Andrea Urbani",
+   "count": 3
+  },
+  {
+   "name": "Marco Guardigli",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "cybersecurity",
+   "name": "Cybersecurity"
+  },
+  {
+   "slug": "ransomware",
+   "name": "Ransomware"
+  },
+  {
+   "slug": "privacy",
+   "name": "Privacy e GDPR"
+  },
+  {
+   "slug": "social-network",
+   "name": "Social network"
+  },
+  {
+   "slug": "homelab",
+   "name": "Homelab"
+  },
+  {
+   "slug": "password",
+   "name": "Password e autenticazione"
+  }
+ ]
+}

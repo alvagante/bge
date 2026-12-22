@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 90
+  time: "0:01:30"
+  title: "Intro e diversity nelle community tech"
+- t: 600
+  time: "0:10:00"
+  title: "Geek code: Vim, Commodore 64, monoliti e Master vs main"
+- t: 1170
+  time: "0:19:30"
+  title: "Vim contro Emacs e VS Code"
+- t: 1525
+  time: "0:25:25"
+  title: "iOS contro Android, Apple e il nuovo corso di Microsoft"
+- t: 2070
+  time: "0:34:30"
+  title: "Shell, history infinita e disastri da root"
+- t: 2760
+  time: "0:46:00"
+  title: "Linux sul desktop, gaming e Windows"
+- t: 3298
+  time: "0:54:58"
+  title: "ChatGPT per le Operations e curl pipe bash"
+- t: 3930
+  time: "1:05:30"
+  title: "systemd: odio, conversione e centralizzazione"
+- t: 4350
+  time: "1:12:30"
+  title: "Cloud, Azure DevOps e il sistemista che non muore"
+- t: 5385
+  time: "1:29:45"
+  title: "Windows 11 senza bloat e monitor ultrawide"
+- t: 6900
+  time: "1:55:00"
+  title: "Observability, Cursor e startup AI fuffa"
+- t: 7890
+  time: "2:11:30"
+  title: "Basi che mancano, fail fast e post-mortem"
+- t: 9150
+  time: "2:32:30"
+  title: "Codemotion, Talos e monoliti contro microservizi"
+- t: 10800
+  time: "3:00:00"
+  title: "Dark mode e saluti"

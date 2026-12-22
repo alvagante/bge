@@ -1,0 +1,211 @@
+{
+ "name": "Retrocomputing",
+ "area": "Storia e cultura geek",
+ "dedicated": 3,
+ "others": 3,
+ "episodes": {
+  "19": {
+   "dedicated": true,
+   "mentions": 1,
+   "moments": [
+    {
+     "t": 135,
+     "time": "0:02:15",
+     "chapter": "Intro e presentazioni",
+     "before": "…qualche anno fa e A questo proposito domanda classica è fondamentale ",
+     "match": "retrocompiuting",
+     "after": " Ma chi ve lo fa fare Qual è la scintilla che vi porta a fare quello che fate con parte…"
+    }
+   ]
+  },
+  "20": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 870,
+     "time": "0:14:30",
+     "chapter": "Quanto costa collezionare: soldatini e giocattoli",
+     "before": "…questa esplosione dal punto di vista dei costi come c'è stato nel ",
+     "match": "retrogaming",
+     "after": " o è una cosa un po' che è successa nel campo elettrogaming e basta per esempio i…"
+    },
+    {
+     "t": 2123,
+     "time": "0:35:23",
+     "chapter": "Paolo D'Urso e Passione Amiga",
+     "before": "…mercato nero perché io sono un collezionista mica in realtà bonus il ",
+     "match": "retrogaming",
+     "after": " va un po' così insomma non devo insegnare niente a nessuno più che altro mi presento…"
+    },
+    {
+     "t": 2481,
+     "time": "0:41:21",
+     "chapter": "Riviste di oggi e caccia ai pezzi",
+     "before": "…il quale scrive appunto di questo fenomeno del collezionismo del ",
+     "match": "retrogaming",
+     "after": " che è una psicosi ben specifica Insomma assolutamente Sì assolutamente sì noi siamo…"
+    },
+    {
+     "t": 4692,
+     "time": "1:18:12",
+     "chapter": "Quotazioni dei videogiochi: è una bolla?",
+     "before": "…Real Mister Nek che è Alessandro ballanti che lui commercia molti ",
+     "match": "retrogaming",
+     "after": " siamo ha già la seconda la terza generazione del raro cioè quello che era abbastanza…"
+    }
+   ]
+  },
+  "42": {
+   "dedicated": true,
+   "mentions": 23,
+   "moments": [
+    {
+     "t": 131,
+     "time": "0:02:11",
+     "chapter": "Intro e presentazioni",
+     "before": "…casuale e questa puntata non casualmente la facciamo parlando di ",
+     "match": "retrocomputing",
+     "after": " e in particolare dell'editoria legata al mondo retrocomputing e lo facciamo con una…"
+    },
+    {
+     "t": 402,
+     "time": "0:06:42",
+     "chapter": "Intro e presentazioni",
+     "before": "…a parlare anche di cose vecchie e quindi ti piacerebbe parlare di ",
+     "match": "retrocomputing",
+     "after": " e ho detto ma mi inviti a nozze abbiamo fatto il primo articolo abbiamo presentato…"
+    },
+    {
+     "t": 920,
+     "time": "0:15:20",
+     "chapter": "Intro e presentazioni",
+     "before": "…io invece ormai avevo abbandonato da anni e io però nel campo del ",
+     "match": "retrocomputing",
+     "after": " della storia dell'informatica essendo presente attivo da da da tanti anni avevo tutta…"
+    },
+    {
+     "t": 1136,
+     "time": "0:18:56",
+     "chapter": "Intro e presentazioni",
+     "before": "…riferito ai computer e mantenendo però comunque un piede anche nel ",
+     "match": "retro computing",
+     "after": " quindi ho continuato negli anni a comprare software originale dello Spectrum del…"
+    },
+    {
+     "t": 1248,
+     "time": "0:20:48",
+     "chapter": "Per chi si scrive di retrocomputing?",
+     "before": "…di avervi qui e mi viene a farvi una domanda voi che scrivete di ",
+     "match": "retrocomputing",
+     "after": " adesso ma si scrive per i noi noi stessi del passato o si può sperare di avere un…"
+    },
+    {
+     "t": 1831,
+     "time": "0:30:31",
+     "chapter": "Retrogaming: un concetto estetico",
+     "before": "…brutto e viceversa e l'altra cosa soprattutto quando si parla di ",
+     "match": "retrogaming",
+     "after": " e questo è un concetto abbastanza importante che ho avuto modo di approfondire con una…"
+    },
+    {
+     "t": 4168,
+     "time": "1:09:28",
+     "chapter": "Che cos'è il retrocomputing e il collezionismo",
+     "before": "…almeno ti rispondo a rispetto prima il videogioco quando si parla di ",
+     "match": "retrogaming",
+     "after": " e c'è un'identificazione estetica e l'ho spiegata prima quando si parla invece di…"
+    },
+    {
+     "t": 6714,
+     "time": "1:51:54",
+     "chapter": "La storia dei videogiochi in cinque volumi",
+     "before": "…il grosso confine che invece secondo me demarca la la fine del ",
+     "match": "retrocomputing",
+     "after": " Ecco e l'inizio del computer moderno Che è internet Secondo me sono questi due momenti…"
+    }
+   ]
+  },
+  "85": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 8184,
+     "time": "2:16:24",
+     "chapter": "Robot umanoidi e lavori manuali",
+     "before": "…rotto. Ecco, come direbbe Fantozzi. Potete fare un'altra domanda sul ",
+     "match": "retrocomputing",
+     "after": " che nessuno capisce. Esatto. La possiamo riprendere, l'abbiamo fatta in passato, se…"
+    }
+   ]
+  },
+  "86": {
+   "dedicated": true,
+   "mentions": 0,
+   "moments": []
+  },
+  "119": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 3684,
+     "time": "1:01:24",
+     "chapter": "L'AI per capire il codice: dal crackme alle demo Amiga",
+     "before": "…articoli eccetera, no? È chiaro che oggigiorno uno, infatti anche il ",
+     "match": "retrocomputing",
+     "after": ", cioè uno usa la usa la me lo fai sul comodor 60 per una demo per il 64, per la Miga,…"
+    },
+    {
+     "t": 3893,
+     "time": "1:04:53",
+     "chapter": "L'AI per capire il codice: dal crackme alle demo Amiga",
+     "before": "…Ma io su quello no. Allora, e se fai retrocomputer, ho detto solo de ",
+     "match": "retrocomputing",
+     "after": ", perché io io non sono mai stato retro computerista. Io non sono mai stato…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Jurij Gianluca Ricotti",
+   "count": 3
+  },
+  {
+   "name": "Carlo Santagostino",
+   "count": 2
+  },
+  {
+   "name": "Marco Guardigli",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "collezionismo",
+   "name": "Collezionismo"
+  },
+  {
+   "slug": "spectrum",
+   "name": "ZX Spectrum e Sinclair"
+  },
+  {
+   "slug": "commodore",
+   "name": "Commodore 64"
+  },
+  {
+   "slug": "olivetti",
+   "name": "Olivetti"
+  },
+  {
+   "slug": "bbs-fidonet",
+   "name": "BBS, FidoNet e Italian Crackdown"
+  },
+  {
+   "slug": "apple",
+   "name": "Apple"
+  }
+ ]
+}

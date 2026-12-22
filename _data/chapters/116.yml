@@ -1,0 +1,42 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 240
+  time: "0:04:00"
+  title: "Intro e presentazione di Luca Fregoso"
+- t: 390
+  time: "0:06:30"
+  title: "Evoluzione del lavoro IT: l'AI in azienda e debito tecnico"
+- t: 1426
+  time: "0:23:46"
+  title: "Il paradosso dei junior"
+- t: 2844
+  time: "0:47:24"
+  title: "Lavori a rischio, nuovi lavori e opportunità di mercato"
+- t: 3465
+  time: "0:57:45"
+  title: "Licenziamenti, debito tecnico e normative europee"
+- t: 3840
+  time: "1:04:00"
+  title: "Filosofi, uomo del Rinascimento e dev commodity"
+- t: 4405
+  time: "1:13:25"
+  title: "Chi controlla il codice generato dall'AI?"
+- t: 4737
+  time: "1:18:57"
+  title: "Nuove figure professionali e il ruolo del dev"
+- t: 5296
+  time: "1:28:16"
+  title: "Quanto costa l'AI: prezzi, geopolitica e modelli open weight"
+- t: 5760
+  time: "1:36:00"
+  title: "Inferenza locale: hardware, architetture e consulenza"
+- t: 6942
+  time: "1:55:42"
+  title: "Ransomware a Berlino, RAM introvabile e mercato hardware"
+- t: 7544
+  time: "2:05:44"
+  title: "Estinzione o evoluzione?"
+- t: 7768
+  time: "2:09:28"
+  title: "Prossimi appuntamenti e saluti"

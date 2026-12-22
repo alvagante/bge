@@ -1,0 +1,910 @@
+{
+ "name": "Vibe coding e IA per il codice",
+ "area": "Intelligenza artificiale",
+ "dedicated": 4,
+ "others": 19,
+ "episodes": {
+  "6": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 6095,
+     "time": "1:41:35",
+     "chapter": "ChatGPT, codice e allucinazioni",
+     "before": "…che era a pagamento Esatto da parte loro e poi prodottizzato dentro ",
+     "match": "CoPilot",
+     "after": " di Esatto sto utilizzando comunque chiuso Ascolta Marco tu che ne sai meglio CoPilot O…"
+    }
+   ]
+  },
+  "8": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 6152,
+     "time": "1:42:32",
+     "chapter": "Il futuro delle architetture",
+     "before": "…ricorda sempre, non ne ha sbagliata una finora. Ehm Poi, ChatGPT o ",
+     "match": "Copilot",
+     "after": "? ChatGPT. ChatGPT. ChatGPT. No, no, non Copilot, anzi Copilot non l'ho provato di…"
+    }
+   ]
+  },
+  "32": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 615,
+     "time": "0:10:15",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…Ah ti interrompo ancora sull'intelligenza artificiale perché ",
+     "match": "co pilot",
+     "after": " mi ha perso mi ha fatto perdere due giorni l'altro settimana scorsa mi ha mi ha…"
+    },
+    {
+     "t": 2468,
+     "time": "0:41:08",
+     "chapter": "IDE, assistenti AI e IDE nel browser",
+     "before": "…resto manca quindi io studio code per me è una droga se non ho lui e ",
+     "match": "CoPilot",
+     "after": " sotto non ormai non mi alzo la mattina quindi purtroppo creano dipendenza Cer ma in…"
+    },
+    {
+     "t": 2780,
+     "time": "0:46:20",
+     "chapter": "IDE, assistenti AI e IDE nel browser",
+     "before": "…a parte e cio Guarda io te quando quando quando ho detto prima ",
+     "match": "CoPilot",
+     "after": " mi ha fatto fare un Baco che ho impiegato veramente due giorni a risolvere è vero cioè…"
+    },
+    {
+     "t": 3895,
+     "time": "1:04:55",
+     "chapter": "Un progetto da zero: che cosa scegliereste?",
+     "before": "…per quel poco che lo conosco già so che potrei F cose Poi chiedo a ",
+     "match": "CoPilot",
+     "after": " il resto lo fa lui vai Io passo la parola a Giuseppe a questo punto non si sa che tipo…"
+    }
+   ]
+  },
+  "38": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 6901,
+     "time": "1:55:01",
+     "chapter": "L'intelligenza artificiale e il ruolo del CTO",
+     "before": "…un po' tutti i contesti allora nel mio team nel mio team usiamo ",
+     "match": "CoPilot",
+     "after": " ormai da più di un anno e mezzo Quindi e cioè è il dubbio che la la diciamo anche se non…"
+    }
+   ]
+  },
+  "67": {
+   "dedicated": true,
+   "mentions": 18,
+   "moments": [
+    {
+     "t": 390,
+     "time": "0:06:30",
+     "chapter": "L'evoluzione degli strumenti AI per il codice",
+     "before": "…ehm molti sicuramente Magari stanno ascoltando avranno provato ",
+     "match": "CoPilot",
+     "after": " quindi all'interno del proprio editor avere un strumento di code completion in questo…"
+    },
+    {
+     "t": 997,
+     "time": "0:16:37",
+     "chapter": "ChatGPT o1 e Claude alla prova, con un errore SSH",
+     "before": "…sono andato su su c+ ho fatto ho fatto anch'io degli esperimenti in ",
+     "match": "CoPilot",
+     "after": " e e vorrei vedere invece come disegnare come disegnare ho fatto degli esperimenti sul…"
+    },
+    {
+     "t": 1232,
+     "time": "0:20:32",
+     "chapter": "Cursor e gli editor con AI",
+     "before": "…le estensioni ha aperto tutti i file quindi mi sono ritrovato in ",
+     "match": "cursor",
+     "after": " dentro questo progetto a cui stavo già lavorando Vabbè tempo fa ma con Visual studio…"
+    },
+    {
+     "t": 1401,
+     "time": "0:23:21",
+     "chapter": "Cursor e gli editor con AI",
+     "before": "…tipologia lì di ID eh li preferisco Ecco quindi su su intellij c'è ",
+     "match": "CoPilot",
+     "after": " ovviamente Eh ma non ci sono almeno che io sappia non ho ancora provato nient'altro…"
+    },
+    {
+     "t": 1747,
+     "time": "0:29:07",
+     "chapter": "Copilot e l'algoritmo di Bresenham",
+     "before": "…però vorrei testarlo magari più avanti questo l'ai F fatto con ",
+     "match": "CoPilot",
+     "after": " CoPilot questo è CoPilot Sì vogliamo provare con char PTO One giusto per vedere confare…"
+    },
+    {
+     "t": 1888,
+     "time": "0:31:28",
+     "chapter": "Copilot e l'algoritmo di Bresenham",
+     "before": "…si prende SX sy che è esattamente il codice che aveva generato anche ",
+     "match": "CoPilot",
+     "after": " Eh questo le prime quattro righe sono precise precise l'errore È DX - dy Il codice è…"
+    },
+    {
+     "t": 5798,
+     "time": "1:36:38",
+     "chapter": "Bug nel codice generato e usi quotidiani dell'AI",
+     "before": "…che è leggermente SB Scusa quello lì che modello è questo qua èil ",
+     "match": "CoPilot",
+     "after": " Eh però CoPilot ora è un po' indietro diciamo da quello che ho potuto vedere diciamo…"
+    },
+    {
+     "t": 8494,
+     "time": "2:21:34",
+     "chapter": "LM Studio, modelli locali e ultime parole",
+     "before": "…qualcosa che lavora a livello di file eh Onestamente mi sembra che ",
+     "match": "CoPilot",
+     "after": " qualcosa a livello di progetto lo faccia Però non ho capito come eh E se a livello Cioè…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 1294,
+     "time": "0:21:34",
+     "chapter": "Vim contro Emacs e VS Code",
+     "before": "…diciamo anche uno sbattimento eh doppio ma eh Io per esempio uso ",
+     "match": "CoPilot",
+     "after": " in vi perché no però uso che secondo me è un ottimo ambiente ehm ecco L'importante è non…"
+    },
+    {
+     "t": 7171,
+     "time": "1:59:31",
+     "chapter": "Observability, Cursor e startup AI fuffa",
+     "before": "…mangio doppio monitor Sì fondamentale ma non non di più CH che usa ",
+     "match": "cursor",
+     "after": " chi non sa cos'è cursor ho provato cursor io non so cos'è cursor neanche io so cosa sia…"
+    },
+    {
+     "t": 7296,
+     "time": "2:01:36",
+     "chapter": "Observability, Cursor e startup AI fuffa",
+     "before": "…aggiunto un interfaccia di chat Mi dispiace ma non ci siamo quindi ",
+     "match": "cursor",
+     "after": " bocciato completamente almeno nella sua incarnazione attuale Secondo me C vuole qualcosa…"
+    },
+    {
+     "t": 7698,
+     "time": "2:08:18",
+     "chapter": "Observability, Cursor e startup AI fuffa",
+     "before": "…molto interessante eh scusa no d'accordissimo ma adesso ci spegniamo ",
+     "match": "CoPilot",
+     "after": " e ritorniamo a fare codice come prima o su Stack overflow vediamo chi vediamo chi lo fa…"
+    }
+   ]
+  },
+  "75": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 454,
+     "time": "0:07:34",
+     "chapter": "L'IA e il lavoro dei Junior",
+     "before": "…i junior perché se è vero che in mano di un Senior un code Pilot o ",
+     "match": "cursor",
+     "after": " o insomma quello che che che vogliamo sicuramente aumenta di di molto la produttività…"
+    },
+    {
+     "t": 1122,
+     "time": "0:18:42",
+     "chapter": "L'IA e il lavoro dei Junior",
+     "before": "…comunque un domani grazie a c CPT a un tool come dii in generale ",
+     "match": "CoPilot",
+     "after": " Whatever probabilmente ne serviranno due tre cioè nel senso le scelte strategiche È vero…"
+    },
+    {
+     "t": 1409,
+     "time": "0:23:29",
+     "chapter": "Come cambia la formazione con l'IA",
+     "before": "…a un video di Scott hanselman sul suo canale YouTube che github ",
+     "match": "CoPilot",
+     "after": " fa un sacco di cose interessanti attinenti al codice che nulla hanno a vedere a che…"
+    },
+    {
+     "t": 1683,
+     "time": "0:28:03",
+     "chapter": "Come cambia la formazione con l'IA",
+     "before": "…cosa lo stiamo utilizzando come dicevo prima lo utilizziamo come un ",
+     "match": "co-pilot",
+     "after": " lo utilizziamo per delegare eh strum attività parallele Come può essere la…"
+    }
+   ]
+  },
+  "77": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 732,
+     "time": "0:12:12",
+     "chapter": "Come la usiamo: codice, Terraform e abbonamenti",
+     "before": "…lo uso spessissimo sempre cloud e Cat CPT lo uso più per testi ",
+     "match": "CoPilot",
+     "after": " Più che altro CPT CoPilot testi revisione testi riorganizzazione minute dei meeting e e…"
+    },
+    {
+     "t": 1831,
+     "time": "0:30:31",
+     "chapter": "Voice Mode, computer use e agenti",
+     "before": "…qualcosa che possono aiutarci aite hanno tirato fuori gli agenti su ",
+     "match": "CoPilot",
+     "after": " ogni agente per ogni situazione cose più Office che quella degli agenti è probabilmente…"
+    },
+    {
+     "t": 3202,
+     "time": "0:53:22",
+     "chapter": "Testi e immagini generati: li riconosciamo?",
+     "before": "…ho fatto guardo e dico ma sto testo qua sembra mi sembra mi sembra ",
+     "match": "CoPilot",
+     "after": " mi sembra un un chat GPT e dico guarda sono pronto a scommettere che che questa roba è…"
+    }
+   ]
+  },
+  "81": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 2067,
+     "time": "0:34:27",
+     "chapter": "RAG, assistenti aziendali e best practice dei prompt",
+     "before": "…per assurdo e immagino anche il perché un po' come il mondo anche di ",
+     "match": "CoPilot",
+     "after": " per il business aziendale e se andiamo a vedere le assistenti che attualmente utilizzano…"
+    },
+    {
+     "t": 3263,
+     "time": "0:54:23",
+     "chapter": "Il modello migliore, fine tuning e privacy",
+     "before": "…lo stesso eh m come si chiama Quelli Microsoft dai quello che lo usi ",
+     "match": "CoPilot",
+     "after": " no con tuoi modelli Esatto cot e o anche magari Insomma tutti questi modelli che ti…"
+    },
+    {
+     "t": 7180,
+     "time": "1:59:40",
+     "chapter": "Open source, modelli cinesi e privacy in azienda",
+     "before": "…piano a pagamento ancora prima che l'azienda decidesse se o no usare ",
+     "match": "CoPilot",
+     "after": " e ha incominciato a nastro a usarlo a scrivere documenti presentazioni documenti…"
+    },
+    {
+     "t": 7788,
+     "time": "2:09:48",
+     "chapter": "Codice aziendale, LM Studio, Cline e Continue",
+     "before": "…in e così via ma comunemente usiamo vs code magari con i vari ",
+     "match": "co-pilot",
+     "after": " affini io beh mi tiro fuori perché tutto quello che faccio è pubblico però…"
+    }
+   ]
+  },
+  "83": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 1781,
+     "time": "0:29:41",
+     "chapter": "VS Code e privacy",
+     "before": "…derivati, come si chiama quello... C'è uno famoso basato sui ",
+     "match": "cursor",
+     "after": ", che è praticamente un viso studio code con un po' di contorno. Lo usi da Windows,…"
+    },
+    {
+     "t": 3857,
+     "time": "1:04:17",
+     "chapter": "LLM in locale, Continue e LSP",
+     "before": "…modelli locali oltre che modelli pubblici e questo poi ti fai la il ",
+     "match": "co-pilot",
+     "after": " del caso però la simpatica appunto che scegli tu su quali modelli usarlo lui ha un layer…"
+    },
+    {
+     "t": 5913,
+     "time": "1:38:33",
+     "chapter": "Linguaggi: Mojo, Wing e Q#",
+     "before": "…non l'ho visto così. Quello scrivi direttamente su Westcode, ",
+     "match": "Copilot",
+     "after": " ti suggerisce le cose, simuli Qubit. L'ho detto malissimo, qualche fisico è morto in…"
+    }
+   ]
+  },
+  "92": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 346,
+     "time": "0:05:46",
+     "chapter": "Vozza in Microsoft, KubeCon, AI privata e MCP",
+     "before": "…cioè vedi diversi ambienti. Cos'è che va via come... Il ",
+     "match": "copilot",
+     "after": ". Il copilot office, tutte queste cose qua, i rug interni magari. Beh, l'office…"
+    }
+   ]
+  },
+  "95": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2665,
+     "time": "0:44:25",
+     "chapter": "Sicurezza: jailbreak, API esposte e human in the loop",
+     "before": "…e adesso infatti Visual Studio Code nell'ultima implementazione di ",
+     "match": "Copilot",
+     "after": " ha delle azioni può fare, può creare dei file può fare delle cose però qualunque azione…"
+    },
+    {
+     "t": 3265,
+     "time": "0:54:25",
+     "chapter": "Costruire un server MCP con LangChain e FastMCP",
+     "before": "…a parte un po' tutta la roba di questo codice scritto un po' in ",
+     "match": "vibe coding",
+     "after": ", per il quale sono terribilmente responsabile, però vedi, si crea un agente... dai tool…"
+    },
+    {
+     "t": 6287,
+     "time": "1:44:47",
+     "chapter": "Shell all'LLM, Devin e Manus",
+     "before": "…anche gli ingegneri che scrivevano David, probabilmente presi dal ",
+     "match": "vibe coding",
+     "after": ", non si erano manco resi conto del video che avevano messo nella demo, che non stava…"
+    }
+   ]
+  },
+  "98": {
+   "dedicated": true,
+   "mentions": 56,
+   "moments": [
+    {
+     "t": 249,
+     "time": "0:04:09",
+     "chapter": "Vibe coding: esperienze e scetticismo",
+     "before": "…che tutto cambia e cambia in fretta prima domanda vi faccio un giro ",
+     "match": "vibe coding",
+     "after": " termine e poi approccio voi che siete veri programmatori cosa ne dite? cos'è il vostro…"
+    },
+    {
+     "t": 604,
+     "time": "0:10:04",
+     "chapter": "Strumenti, modelli e gestione del contesto",
+     "before": "…Federico che tool avete usato Federico mi pare che hai menzionato ",
+     "match": "Copilot",
+     "after": " quindi in un in un IDE o in un OPS code una cosa così allora in realtà su GitHub puoi…"
+    },
+    {
+     "t": 1202,
+     "time": "0:20:02",
+     "chapter": "Revisione del codice e agenti per le pull request",
+     "before": "…di più, dipende dipende molto dal progetto però questa cosa del ",
+     "match": "vibe coding",
+     "after": " per me non so se sono vere queste storie di addirittura questa gente che viene assunta…"
+    },
+    {
+     "t": 1699,
+     "time": "0:28:19",
+     "chapter": "Revisione del codice e agenti per le pull request",
+     "before": "…il reviewer reagisce anche a istruzioni tipo questi file cloud.md o ",
+     "match": "copilot",
+     "after": " instructions? Quelli sì, in genere almeno su GitHub tutti tutti i vari co-pilot…"
+    },
+    {
+     "t": 2101,
+     "time": "0:35:01",
+     "chapter": "Vibe o spec-driven: la demo di Kiro",
+     "before": "…definizioni forse restano il tempo che trovano, però credo che per ",
+     "match": "vibe coding",
+     "after": " nudo e puro si intende quello, io non scrivo codice, interagisco soltanto con prompt, e…"
+    },
+    {
+     "t": 3370,
+     "time": "0:56:10",
+     "chapter": "Design document, task e hook in Kiro",
+     "before": "…e invece non è tempo fa ho provato questo specie di workflow con il ",
+     "match": "co-pilot",
+     "after": " coding agent ho fatto un file così di specifiche e ho detto al coding agent…"
+    },
+    {
+     "t": 4946,
+     "time": "1:22:26",
+     "chapter": "Gestire il contesto nelle sessioni lunghe",
+     "before": "…riparti, perché c'è il context in giro. Ma anche ho partecipato al ",
+     "match": "Cursor",
+     "after": " Meetup a Milano, il primo Cursor Meetup qualche settimana fa, è venuto un DevRel di…"
+    },
+    {
+     "t": 7091,
+     "time": "1:58:11",
+     "chapter": "Server MCP, Solveit e nuovi modi di programmare",
+     "before": "…cremere il tasto, esegui il task non so se è una cosa specifica di ",
+     "match": "Kiro",
+     "after": " sì però potrebbe essere fatta con un'estensione però comunque non c'è non mi sembra di…"
+    }
+   ]
+  },
+  "100": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1776,
+     "time": "0:29:36",
+     "chapter": "Job apocalypse e il paradosso dei junior",
+     "before": "…arrivare non è tanto la preoccupazione di dire \"Mi metto lì con ",
+     "match": "Copilot",
+     "after": " e mi faccio tre prodotti in parallelo perché sono un senior, riesco a gestire eh tre…"
+    },
+    {
+     "t": 2286,
+     "time": "0:38:06",
+     "chapter": "IA privata, open source e dipendenza dal cloud",
+     "before": "…patologica da Office e da Office 365 e da Outlook e da OneDrive e da ",
+     "match": "Copilot",
+     "after": ". Ok? Cioè queste cose sono eh terrificanti, sono malattie sistemiche e l'Europa penso…"
+    },
+    {
+     "t": 2612,
+     "time": "0:43:32",
+     "chapter": "IA privata, open source e dipendenza dal cloud",
+     "before": "…qui perdiamo di vista il fatto che metà del mondo sta già usando ",
+     "match": "Copilot",
+     "after": ", sta già usando Cloud Code. Cloud Code è meraviglioso, cioè fa cose assurde. La gente,…"
+    },
+    {
+     "t": 5333,
+     "time": "1:28:53",
+     "chapter": "Vibe coding: da 250 a 1800 righe per prompt",
+     "before": "…accumula, la quantità di codice che ha generato, no? Io vedevo con ",
+     "match": "Kiro",
+     "after": ", io genero codice come immagini su Mid Journey e disposable, cioè uno fa nastro robe che…"
+    }
+   ]
+  },
+  "102": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 1861,
+     "time": "0:31:01",
+     "chapter": "L'IA alla prova della definizione open source",
+     "before": "…perché 4 anni fa eh usci uscirono uscivano le prime demo di ",
+     "match": "Copilot",
+     "after": " e con Copilot di Gitab, no? e vedendo quel quel sistema in in azione ci ha…"
+    },
+    {
+     "t": 3058,
+     "time": "0:50:58",
+     "chapter": "Open source e modelli IA: chi vincerà?",
+     "before": "…molti anni dopo che la tecnologia era disponibile. c'è CPT e e ",
+     "match": "Copilot",
+     "after": " e compagnia Bell di colpo hanno fatto miliardi di di utenti mensili. I governi sono…"
+    },
+    {
+     "t": 4196,
+     "time": "1:09:56",
+     "chapter": "Domande dalla chat: plugin e modelli di business",
+     "before": "…pubblicato Padawi 0.1.0 che è un codice open source fatto con l'AI ",
+     "match": "Kiro",
+     "after": ", scusa e che è un frontend web per del momento bolt e e esecuzione remota di e di…"
+    }
+   ]
+  },
+  "103": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 5033,
+     "time": "1:23:53",
+     "chapter": "Agenti, coding assistito e privacy degli IDE",
+     "before": "…pubblici privati sono stati utilizzati per per per trainare il il ",
+     "match": "Copilot",
+     "after": ". Quindi da da un certo punto di vista abbiamo mh le considerazioni che hanno animato lo…"
+    },
+    {
+     "t": 5889,
+     "time": "1:38:09",
+     "chapter": "Vibe coding e il futuro del programmatore",
+     "before": "…un episodio carino che è successo in questi giorni a proposito del ",
+     "match": "vibe coding",
+     "after": " e è un po' è un po' tecnico, però è interessante. Praticamente ho delegato il lavoro a…"
+    },
+    {
+     "t": 6165,
+     "time": "1:42:45",
+     "chapter": "Vibe coding e il futuro del programmatore",
+     "before": "…ma niente. E ci stava ho notato che in molti casi nell'uso del del ",
+     "match": "vibe coding",
+     "after": " purtroppo le soluzioni generate soffrono di overengine engineering. L'overengine…"
+    }
+   ]
+  },
+  "107": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 1113,
+     "time": "0:18:33",
+     "chapter": "Token bruciati e costi: da Claude a Kimi",
+     "before": "…si è bruciato un miliardo di token. Sì, infatti, ma è uguale col ",
+     "match": "vibe coding",
+     "after": ", no? Sì, fino fino a un anno fa veniva un casino che insomma eh faceva tanto di quel…"
+    },
+    {
+     "t": 4122,
+     "time": "1:08:42",
+     "chapter": "Come si scrive codice oggi: vibe coding e costi",
+     "before": "…Ma dico io il mio caso personale di un centinaio di dollari spesi in ",
+     "match": "Kiro",
+     "after": " per fare la mia frontend web funzionante per Puppet e Compagnia Bella, ha fatto il suo…"
+    },
+    {
+     "t": 4893,
+     "time": "1:21:33",
+     "chapter": "Bug, manutenzione e vibe review",
+     "before": "…cioè una cosa che la parli con gente che c'ha 20 30 anni perché ",
+     "match": "Vib coding",
+     "after": ". Allora, c'è quella Allora il Vibe coding l'ha inventata la parola Carpati, Andrei…"
+    }
+   ]
+  },
+  "108": {
+   "dedicated": true,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 86,
+     "time": "0:01:26",
+     "chapter": "Sigla della puntata",
+     "before": "…vera. Pab sotto gli occhi di chi c'è. Front per Pap. Ble nato in ",
+     "match": "vibe coding",
+     "after": ". Perché? Perché? Perché? Perché il codice ritmo e grom release versione nuova che a…"
+    },
+    {
+     "t": 418,
+     "time": "0:06:58",
+     "chapter": "Pabawi 0.7 e l'editor Kiro",
+     "before": "…apriamo un terminale vabbè, è stato fatto è stato fatto con questo ",
+     "match": "Kiro",
+     "after": " che è un editor Visa Studio Code fatto da Amazon con tutta la sua parte di wipe coding e…"
+    },
+    {
+     "t": 750,
+     "time": "0:12:30",
+     "chapter": "Perché Kiro: spec driven e costi",
+     "before": "…Nel frattempo Livio bontà tua, grazie chiedi perché ho scelto ",
+     "match": "Kiro",
+     "after": ". Ho scelto Kiro perché mi sono trovato bene. È vero che ce ne sono tanti di strumenti,…"
+    },
+    {
+     "t": 1410,
+     "time": "0:23:30",
+     "chapter": "Vibe coding: il problema è l'umano, poi la pull request",
+     "before": "…Allora, cose così brutali. Allora, io qua potrei anche dire a a ",
+     "match": "Kiro",
+     "after": " di andarsi a vedere il mergere e la il pull request e verificare gli errori, però ho…"
+    },
+    {
+     "t": 4584,
+     "time": "1:16:24",
+     "chapter": "CI rossa: gem, lint e il developer del futuro",
+     "before": "…Vediamo dove fallisce. Qua poi ci sono un sacco di commenti di ",
+     "match": "copilot",
+     "after": ", no? Perché poi come se non ci bastasse, eh, perché non fare parlare fra di loro lei?…"
+    },
+    {
+     "t": 5730,
+     "time": "1:35:30",
+     "chapter": "Copilot, merge e pubblicazione della 0.7",
+     "before": "…Allora, in teoria siamo pronti per mergiare e vediamo se c'è ",
+     "match": "Copilot",
+     "after": " che ci dice qualcosa di significativo. Ecco questa cosa io direi prova a farlo fare…"
+    },
+    {
+     "t": 6013,
+     "time": "1:40:13",
+     "chapter": "Copilot, merge e pubblicazione della 0.7",
+     "before": "…eh. Va bene così, amico mio. Ma sì, facciamo un debug. Comunque ",
+     "match": "Copilot",
+     "after": " è sul pezzo di brutto, eh. M capisce, capisce, capisce. Allora, qua io ho aperto un…"
+    },
+    {
+     "t": 6254,
+     "time": "1:44:14",
+     "chapter": "Copilot, merge e pubblicazione della 0.7",
+     "before": "…boh, speriamo in bene. Di solito non è che faccio fa troppe cose a ",
+     "match": "copilot",
+     "after": ", però allora git pool. Oddio. Ok. Ehm, io dovrei avere la interfaccina ancora. Ok, devo…"
+    }
+   ]
+  },
+  "110": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 102,
+     "time": "0:01:42",
+     "chapter": "Sigla della puntata",
+     "before": "…I senior hanno paura di sembrare lenti, Junior pensano che basti il ",
+     "match": "copilot",
+     "after": ". Cultura di team dicono nei convegni, poi tornano in ufficio e aprono un ticket. Il…"
+    },
+    {
+     "t": 1162,
+     "time": "0:19:22",
+     "chapter": "Slop: pull request enormi e documentazione fuori sync",
+     "before": "…over abbondante che genera come se non ci fosse un domani su ",
+     "match": "Kiro",
+     "after": " con vabbè che poi con Kiro che è una idee ai come vis concurso e quant'altri ma insomma…"
+    },
+    {
+     "t": 3292,
+     "time": "0:54:52",
+     "chapter": "DevOps in Italia: dentro e fuori la bolla",
+     "before": "…bene, nel senso con tutto documenti aziendali buttati ti dentro ",
+     "match": "copilot",
+     "after": ", immagino, spero per loro con tutte le guardrail le con i con le le cinture e recinti…"
+    },
+    {
+     "t": 3394,
+     "time": "0:56:34",
+     "chapter": "DevOps in Italia: dentro e fuori la bolla",
+     "before": "…formazione dipendenti e nove sono quelle che si sono ritrovate con ",
+     "match": "copilot",
+     "after": " e lo usiamo. Mh. Ok. No, beh, ci sta effettivamente poi esempi di caso Enterprise sono…"
+    }
+   ]
+  },
+  "113": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 5708,
+     "time": "1:35:08",
+     "chapter": "Elixir e coding agents",
+     "before": "…la mia è il mio suggerimento. Io ho ho da poco incominciato ora con ",
+     "match": "coding agents",
+     "after": " e sto ancora sperimentando. Eh ma eh gli studi che ho visto e letto eh tra l'altro lo…"
+    },
+    {
+     "t": 5832,
+     "time": "1:37:12",
+     "chapter": "Elixir e coding agents",
+     "before": "…sono cose, ecco, che rendono eh elixier ottime, ecco, per i per i ",
+     "match": "coding agents",
+     "after": ". E in questo studio, se mi ricordo bene, era era una delle prime dei linguaggi. Ehm,…"
+    },
+    {
+     "t": 6476,
+     "time": "1:47:56",
+     "chapter": "Framework e dominio applicativo",
+     "before": "…secondo me, ecco, incominciare a usare il beam da zero eh con i ",
+     "match": "coding agents",
+     "after": " è molto difficile, eh perché, ecco, non hai proprio modo di capire e e valutare se quel…"
+    },
+    {
+     "t": 7594,
+     "time": "2:06:34",
+     "chapter": "Saluti",
+     "before": "…qualche settimana fa abbiamo registrato l'episodio con Josepin sul ",
+     "match": "Coding Agents",
+     "after": ". Eh abbiamo creato col creatore di Phoenix. Eh, non abbiamo parlato di Phoenix, abbiamo…"
+    }
+   ]
+  },
+  "116": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 3377,
+     "time": "0:56:17",
+     "chapter": "Lavori a rischio, nuovi lavori e opportunità di mercato",
+     "before": "…che cioè se tu hai perché mi diceva allora era praticamente tutto ",
+     "match": "copilot",
+     "after": "\", quindi stava parlando di gid copilot, ok? diceva cavoli, con $20 in mese produci…"
+    },
+    {
+     "t": 5423,
+     "time": "1:30:23",
+     "chapter": "Quanto costa l'AI: prezzi, geopolitica e modelli open weight",
+     "before": "…Francesco, però il punto è che se una mattina davvero, vedete Gitup ",
+     "match": "Copilot",
+     "after": ", uno si sveglia e con l'ardire di dire \"Voglio smettere di drenare sangue e comincio a…"
+    },
+    {
+     "t": 7868,
+     "time": "2:11:08",
+     "chapter": "Prossimi appuntamenti e saluti",
+     "before": "…Andrea, i tuoi. 16 ottobre abbiamo un evento su tra l'altro su Gitar ",
+     "match": "Copilot",
+     "after": ", quindi su sviluppo con AI in Microsoft. è gratuito, ma ci sono due posti disponibili,…"
+    }
+   ]
+  },
+  "117": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1299,
+     "time": "0:21:39",
+     "chapter": "Server MCP: chi li usa, chi paga",
+     "before": "…differenza. Vuoi vedere? Cioè, documentazione aggiornata per il tuo ",
+     "match": "coding agent",
+     "after": ", hai detto niente, quindi benvenga e lì, scusa, scusa Enrico Alessandro, come il modello…"
+    },
+    {
+     "t": 4991,
+     "time": "1:23:11",
+     "chapter": "Startup di nicchia per gli agenti",
+     "before": "…tuo codice in maniera estremamente veloce, no? Come quando tu sei su ",
+     "match": "Cursor",
+     "after": " o su Codex e dici \"Voglio cambiare questa cosa qui\", eh il modello grande ti dice cosa…"
+    },
+    {
+     "t": 5791,
+     "time": "1:36:31",
+     "chapter": "Orca, agent orchestrator e modelli locali",
+     "before": "…sta gestione, però veramente visto che ormai l'editor era anche ",
+     "match": "Kiro",
+     "after": ", era spesso un chiedere fare il prompt e poi verificare i file di i DIF, i file generati…"
+    }
+   ]
+  },
+  "124": {
+   "dedicated": true,
+   "mentions": 36,
+   "moments": [
+    {
+     "t": 367,
+     "time": "0:06:07",
+     "chapter": "Intro e presentazioni",
+     "before": "…per Cloud. Ehm e vedendolo eh io invece utilizzo anche per lavoro ",
+     "match": "Kiro",
+     "after": ". volevo portare le stesse logiche su Kiro e non c'era in quel momento lì le Harness non…"
+    },
+    {
+     "t": 696,
+     "time": "0:11:36",
+     "chapter": "Dal vibe coding allo sviluppo con specifiche e test",
+     "before": "…non conosco un programmatore che non usi non faccia sostanzialmente ",
+     "match": "vibe coding",
+     "after": ", non so se siete abbastanza d'accordo. Poi strutturato, organizzato. Spero che non…"
+    },
+    {
+     "t": 1307,
+     "time": "0:21:47",
+     "chapter": "Architettura: database locale, server MCP e agente",
+     "before": "…non uso l'MCP secco, cioè non vado a dare l'MCP direttamente a ",
+     "match": "Kiro",
+     "after": ", ma io dico usa lo steering di fronte. Nella CLI di Kiro funziona meglio con un subagent…"
+    },
+    {
+     "t": 1815,
+     "time": "0:30:15",
+     "chapter": "Paolo da utente: come si fa la domanda giusta",
+     "before": "…anche all'inizio quando intendevo, ma speriamo che non si faccia ",
+     "match": "vibe coding",
+     "after": " la domanda posta giusta è la domanda fatta da una persona che sa cosa sta chiedendo e la…"
+    },
+    {
+     "t": 2690,
+     "time": "0:44:50",
+     "chapter": "Benchmark: stime, determinismo e uso dell'harness",
+     "before": "…con Enzo, tra l'altro eh m io ho fatto i benchmark, li ho fatti eh ",
+     "match": "Kiro",
+     "after": " attivo Kiro Chiro disattivo, eh quindi ho usato leuristiche che che erano proprio di…"
+    },
+    {
+     "t": 4421,
+     "time": "1:13:41",
+     "chapter": "Demo di KiroGraph",
+     "before": "…tua macchina. Quindi, per esempio, ti chiede se lo vuoi fare su ",
+     "match": "Kiro",
+     "after": " e basta, io di solito lo faccio solo su Kiro. Oppure io, per esempio, uso questi, ok?…"
+    },
+    {
+     "t": 5134,
+     "time": "1:25:34",
+     "chapter": "Demo di KiroGraph",
+     "before": "…fa esattamente la stessa cosa alla fine, ok? Però eh la skill in ",
+     "match": "Kiro",
+     "after": " ci sono delle particolari skill che si chiamano eh steering, ok? E crea uno steering che…"
+    },
+    {
+     "t": 5615,
+     "time": "1:33:35",
+     "chapter": "Demo di KiroGraph",
+     "before": "…Vedi la cartella addirittura chiaramente non cancella la punto ",
+     "match": "kiro",
+     "after": " perché la punto Kiro è quella che nell'IDE ti permette di avere eh agenti UX, magari ne…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Cosimo Streppone",
+   "count": 8
+  },
+  {
+   "name": "Marco Foco",
+   "count": 5
+  },
+  {
+   "name": "Carlo Sacchi",
+   "count": 4
+  },
+  {
+   "name": "Francesco Fullone",
+   "count": 3
+  },
+  {
+   "name": "Livio Francisconi",
+   "count": 3
+  },
+  {
+   "name": "Luciano Fiandesio",
+   "count": 3
+  },
+  {
+   "name": "Marco Guardigli",
+   "count": 3
+  },
+  {
+   "name": "Maurizio Siracusa",
+   "count": 3
+  }
+ ],
+ "related": [
+  {
+   "slug": "frontend",
+   "name": "Frontend e JavaScript"
+  },
+  {
+   "slug": "gpu",
+   "name": "GPU e NVIDIA"
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT e OpenAI"
+  },
+  {
+   "slug": "python",
+   "name": "Python"
+  },
+  {
+   "slug": "mcp",
+   "name": "MCP"
+  },
+  {
+   "slug": "claude",
+   "name": "Claude e Anthropic"
+  }
+ ]
+}

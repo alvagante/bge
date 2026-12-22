@@ -1,0 +1,42 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla e apertura"
+- t: 300
+  time: "0:05:00"
+  title: "Wi-Fi pubblico e reti malevole"
+- t: 1050
+  time: "0:17:30"
+  title: "Truffe via SMS e WhatsApp, voice cloning"
+- t: 1710
+  time: "0:28:30"
+  title: "Figli, social e parental control"
+- t: 2725
+  time: "0:45:25"
+  title: "NextDNS, VPN e controllo dei contenuti"
+- t: 3060
+  time: "0:51:00"
+  title: "Phishing, domini ingannevoli e link sospetti"
+- t: 3750
+  time: "1:02:30"
+  title: "Password manager"
+- t: 4260
+  time: "1:11:00"
+  title: "Come costruire una password robusta"
+- t: 4650
+  time: "1:17:30"
+  title: "Tempi di cracking e autenticazione a due fattori"
+- t: 5100
+  time: "1:25:00"
+  title: "Domande dalla chat e scelta della VPN"
+- t: 5500
+  time: "1:31:40"
+  title: "Backup e ransomware"
+- t: 5820
+  time: "1:37:00"
+  title: "Demo: la pagina di login clonata"
+- t: 6090
+  time: "1:41:30"
+  title: "Il video belga e il digital shadow dei figli"
+- t: 6540
+  time: "1:49:00"
+  title: "Saluti finali"

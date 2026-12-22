@@ -1,0 +1,228 @@
+{
+ "name": "Arte generata dall'IA",
+ "area": "Intelligenza artificiale",
+ "dedicated": 4,
+ "others": 2,
+ "episodes": {
+  "3": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 1302,
+     "time": "0:21:42",
+     "chapter": "IA generative, GAN e Transformer",
+     "before": "…a come un umano fa le cose. Ma sono anche quelle usate per i vari ",
+     "match": "Midjourney",
+     "after": " ehm DALL-E e no? generativa? No. Per la parte di analisi sì, per la parte generativa no.…"
+    },
+    {
+     "t": 1697,
+     "time": "0:28:17",
+     "chapter": "MusicLM: come le IA generano musica, immagini e testo",
+     "before": "…Il punto dove c'è il non determinismo, quando genero un'immagine con ",
+     "match": "Midjourney",
+     "after": " piuttosto che con qualunque altro metodo, anche con le vecchie adversarial network…"
+    },
+    {
+     "t": 2634,
+     "time": "0:43:54",
+     "chapter": "L'IA come strumento a supporto delle persone",
+     "before": "…uno strumento che va assieme all'umano, cioè la la stessa cosa di ",
+     "match": "Midjourney",
+     "after": " e di eh Copilot per per programmare e questo tool per i medici per per per le…"
+    },
+    {
+     "t": 3271,
+     "time": "0:54:31",
+     "chapter": "Il futuro dell'IA",
+     "before": "…secondo me, è stato un po' il primo. Sì, forse anche quelli tipo ",
+     "match": "Midjourney",
+     "after": ", che è di qualche mese prima, eh, perché poi sta capitando tutto più o meno in questo…"
+    },
+    {
+     "t": 6668,
+     "time": "1:51:08",
+     "chapter": "Considerazioni finali",
+     "before": "…da un ubriaco. Oh mio Dio. Il famoso Corner Kick che Anche se ",
+     "match": "Stable Diffusion",
+     "after": " e Midjourney adesso usano U-Net, quindi non usano più GAN. Mh mh, sì sì. Scusa, a questo…"
+    }
+   ]
+  },
+  "6": {
+   "dedicated": true,
+   "mentions": 1,
+   "moments": [
+    {
+     "t": 2997,
+     "time": "0:49:57",
+     "chapter": "Un video in 3D, la tecnologia e la creatività",
+     "before": "…sta facendo adesso noi per dire con nel fianco in alto a sinistra ",
+     "match": "immagini generate",
+     "after": " alla cavolo randomicamente da un intelligenza tipo MIT Journey noi che abbiamo le nostre…"
+    }
+   ]
+  },
+  "26": {
+   "dedicated": true,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2941,
+     "time": "0:49:01",
+     "chapter": "MidJourney, AI art e proprietà intellettuale",
+     "before": "…polemica su un gruppo Facebook sul layout in cui ho postato delle ",
+     "match": "immagini generate",
+     "after": " con Maggiore con un pronta a caso ma veramente lettera a caso e l'immagine è uno…"
+    },
+    {
+     "t": 3286,
+     "time": "0:54:46",
+     "chapter": "MidJourney, AI art e proprietà intellettuale",
+     "before": "…versioni e' possibile che in realtà il dato input diventi altre ",
+     "match": "immagini generate",
+     "after": " le intelligenze artificiali quindi a quel punto si diluisce quasi l'input originario…"
+    },
+    {
+     "t": 5078,
+     "time": "1:24:38",
+     "chapter": "MidJourney in diretta e un cenno alle regole europee",
+     "before": "…me se gli dai qualcosa che è simile cioè Vorrei vedere se anche ",
+     "match": "Mid Journey",
+     "after": " a questo gli dai qualcosa di simile a a qualcosa di esistente se si mette a generare…"
+    }
+   ]
+  },
+  "27": {
+   "dedicated": true,
+   "mentions": 1,
+   "moments": [
+    {
+     "t": 803,
+     "time": "0:13:23",
+     "chapter": "Intelligenza artificiale, ChatGPT e immagini generate",
+     "before": "…l'evoluzione nei mesi di questi software le prime erano fatte con ",
+     "match": "stable Diffusion",
+     "after": " e un po' primitive con prompt abbastanza elaborati questa qui fu fatta con Maggiore nei…"
+    }
+   ]
+  },
+  "52": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 1299,
+     "time": "0:21:39",
+     "chapter": "Dati, riconoscimento facciale e immagini",
+     "before": "…immagino che Simone abbia utilizzato da lì Oppure abbia utilizzato ",
+     "match": "stable Diffusion",
+     "after": " i modelli più classici utilizzati da da Bing da Google da Open eii per produrre per…"
+    },
+    {
+     "t": 4754,
+     "time": "1:19:14",
+     "chapter": "Esempi di immagini generate: rampe e disabilità",
+     "before": "…alla domanda di Giacomo Inizialmente era in realtà ho usato farfly e ",
+     "match": "Mid Journey",
+     "after": " Ok Ehm rampe non non non non sapeva farle farfly ok anche Mione A questo punto se vuoi…"
+    },
+    {
+     "t": 5177,
+     "time": "1:26:17",
+     "chapter": "Dataset, prompt, limiti e trasparenza dei modelli",
+     "before": "…è non deve essere in alcun modo un attacco Perché non lo è allora ",
+     "match": "immagini generate",
+     "after": " così sono immagini generate eh in modo errato nel senso è un è un modo poco chiaro per…"
+    },
+    {
+     "t": 5324,
+     "time": "1:28:44",
+     "chapter": "Dataset, prompt, limiti e trasparenza dei modelli",
+     "before": "…hai fatto delle richieste estremamente complesse che un modello come ",
+     "match": "Mid Journey",
+     "after": " non riesce a fare ok si chiamano context praticamente tu devi sapere che tu ogni ogni…"
+    },
+    {
+     "t": 5605,
+     "time": "1:33:25",
+     "chapter": "Dataset, prompt, limiti e trasparenza dei modelli",
+     "before": "…Cioè non so quasi niente di informatica niente però quando è uscito ",
+     "match": "Mid Journey",
+     "after": " per tutti per il pubblico su discord io sono stata una delle Pazze malate che si è messa…"
+    }
+   ]
+  },
+  "57": {
+   "dedicated": true,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4278,
+     "time": "1:11:18",
+     "chapter": "Artisti visuali, AI Act e opinione pubblica",
+     "before": "…legge è iniziato più di 2 anni fa e quando ho iniziato semplicemente ",
+     "match": "Mid Journey",
+     "after": " non esisteva c'è stata un'associazione leir che ha raccolto fondi da parte degli artisti…"
+    },
+    {
+     "t": 5091,
+     "time": "1:24:51",
+     "chapter": "L'AI è utile: si può regolare?",
+     "before": "…modelli fossero pubblici e liberamente attribuibili e tu non pagassi ",
+     "match": "Mid Journey",
+     "after": " non pagassi C GPT non pagassi niente di tutto ciò lì si potrebbe andare nella direzione…"
+    },
+    {
+     "t": 5592,
+     "time": "1:33:12",
+     "chapter": "L'AI è utile: si può regolare?",
+     "before": "…da privati ragazzi che si mettono lì fanno il loro sti per se se ",
+     "match": "stable Diffusion",
+     "after": " se è alimentata con immagini coperte autore Il problema è sempre quello anche se è…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Luca Rodolfi",
+   "count": 3
+  },
+  {
+   "name": "Marco Foco",
+   "count": 3
+  },
+  {
+   "name": "Federico Cito",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "fotografia",
+   "name": "Fotografia"
+  },
+  {
+   "slug": "machine-learning",
+   "name": "Machine learning e reti neurali"
+  },
+  {
+   "slug": "coscienza-ia",
+   "name": "Singolarità e coscienza delle macchine"
+  },
+  {
+   "slug": "disinformazione",
+   "name": "Disinformazione e complotti"
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT e OpenAI"
+  },
+  {
+   "slug": "database",
+   "name": "Database"
+  }
+ ]
+}

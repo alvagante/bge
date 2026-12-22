@@ -1,0 +1,200 @@
+{
+ "name": "Collezionismo",
+ "area": "Storia e cultura geek",
+ "dedicated": 1,
+ "others": 3,
+ "episodes": {
+  "19": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 1127,
+     "time": "0:18:47",
+     "chapter": "C'è un business dietro il retrocomputing?",
+     "before": "…C'è un business dietro fra in tutto il mondo sì non c'è quello dei ",
+     "match": "collezionisti",
+     "after": " se ci pensiamo Cioè ha iniziato a Torino il proprietario di keeway e compagnia bella io…"
+    },
+    {
+     "t": 3315,
+     "time": "0:55:15",
+     "chapter": "Quanto valgono i vecchi computer",
+     "before": "…ignobile è terribile c'è una tastiera e inosabile è meravigliosa e i ",
+     "match": "collezionisti",
+     "after": " la spendono bei soldoni per quelli di euro più o meno Sì esatto ora 64 Vale 50 euro…"
+    },
+    {
+     "t": 3435,
+     "time": "0:57:15",
+     "chapter": "Quanto valgono i vecchi computer",
+     "before": "…conosco A proposito relativo box boxato Il primo è vcx perché poi il ",
+     "match": "collezionismo",
+     "after": " cosa si fonda si fonda sui dettagli No sulla particolarità Quella è la prima versione…"
+    },
+    {
+     "t": 3755,
+     "time": "1:02:35",
+     "chapter": "Il primo RISC di Acorn e la nascita di Retrocampus",
+     "before": "…volume da YouTube Io vado avanti invece una domanda Allora noi fate ",
+     "match": "collezionismo",
+     "after": " di computer dei tempi i computer che usiamo adesso fra qualche decina d'anni sarà…"
+    },
+    {
+     "t": 4690,
+     "time": "1:18:10",
+     "chapter": "La riparabilità dei computer moderni",
+     "before": "…ma di prezzo originale ma a quel punto andiamo nel mercato delle ",
+     "match": "collezionista",
+     "after": " Nel senso che ci sono anche quelli che non riparano te lo riparano le cose ma le tengono…"
+    }
+   ]
+  },
+  "20": {
+   "dedicated": true,
+   "mentions": 62,
+   "moments": [
+    {
+     "t": 111,
+     "time": "0:01:51",
+     "chapter": "Intro e presentazioni",
+     "before": "…il 2003 Però diciamo che ormai sono 23 anni buoni evidentemente sul ",
+     "match": "collezionismo",
+     "after": " videoludico E tutto quello che ci gira attorno Quindi da console computer gadget…"
+    },
+    {
+     "t": 1524,
+     "time": "0:25:24",
+     "chapter": "Perché collezioniamo: nostalgia e ricordi",
+     "before": "…Mi è caro a cuore perché ovviamente la mia è una vita dedicata al ",
+     "match": "collezionismo",
+     "after": " penso a Mauro che parla delle riviste anch'io le mie riviste avevo la stanza che era…"
+    },
+    {
+     "t": 1802,
+     "time": "0:30:02",
+     "chapter": "Perché collezioniamo: nostalgia e ricordi",
+     "before": "…un fenomeno del genere con tutto c'è in qualsiasi cosa del ",
+     "match": "collezionismo",
+     "after": " La truffa perché qua si chiama truffa cioè Ed è pieno di di falsi e pieno di gente che…"
+    },
+    {
+     "t": 2377,
+     "time": "0:39:37",
+     "chapter": "Riviste di oggi e caccia ai pezzi",
+     "before": "…da una caccia e dove abbiamo caccia tra virgolette chiaramente da un ",
+     "match": "collezionista",
+     "after": " che si che ha deciso di dar via tutta una serie dei suoi collezioni abbiamo catturato…"
+    },
+    {
+     "t": 4095,
+     "time": "1:08:15",
+     "chapter": "Collezionare oggi: edizioni limitate",
+     "before": "…e più la gente lo vuole quindi si tocca nel vivo hai capito Tocca il ",
+     "match": "collezionismo",
+     "after": " nel suo punto Il collezionista nel suo punto più debole cioè il fatto di avere un…"
+    },
+    {
+     "t": 4486,
+     "time": "1:14:46",
+     "chapter": "Collezionare oggi: edizioni limitate",
+     "before": "…del di sconto perché stava lì da un po' e quanto adesso il mondo del ",
+     "match": "collezionismo",
+     "after": " dei dei giochi sia incredibilmente esploso e si parla non sempre di questa bolla No…"
+    },
+    {
+     "t": 4896,
+     "time": "1:21:36",
+     "chapter": "Quotazioni dei videogiochi: è una bolla?",
+     "before": "…del Quella è la mia pensione non ve lo nego che ho sentito più ",
+     "match": "collezionisti",
+     "after": " di re mi ritengo lì perché solo la mia pensione scelte di vita io sempre collezionato…"
+    },
+    {
+     "t": 5157,
+     "time": "1:25:57",
+     "chapter": "Quotazioni dei videogiochi: è una bolla?",
+     "before": "…euro per cui sono due ottiche diverse di uno stesso mondo cioè Il ",
+     "match": "collezionista",
+     "after": " c'è l'appassionato c'è Il collezionista appassionato e c'è Il collezionista non voglio…"
+    }
+   ]
+  },
+  "42": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 4240,
+     "time": "1:10:40",
+     "chapter": "Che cos'è il retrocomputing e il collezionismo",
+     "before": "…che che succede ieri è già storia No per altri vuol dire Invece il ",
+     "match": "collezionare",
+     "after": " i vecchi computer quindi qualcosa che riguarda proprio il collezionismo fisico delle…"
+    }
+   ]
+  },
+  "73": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1644,
+     "time": "0:27:24",
+     "chapter": "Primi computer: Commodore, Amiga e PC standard",
+     "before": "…per dire comodo 75 la cassetta del mistero lì lì in C del mondo ",
+     "match": "collezionisti",
+     "after": " son pochi e quindi praticamente dopo da quel punto con l'amico Paolo D'Urso che anzi…"
+    },
+    {
+     "t": 6836,
+     "time": "1:53:56",
+     "chapter": "Libri, fumetti e anime",
+     "before": "…di più in Italia Infatti ci sono c'è un grandissimo mercato del ",
+     "match": "collezionismo",
+     "after": " giapponese che viene in Italia a cercare i modellini di Gundam S praticamente smerciati…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Carlo Santagostino",
+   "count": 3
+  },
+  {
+   "name": "Jurij Gianluca Ricotti",
+   "count": 2
+  },
+  {
+   "name": "Luciano Costarelli",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "olivetti",
+   "name": "Olivetti"
+  },
+  {
+   "slug": "retrocomputing",
+   "name": "Retrocomputing"
+  },
+  {
+   "slug": "spectrum",
+   "name": "ZX Spectrum e Sinclair"
+  },
+  {
+   "slug": "commodore",
+   "name": "Commodore 64"
+  },
+  {
+   "slug": "amiga",
+   "name": "Amiga"
+  },
+  {
+   "slug": "videogiochi",
+   "name": "Videogiochi"
+  }
+ ]
+}

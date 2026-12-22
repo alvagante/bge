@@ -1,0 +1,282 @@
+{
+ "name": "Sostenibilità e clima",
+ "area": "Lavoro e società",
+ "dedicated": 1,
+ "others": 6,
+ "episodes": {
+  "18": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 580,
+     "time": "0:09:40",
+     "chapter": "Wohpe: il romanzo e i suoi lettori",
+     "before": "…Infatti questo libro parla di intelligenza artificiale e di ",
+     "match": "cambiamento climatico",
+     "after": " Quindi se c'è una comunità come quella informatica che inizia a parlare di queste cose…"
+    },
+    {
+     "t": 1802,
+     "time": "0:30:02",
+     "chapter": "IA, lavoro e ottimismo sul futuro",
+     "before": "…delle malattie e anche sì che probabilmente un aiuto contro i ",
+     "match": "cambiamenti climatici",
+     "after": " quindi credo sostanzialmente che l'intelligenza artificiale di e poi tra l'altro non è…"
+    },
+    {
+     "t": 2015,
+     "time": "0:33:35",
+     "chapter": "IA, lavoro e ottimismo sul futuro",
+     "before": "…qualora fosse così è l'estinzione è molto simile al discorso del ",
+     "match": "cambiamento climatico",
+     "after": " Molti dicono il cambiamento che si sta producendo è vero probabilmente che di origine…"
+    },
+    {
+     "t": 6312,
+     "time": "1:45:12",
+     "chapter": "Cinema, lettori, nuovi progetti e appello finale",
+     "before": "…femminile dico qualsiasi cosa si riserverà il futuro la tecnologia i ",
+     "match": "cambiamenti climatici",
+     "after": " di certo viviamo in un momento di transizione piuttosto Radicale e quindi in questo…"
+    },
+    {
+     "t": 6462,
+     "time": "1:47:42",
+     "chapter": "Cinema, lettori, nuovi progetti e appello finale",
+     "before": "…un po' di ottimismo sì che ne abbia bisogno e c'è una cosa sui ",
+     "match": "cambiamenti climatici",
+     "after": " che secondo me è una e quella questa cosa no che si dice gli eventi estremi che se arano…"
+    }
+   ]
+  },
+  "71": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 2235,
+     "time": "0:37:15",
+     "chapter": "Eventi come community, non come revenue",
+     "before": "…sì no ma è molto lodevole anzi nel senso era solo un discorso sulla ",
+     "match": "sostenibilità",
+     "after": " della della cosa ma però ce l'hai ce l'hai raccontata più che bene non era un no ma e ma…"
+    },
+    {
+     "t": 2405,
+     "time": "0:40:05",
+     "chapter": "Eventi come community, non come revenue",
+     "before": "…il mio è è un preciso progetto sociale che in cerca di una sua ",
+     "match": "sostenibilità",
+     "after": " è un esperimento eh Occhio Sì sì sì No ma anzi complimenti perché cioè fare tutto questo…"
+    },
+    {
+     "t": 3594,
+     "time": "0:59:54",
+     "chapter": "NoSlide Conf, dissing e Platform Engineering Conf",
+     "before": "…che ci sarà prossimamente sarà era quella ovviamente della ehm della ",
+     "match": "sostenibilità",
+     "after": " ambientale Nel senso che le conseguenze che di molte di del molto lavoro che noi…"
+    },
+    {
+     "t": 3786,
+     "time": "1:03:06",
+     "chapter": "L'European Accessibility Act del 28 giugno",
+     "before": "…Certo certo certo ok E quindi prima ancora che il discorso la ",
+     "match": "sostenibilità",
+     "after": " ambientale perché è ovvio che noi finché non siamo obbligati le cose non le facciamo una…"
+    }
+   ]
+  },
+  "100": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4200,
+     "time": "1:10:00",
+     "chapter": "Il clima passato in sordina",
+     "before": "…caffè. E eh è è strabigliante sta cosa, è sconveniente, eh invece il ",
+     "match": "riscaldamento globale",
+     "after": " e il cambio climatico che è passato un po' in sordina da da seguito degli eventi della…"
+    }
+   ]
+  },
+  "101": {
+   "dedicated": true,
+   "mentions": 23,
+   "moments": [
+    {
+     "t": 114,
+     "time": "0:01:54",
+     "chapter": "Intro: Green IT con Francesco Fullone e Alessandro Vozza",
+     "before": "…più delleapparenze fittizie e quindi puntata 101 brigata Gicch estti ",
+     "match": "Green IT",
+     "after": " con la mia ipocrisia di base, per cui per generare la sigla introduttiva avrò impiegato…"
+    },
+    {
+     "t": 767,
+     "time": "0:12:47",
+     "chapter": "Smaltimento, RAEE e terre rare",
+     "before": "…vedendo delle brutte cose comunità europea dal punto di vista della ",
+     "match": "sostenibilità",
+     "after": ", quindi vedremo cosa succederà nei prossimi mesi. C non so, c'è un gruppo abbastanza…"
+    },
+    {
+     "t": 1367,
+     "time": "0:22:47",
+     "chapter": "Sostenibilità nelle community e alle conferenze",
+     "before": "…Il il calo in America è dovuto al fatto che se tu metti parola ",
+     "match": "sostenibilità",
+     "after": " da qualche parte rischi di prenderti multoni in giro. Quindi c'è c'è una reale paura a…"
+    },
+    {
+     "t": 1556,
+     "time": "0:25:56",
+     "chapter": "Fra 50 anni: scenari climatici",
+     "before": "…che fanno in modo che l'accelerazione dell'effetto sera sia e del ",
+     "match": "riscaldamento globale",
+     "after": " sia eh in avanzamento. Il rischio non forse fra 100 anni, non forse fra 200, non forse…"
+    },
+    {
+     "t": 1775,
+     "time": "0:29:35",
+     "chapter": "Fra 50 anni: scenari climatici",
+     "before": "…più caldo, vabbè, ma non è tanto male.\" E e poi il problema è che il ",
+     "match": "cambiamento climatico",
+     "after": " non eh ti ti prende in base alla tua condizione economica. I poveri sono affetti dal…"
+    },
+    {
+     "t": 2087,
+     "time": "0:34:47",
+     "chapter": "Cina, Europa e ipocrisia",
+     "before": "…ai siamo salvati con eh non possiamo cambiare la teron dinamica per ",
+     "match": "riscaldamento globale",
+     "after": " è fondamentalmente un problema ti dinamico, quindi eh sì, eh cioè si aumenta l'entropia…"
+    },
+    {
+     "t": 3344,
+     "time": "0:55:44",
+     "chapter": "Sostenibilità e PIL",
+     "before": "…riduciamo tutto. Ragionare in un'ottica di miglioramento della ",
+     "match": "sostenibilità",
+     "after": " significa anche ragionare in un'ottica di miglioramento della qualità della vita per…"
+    },
+    {
+     "t": 3641,
+     "time": "1:00:41",
+     "chapter": "Popolazione e i tre pilastri della sostenibilità",
+     "before": "…più distribuito possibile senza senza distruggere. Diciamo che la ",
+     "match": "sostenibilità",
+     "after": " si basa su tre pilastri. Un pilastro è il pianeta e un pilastro sono le persone, ma il…"
+    }
+   ]
+  },
+  "111": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 304,
+     "time": "0:05:04",
+     "chapter": "Sigla e presentazione degli ospiti",
+     "before": "…bene su YouTube. Ehm, sono Valeria e io mi occupo principalmente di ",
+     "match": "sostenibilità",
+     "after": " digitale e questo vuol dire un sacco di cose, poi magari ne parleremo più tardi. E però…"
+    },
+    {
+     "t": 6758,
+     "time": "1:52:38",
+     "chapter": "Claudio, green prompting e simulazioni",
+     "before": "…bizzarra, ma mi ha incuriosito, soprattutto applicati in ambito ",
+     "match": "sostenibilità",
+     "after": ", gli agent based come simulazione avanzata di scenari e mi sono ritrovata a collaborare…"
+    }
+   ]
+  },
+  "116": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 443,
+     "time": "0:07:23",
+     "chapter": "Evoluzione del lavoro IT: l'AI in azienda e debito tecnico",
+     "before": "…lavoro che ho fatto abbiamo calcolato, c'entrava con la parte di ",
+     "match": "sostenibilità",
+     "after": " digitale, però poi abbiamo iniziato a cercare i numeri oltre quell'aspetto e abbiamo…"
+    },
+    {
+     "t": 5897,
+     "time": "1:38:17",
+     "chapter": "Inferenza locale: hardware, architetture e consulenza",
+     "before": "…come consulente sono shiftati lentamente da tutta la parte di ",
+     "match": "sostenibilità",
+     "after": " digitale a tutta la parte di trasformazione per l'utilizzo delle AI. Ma perché? Perché i…"
+    }
+   ]
+  },
+  "128": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 4080,
+     "time": "1:08:00",
+     "chapter": "Sostenibilità, profitto e genio della lampada",
+     "before": "…aggiungere un'informazione a questo concetto e lavorando mondo della ",
+     "match": "sostenibilità",
+     "after": ", una cosa di cui sono diventato particolarmente conscio è che il concetto di \"Noi…"
+    },
+    {
+     "t": 7279,
+     "time": "2:01:19",
+     "chapter": "Entusiasmo, etica e responsabilità",
+     "before": "…Oppure, oppure, e ricordo che nonostante, perché si parlava anche di ",
+     "match": "sostenibilità",
+     "after": ", Francesco, nonostante ehm continuiamo ad andare in una certa direzione, ma in…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Francesco Fullone",
+   "count": 3
+  },
+  {
+   "name": "Andrea Saltarello",
+   "count": 2
+  },
+  {
+   "name": "Marco Guardigli",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "accessibilita",
+   "name": "Accessibilità e disabilità"
+  },
+  {
+   "slug": "bias-ia",
+   "name": "Bias e limiti delle IA"
+  },
+  {
+   "slug": "llm",
+   "name": "Modelli linguistici (LLM)"
+  },
+  {
+   "slug": "machine-learning",
+   "name": "Machine learning e reti neurali"
+  },
+  {
+   "slug": "community-eventi",
+   "name": "Community e conferenze"
+  },
+  {
+   "slug": "social-network",
+   "name": "Social network"
+  }
+ ]
+}

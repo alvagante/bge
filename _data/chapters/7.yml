@@ -1,0 +1,39 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazioni"
+- t: 215
+  time: "0:03:35"
+  title: "Il Site Reliability Engineer: figura e definizione"
+- t: 934
+  time: "0:15:34"
+  title: "Esistono ancora sistemi da gestire?"
+- t: 1212
+  time: "0:20:12"
+  title: "Le competenze oggi richieste lato operations"
+- t: 1819
+  time: "0:30:19"
+  title: "Selezione e ricerca di personale IT"
+- t: 2544
+  time: "0:42:24"
+  title: "SRE: niente di nuovo sotto il sole?"
+- t: 2998
+  time: "0:49:58"
+  title: "L'ineffabile e controverso \"DevOps Engineer\""
+- t: 3188
+  time: "0:53:08"
+  title: "Sicurezza: meglio pervasiva e non invasiva"
+- t: 3935
+  time: "1:05:35"
+  title: "Hai bisogno di Kubernetes senza i numeri di Google?"
+- t: 4935
+  time: "1:22:15"
+  title: "Cloud provider, servizi gestiti e vendor lock-in"
+- t: 5195
+  time: "1:26:35"
+  title: "Cloud, costi e ritorno on premise"
+- t: 5910
+  time: "1:38:30"
+  title: "Infrastrutture e sistemi fra 10 anni"
+- t: 6590
+  time: "1:49:50"
+  title: "Saluti"

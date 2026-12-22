@@ -1,0 +1,2298 @@
+{
+ "name": "Open source",
+ "area": "Software",
+ "dedicated": 2,
+ "others": 55,
+ "episodes": {
+  "2": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 788,
+     "time": "0:13:08",
+     "chapter": "CDC Kafka per l'offload dal mainframe",
+     "before": "…nomi che girano sono tra i più blasonati Poi dopo ci sono ci sono ",
+     "match": "Open Source",
+     "after": " come è solo Open Source non si tratta così no però sai nella panoramica che lui dice…"
+    },
+    {
+     "t": 910,
+     "time": "0:15:10",
+     "chapter": "CDC Kafka per l'offload dal mainframe",
+     "before": "…te perché pur avendo il codice cerchiamo di capire perché non è che ",
+     "match": "Open Source",
+     "after": " come che c'ha una qualità che in genere ormai è ottima no Quindi perché viene pubblicato…"
+    },
+    {
+     "t": 3662,
+     "time": "1:01:02",
+     "chapter": "Public cloud e SaaS in ambito bancario",
+     "before": "…practis che loro hanno utilizzato delle tecnologie degli stecco ",
+     "match": "Open Source",
+     "after": " gli posso retrofittare all'interno della del mio orticello e a quel punto il la…"
+    }
+   ]
+  },
+  "5": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 680,
+     "time": "0:11:20",
+     "chapter": "Il valore del DevSecOps in azienda",
+     "before": "…Sicuramente è una cosa ottima sicuramente viene per tanti progetti ",
+     "match": "Open Source",
+     "after": " da cui Insomma un pochino partecipo esiste però questo funziona nelle aziende laddove…"
+    },
+    {
+     "t": 1710,
+     "time": "0:28:30",
+     "chapter": "Dopo il disastro log4j: dipendenze e SBOM",
+     "before": "…clienti o come sviluppatori usiamo un pletor di librerie di natura ",
+     "match": "Open Source",
+     "after": " no spesso che vi sorgenti che ci mettiamo un Mirror interno qualche cosa la scriviamo…"
+    },
+    {
+     "t": 2090,
+     "time": "0:34:50",
+     "chapter": "Dopo il disastro log4j: dipendenze e SBOM",
+     "before": "…un back porto di una pezza che è una cosa che fanno molti vendono ",
+     "match": "Open Source",
+     "after": " lo fanno bene perché ci hanno degli ingegneri specificatamente per queste cose che hanno…"
+    },
+    {
+     "t": 2870,
+     "time": "0:47:50",
+     "chapter": "Fuzzing, resilienza e sicurezza nei contratti",
+     "before": "…so se gli altri avevano avuto esperienze di quel tipo lì nell'ambito ",
+     "match": "Open Source",
+     "after": " Questa cosa è molto diffusa che stanno sempre più introducendo anche in ambiti di…"
+    }
+   ]
+  },
+  "8": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 303,
+     "time": "0:05:03",
+     "chapter": "Intro: la demo Elevated in 4 KB e le presentazioni",
+     "before": "…livello ehm il mio lavoro è essenzialmente su per il 90% diciamo su ",
+     "match": "Open Source",
+     "after": " da 3 anni sono Apache PMC member per quanto riguarda Jackrabbit Oak che è un progetto…"
+    },
+    {
+     "t": 537,
+     "time": "0:08:57",
+     "chapter": "Cosa si intende per architettura del software",
+     "before": "…ehm, però Dipende forse dagli ambiti. Il secondo me l' l' ",
+     "match": "open source",
+     "after": " ha aiutato tanto in questo. Ehm Sì, sì. Mentre prima c'erano questi dello sviluppo…"
+    },
+    {
+     "t": 860,
+     "time": "0:14:20",
+     "chapter": "L'architettura è un costrutto sociale",
+     "before": "…maniche e farli funzionare in in qualche modo. Eh Come dicevo, con l'",
+     "match": "open source",
+     "after": " questo è è cambiato e le architetture, almeno quelle eh in cui mi sono trovato a…"
+    },
+    {
+     "t": 2968,
+     "time": "0:49:28",
+     "chapter": "Evoluzione delle architetture software",
+     "before": "…chi nessuno riscrive un un connection pool anche perché grazie all'",
+     "match": "open source",
+     "after": " ehm, quello che ho visto poi personalmente c'è c'era ehm, questa tendenza di creare…"
+    },
+    {
+     "t": 3679,
+     "time": "1:01:19",
+     "chapter": "Java, JVM e linguaggi di scripting",
+     "before": "…voleva farci girare Java. Linux era sta cosa pirata, oh mio Dio, ",
+     "match": "open source",
+     "after": ", ma che è? No, non lo vogliamo. E allora il nostro software girava dappertutto. Quindi…"
+    }
+   ]
+  },
+  "12": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 1543,
+     "time": "0:25:43",
+     "chapter": "Reverse engineering e legalità",
+     "before": "…in genere Sul Protocollo smb di Microsoft per fare una alternativa ",
+     "match": "Open Source",
+     "after": " quindi effettivamente di casi Ce ne sono anche abbastanza sostanziali il tfs per esempio…"
+    },
+    {
+     "t": 2207,
+     "time": "0:36:47",
+     "chapter": ".NET, Java, decompilatori e offuscamento",
+     "before": "…no anche perché stavo pensando forse un po' è quella diffusione dell'",
+     "match": "open Source",
+     "after": " c'è anche forse meno necessità di fare Risa assembly del compilati perché poi molto per…"
+    },
+    {
+     "t": 2298,
+     "time": "0:38:18",
+     "chapter": ".NET, Java, decompilatori e offuscamento",
+     "before": "…una un picco sui dei compilatori Quando prima dell'esplosione dell'",
+     "match": "open Source",
+     "after": " quando c'erano librerie che magari erano proprietarie a me è capitato più volte di voler…"
+    },
+    {
+     "t": 3664,
+     "time": "1:01:04",
+     "chapter": "Strumenti: IDA, Ghidra e i packer",
+     "before": "…affidarci delle nsa diciamo così ma credo che sia addirittura ",
+     "match": "Open Source",
+     "after": " sì io Mi sono meravigliato che proprio l'n6 avesse scritto e pubblicato un software di…"
+    }
+   ]
+  },
+  "13": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 708,
+     "time": "0:11:48",
+     "chapter": "Le due figure del DBA",
+     "before": "…Sembrava quasi in crisi però poi diciamo vivendor E anche la ",
+     "match": "Open Source",
+     "after": " ha reagito a questa come dire offensiva dando sequel e ha cominciato incamerare anche il…"
+    },
+    {
+     "t": 915,
+     "time": "0:15:15",
+     "chapter": "Le due figure del DBA",
+     "before": "…posti per esempio va veramente tanto Un po' per il fatto che sia ",
+     "match": "Open Source",
+     "after": " e quindi sapete aziende solo per risorse ci si buttano e cercano di usare il più…"
+    },
+    {
+     "t": 3554,
+     "time": "0:59:14",
+     "chapter": "Backup, e quando Kubernetes non è la risposta",
+     "before": "…per postgress siamo a pgrmann quindi ci sono tutti come dire liberio ",
+     "match": "Open Source",
+     "after": " che ricadono gli strumenti che ora connetti a disposizione purtroppo poi deve essere…"
+    },
+    {
+     "t": 3969,
+     "time": "1:06:09",
+     "chapter": "Backup, e quando Kubernetes non è la risposta",
+     "before": "…tutti esperienza che quando Tenti di integrare tanti strumenti ",
+     "match": "Open Source",
+     "after": " che fanno cose diverse fra di loro è abbastanza un bagno di sangue riuscire a farlo…"
+    },
+    {
+     "t": 5403,
+     "time": "1:30:03",
+     "chapter": "Sul futuro dei database",
+     "before": "…diciamo voglio dire una serie di compagnie che si stanno utilizzando ",
+     "match": "Open Source",
+     "after": " poi proporre le loro prodotti le loro versioni delle loro come dire prodotti…"
+    }
+   ]
+  },
+  "14": {
+   "dedicated": false,
+   "mentions": 34,
+   "moments": [
+    {
+     "t": 135,
+     "time": "0:02:15",
+     "chapter": "Intro e presentazioni",
+     "before": "…community parlare con gli sviluppatori in ambito multitas facciamo ",
+     "match": "Open Source",
+     "after": " su cose su cui per te Esatto Tra l'altro avversità Ghostbusters un po' l'attrazione…"
+    },
+    {
+     "t": 716,
+     "time": "0:11:56",
+     "chapter": "Platform engineering, DevOps e Open Source",
+     "before": "…SAS per il proprio Engineering ma non vedo ancora un qualcosa ",
+     "match": "Open Source",
+     "after": " che possa cambiare diciamo le sorti del proprio ingegneri non so se Dario Ho appena…"
+    },
+    {
+     "t": 895,
+     "time": "0:14:55",
+     "chapter": "Platform engineering, DevOps e Open Source",
+     "before": "…è notevole anche vari stand e sono notevoli di fatto sono tutte ",
+     "match": "Open Source",
+     "after": " ma credo che dietro c'è sempre un'azienda magari L'azienda che fa solo quel prodotto ed…"
+    },
+    {
+     "t": 992,
+     "time": "0:16:32",
+     "chapter": "Platform engineering, DevOps e Open Source",
+     "before": "…fa Service Smash per esempio no e vendiamo supporto per un prodotto ",
+     "match": "Open Source",
+     "after": " che anche istio e vendiamo un prodotto che si installa sopra a istio quindi noi…"
+    },
+    {
+     "t": 1611,
+     "time": "0:26:51",
+     "chapter": "Breve storia di Kubernetes e l'Orchestrators war",
+     "before": "…c'è non c'è miglioramento in realtà no perché comunque parliamo di ",
+     "match": "Open Source",
+     "after": " non c'è un interesse commerciale quindi semplicemente il mercato ha parlato abbiamo…"
+    },
+    {
+     "t": 4651,
+     "time": "1:17:31",
+     "chapter": "Storage e database su Kubernetes",
+     "before": "…nel senso che comunque alla fine storage più importante a livello ",
+     "match": "Open Source",
+     "after": " minajò mio che però comunque alla fine mio va utilizzato non dico con parsimonia però…"
+    },
+    {
+     "t": 4842,
+     "time": "1:20:42",
+     "chapter": "Storage e database su Kubernetes",
+     "before": "…dieci anni di sviluppo quindi non è che sia nato ieri e un progetto ",
+     "match": "Open Source",
+     "after": " un progetto senseif se dovessi cominciare a fare un premis oggi penso che mi butterei su…"
+    }
+   ]
+  },
+  "17": {
+   "dedicated": true,
+   "mentions": 16,
+   "moments": [
+    {
+     "t": 13,
+     "time": "0:00:13",
+     "chapter": "Intro e presentazioni",
+     "before": "…e raucarazzini parleremo di formazione e divulgazione in ambiti ",
+     "match": "Open Source",
+     "after": " per cui A riguardo vi chiedo brevemente una vostra introduzione cosa avete fatto Cosa…"
+    },
+    {
+     "t": 238,
+     "time": "0:03:58",
+     "chapter": "Intro e presentazioni",
+     "before": "…nel 2008 più o meno nel 2008 fondato un blog che parla di di ",
+     "match": "Open Source",
+     "after": " ed allora faccio Cos'è che è quello si vede male perché C'è l'effetto cosa però parlando…"
+    },
+    {
+     "t": 951,
+     "time": "0:15:51",
+     "chapter": "Fare l'istruttore: bellezza e fatica",
+     "before": "…col col confronto perché da soli non andiamo da nessuna parte e solo ",
+     "match": "Open Source",
+     "after": " i segni e solo grazie al confronto e in aula c'è quel confronto lì che è meraviglioso…"
+    },
+    {
+     "t": 4737,
+     "time": "1:18:57",
+     "chapter": "L'impatto dell'open source sulla divulgazione",
+     "before": "…fatto andare su una marcia in più la divulgazione A mio avviso è l'",
+     "match": "open Source",
+     "after": " Cioè non c'è stato Nulla di così potente come lo penso urce Cioè non c'è in alcun modo…"
+    },
+    {
+     "t": 5083,
+     "time": "1:24:43",
+     "chapter": "Le motivazioni di chi fa divulgazione",
+     "before": "…questo è uno dei motivi che spinge tante persone soprattutto nell' ",
+     "match": "Open Source",
+     "after": " lo penso se tu puoi essere qualcuno o una celebrità per un piccolo gruppo di persone è…"
+    },
+    {
+     "t": 5963,
+     "time": "1:39:23",
+     "chapter": "OpenSkills e la Brigata dei Geek Estinti",
+     "before": "…l'altro per passare poi alle alle BBS possa arrivare a internet ",
+     "match": "Open Source",
+     "after": " Linux E tutto quello che c'è stato in mezzo sono dei bei passaggi che che è importante…"
+    }
+   ]
+  },
+  "18": {
+   "dedicated": false,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 214,
+     "time": "0:03:34",
+     "chapter": "Intro e presentazioni",
+     "before": "…Diciamo in questa modalità programmando Specialmente in zero alla ",
+     "match": "Open Source",
+     "after": " ho fatto pure qualche azienda però la mia attività massima è stata quella attorno…"
+    },
+    {
+     "t": 3485,
+     "time": "0:58:05",
+     "chapter": "Sud Italia, modelli LLM e libri scolastici",
+     "before": "…immagini ha fatto quello che ancora i grandi modelli del linguaggio ",
+     "match": "Open Source",
+     "after": " non sono riusciti a fare e quando ero ben zords Facciamo un passo indietro Che significa…"
+    },
+    {
+     "t": 3710,
+     "time": "1:01:50",
+     "chapter": "I modelli di business open source",
+     "before": "…sono scelti quando studiati però Salvatore questo Cioè anche modello ",
+     "match": "Open Source",
+     "after": " era una cosa 20 anni fa dove si pensava un po' in questa maniera dicendo ci sono troppi…"
+    }
+   ]
+  },
+  "22": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 831,
+     "time": "0:13:51",
+     "chapter": "Il talk di Martino: i costi di Kubernetes",
+     "before": "…Come controllare i costi di coubernets con Open cost è un progetto ",
+     "match": "Open Source",
+     "after": " In verità poi l'ho presa larga e ho voluto più parlare di Come modellare i costi di un…"
+    },
+    {
+     "t": 2897,
+     "time": "0:48:17",
+     "chapter": "I talk preferiti: Postgres su Kubernetes",
+     "before": "…fatto vedere una loro modalità comunque cambiano anche un progetto ",
+     "match": "Open Source",
+     "after": " per diciamo la gestione di post quindi database relazionale per eccellenza Open Source…"
+    },
+    {
+     "t": 3063,
+     "time": "0:51:03",
+     "chapter": "I talk preferiti: Postgres su Kubernetes",
+     "before": "…sembrano sempre morti sepolti e invece dopo 20 anni 30 anni da qui ",
+     "match": "Open Source",
+     "after": " perché quelli non sono risorse Non ne parliamo come età però sono sempre lì e quindi e…"
+    },
+    {
+     "t": 4362,
+     "time": "1:12:42",
+     "chapter": "Talk su gender gap, community, operator, SBOM e telemetria",
+     "before": "…sono log metriche e tracing e quindi strumenti che ",
+     "match": "Open Source",
+     "after": " integrati che permettano di avere questi tipi di informazioni in modo e condiviso e che…"
+    }
+   ]
+  },
+  "23": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 3288,
+     "time": "0:54:48",
+     "chapter": "Sorgenti di Red Hat e licenze open source",
+     "before": "…li rinominano si capisce più chi è cosa Ma sotto c'è sempre roba ",
+     "match": "Open Source",
+     "after": " Ma tutto sto le sue codice di arrivato lo rende disponibile in qualche modo come che…"
+    },
+    {
+     "t": 3443,
+     "time": "0:57:23",
+     "chapter": "Sorgenti di Red Hat e licenze open source",
+     "before": "…costantemente gli interessi a un certo punto saperlo però penso che ",
+     "match": "Open Source",
+     "after": " X Quindi avrai quello MT avrei quello cpl2 è aperto il GPL 3 più tutte le loro…"
+    },
+    {
+     "t": 3676,
+     "time": "1:01:16",
+     "chapter": "Sorgenti di Red Hat e licenze open source",
+     "before": "…leggo da una vita con la pagina però dico teoria qualsiasi prodotto ",
+     "match": "Open Source",
+     "after": " sotto licenza afferro che usa helabs dovrebbe condizionare e comportare dai lascio di…"
+    },
+    {
+     "t": 4673,
+     "time": "1:17:53",
+     "chapter": "ARM nel cloud",
+     "before": "…interessante noi noi ex più o meno ex-net mondo look mondo ",
+     "match": "Open Source",
+     "after": " voglio dire arm per me cioè tamax86 nel mio quotidiano è come passare da Intel MB Cioè…"
+    },
+    {
+     "t": 4958,
+     "time": "1:22:38",
+     "chapter": "ARM nel cloud",
+     "before": "…di Apache o di Messi quello di mercatino dei classici progetti ",
+     "match": "Open Source",
+     "after": " che trovi in giro perché facevamo andare a capire a Paci e messiquel su pirisk sull'Alfa…"
+    },
+    {
+     "t": 5209,
+     "time": "1:26:49",
+     "chapter": "Dal Summit: networking e Leapp",
+     "before": "…non tanto del tu stesso che sono per sorse ma di serbiatto e ",
+     "match": "Open Source",
+     "after": " non so la licenza al volo ma è Open Source su guitar trovate sorgenti e quant'altro È…"
+    }
+   ]
+  },
+  "25": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 931,
+     "time": "0:15:31",
+     "chapter": "Terraform, CloudFormation e uno strumento per ogni scopo",
+     "before": "…per X motivi diversi e non vanno utilizzare quello che è disponibile ",
+     "match": "Open Source",
+     "after": " o altri prodotti L'importante però è il mindset come lo utilizzo il tool quindi a me sta…"
+    },
+    {
+     "t": 3344,
+     "time": "0:55:44",
+     "chapter": "Terraform Enterprise, segreti, state, provider e costi",
+     "before": "…quindi non è un problema altrimenti ti fai la pipeline con il modulo ",
+     "match": "Open Source",
+     "after": " quindi Lino tu che hai pratici Pratichi anche usi Teramo Open Source Com'è il tuo setup…"
+    },
+    {
+     "t": 3978,
+     "time": "1:06:18",
+     "chapter": "System Initiative e Promise Theory",
+     "before": "…suo principio che vuole introdurre con il software che tra l'altro è ",
+     "match": "Open Source",
+     "after": " è il modello di la logica di Infostrada tu non Definisci più il codice che definisce lo…"
+    },
+    {
+     "t": 7627,
+     "time": "2:07:07",
+     "chapter": "La scelta di Red Hat sui sorgenti",
+     "before": "…frega niente di questa discussione per loro è solo un attacco lo ",
+     "match": "Open Source",
+     "after": " quindi lato business non cambia nulla lato pubblicità ci sarà sempre la parte che chi…"
+    },
+    {
+     "t": 7769,
+     "time": "2:09:29",
+     "chapter": "Saluti",
+     "before": "…su redtte le scelte che hanno fatto sulla distribuzione del codice ",
+     "match": "Open Source",
+     "after": " non più così Open o forse sempre Open ma non così accessibile Io direi che per stasera…"
+    }
+   ]
+  },
+  "27": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1043,
+     "time": "0:17:23",
+     "chapter": "FOSDEM, Puppet, grafica 3D, Operations e DevOps",
+     "before": "…nel frattempo questo sistema è stato rilasciato è un prodotto ",
+     "match": "Open Source",
+     "after": " come stai evolvendo comunque una puntata la che faremo che abbiamo fatto anche in altre…"
+    },
+    {
+     "t": 2634,
+     "time": "0:43:54",
+     "chapter": "Dalla fotografia al retrocomputing e agli speciali",
+     "before": "…informazioni questa puntata era sulla formazione la divulgazione ",
+     "match": "Open Source",
+     "after": " ma in realtà legata in generale al mondo it e quindi abbiamo messo insieme persone che…"
+    },
+    {
+     "t": 2738,
+     "time": "0:45:38",
+     "chapter": "Dalla fotografia al retrocomputing e agli speciali",
+     "before": "…impatto al mondo perché redis lo usano tutti rally sei un software ",
+     "match": "open source",
+     "after": " sviluppato inizialmente da Salvatore San Filippo che adesso non sviluppa più quindi in…"
+    }
+   ]
+  },
+  "31": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 1811,
+     "time": "0:30:11",
+     "chapter": "AmigaOS 3, riconciliazione e open source",
+     "before": "…Si può si deve si può è difficile io vorrei fare una R un un ramo ",
+     "match": "Open Source",
+     "after": " di di Amiga Us vorrei rendere gratuito come hanno detto gli sviluppatori che hanno…"
+    },
+    {
+     "t": 3677,
+     "time": "1:01:17",
+     "chapter": "Amiga Forever: emulazione e preservazione",
+     "before": "…così Severi ci sono delle limitazioni anche altre là anche sull'",
+     "match": "open source",
+     "after": " e quindi ci sarebbero tante cose che si vorrebbero fare con più risorse finora c'è stata…"
+    }
+   ]
+  },
+  "32": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 8541,
+     "time": "2:22:21",
+     "chapter": "Infrastruttura, SBOM e supply chain",
+     "before": "…ne sono 3 milioni no no no aspetta tofu Hai presente l'alternativa ",
+     "match": "Open Source",
+     "after": " vera Open Source di te Ah sì sì sì quella che è uscita adesso è vero è vero è vero a me…"
+    },
+    {
+     "t": 9252,
+     "time": "2:34:12",
+     "chapter": "Test, ambienti e infrastructure as code",
+     "before": "…è un progetto che è pubblico nel senso che non è un progetto ",
+     "match": "Open Source",
+     "after": " Ma è un progetto pubblico s s no no ero sul repositor adesso no sul Nvidia Omniverse is…"
+    },
+    {
+     "t": 11031,
+     "time": "3:03:51",
+     "chapter": "Consigli finali e saluti",
+     "before": "…aiutato e quindi se dovessi dare un consiglio così a caso direi ",
+     "match": "Open Source",
+     "after": " e 20 dal vittimo Condivido pienamente per me non esiste programmazione che non sia Open…"
+    }
+   ]
+  },
+  "34": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 194,
+     "time": "0:03:14",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…particolare lavoro nella divisione di di alfresco che è un software ",
+     "match": "open source",
+     "after": " anche abbastanza conosciuto e mi occupo principalmente di mantenere i deployment tools…"
+    },
+    {
+     "t": 996,
+     "time": "0:16:36",
+     "chapter": "Operator, over-engineering e quickstart",
+     "before": "…dal mio personale punto di vista Insomma Noi lavoriamo con con ",
+     "match": "Open Source",
+     "after": " abbiamo come dicio nel Talk milioni download nella nostra docker image Insomma un minimo…"
+    },
+    {
+     "t": 5144,
+     "time": "1:25:44",
+     "chapter": "La sicurezza nel lavoro di tutti i giorni",
+     "before": "…in al fresco tutta la parte di analisi statica e delle dipendenze ",
+     "match": "Open Source",
+     "after": " viene già fatta da da tanti anni con usando un software che si chiama veracode che è uno…"
+    },
+    {
+     "t": 5858,
+     "time": "1:37:38",
+     "chapter": "RabbitMQ: team, business e aggiornamenti",
+     "before": "…o sì c'è un'offerta che si chiama tanzu rabit mq che il software ",
+     "match": "open source",
+     "after": " è sempre quello cioè non non cambia quello che dà sono alcuni plugin che permettono…"
+    }
+   ]
+  },
+  "37": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1870,
+     "time": "0:31:10",
+     "chapter": "Infrastructure as Code e test in locale",
+     "before": "…è così con cdk puoi usare per esempio local Stack che è un progetto ",
+     "match": "Open Source",
+     "after": " di atlan Eh che usa sotto un altro tool che si chiama moto che però sono tutte Vabbè by…"
+    },
+    {
+     "t": 4174,
+     "time": "1:09:34",
+     "chapter": "Monorepo, stato e limiti di scala",
+     "before": "…loro e A questo proposito vi domando ci sono un po' di progetti ",
+     "match": "Open Source",
+     "after": " che vi fanno fare che fanno come dire function as a service a casa tua tra virgolette no…"
+    },
+    {
+     "t": 5189,
+     "time": "1:26:29",
+     "chapter": "Pro e contro, ambienti e monitoraggio",
+     "before": "…me si applica tanto perché per esempio ci sono una serie di di Stack ",
+     "match": "Open Source",
+     "after": " che tu puoi usare per inserire nella tua architettura in automatico tutto quello che è…"
+    }
+   ]
+  },
+  "40": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 2726,
+     "time": "0:45:26",
+     "chapter": "Intelligenza artificiale, WormGPT e rischi",
+     "before": "…dell'intelligenza artificiale che per me nel momento in cui resa ",
+     "match": "Open Source",
+     "after": " Io sono sempre a favore Open Source però sono le gabbie sono già aperte nel senso nel…"
+    },
+    {
+     "t": 3301,
+     "time": "0:55:01",
+     "chapter": "Intelligenza artificiale, WormGPT e rischi",
+     "before": "…modello che utilizza che non è chat GPT né gpt3 o GPT 4 è un GPT J ",
+     "match": "open source",
+     "after": " anche Perché senò altrimenti non avrebbe potuto funzionare no E però ovviamente…"
+    },
+    {
+     "t": 4879,
+     "time": "1:21:19",
+     "chapter": "Firewall, vendor e competenze",
+     "before": "…lontano Ma qualche passo avanti rispetto a snort ce l'abbiamo anche ",
+     "match": "Open Source",
+     "after": " proio parlando di strumenti che a me piacciono tanto anche se Gianluca lì a bor No no…"
+    }
+   ]
+  },
+  "41": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 200,
+     "time": "0:03:20",
+     "chapter": "Intro e presentazioni degli ospiti",
+     "before": "…che è una community di sviluppatori e sviluppatrici che fa progetti ",
+     "match": "Open Source",
+     "after": " e tra e siamo anche organizzatori di eventi eh tra i quali l'open Source day a Firenze…"
+    },
+    {
+     "t": 1030,
+     "time": "0:17:10",
+     "chapter": "Non solo eventi: il valore di vedersi dal vivo",
+     "before": "…precedentemente avevamo fatto amicizia parlando facendo Eh robe ",
+     "match": "Open Source",
+     "after": " poi a Idi ho avuto la possibilità di conoscerlo di persona perché eravamo entrambi…"
+    },
+    {
+     "t": 2037,
+     "time": "0:33:57",
+     "chapter": "Lurker, obiettivi e cosa definisce una community",
+     "before": "…avere un posto dove potersi confrontare e che ruota attorno a l'",
+     "match": "open Source",
+     "after": " a View piuttosto che non so i pug per esempio no aorna PHP e poi si sono aperti in altre…"
+    },
+    {
+     "t": 2928,
+     "time": "0:48:48",
+     "chapter": "Community sane: lurker, troll e codice di condotta",
+     "before": "…che abbiamo chiuso quindi è chiuso de dei contributor del libro ",
+     "match": "Open Source",
+     "after": " eh lì c'è questa chat dove parliamo del lib P sce perché sia io che Michela facciamo…"
+    },
+    {
+     "t": 5803,
+     "time": "1:36:43",
+     "chapter": "Una slide del passato e la società che cambia",
+     "before": "…YouTube Abbi il coraggio una conferenza su puppet questo software ",
+     "match": "open source",
+     "after": " e di confer management E vabbè la presentazione era su delle soluzioni dei moduli che…"
+    },
+    {
+     "t": 7212,
+     "time": "2:00:12",
+     "chapter": "Considerazioni finali e saluti",
+     "before": "…come ci pare e e anche quel discorso che avevi accennato sull'",
+     "match": "open Source",
+     "after": " e le nuove licenze para Open e e tutto il mondo che ci sta intorno Va bene Comunque io…"
+    }
+   ]
+  },
+  "43": {
+   "dedicated": false,
+   "mentions": 36,
+   "moments": [
+    {
+     "t": 1639,
+     "time": "0:27:19",
+     "chapter": "Open source, licenze e il caso HashiCorp",
+     "before": "…che è un po' La chiamerei quasi la fine dell'innocenza del mondo ",
+     "match": "Open Source",
+     "after": " sotto certi aspetti no tutto il problema o comunque G avvenimenti che ci sono stati con…"
+    },
+    {
+     "t": 1926,
+     "time": "0:32:06",
+     "chapter": "Open source, licenze e il caso HashiCorp",
+     "before": "…da smanettoni geniali tecnici e che è cresciuta con le logiche D ",
+     "match": "Open Source",
+     "after": " i cui prodotti hanno potuto avere successo grazie al fatto di essere stati Open Source…"
+    },
+    {
+     "t": 2254,
+     "time": "0:37:34",
+     "chapter": "Open source, licenze e il caso HashiCorp",
+     "before": "…discorso un po' della perdita di innocenza come dievi prima dell'",
+     "match": "open Source",
+     "after": " perché se è passa ultimamente già dal 2022 però Infatti siamo come nel nel demonizzare…"
+    },
+    {
+     "t": 2713,
+     "time": "0:45:13",
+     "chapter": "Open source, licenze e il caso HashiCorp",
+     "before": "…vendere un prodotto al 100% direi dal 100% magari no però 99% ormai ",
+     "match": "Open Source",
+     "after": " però quello che effettivamente noi vendiamo alla fine il supporto che ti diamo più che…"
+    },
+    {
+     "t": 2993,
+     "time": "0:49:53",
+     "chapter": "Open source, licenze e il caso HashiCorp",
+     "before": "…chiede di mostrare il il link o riferimenti a dove il caso in cui ",
+     "match": "Open Source",
+     "after": " sia rolato più performante di Elastic sech perché lui dice il contrario quindi buttiamo…"
+    },
+    {
+     "t": 3885,
+     "time": "1:04:45",
+     "chapter": "Con Dario: platform engineering e modello open source",
+     "before": "…anche d visto che ti sei iniziato a scatenare su un discorso ",
+     "match": "Open Source",
+     "after": " e modelli di business sappiamo che volevamo fare una puntata su questo Dario Tra l'altro…"
+    },
+    {
+     "t": 4083,
+     "time": "1:08:03",
+     "chapter": "Con Dario: platform engineering e modello open source",
+     "before": "…Vediamola va bene tutto insomma ehm Vabbè allora invece sull'",
+     "match": "open Source",
+     "after": " caro Dario Cosa ci racconti tu che hai but Ma no Avete già parlato dell'op Source Non…"
+    },
+    {
+     "t": 5011,
+     "time": "1:23:31",
+     "chapter": "IA generativa: ChatGPT al lavoro e policy aziendali",
+     "before": "…cose sono importanti per i poveri cristiani che scrivono codice ",
+     "match": "Open Source",
+     "after": " per fan forse no E quindi benvenga usare vi racconto anche una piccola storia per quanto…"
+    }
+   ]
+  },
+  "44": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 274,
+     "time": "0:04:34",
+     "chapter": "Filippo Rigoni: dai data center all'Austria",
+     "before": "…da lì insomma poi è ripartito è partito anche molto bene il discorso ",
+     "match": "Open Source",
+     "after": " redat e e da lì anch'io Poi ho seguito il Trend Insomma mi sono ho avuto anche la…"
+    },
+    {
+     "t": 2031,
+     "time": "0:33:51",
+     "chapter": "Qubit, correzione degli errori ed Europa",
+     "before": "…messe a crearsi i loro le loro librerie che stanno sviluppando lo ",
+     "match": "Open Source",
+     "after": " Quindi tutte la community sta crescendo in maniera esponenziale e quindi c'è anche tanto…"
+    },
+    {
+     "t": 4913,
+     "time": "1:21:53",
+     "chapter": "LLM e codice: come cambierà il lavoro nel 2024",
+     "before": "…modello che si utilizzerà no perché alla fine ci sono anche quelli ",
+     "match": "Open Source",
+     "after": " ci sono anche quelli a minor costo ci sono anche tutto quello che vuoi ok Magari meno…"
+    }
+   ]
+  },
+  "46": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 2436,
+     "time": "0:40:36",
+     "chapter": "Tanzu, Kubernetes e Nutanix",
+     "before": "…situazione a mio parere negativo viw ancora prima di br ha cessato l'",
+     "match": "open Source",
+     "after": " e sono andati Vi tutti Team del team che aveva comunque avviato il progetto tanzu giusto…"
+    },
+    {
+     "t": 4494,
+     "time": "1:14:54",
+     "chapter": "Ancora su Tanzu e il Cloud Native",
+     "before": "…Grazie a questo movimento gigantesco della dei progetti legati all ",
+     "match": "Open Source",
+     "after": " in particolare legati al mondo del Cloud Native e loro sono arrivati al tipo Ah ci sono…"
+    }
+   ]
+  },
+  "48": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 174,
+     "time": "0:02:54",
+     "chapter": "Presentazioni incrociate degli ospiti",
+     "before": "…right so that's one thing um Chris if there was a person who had ",
+     "match": "open source",
+     "after": " tattooed on his arm it would be Chris but I don't know no that's actually Stefan but he…"
+    },
+    {
+     "t": 2115,
+     "time": "0:35:15",
+     "chapter": "Configurare servizi di terze parti: il problema delle API",
+     "before": "…why I have seen a lot of people try to do that um and you have a few ",
+     "match": "open source",
+     "after": " projects which have actually tried to do that but they can't maintain it because of the…"
+    }
+   ]
+  },
+  "50": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 167,
+     "time": "0:02:47",
+     "chapter": "Gli ospiti e le loro esperienze",
+     "before": "…all'epoca eraa un'azienda indipendente io utilizzavo il progetto ",
+     "match": "Open Source",
+     "after": " e quando ad un certo punto c'è stata l'opportunità sono entrato a redetto ho fatto un…"
+    },
+    {
+     "t": 1604,
+     "time": "0:26:44",
+     "chapter": "Come si usa Ansible: playbook, ruoli e controller",
+     "before": "…Antonio che chiedeva se la modalità Pool è una cosa di Open di ens ",
+     "match": "Open Source",
+     "after": " o soltanto con la la versione a pagamento in realtà è un progetto Open Source anzi che…"
+    },
+    {
+     "t": 1719,
+     "time": "0:28:39",
+     "chapter": "Come si usa Ansible: playbook, ruoli e controller",
+     "before": "…tutto in tutti gli altri casi c'è un controller che può essere ",
+     "match": "Open Source",
+     "after": " o meno o meglio sono tutti Open Source però può essere Community o meno e e da lì…"
+    },
+    {
+     "t": 8431,
+     "time": "2:20:31",
+     "chapter": "Fra 10 anni: AI, resilienza e competenze",
+     "before": "…che l'hanno abilitato ora da qualche settimana tutti maintainer ",
+     "match": "Open Source",
+     "after": " quindi c'ho anche CoPilot da quando ho iniziato a usarlo chiaramente per HB io cioè non…"
+    }
+   ]
+  },
+  "56": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1469,
+     "time": "0:24:29",
+     "chapter": "Risorse e competenze per fare frontend",
+     "before": "…è una risorsa totalmente gratuita ehm e tra l'altro totalmente ",
+     "match": "Open Source",
+     "after": " Quindi potete anche contribuire se se ne avete voglia e secondo me è molto interessante…"
+    },
+    {
+     "t": 2555,
+     "time": "0:42:35",
+     "chapter": "Compatibilità dei browser e dominio di Chromium",
+     "before": "…discorso è tanto merito va anche all all'espansione del mondo ",
+     "match": "Open Source",
+     "after": " che comunque ha dato un sacco di linfa e idee spunti contribuzione giustamente come…"
+    },
+    {
+     "t": 4968,
+     "time": "1:22:48",
+     "chapter": "Basi o framework? Junior e colloqui",
+     "before": "…anche se indispensabile sapere di Come configurare certi software ",
+     "match": "open source",
+     "after": " come ngx AAC così che una volta era imprescindibile adesso sono totalmente irrilevanti…"
+    }
+   ]
+  },
+  "61": {
+   "dedicated": false,
+   "mentions": 22,
+   "moments": [
+    {
+     "t": 4960,
+     "time": "1:22:40",
+     "chapter": "Il valore dell'open source",
+     "before": "…per niente penserei alla alla creazione del valore nell'ambito ",
+     "match": "Open Source",
+     "after": " però lì mi Taccio perché proprio non non so cioè nel senso eh Io lavoro gratis per…"
+    },
+    {
+     "t": 5282,
+     "time": "1:28:02",
+     "chapter": "Il valore dell'open source",
+     "before": "…un po' divagare quant te ehm nel momento in cui fai qualcosa di ",
+     "match": "Open Source",
+     "after": " fino dove arriva la tua responsabilità nel senso è una roba che hai fatto tu altri la…"
+    },
+    {
+     "t": 5374,
+     "time": "1:29:34",
+     "chapter": "Il valore dell'open source",
+     "before": "…Alessandro Franceschi eh a contribuire a queste cose ai progetti ",
+     "match": "Open Source",
+     "after": " quindi dando regalando le proprie competenze eccetera e E assolutamente non ho idea di…"
+    },
+    {
+     "t": 5739,
+     "time": "1:35:39",
+     "chapter": "Il valore dell'open source",
+     "before": "…profilo github con la lista de dei progetti su cui hai lavorato ",
+     "match": "Open Source",
+     "after": " no Sì però però adesso dii Guarda bene perché Cosa fai tu vai a vedere dici Ah io ho…"
+    }
+   ]
+  },
+  "64": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 925,
+     "time": "0:15:25",
+     "chapter": "Dettagli tecnici, stampa italiana e polemiche",
+     "before": "…propria la soluzione di Cyber pret drr Security chi butta merda sull'",
+     "match": "open Source",
+     "after": " in generale dicendo Ah noi ci lamentiamo di CL Strike quando le vostre infrastrutture…"
+    },
+    {
+     "t": 4770,
+     "time": "1:19:30",
+     "chapter": "Dipendenza dalla tecnologia e rimedi per gli utenti",
+     "before": "…il repositor ho postato il link effettivamente e tra l'altro tutto ",
+     "match": "Open Source",
+     "after": " perché ormai con Nadia satella Microsoft fa tutto Open Source Eh sì Microsoft loves…"
+    }
+   ]
+  },
+  "68": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 2110,
+     "time": "0:35:10",
+     "chapter": "Licenze e governance di Java",
+     "before": "…cambiato nelle licenze Allora Java è un linguaggio fondamentalmente ",
+     "match": "Open Source",
+     "after": " da da un sacco di tempo cioè la open jdk open la Open jdk gira dal credo dalla versione…"
+    },
+    {
+     "t": 2289,
+     "time": "0:38:09",
+     "chapter": "Licenze e governance di Java",
+     "before": "…su questo credo avessero ipotizzato di far pagare anche ai progetti ",
+     "match": "Open Source",
+     "after": " il Run della il Run di questi test O comunque l'uso di questo kit Ma poi anche anche lì…"
+    },
+    {
+     "t": 3222,
+     "time": "0:53:42",
+     "chapter": "Da WS-Transaction alle architetture moderne",
+     "before": "…adesso ormai si va verso verso architetture quasi completamente ",
+     "match": "open source",
+     "after": " anche nell Enterprise quindi No Direi proprio di no ma poi soprattutto anche per cose…"
+    },
+    {
+     "t": 3675,
+     "time": "1:01:15",
+     "chapter": "Programmare in Java: divertimento, tool e diffusione",
+     "before": "…Direi di sì mi piace molto scrivere Python mantengo dei progetti ",
+     "match": "Open Source",
+     "after": " in Python però diciamo Eh diciamo sì mi mi piace ancora scri codice C Quando mi capita…"
+    },
+    {
+     "t": 4755,
+     "time": "1:19:15",
+     "chapter": "Programmare in Java: divertimento, tool e diffusione",
+     "before": "…girano su Linux adesso eh no no assolutamente Ma mono come progetto ",
+     "match": "Open Source",
+     "after": " invece è stato preso in mano da Wine da Wi ok Vabbè comunque io da quando ho visto su…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 1925,
+     "time": "0:32:05",
+     "chapter": "iOS contro Android, Apple e il nuovo corso di Microsoft",
+     "before": "…bene o male chi più chi meno ci si venga si venga dal mondo Linux ",
+     "match": "Open Source",
+     "after": " e negli anni Microsoft ha nettamente cambiato sia la percezione in parte perché quella…"
+    },
+    {
+     "t": 6951,
+     "time": "1:55:51",
+     "chapter": "Observability, Cursor e startup AI fuffa",
+     "before": "…questo russo che fa che ha fondato Eh che ha fatto questo software ",
+     "match": "open source",
+     "after": " e poi l'azienda dietro che usa bpf come Vabbè come ogni buon cristiano su Linux di…"
+    },
+    {
+     "t": 7223,
+     "time": "2:00:23",
+     "chapter": "Observability, Cursor e startup AI fuffa",
+     "before": "…hai capito Ma non è quello il punto è che Ops e e voi la versione ",
+     "match": "Open Source",
+     "after": " di Curse ma anche CS Open Source G No cioè è basato su ehm credo è basato su Vis studio…"
+    }
+   ]
+  },
+  "74": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 3209,
+     "time": "0:53:29",
+     "chapter": "Open source, xz e supply chain",
+     "before": "…te lo compro non lo faccio Beh in teoria tutto quello che è codice ",
+     "match": "Open Source",
+     "after": " che poi magari ci sono anche direttive statali per cercare di utilizzarlo il più…"
+    }
+   ]
+  },
+  "75": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 1455,
+     "time": "0:24:15",
+     "chapter": "Come cambia la formazione con l'IA",
+     "before": "…dove sta lavorando qualcun altro oppure vuoi contribuire un progetto ",
+     "match": "Open Source",
+     "after": " no Quindi ti ti cloni il Repo fa il fork quello che è non solo avviene una eccezione…"
+    },
+    {
+     "t": 5463,
+     "time": "1:31:03",
+     "chapter": "Corsi post diploma, apprendistato e lavorare gratis",
+     "before": "…senza essere pagati facendo apprendistato facendo formazione facendo ",
+     "match": "Open Source",
+     "after": " nudo e puro sia quasi una bestemmia voi cosa Cosa ne pensate rardo devi un attimo ma ve…"
+    },
+    {
+     "t": 5634,
+     "time": "1:33:54",
+     "chapter": "Corsi post diploma, apprendistato e lavorare gratis",
+     "before": "…a basso costo ti rispondo a quello ehm allora il discorso dell'",
+     "match": "open Source",
+     "after": " È chiaramente un un'ottima alternativa per fare esperienza diciamo a costo zero Ok il…"
+    },
+    {
+     "t": 5819,
+     "time": "1:36:59",
+     "chapter": "Corsi post diploma, apprendistato e lavorare gratis",
+     "before": "…qualche pensiero che ti frulla in testa Sì nel senso che allora sull'",
+     "match": "open Source",
+     "after": " sono d'accordo con con loro e quindi non non aggiungo altro sul discorso di lavorare per…"
+    }
+   ]
+  },
+  "78": {
+   "dedicated": false,
+   "mentions": 18,
+   "moments": [
+    {
+     "t": 164,
+     "time": "0:02:44",
+     "chapter": "Intro: Fravia e gli ospiti",
+     "before": "…è incrociata con due movimenti direi storici dell'informatica uno l'",
+     "match": "open Source",
+     "after": " sicuramente e due il web quindi la sua presenza è cominciata con con i primi anni del…"
+    },
+    {
+     "t": 782,
+     "time": "0:13:02",
+     "chapter": "Chi era Fravia e la High Cracking University",
+     "before": "…m Ecco Questa è un'idea assolutamente simile a quella che c'è nell'",
+     "match": "open Source",
+     "after": " però lui partiva partiva da da dall'informatica di Allora dove l'open Source era…"
+    },
+    {
+     "t": 1920,
+     "time": "0:32:00",
+     "chapter": "Stallman, Linux Day e motori di ricerca",
+     "before": "…idoli che era Richard stallman Richard stallman il padre del del del ",
+     "match": "Free software",
+     "after": " movement il il padre della licenza GNU uno degli artefici dell'open Source così come è…"
+    },
+    {
+     "t": 2405,
+     "time": "0:40:05",
+     "chapter": "Stallman, Linux Day e motori di ricerca",
+     "before": "…prenderebbe GPT Cloud Mistral e tutta una serie di modelli ",
+     "match": "Open Source",
+     "after": " più piccoli e direbbe Per questo Task specifico utilizzerei questo prima di tutto…"
+    },
+    {
+     "t": 2514,
+     "time": "0:41:54",
+     "chapter": "Stallman, Linux Day e motori di ricerca",
+     "before": "…conoscenza con altre persone condividere la conoscenza è l'",
+     "match": "open Source",
+     "after": " più bello che c'è Davide hai detto molto bene ed è poi la base dell'open Source vero nel…"
+    },
+    {
+     "t": 4007,
+     "time": "1:06:47",
+     "chapter": "Il mistero di Orc, l'ultimo incontro e il funerale",
+     "before": "…più a di ogni altro sul fronte legale la legittimità del software ",
+     "match": "Open Source",
+     "after": " e dei movimenti del Free software dell'open Source Quindi è una figura di grandissima…"
+    },
+    {
+     "t": 5619,
+     "time": "1:33:39",
+     "chapter": "Progetto Gutenberg e i LLM",
+     "before": "…sfide ma bisogna andare in una riappropriazione Grazie all'",
+     "match": "Open Source",
+     "after": " Secondo me delle delle delle componenti di elaborazione del linguaggio Quindi più che…"
+    },
+    {
+     "t": 6416,
+     "time": "1:46:56",
+     "chapter": "Cosa farebbe Fravia con i LLM",
+     "before": "…è un prodotto che noi stiamo sviluppando e che usa dei modelli ",
+     "match": "Open Source",
+     "after": " e usa un sistema di archiviazione delle informazione che la mantiene nella forma…"
+    }
+   ]
+  },
+  "81": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 507,
+     "time": "0:08:27",
+     "chapter": "Gli ospiti e cos'è il prompt hacking",
+     "before": "…perché tutti modelli ovviamente sono chiusi Fati prendi un modello ",
+     "match": "Open Source",
+     "after": " vai a leggere Capisci quali sono le sue interazioni che cosa Come'è strutturato e invece…"
+    },
+    {
+     "t": 3386,
+     "time": "0:56:26",
+     "chapter": "Il modello migliore, fine tuning e privacy",
+     "before": "…se se il castello di crolla da solo nel momento in cui hai o modelli ",
+     "match": "Open Source",
+     "after": " che in qualche modo riesci a a gestirti tu o comunque a parte i meccanismi per B passare…"
+    },
+    {
+     "t": 6795,
+     "time": "1:53:15",
+     "chapter": "Agenti, rischio e fiducia digitale",
+     "before": "…di sicurezza Quindi basta comprare l' manca manca la versione ",
+     "match": "Open Source",
+     "after": " ah Open al Mod Security delle Eh questo non sarebbe male un framework un cioè che lavora…"
+    },
+    {
+     "t": 6959,
+     "time": "1:55:59",
+     "chapter": "Open source, modelli cinesi e privacy in azienda",
+     "before": "…fare però Allora premesso che immagino quando si parla di modelli ",
+     "match": "Open Source",
+     "after": " Bisogna capire a che livello sono Open Source no che quanto Open Source sono tra…"
+    },
+    {
+     "t": 7137,
+     "time": "1:58:57",
+     "chapter": "Open source, modelli cinesi e privacy in azienda",
+     "before": "…che che devi gestire quindi ehm e quindi chi li usa questi modelli ",
+     "match": "Open Source",
+     "after": " a parte qualche smanettone per come così cioè non ambente aziendali ci sono CH secondo…"
+    }
+   ]
+  },
+  "83": {
+   "dedicated": false,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 1809,
+     "time": "0:30:09",
+     "chapter": "VS Code e privacy",
+     "before": "…si presta bene. Roba Microsoft comunque fatta bene, tutto sommato. È ",
+     "match": "open source",
+     "after": ". Assolutamente sì. Come anche, qui magari prendo uno spunto, il Microsoft Terminal,…"
+    },
+    {
+     "t": 3365,
+     "time": "0:56:05",
+     "chapter": "LLM in locale, Continue e LSP",
+     "before": "…che vi faccio vedere dopo, per scaricarsi i locali, i modelli ",
+     "match": "open source",
+     "after": ". Quello che inizia però. Com'è? Quello che inizia però. Ollama è essenziale Ollama è…"
+    },
+    {
+     "t": 4478,
+     "time": "1:14:38",
+     "chapter": "Everything, fzf e strumenti Sysinternals",
+     "before": "…selezionato tutto. Il sito è questo, è un programma freeware, non ",
+     "match": "open source",
+     "after": " purtroppo, gli manca quella chicca lì, però sarebbe stato bello se fosse stato…"
+    },
+    {
+     "t": 5199,
+     "time": "1:26:39",
+     "chapter": "Veilid, TrueCrypt e Clipperz",
+     "before": "…esperto di criptografia che ha sviluppato un suo prodotto ed è che è ",
+     "match": "open source",
+     "after": ". Bruce Schneier. Si chiama Password Safe. Adesso ve lo scrivo nella chat qua. Questo,…"
+    },
+    {
+     "t": 5465,
+     "time": "1:31:05",
+     "chapter": "Veilid, TrueCrypt e Clipperz",
+     "before": "…ha messo dieci anni di lavoro in questo prodotto per il bene dell'",
+     "match": "open source",
+     "after": ", perché non lo fa a scopo di lucro. È un gioco US nel senso United States, forse ho…"
+    },
+    {
+     "t": 6125,
+     "time": "1:42:05",
+     "chapter": "Password manager e Have I Been Pwned",
+     "before": "…e funziona bene ultimamente ho affiancato passbolt che è la versione ",
+     "match": "open source",
+     "after": " di bitvarden ovviamente richiede un server telosti in locale ma è totalmente open source…"
+    },
+    {
+     "t": 7045,
+     "time": "1:57:25",
+     "chapter": "Video editing, Malwarebytes e CCleaner",
+     "before": "…troppo Però è anche bello che c'è questo prodotto che comunque non è ",
+     "match": "open source",
+     "after": ", ma c'è la versione gratuita. Perché comunque... Eh sì, è bello. E vabbè, allora…"
+    }
+   ]
+  },
+  "85": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 720,
+     "time": "0:12:00",
+     "chapter": "Musicisti, IA generativa e copyright",
+     "before": "…uso quindi Capisci che la scusante è un po' come quando si parla di ",
+     "match": "open source",
+     "after": " e si dice che uno non paga mai l'open source, non contribuisce mai. Io sentivo questa…"
+    },
+    {
+     "t": 3539,
+     "time": "0:58:59",
+     "chapter": "Burocrazia e documenti generati dalle IA",
+     "before": "…del movimento maker, che era l'equivalente pseudo-industriale dell'",
+     "match": "open source",
+     "after": " quando vent'anni prima si diffuse nel mondo del software. Questa è una cosa in cui, è…"
+    }
+   ]
+  },
+  "87": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 3708,
+     "time": "1:01:48",
+     "chapter": "Compliance, portatili e intercettazioni",
+     "before": "…investigativa che fa proprio il lavoro quello di OSINT diciamo ",
+     "match": "Open Source",
+     "after": " Intelligence più o meno, so come introdurre… Ormai l'open source non è proprio open…"
+    },
+    {
+     "t": 3834,
+     "time": "1:03:54",
+     "chapter": "Compliance, portatili e intercettazioni",
+     "before": "…di cose che utilizzo, perché non è che puoi usare solamente la roba ",
+     "match": "open source",
+     "after": ", anche di database, a volte hai bisogno di cose che devi pagare la licenza, cioè lo…"
+    }
+   ]
+  },
+  "90": {
+   "dedicated": false,
+   "mentions": 26,
+   "moments": [
+    {
+     "t": 216,
+     "time": "0:03:36",
+     "chapter": "Sigla e presentazione degli ospiti",
+     "before": "…alla puntata novanta della brigata dei geek estinti si parla di ",
+     "match": "open source",
+     "after": " intelligence con niente meno che Mirko Lapi e Maurizio Siracusa e mi chiedo subito di…"
+    },
+    {
+     "t": 767,
+     "time": "0:12:47",
+     "chapter": "Cos'è l'OSINT, mercato e criptovalute",
+     "before": "…Andrea, mentre Mirko si sistema, che ci fai qui? Tu cosa senti con l'",
+     "match": "open source",
+     "after": " intelligence? Eh, Francesco, io, come sai, in realtà mi occupo di OSINT e in particolar…"
+    },
+    {
+     "t": 1233,
+     "time": "0:20:33",
+     "chapter": "Si può fare? TULPS, licenze e limiti legali",
+     "before": "…recentemente ho scritto un articolo su questo in riferimento all'",
+     "match": "open source",
+     "after": " intelligence legato alla legge due tre uno quindi la responsabilità delle aziende e le…"
+    },
+    {
+     "t": 2080,
+     "time": "0:34:40",
+     "chapter": "Fonti a pagamento, GDPR e due diligence",
+     "before": "…curiosità e poi un'altra precisazione importante è non confondere l'",
+     "match": "open source",
+     "after": " intelligence con attività che per loro stessa natura sono illegali e non hanno nulla a…"
+    },
+    {
+     "t": 2716,
+     "time": "0:45:16",
+     "chapter": "Reati, assicurazione e pressioni del capo",
+     "before": "…dei profili nel fatto che non dobbiamo interagire fare OSINT, fare ",
+     "match": "Open Source",
+     "after": " Intelligence vuol dire svolgere un'attività di ricerca esclusivamente passiva diverso è…"
+    },
+    {
+     "t": 3791,
+     "time": "1:03:11",
+     "chapter": "Dalla parte dei cattivi e toolkit Bellingcat",
+     "before": "…delle organizzazioni che a livello mondiale utilizza maggiormente l'",
+     "match": "open source",
+     "after": " intelligence, più per tematiche... Io Mirko ti vedo bloccato e ti sento male, però non…"
+    },
+    {
+     "t": 4093,
+     "time": "1:08:13",
+     "chapter": "Dalla parte dei cattivi e toolkit Bellingcat",
+     "before": "…acquisire strumenti, però come dico sempre io... nell'ambito dell'",
+     "match": "open source",
+     "after": " intelligence prioritario è il mindset perché gli strumenti vanno e vengono e uno…"
+    },
+    {
+     "t": 6920,
+     "time": "1:55:20",
+     "chapter": "Chiavette USB, Flipper Zero e porto di strumenti",
+     "before": "…di consapevolezza iniziale però abbiamo anche fatto tanti strumenti ",
+     "match": "open source",
+     "after": " dai Alessandro c'erano tanti strumenti open source noi siamo un po' usciti dall'osinter…"
+    }
+   ]
+  },
+  "91": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 4055,
+     "time": "1:07:35",
+     "chapter": "Password manager",
+     "before": "…che sceglierei per la casalinga di Voghera, però moralmente, essendo ",
+     "match": "open source",
+     "after": ", sono obbligato a menzionarlo perché ricordiate e sentiate anche il nome se volete…"
+    },
+    {
+     "t": 5550,
+     "time": "1:32:30",
+     "chapter": "Backup e ransomware",
+     "before": "…quasi tutti i software, ma anche quasi tutti i software, sia ",
+     "match": "open source",
+     "after": ", ma anche in realtà quelli del sistema operativo, supportano l'encryption, quindi... non…"
+    },
+    {
+     "t": 5717,
+     "time": "1:35:17",
+     "chapter": "Backup e ransomware",
+     "before": "…di Boghera Avete un suggerimento per un sistema di backup sicuro, ",
+     "match": "open source",
+     "after": " e quant'altro? Da quella domanda direi distribuito. E che usi anche i protocolli…"
+    }
+   ]
+  },
+  "92": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 1700,
+     "time": "0:28:20",
+     "chapter": "MCP, agenti e OpenTelemetry come standard",
+     "before": "…manda al tuo back-end, che può essere un proprietario o può essere ",
+     "match": "open source",
+     "after": ". Questo è ormai il trend. La community di OpenTelemetry è grande e ormai ha preso piede.…"
+    },
+    {
+     "t": 1797,
+     "time": "0:29:57",
+     "chapter": "Gateway API, networking e Cilium",
+     "before": "…CNI, non c'è altro hai idea iShare di mercato tra virgolette nell'",
+     "match": "open source",
+     "after": " nel senso se guardi Silium open source Presumo che sia, solo perché la gente non…"
+    },
+    {
+     "t": 1980,
+     "time": "0:33:00",
+     "chapter": "Gateway API, networking e Cilium",
+     "before": "…invidiabile nel mercato, no? Quando hai comunque una presenza, anche ",
+     "match": "open source",
+     "after": " ovviamente, nessuno gli dà una lida a Isobail e Cisco se usi l'open source. Quello ci…"
+    },
+    {
+     "t": 2731,
+     "time": "0:45:31",
+     "chapter": "Progetti CNCF e manutentori open source",
+     "before": "…per mancanza di developers per ora è un po' il problema dell'",
+     "match": "open source",
+     "after": " certo OpenSSL non ha chiuso tecnicamente o altri progetti di cui non mi ricordo adesso…"
+    },
+    {
+     "t": 3013,
+     "time": "0:50:13",
+     "chapter": "Helm e l'orchestratore come commodity",
+     "before": "…tu che vuoi fare come va Namespace e Zio? la tengo lì anzi ho messo ",
+     "match": "open source",
+     "after": " le end chart e tutto Però sì, adesso lavorando a Microsoft lo potrei fare, potrei anche…"
+    }
+   ]
+  },
+  "93": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 4731,
+     "time": "1:18:51",
+     "chapter": "CrowdSec, Security Onion e honeypot",
+     "before": "…per Blue Team e analisi di log in generale interessante ma è ",
+     "match": "open source",
+     "after": " perché se su github potrebbe essere un progetto che è partito come open source poi è…"
+    },
+    {
+     "t": 6981,
+     "time": "1:56:21",
+     "chapter": "Wazuh, XDR e SIEM",
+     "before": "…è un bello strumento, molto completo, mi piace molto. E cos'è, ",
+     "match": "open source",
+     "after": ", misto, com'è che è la licenza? No, se non ricordo male, la licenza è open source e…"
+    }
+   ]
+  },
+  "94": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 2601,
+     "time": "0:43:21",
+     "chapter": "L'impatto sulle persone e sui sequestri",
+     "before": "…ed entrambi parteggiavano per il software aperto che uno chiamava ",
+     "match": "Free Software",
+     "after": " Stallman e l'altro chiamava Open Source Raymond è che su una delicatezza tra il sorgente…"
+    },
+    {
+     "t": 4211,
+     "time": "1:10:11",
+     "chapter": "Pirateria in Italia: occasione o danno?",
+     "before": "…molto bacchetto usavo solo share, lo pagavo pure la software free ",
+     "match": "open source",
+     "after": ". Adesso non ho un software uno sul mio PC ma adesso da ormai ventina d'anni poi vabbè…"
+    },
+    {
+     "t": 4833,
+     "time": "1:20:33",
+     "chapter": "Pirateria in Italia: occasione o danno?",
+     "before": "…che la scusa non me lo posso permettere non esiste più perché tra ",
+     "match": "open source",
+     "after": " open source trial versioni per studenti versioni personali non esiste più la scusa,…"
+    },
+    {
+     "t": 4943,
+     "time": "1:22:23",
+     "chapter": "Pirateria in Italia: occasione o danno?",
+     "before": "…a programmare Parliamo quindi già sull'IBM. Oggi mi scarico GCC, ",
+     "match": "open source",
+     "after": ", free, e imparo a programmare in C, in C++, in qualunque linguaggio, oblessive, trovo il…"
+    }
+   ]
+  },
+  "95": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 2096,
+     "time": "0:34:56",
+     "chapter": "Sicurezza: jailbreak, API esposte e human in the loop",
+     "before": "…All'LLM è stato detto, perché ce l'abbiamo anche come applicazione ",
+     "match": "open source",
+     "after": ", così la gente può vedere. Ah, scusa, mi sono andato su un altro tab, è vero, devo…"
+    },
+    {
+     "t": 3787,
+     "time": "1:03:07",
+     "chapter": "HTTPS, A2A, token e specifica di MCP",
+     "before": "…mi serve. Quindi comunque la specifica c'è. Però ovviamente è tutto ",
+     "match": "open source",
+     "after": ", ti danno questo repository con tutta... con tutta la roba dentro, c'hanno un sacco di…"
+    },
+    {
+     "t": 6990,
+     "time": "1:56:30",
+     "chapter": "Modelli locali, quantizzazione e hardware",
+     "before": "…me lui ha capito due cose. Col software non ci campi più perché l'",
+     "match": "open source",
+     "after": " c'è ed è lì per restare, e alla fine Windows non è più, infatti tutto open source dopo,…"
+    }
+   ]
+  },
+  "97": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 626,
+     "time": "0:10:26",
+     "chapter": "Lo scenario attuale: superficie d'attacco e supply chain",
+     "before": "…attuale, di nuovo non deve essere la scusa però per dire colpa dell'",
+     "match": "open source",
+     "after": " perché se è proprio il fatto che l'intera industria, tutti i security researchers, tutti…"
+    },
+    {
+     "t": 2179,
+     "time": "0:36:19",
+     "chapter": "Open source, maintainer e package manager",
+     "before": "…da ormai 20 anni, si dice ogni febbraio al Fen a tutti gli eventi di ",
+     "match": "open source",
+     "after": " eccetera. C'è da cambiare un po' il modello, ma non credo che ci sia arrivato ancora…"
+    }
+   ]
+  },
+  "98": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 972,
+     "time": "0:16:12",
+     "chapter": "Strumenti, modelli e gestione del contesto",
+     "before": "…cose esclusivamente del LibreChat che è un'interfaccia un prodotto ",
+     "match": "open source",
+     "after": " che ti permette di connetterti a varie LLM e quindi non uso mai direttamente non vado…"
+    },
+    {
+     "t": 1522,
+     "time": "0:25:22",
+     "chapter": "Revisione del codice e agenti per le pull request",
+     "before": "…Cambia tantissimo, cambia tantissimo. Pensavo di, adesso metto ",
+     "match": "open source",
+     "after": " questo tool, c'è anche una piccola UI, quindi si può far girare, basta avere una chiave,…"
+    },
+    {
+     "t": 1831,
+     "time": "0:30:31",
+     "chapter": "AI e infrastruttura: System Initiative",
+     "before": "…tutto dipende dal fatto che i modelli vengono addestrati sul codice ",
+     "match": "open source",
+     "after": " E la quantità di infrastructure code che c'è pubblica è irrilevante, diciamo, pochissima…"
+    },
+    {
+     "t": 7105,
+     "time": "1:58:25",
+     "chapter": "Server MCP, Solveit e nuovi modi di programmare",
+     "before": "…dedicata, cioè completa di Kiro anche perché dovrebbe essere ",
+     "match": "open source",
+     "after": " quindi non credo che vabbè comunque niente e torniamo al nostro Kiro qua sul discorso…"
+    },
+    {
+     "t": 8618,
+     "time": "2:23:38",
+     "chapter": "Quali modelli per scrivere codice",
+     "before": "…modelli in giro per scrivere codici sia quelli private che quelli ",
+     "match": "open source",
+     "after": " pubblici è un discorso di costo per me se fa delle sessioni molto lunghe chiaramente…"
+    }
+   ]
+  },
+  "100": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 2298,
+     "time": "0:38:18",
+     "chapter": "IA privata, open source e dipendenza dal cloud",
+     "before": "…che dovrebbe avere la dignità di un'autonomia. Siamo nel campo dell'",
+     "match": "open source",
+     "after": ", eh? Stai parlando con Io sono un grande sostenitore dell'open source. No, io sono…"
+    },
+    {
+     "t": 4035,
+     "time": "1:07:15",
+     "chapter": "Wi-Fi sensing: vedere attraverso i muri",
+     "before": "…appena hanno pubblicato questo standard ha fatto subito una robina ",
+     "match": "open source",
+     "after": ". Ah, ecco, esatto, esattamente. È quello che Bravo Emiliano. È la stessa cosa che vi…"
+    }
+   ]
+  },
+  "102": {
+   "dedicated": true,
+   "mentions": 90,
+   "moments": [
+    {
+     "t": 578,
+     "time": "0:09:38",
+     "chapter": "Maturità, rischi e cambi di licenza",
+     "before": "…il mondo digitale. Stefano, hai già citato i i grandi pcaler senza ",
+     "match": "open source",
+     "after": " non avrebbero potuto nascere perché appunto hanno potuto usufruirne abbondantemente, ne…"
+    },
+    {
+     "t": 1307,
+     "time": "0:21:47",
+     "chapter": "Evangelist, Redis e MongoDB",
+     "before": "…volevi che si espandasse espandesse super rapidamente, doveva essere ",
+     "match": "Open Source",
+     "after": ", doveva essere Linux, doveva avere un pinguino e abbiamo visto logo di pinguini, abbiamo…"
+    },
+    {
+     "t": 1561,
+     "time": "0:26:01",
+     "chapter": "Evangelist, Redis e MongoDB",
+     "before": "…lì non c'è niente di male, cioè correggi il tiro, non chiamarlo ",
+     "match": "open source",
+     "after": ". Esatto. E va bene. Ehm, volevo chiederti una cosa, Stefano, e tu hai detto hai lasciato…"
+    },
+    {
+     "t": 2274,
+     "time": "0:37:54",
+     "chapter": "L'IA alla prova della definizione open source",
+     "before": "…del dell'output così via servono per, come dire, marchiare come ",
+     "match": "open source",
+     "after": " un modello oppure perché stavamo parlando del discorso codice generato con modelli AI,…"
+    },
+    {
+     "t": 2738,
+     "time": "0:45:38",
+     "chapter": "Open source e modelli IA: chi vincerà?",
+     "before": "…sia copia di qualcosa già visto prima. M Ruggero, tu che dici su l'",
+     "match": "open source",
+     "after": "? Tutte le legate al mondo hai licenze open, come la vedi anche a livello di anche qua…"
+    },
+    {
+     "t": 3107,
+     "time": "0:51:47",
+     "chapter": "Open source e modelli IA: chi vincerà?",
+     "before": "…Insomma, c'è c'è un altro ambiente che secondo me renderà l'",
+     "match": "open source",
+     "after": ", le high open source molto più appetibili al di fuori di quei quattro cinque centri di…"
+    },
+    {
+     "t": 3395,
+     "time": "0:56:35",
+     "chapter": "Cyber Resilience Act",
+     "before": "…le le spalle coperte insomma dovrei Ma secondo te questo sul mondo ",
+     "match": "open source",
+     "after": " stamente parlando, quindi non strett quello chi fa prodotti basati su open source, ma…"
+    },
+    {
+     "t": 4153,
+     "time": "1:09:13",
+     "chapter": "Domande dalla chat: plugin e modelli di business",
+     "before": "…ai modelli di business, forse. M in qualche modo quello del il core ",
+     "match": "open source",
+     "after": " e e le implementazioni specifiche per clienti le feature premium. Io sono faut sviluppo…"
+    }
+   ]
+  },
+  "103": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 325,
+     "time": "0:05:25",
+     "chapter": "Intro: Michele Sciabarrà e Marco Guardigli",
+     "before": "…che vogliamo essere la red dat delle privata sostanzialmente è ",
+     "match": "open source",
+     "after": " la soluzione. Sì, sì, il cuore, cioè, quasi tutto è open source, per la verità, eh,…"
+    },
+    {
+     "t": 1152,
+     "time": "0:19:12",
+     "chapter": "Cos'è l'AI privata: dati, cloni digitali e controllo",
+     "before": "…informazioni pubblic il suo prodotto è un è un prodotto di Osint, ",
+     "match": "open source",
+     "after": " intelligence ed è a mio avviso, particolarmente interessante. Tornando al discorso di…"
+    },
+    {
+     "t": 1392,
+     "time": "0:23:12",
+     "chapter": "Hardware, inferenza locale e agenti",
+     "before": "…un modello, anzi io faccio sempre riferimento a chat G, a GPT ",
+     "match": "open source",
+     "after": " 120 billions, che è un modello più grosso che ci gira decentemente e gli spiego che sono…"
+    },
+    {
+     "t": 4761,
+     "time": "1:19:21",
+     "chapter": "Agenti, coding assistito e privacy degli IDE",
+     "before": "…come il il sistema che utilizziamo che si chiama Open Code che è un ",
+     "match": "open source",
+     "after": " analizza il codice piuttosto che quello che fa il modello. C'è un sacco di lavoro che fa…"
+    },
+    {
+     "t": 5040,
+     "time": "1:24:00",
+     "chapter": "Agenti, coding assistito e privacy degli IDE",
+     "before": "…vista abbiamo mh le considerazioni che hanno animato lo il movimento ",
+     "match": "open source",
+     "after": ", diciamo, negli ultimi 35 anni che sono stati poderosi, potentissimi. Però questa ehm…"
+    },
+    {
+     "t": 6249,
+     "time": "1:44:09",
+     "chapter": "Vibe coding e il futuro del programmatore",
+     "before": "…fatto tutto il software che usiamo, software open per source o soft ",
+     "match": "open source",
+     "after": " nel giro di qualche tempo, anni, eh subirà una morte e ci sarà probabilmente per gran…"
+    }
+   ]
+  },
+  "104": {
+   "dedicated": false,
+   "mentions": 14,
+   "moments": [
+    {
+     "t": 5727,
+     "time": "1:35:27",
+     "chapter": "OpenStack, VMware e Broadcom",
+     "before": "…quasi imbattibile con una quasi competitor SEF è il de facto storage ",
+     "match": "open source",
+     "after": " per enterprise, quindi siamo tornati al 2015, non so, siamo ancora agli albori di di una…"
+    },
+    {
+     "t": 6133,
+     "time": "1:42:13",
+     "chapter": "OpenStack, VMware e Broadcom",
+     "before": "…se vuoi è una l'ennesimo caso da valutare quando si deve decidere se ",
+     "match": "open source",
+     "after": " sì o building house sì o building house no. alla fine è proprio grande come una casa…"
+    },
+    {
+     "t": 6357,
+     "time": "1:45:57",
+     "chapter": "Licenze open source e il valore della subscription",
+     "before": "…giganteschi. Quindi tu Andrea potrai fare anche il miglior progetto ",
+     "match": "open source",
+     "after": " e adesso non sembra sembra quasi che me la stia tirando. Potrei fare il miglior progetto…"
+    },
+    {
+     "t": 7048,
+     "time": "1:57:28",
+     "chapter": "Licenze open source e il valore della subscription",
+     "before": "…tutto, però a un certo punto mi chiedo perché tante altre soluzioni ",
+     "match": "open source",
+     "after": " che adesso peraltro che ne so avrete letto ultimamente la dio che ha deciso di…"
+    }
+   ]
+  },
+  "107": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 2756,
+     "time": "0:45:56",
+     "chapter": "Use case: standard o fiammata?",
+     "before": "…tutto da da Shell, no? Sennò mi beccavo il cinese anch'io perché è ",
+     "match": "open source",
+     "after": ", no? dici aggiorni l'open source, però lost che contatta, no? E sai te, no? E niente,…"
+    },
+    {
+     "t": 3917,
+     "time": "1:05:17",
+     "chapter": "Come si scrive codice oggi: vibe coding e costi",
+     "before": "…l'ho detto di parliamo di aziende, no? Ma eh noi sappiamo che tanto ",
+     "match": "open source",
+     "after": ", ma anche cose spesso sono fatti dai ragazzetti sconosciuti che non hanno veramente…"
+    },
+    {
+     "t": 5824,
+     "time": "1:37:04",
+     "chapter": "Futuro del codice, Rust e LLM locali",
+     "before": "…copiarlo, no? Al di là, anche se tu lo lanci close source o o magari ",
+     "match": "open source",
+     "after": ", però comunque che non ti e te lo rifanno il rest. Ecco, fatto. Allora, io ti oggi a…"
+    },
+    {
+     "t": 6684,
+     "time": "1:51:24",
+     "chapter": "Futuro del codice, Rust e LLM locali",
+     "before": "…Ma ma parlando di e hai locali modelli agentici che fanno anche ",
+     "match": "open source",
+     "after": ", che fanno coding e tutto di open source e cos'è che c'è? Open dice not source perché ti…"
+    }
+   ]
+  },
+  "111": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 270,
+     "time": "0:04:30",
+     "chapter": "Sigla e presentazione degli ospiti",
+     "before": "…Releai e niente, a parte Don in tech, direi un'altra passione è l'",
+     "match": "open source",
+     "after": ". per ovvi motivi sono inredetto e quindi eh ha totalmente senso. E basta. Passo la…"
+    },
+    {
+     "t": 1195,
+     "time": "0:19:55",
+     "chapter": "Perché parlare di donne nel tech nel 2026",
+     "before": "…un team di successo, perché eh mi piace tanto sempre questa frase in ",
+     "match": "open source",
+     "after": ", eh con abbastanza occhi o tutti i bug vengono a galla, perché se se tutti abbiamo eh un…"
+    },
+    {
+     "t": 3621,
+     "time": "1:00:21",
+     "chapter": "Esempi, mentor e open source",
+     "before": "…da tramite queste in realtà sono tutte cose che poi nelle community ",
+     "match": "open source",
+     "after": " sono, diciamo, i punti cardine di che cosa vuol dire contribuire, che cosa vuol dire eh…"
+    },
+    {
+     "t": 6331,
+     "time": "1:45:31",
+     "chapter": "Claudio, green prompting e simulazioni",
+     "before": "…seconda serata ormai. Ma sì. Allora, abbiamo iniziato un un progetto ",
+     "match": "open source",
+     "after": " che si chiama Claudio e adesso ve lo trovo su GTA e praticamente Ma Claudio Claudio come…"
+    }
+   ]
+  },
+  "112": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 789,
+     "time": "0:13:09",
+     "chapter": "Signorine finte, deepfake e cyber models",
+     "before": "…diversa natura. Certo. Eh, però mi immagino sono basati sui modelli ",
+     "match": "open source",
+     "after": " con un po' di fine tuning o cose di questo genere, perché trainarli da zero è un po' un…"
+    },
+    {
+     "t": 916,
+     "time": "0:15:16",
+     "chapter": "Signorine finte, deepfake e cyber models",
+     "before": "…proprio provare, no, di poter andare a, appunto, come dicevi tu, ",
+     "match": "open source",
+     "after": ", metto questo, faccio quello, lo provo con questo LLM, faccio un file tuning fatto in un…"
+    }
+   ]
+  },
+  "114": {
+   "dedicated": false,
+   "mentions": 24,
+   "moments": [
+    {
+     "t": 987,
+     "time": "0:16:27",
+     "chapter": "Che cos'è Colibrì",
+     "before": "…lo stai descrivendo. C'è c'è in queste parole proprio l'essenza dell'",
+     "match": "open source",
+     "after": " e la è lo spirito più bello e più tradizionale, più classico di del software libero.…"
+    },
+    {
+     "t": 1357,
+     "time": "0:22:37",
+     "chapter": "Esperti MoE: dalla RAM al disco",
+     "before": "…il training con $100 per provare GPT. Eh, quindi eh allora eh nell'",
+     "match": "open source",
+     "after": " eh Carpenty è quello che mi ha aiutato a tenermi sempre più informato sul mondo degli…"
+    },
+    {
+     "t": 2529,
+     "time": "0:42:09",
+     "chapter": "Altri modelli, fiducia nei pesi aperti e quantizzazioni",
+     "before": "…punto di vista, ma mi interessa che un modello americano sia uscito ",
+     "match": "open source",
+     "after": ". Ehm, l'altro adesso è Kimi, si stavo aspettando solo Kimi che uscisse e sarà uno di…"
+    },
+    {
+     "t": 3545,
+     "time": "0:59:05",
+     "chapter": "Integrazioni, supporto hardware e prova di Michele",
+     "before": "…numeri è praticamente impossibile perché non sai eh, per un progetto ",
+     "match": "open source",
+     "after": " come questo, ma anche secondo me chi fa progetti open source, ehm, a con questi numeri…"
+    },
+    {
+     "t": 3768,
+     "time": "1:02:48",
+     "chapter": "Prospettive, ottimizzazioni ed economia dei token",
+     "before": "…eh, ma purché se ne parli, questo è la legge finale, perché nell'",
+     "match": "open source",
+     "after": ", secondo me, soprattutto con progetti del genere, la possibilità di poter di poter poter…"
+    },
+    {
+     "t": 4940,
+     "time": "1:22:20",
+     "chapter": "Domande dalla chat",
+     "before": "…Tutti siete benvenuti nella comunità Colibri. Quebr un progetto ",
+     "match": "open source",
+     "after": " eh che eh è aperto a tutti e come potete vedere tra le ISU, potete vedere tra le PR, eh…"
+    },
+    {
+     "t": 5862,
+     "time": "1:37:42",
+     "chapter": "Gestire la community e lo spirito open source",
+     "before": "…sempre così ed è sempre più una crescita da questo punto di vista. L'",
+     "match": "open source",
+     "after": ", io ho fatto sempre progetti open source, cioè io calcolate che io faccio i progetti…"
+    },
+    {
+     "t": 7140,
+     "time": "1:59:00",
+     "chapter": "Vincenzo si racconta: errori, community e Rust",
+     "before": "…che questa è una roba citare Steve Balmer non porta bene per l'",
+     "match": "open source",
+     "after": ". Lo so, purtroppo lo so, però non ho nessuno dell'open source che l'ha detto. Ah, ok. Un…"
+    }
+   ]
+  },
+  "115": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 1060,
+     "time": "0:17:40",
+     "chapter": "La rete di casa con UniFi, dashboard e alternative",
+     "before": "…che mi piace a me usare è sempre Grafana, quindi completamente stack ",
+     "match": "open source",
+     "after": " con Grafana, Prometeus e vari exporter, eh tutta la parte di logging, eccetera eccetera.…"
+    },
+    {
+     "t": 1798,
+     "time": "0:29:58",
+     "chapter": "Backup e storage: Synology o TrueNAS",
+     "before": "…da casa mia e per tutto il resto IP pubblico, split DNS. Due ",
+     "match": "open source",
+     "after": " geek della Madonna. Ma io invece sono molto più vendor oriented. Io non Dipende da cosa…"
+    },
+    {
+     "t": 4922,
+     "time": "1:22:02",
+     "chapter": "NAS e virtualizzazione: Synology, Proxmox, Hyper-V",
+     "before": "…come Docker Container, poi alla fine ho detto resto resto nell'",
+     "match": "open source",
+     "after": ". Ok, allora scrive Cicober che in realtà ci sta dando un po' di informazioni. Xpenology…"
+    },
+    {
+     "t": 6738,
+     "time": "1:52:18",
+     "chapter": "Fibra, modem libero, firewall, NAS e ad blocking",
+     "before": "…gli metti il plugin di Zen Armor, tu sostanzialmente hai un Firewall ",
+     "match": "open source",
+     "after": " con un supporto commerciale fatto molto bene che ti dà anche tutta la parte di…"
+    }
+   ]
+  },
+  "117": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 348,
+     "time": "0:05:48",
+     "chapter": "Intro e presentazioni",
+     "before": "…da White Combinator Summer 25 e quello che facciamo è abbiamo un ",
+     "match": "open source",
+     "after": " SDK che è tra le più popolari per MCP, abbiamo più di 10.000 Stars su GitHub e poi…"
+    },
+    {
+     "t": 804,
+     "time": "0:13:24",
+     "chapter": "AGNTCon, MCPCon e il nuovo MCP stateless",
+     "before": "…monitoraggio, auditing e automazione, config, come dire, ",
+     "match": "open source",
+     "after": ", versionamento, tutte ste cose qua si applicano anche a agli agenti, alle agenti che hai…"
+    },
+    {
+     "t": 1732,
+     "time": "0:28:52",
+     "chapter": "MCP è una commodity?",
+     "before": "…ha messo il suo MCP, quindi tu prend installi l'applicazione ",
+     "match": "Open Source",
+     "after": " a pagamento del caso. C'ha già come c'aveva l'API, come c'aveva SOP, come c'aveva altro,…"
+    },
+    {
+     "t": 5396,
+     "time": "1:29:56",
+     "chapter": "Agenti che consumano il web: blocchi, pagamenti, Context7",
+     "before": "…use case. E beh, ad esempio, ci sono alcune piattaforma, soprattutto ",
+     "match": "open source",
+     "after": " gratuite o altro, Wikipedia per fare per dirne una, che stavano mettendo dei dei tool di…"
+    },
+    {
+     "t": 5638,
+     "time": "1:33:58",
+     "chapter": "Agenti che consumano il web: blocchi, pagamenti, Context7",
+     "before": "…cioè nel senso sta offrendo accesso alla documentazione che è tutta ",
+     "match": "open source",
+     "after": " e poi vabbè il servizio NCP che han fatto loro per cercarla a darti risposte sulle…"
+    }
+   ]
+  },
+  "118": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 842,
+     "time": "0:14:02",
+     "chapter": "Un anno di sicurezza: il bollettino Debian sul kernel",
+     "before": "…è un bel casino per donate il francesismo. Eh sì, per i software ",
+     "match": "open source",
+     "after": ", quelli grossi, credo che sia un periodo particolarmente delicato e come dire affollato,…"
+    },
+    {
+     "t": 1021,
+     "time": "0:17:01",
+     "chapter": "Un anno di sicurezza: il bollettino Debian sul kernel",
+     "before": "…qualche tempo ancora molto molto rilevante e non è solo nei progetti ",
+     "match": "open source",
+     "after": " perché poi i modelli stanno imparando molto bene anche a fare reversing, a fare binal…"
+    },
+    {
+     "t": 3782,
+     "time": "1:03:02",
+     "chapter": "Reti domestiche: UPnP, IoT e firmware",
+     "before": "…delle rog meno diffuso perché roba tipo tile scale, gli equivalenti ",
+     "match": "open source",
+     "after": ", il carrier grad che ormai moltissimi provider applicano soprattutto sulle reti…"
+    },
+    {
+     "t": 4691,
+     "time": "1:18:11",
+     "chapter": "Altri camp e conferenze di sicurezza",
+     "before": "…ci siete mai stati, lo raccomando, è un po' più eh do it yourself, ",
+     "match": "open source",
+     "after": ", eccetera, eccetera. È un po' meno cyb security. Anche il moca è un po' più in questo…"
+    }
+   ]
+  },
+  "119": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 917,
+     "time": "0:15:17",
+     "chapter": "Chi può davvero ricrearsi un SaaS",
+     "before": "…che insomma si vede anche fare in giro, no? che te lo mettono magari ",
+     "match": "open source",
+     "after": ", eh, come dire, mettitelo, installatelo se ti pare, senò io te lo vendo a il minimo…"
+    },
+    {
+     "t": 1727,
+     "time": "0:28:47",
+     "chapter": "Interoperabilità e libertà digitale",
+     "before": "…di rendere interoperabili dei software con altri software, magari ",
+     "match": "open source",
+     "after": ", studiando che formati utilizzano e facendo sì che tutti questi siano compatibili. ad…"
+    },
+    {
+     "t": 2169,
+     "time": "0:36:09",
+     "chapter": "Copyright, brevetti, abbonamenti e trademark",
+     "before": "…piuttosto che Adobe e tutti questi con la eh qualunque qualunque ",
+     "match": "open source",
+     "after": " esca. Può essere che singole persone, per esempio, c'è il Blender, no? E che funziona,…"
+    },
+    {
+     "t": 3349,
+     "time": "0:55:49",
+     "chapter": "L'AI per capire il codice: dal crackme alle demo Amiga",
+     "before": "…anche dei modelli open weight, modelli, diciamo, non completamente ",
+     "match": "open source",
+     "after": ", ma almeno che potessero girare il locale e ho preso un 3.8 8 Flash Next, che comunque è…"
+    },
+    {
+     "t": 6943,
+     "time": "1:55:43",
+     "chapter": "Lock-in, convertitori, deepfake e censura",
+     "before": "…dice, \"No, se fa importare questa roba dentro, che so, a questo ",
+     "match": "open source",
+     "after": ", eh, bisognerebbe fare il convertitore, non c'è, no, è un lavoro, lasciamo.\" Invece oggi…"
+    },
+    {
+     "t": 7831,
+     "time": "2:10:31",
+     "chapter": "Software su misura, interfacce al volo e agenti locali",
+     "before": "…E e niente, una delle cose che dico è che paragonaro nell ",
+     "match": "open source",
+     "after": " a un servizio AI è come fare oranges and apples perché da un lato hai un un LM più dei…"
+    }
+   ]
+  },
+  "120": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 2020,
+     "time": "0:33:40",
+     "chapter": "L'onda d'urto dei CVE 2026 e IA tra attaccanti e difensori",
+     "before": "…che un'azione di mitigazione è passa anche dal finanziare i progetti ",
+     "match": "open source",
+     "after": " che vengono utilizzati dall'azienda. Purtroppo è tutto opzionale, cioè non c'è nessun…"
+    },
+    {
+     "t": 2201,
+     "time": "0:36:41",
+     "chapter": "L'onda d'urto dei CVE 2026 e IA tra attaccanti e difensori",
+     "before": "…sicurezza, perché non tutti non tutti i manutentori di piattaforme ",
+     "match": "open source",
+     "after": ", se non se dietro non hanno una un enterprise che gli dà l'oksono accedere a a MITOS…"
+    }
+   ]
+  },
+  "122": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 742,
+     "time": "0:12:22",
+     "chapter": "Visualizzazione e System One: modelli decisionali",
+     "before": "…modello JEV perché perché fra 2 giorni usciranno 7.000 modelli Jev ",
+     "match": "open source",
+     "after": ". Non ha senso che noi facciamo quella roba lì. Voglio però fare un'altra cosa. Voglio…"
+    },
+    {
+     "t": 1180,
+     "time": "0:19:40",
+     "chapter": "La nuova interfaccia, i server di test e il grant di Vercel",
+     "before": "…il Versel, il CEO di Versel che ogni tot fa un gr per i progetti ",
+     "match": "open source",
+     "after": " e mi compare al le parole chiave che avevo messo che era Colibr e il nome utente mio che…"
+    },
+    {
+     "t": 1625,
+     "time": "0:27:05",
+     "chapter": "Modelli grandi su una GPU piccola: gerarchia e quantizzazione",
+     "before": "…quindi, quindi voi avete implementato il formato che è uno standard ",
+     "match": "open source",
+     "after": ", ma di fatto il de facto standard per fare quello, mentre voi prima utilizzavate un…"
+    },
+    {
+     "t": 3587,
+     "time": "0:59:47",
+     "chapter": "Curie: un LLM pensato per l'SSD",
+     "before": "…abbiamo raccolto abbastanza dati per poterlo allenare tramite dati ",
+     "match": "open source",
+     "after": " ed altre ancora. E è in fase di training, quindi stiamo cercando un attimo di…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Marco Guardigli",
+   "count": 9
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 8
+  },
+  {
+   "name": "Maurizio Siracusa",
+   "count": 8
+  },
+  {
+   "name": "Andrea Spagnolo",
+   "count": 7
+  },
+  {
+   "name": "Domenico Martini",
+   "count": 5
+  },
+  {
+   "name": "Marco Foco",
+   "count": 5
+  },
+  {
+   "name": "Alessandro Vozza",
+   "count": 4
+  },
+  {
+   "name": "Dario Tranchitella",
+   "count": 4
+  }
+ ],
+ "related": [
+  {
+   "slug": "linux",
+   "name": "Linux"
+  },
+  {
+   "slug": "database",
+   "name": "Database"
+  },
+  {
+   "slug": "kubernetes",
+   "name": "Kubernetes"
+  },
+  {
+   "slug": "container",
+   "name": "Container e Docker"
+  },
+  {
+   "slug": "devops",
+   "name": "DevOps"
+  },
+  {
+   "slug": "frontend",
+   "name": "Frontend e JavaScript"
+  }
+ ]
+}

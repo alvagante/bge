@@ -1,0 +1,448 @@
+{
+ "name": "MCP",
+ "area": "Intelligenza artificiale",
+ "dedicated": 2,
+ "others": 6,
+ "episodes": {
+  "92": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 451,
+     "time": "0:07:31",
+     "chapter": "Vozza in Microsoft, KubeCon, AI privata e MCP",
+     "before": "…il co-pilot, ma anche il proprio modello, il proprio fine tuning. ",
+     "match": "MCP",
+     "after": " gira adesso molto questo Model Frontex Protocol, che vuol dire che le aziende devono…"
+    },
+    {
+     "t": 994,
+     "time": "0:16:34",
+     "chapter": "Sai, il nuovo progetto di Alessandro Franceschi",
+     "before": "…i veriti del caso. E per farlo, questa cosa qua di avere questi ",
+     "match": "MCP",
+     "after": " che puoi connettere a... potrebbe essere l'NCP per questo SAI non so se ha senso però…"
+    },
+    {
+     "t": 1552,
+     "time": "0:25:52",
+     "chapter": "MCP, agenti e OpenTelemetry come standard",
+     "before": "…delle verifiche dei dati che ti danno però anche sto fatto qua che ",
+     "match": "mcp",
+     "after": ".so credo che sia veramente in linea cosa devo fare? un server il server sai giusto? Dove…"
+    }
+   ]
+  },
+  "95": {
+   "dedicated": true,
+   "mentions": 46,
+   "moments": [
+    {
+     "t": 499,
+     "time": "0:08:19",
+     "chapter": "Che cos'è MCP e che problema risolve",
+     "before": "…poi parleremo sicuramente del discorso sicurezza legato al ",
+     "match": "MCP",
+     "after": ", credo che ci siano delle tratterie che si aprono in quel contesto. Però prima due…"
+    },
+    {
+     "t": 1129,
+     "time": "0:18:49",
+     "chapter": "Server, client e host: sensi e braccia",
+     "before": "…cose, tu il risultato che mi dai... Come funziona? Ok, tu dici l'",
+     "match": "MCP",
+     "after": " server può fare cose, sì, ma come fa a sapere il client quali cose può fare? Ci sono una…"
+    },
+    {
+     "t": 1403,
+     "time": "0:23:23",
+     "chapter": "MCP o semplici API?",
+     "before": "…non ho tempo sostanzialmente, grazie, lo stesso, ma comunque a me l'",
+     "match": "MCP",
+     "after": " non è che piaccia tanto, perché fa a gestire un problema che in realtà ci sono cento…"
+    },
+    {
+     "t": 1591,
+     "time": "0:26:31",
+     "chapter": "MCP o semplici API?",
+     "before": "…permette a me di fare un server e a te, che usi un qualunque client ",
+     "match": "MCP",
+     "after": ", semplicemente di mettere l'indirizzo del mio server dentro, o si può anche fare con i…"
+    },
+    {
+     "t": 2456,
+     "time": "0:40:56",
+     "chapter": "Sicurezza: jailbreak, API esposte e human in the loop",
+     "before": "…si fa esattamente la stessa cosa con qualunque tool, anche su ",
+     "match": "MCP",
+     "after": ", un server MCP espone un API, quello deve essere testato. C'è access control, c'è input…"
+    },
+    {
+     "t": 2943,
+     "time": "0:49:03",
+     "chapter": "Costruire un server MCP con LangChain e FastMCP",
+     "before": "…che chiami in modo corretto ehm L'Ancena ha anche una libreria per ",
+     "match": "MCP",
+     "after": " che è un adattamento sopra il loro normale agente React, quindi non devi scrivere tu i…"
+    },
+    {
+     "t": 5599,
+     "time": "1:33:19",
+     "chapter": "Domande dalla chat: RAG, A2A e hype",
+     "before": "…semplicemente, non può dire ah vorrei accedere a qualcos'altro. nell'",
+     "match": "MCP",
+     "after": " o comunque negli agenti l'LLM ha un ruolo attivo nel senso uno dei tool che tu puoi dare…"
+    },
+    {
+     "t": 6448,
+     "time": "1:47:28",
+     "chapter": "Modelli locali, quantizzazione e hardware",
+     "before": "…su un quattro bit o otto bit ma tipicamente su quattro bit ah con ",
+     "match": "MCP",
+     "after": " eh sì eh sì però il problema non è MCP Il problema è l'abilità di quelli dell'LM in…"
+    }
+   ]
+  },
+  "98": {
+   "dedicated": false,
+   "mentions": 19,
+   "moments": [
+    {
+     "t": 1024,
+     "time": "0:17:04",
+     "chapter": "Strumenti, modelli e gestione del contesto",
+     "before": "…un gli puoi mandare Figma oppure lo puoi connettero a un Figma con ",
+     "match": "MCP",
+     "after": " lo puoi connettero al browser per fare direttamente debug dentro Chrome però con cose…"
+    },
+    {
+     "t": 6942,
+     "time": "1:55:42",
+     "chapter": "Server MCP, Solveit e nuovi modi di programmare",
+     "before": "…in automatico alcune attività poi c'è questa parte qua delle fcd ",
+     "match": "mcp",
+     "after": " server che qui allora io provare di tanto qua andiamo avanti tanto di fa cosa visible…"
+    },
+    {
+     "t": 7211,
+     "time": "2:00:11",
+     "chapter": "Server MCP, Solveit e nuovi modi di programmare",
+     "before": "…commetta e andrà avanti poi gli facciamo fare il troubleshooting dei ",
+     "match": "MCP",
+     "after": " mentre che tu vai avanti magari volevo dire un pensiero su quello che aveva detto prima…"
+    },
+    {
+     "t": 7578,
+     "time": "2:06:18",
+     "chapter": "Server MCP, Solveit e nuovi modi di programmare",
+     "before": "…ed aiutarmi direttamente a far funzionare questa cosa qua dell'",
+     "match": "MCP",
+     "after": " server e allora giustamente mi fa installare UV ed è già fatto forse l'ho fatto fare io…"
+    },
+    {
+     "t": 8479,
+     "time": "2:21:19",
+     "chapter": "Claude Code: l'app di Cosimo in tre ore",
+     "before": "…a questo cose del genere quindi, vabbè adesso puoi usare Playwright ",
+     "match": "MCP",
+     "after": " però comunque sembra rudimentale però in realtà è abbastanza sofisticato cioè 2000, poi…"
+    },
+    {
+     "t": 9927,
+     "time": "2:45:27",
+     "chapter": "Demo finale, revisione e prospettive",
+     "before": "…ma tu poi per farli comunicare fra di loro cosa usi come protocolli? ",
+     "match": "MCP",
+     "after": " o A2A o? per adesso quello che ho costruito sono degli agenti che lavorano tutti…"
+    }
+   ]
+  },
+  "99": {
+   "dedicated": false,
+   "mentions": 13,
+   "moments": [
+    {
+     "t": 1402,
+     "time": "0:23:22",
+     "chapter": "Agenti o workflow: costi, non determinismo, guardrail",
+     "before": "…E se devi fare cose diverse, o chiami un tool o chiami un ",
+     "match": "MCP",
+     "after": ", per per esempio se devi fare una ricerca su internet, chiaramente dovrai chiamare un…"
+    },
+    {
+     "t": 2306,
+     "time": "0:38:26",
+     "chapter": "Più LLM, costi e modelli più piccoli",
+     "before": "…tutti sentiamo parlare di NCP, sentiamo parlare di A2A. Eh, spoiler, ",
+     "match": "MCP",
+     "after": " è un protocollo di comunicazione tra gli agenti, eh perché se eh tu consideri l'agente…"
+    },
+    {
+     "t": 2937,
+     "time": "0:48:57",
+     "chapter": "Un caso pratico: generare metadati con agenti",
+     "before": "…sono concetto di tool kit, no? che sono dei se vuoi sono tipo degli ",
+     "match": "MCP",
+     "after": ", ma non sono degli MCP, sono dei delle cose che l'AL LM può chiamare per per fare…"
+    },
+    {
+     "t": 4564,
+     "time": "1:16:04",
+     "chapter": "MCP, tool e code review multi-agente",
+     "before": "…Slack e ce ne sono ce ne sono tantissimi. E poi e poi ci sono gli ",
+     "match": "MCP",
+     "after": ". Gli MCP, appunto, abbiamo già fatto una puntata, mi pare, no? più una cosa non è eh io…"
+    },
+    {
+     "t": 5251,
+     "time": "1:27:31",
+     "chapter": "MCP, tool e code review multi-agente",
+     "before": "…di LM, questo semplicemente usa eh Gitub CLI. Anche qui c'era c'è un ",
+     "match": "MCP",
+     "after": " per Gitub che però è un casino, cioè è complicatissimo e non funziona dà un sacco di…"
+    },
+    {
+     "t": 5378,
+     "time": "1:29:38",
+     "chapter": "MCP, tool e code review multi-agente",
+     "before": "…dicevo l'avevo creato inizialmente come un un tool che usava un ",
+     "match": "MCP",
+     "after": " di gira e invece pure qua alla fine c'è questa bellissima libreria che mi permette di…"
+    }
+   ]
+  },
+  "116": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 6740,
+     "time": "1:52:20",
+     "chapter": "Inferenza locale: hardware, architetture e consulenza",
+     "before": "…quindi machine learning che sai come funziona, strumenti ",
+     "match": "MCP",
+     "after": " o quel che ti pare che sai che se entra A esce sempre B e cose di questo genere che…"
+    },
+    {
+     "t": 7952,
+     "time": "2:12:32",
+     "chapter": "Prossimi appuntamenti e saluti",
+     "before": "…prossima, anzi probabilmente lunedì prossimo io non ci sono, sono a ",
+     "match": "MCP",
+     "after": " AgentC, tra l'altro Labat Gek Estinti è un media partner e lì la settimana successiva…"
+    }
+   ]
+  },
+  "117": {
+   "dedicated": true,
+   "mentions": 114,
+   "moments": [
+    {
+     "t": 311,
+     "time": "0:05:11",
+     "chapter": "Intro e presentazioni",
+     "before": "…alla puntata 117 della Brigata di Gekhi Estinti e reduci da Agenc, ",
+     "match": "MCP",
+     "after": " Con dove la Brigata di Gek Instinti era anche media partner. Siamo con Enrico Toniato…"
+    },
+    {
+     "t": 536,
+     "time": "0:08:56",
+     "chapter": "AGNTCon, MCPCon e il nuovo MCP stateless",
+     "before": "…Enrico, una delle cose fondamentali credo che sia la novità di ",
+     "match": "MCP",
+     "after": ", no? MCP con Stateless rilasciata il cos'è? il 29 luglio, credo, insomma, quest'estate,…"
+    },
+    {
+     "t": 848,
+     "time": "0:14:08",
+     "chapter": "AGNTCon, MCPCon e il nuovo MCP stateless",
+     "before": "…fase in cui questo nuova IT sta creando e sono 2 anni, eh perché ",
+     "match": "MCP",
+     "after": " ha 2 anni agend Non è che nascono con SP, però siamo, cioè sono 2 o tre anni di siamo…"
+    },
+    {
+     "t": 1159,
+     "time": "0:19:19",
+     "chapter": "Server MCP: chi li usa, chi paga",
+     "before": "…detto \"Ma cazzo, ma c'è qualcuno che ti paga per mettere un server ",
+     "match": "MCP",
+     "after": "?\" No, chiedevo, come dire, provocatoriamente e cazzo, sign qualcuno, no? Avete,…"
+    },
+    {
+     "t": 1843,
+     "time": "0:30:43",
+     "chapter": "MCP è una commodity?",
+     "before": "…sia il momento fiorente in cui nessuno c'è la sbatta di farsi il suo ",
+     "match": "MCP",
+     "after": ", anche perché è un standard che sta cambiando, evolvendo molto rapidamente, però…"
+    },
+    {
+     "t": 2988,
+     "time": "0:49:48",
+     "chapter": "MCP e utenti finali: standard de facto?",
+     "before": "…nel caso del nostro prodotto, la percentuale di utenti che usa ",
+     "match": "MCP",
+     "after": " è infinitesimale rispetto, per esempio, agli utenti che usano le stesse funzionalità, ma…"
+    },
+    {
+     "t": 3520,
+     "time": "0:58:40",
+     "chapter": "Marketplace, plugin e gatekeeping",
+     "before": "…gli utenti verranno guidati in automatico su le appropriate skill o ",
+     "match": "MCP",
+     "after": ". Quindi, secondo me, eh cioè a me piacerebbe come ideale un ambiente in cui la gente lo…"
+    },
+    {
+     "t": 4432,
+     "time": "1:13:52",
+     "chapter": "Sicurezza degli MCP server e MCP gateway",
+     "before": "…farti una domanda, però avevo capito che voi sviluppavate anche ",
+     "match": "MCP",
+     "after": ", però mi hai detto non sviluppate MCP, ma eh diciamo eh servite l'infrastruttura per i…"
+    }
+   ]
+  },
+  "118": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 1169,
+     "time": "0:19:29",
+     "chapter": "AI e automazione tra offensiva e difesa",
+     "before": "…andrà a integrarlo eh a breve. Insomma, ci sono tutti gli ",
+     "match": "MCP",
+     "after": " per fare pilotare in automatico eh non so una una Cali o un'altra distribuzione…"
+    },
+    {
+     "t": 2210,
+     "time": "0:36:50",
+     "chapter": "Igiene personale: agenti, MCP e OpenClaw",
+     "before": "…prima prima della I è che adesso usiamo tantissimo gli agenti, gli ",
+     "match": "MCP",
+     "after": ". Pensate a quello famoso che che è uscito per stato comprato, come si chiamava Clow Clow…"
+    },
+    {
+     "t": 2370,
+     "time": "0:39:30",
+     "chapter": "Igiene personale: agenti, MCP e OpenClaw",
+     "before": "…invece che il mio legati proprio alle vulnerabilità specifiche degli ",
+     "match": "MCP",
+     "after": " e del eh di Open Clow in particolare, ma di tanti altri. Eh, guarda, il classica cosa…"
+    }
+   ]
+  },
+  "124": {
+   "dedicated": false,
+   "mentions": 41,
+   "moments": [
+    {
+     "t": 954,
+     "time": "0:15:54",
+     "chapter": "Che cos'è un Semantic Code Graph",
+     "before": "…chi deriva da cosa, eccetera eccetera, gli si dà tramite un tool ",
+     "match": "MCP",
+     "after": " la possibilità di rispondere a delle domande molto precise. per esempio, qual è la…"
+    },
+    {
+     "t": 1225,
+     "time": "0:20:25",
+     "chapter": "Architettura: database locale, server MCP e agente",
+     "before": "…scegliere ehm in locale eh davanti a questo database viene messo un ",
+     "match": "MCP",
+     "after": " server che per l'appunto è capace di ricercare sul grafo. Viene fatta una…"
+    },
+    {
+     "t": 1640,
+     "time": "0:27:20",
+     "chapter": "Paolo da utente: come si fa la domanda giusta",
+     "before": "…fa l'LLM, ma come lo aiutiamo? Allora, semplicemente il protocollo ",
+     "match": "MCP",
+     "after": " è fatto in modo tale che tu puoi descrivere i tool che hai, i casi d'uso. Una delle cose…"
+    },
+    {
+     "t": 2234,
+     "time": "0:37:14",
+     "chapter": "Ottimizzazione: quanto si risparmia, Caveman, RTK e troppi tool",
+     "before": "…difficoltà, anche Enzo, prima lo dicevi, ti sono saliti un sacco di ",
+     "match": "MCP",
+     "after": " Tool, il numero di MCP Tool e a un certo punto sono arrivati a quasi 200 e ho dovuto…"
+    },
+    {
+     "t": 3191,
+     "time": "0:53:11",
+     "chapter": "Domanda dalla chat e la regola TokenSave first di Paolo",
+     "before": "…cerco un metodo, per esempio, eh lui cerca non tutti i file, ma usa ",
+     "match": "MCP",
+     "after": " per fare la ricerca. l'MCP server collegato al database che memorizza tutta la struttura…"
+    },
+    {
+     "t": 4768,
+     "time": "1:19:28",
+     "chapter": "Demo di KiroGraph",
+     "before": "…e lui ti dice anche, guardate che eh andrò a abilitare una serie di ",
+     "match": "MCP",
+     "after": " Tool, ok? Eh, vuoi eh avere dei tool che ti servono a navigare perché il tuo agente tu…"
+    },
+    {
+     "t": 5171,
+     "time": "1:26:11",
+     "chapter": "Demo di KiroGraph",
+     "before": "…quindi più steering, eh, e più modi di utilizzarlo descrivendomi l'",
+     "match": "MCP",
+     "after": ". Quindi non lascia solo alla gente il fatto di conoscere l'MCP, ma anche gli descrive…"
+    },
+    {
+     "t": 5832,
+     "time": "1:37:12",
+     "chapter": "Sync, demo di TokenSave su Smack e qualità del codice",
+     "before": "…idee era di creare una una migliore sinergia con token save. e altri ",
+     "match": "MCP",
+     "after": ". Io lo so che ci sono questi MCP, per cui se l'arrestasse in maniera meno generica non…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Luciano Fiandesio",
+   "count": 3
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 2
+  },
+  {
+   "name": "Francesco Fullone",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "agenti-ai",
+   "name": "Agenti IA"
+  },
+  {
+   "slug": "prompt-injection",
+   "name": "Prompt injection e jailbreak"
+  },
+  {
+   "slug": "vibe-coding",
+   "name": "Vibe coding e IA per il codice"
+  },
+  {
+   "slug": "llm",
+   "name": "Modelli linguistici (LLM)"
+  },
+  {
+   "slug": "claude",
+   "name": "Claude e Anthropic"
+  },
+  {
+   "slug": "frontend",
+   "name": "Frontend e JavaScript"
+  }
+ ]
+}

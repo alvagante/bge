@@ -1,0 +1,87 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla: 100 Puntate (E Nessuno Ci Ascolta)"
+- t: 180
+  time: "0:03:00"
+  title: "Intro: 1000 giorni dopo"
+- t: 270
+  time: "0:04:30"
+  title: "IA e disinformazione: deepfake e bot"
+- t: 600
+  time: "0:10:00"
+  title: "Cloni digitali e chat con i classici"
+- t: 840
+  time: "0:14:00"
+  title: "AI Act e professionisti"
+- t: 1080
+  time: "0:18:00"
+  title: "Dalla ricerca alla generazione dei contenuti"
+- t: 1350
+  time: "0:22:30"
+  title: "Pappagalli stocastici o ragionamento?"
+- t: 1620
+  time: "0:27:00"
+  title: "Job apocalypse e il paradosso dei junior"
+- t: 2070
+  time: "0:34:30"
+  title: "La bolla dell'IA"
+- t: 2160
+  time: "0:36:00"
+  title: "IA privata, open source e dipendenza dal cloud"
+- t: 2820
+  time: "0:47:00"
+  title: "Geopolitica: guerre e democrazie fragili"
+- t: 3270
+  time: "0:54:30"
+  title: "Social media: da bottom-up a top-down"
+- t: 3600
+  time: "1:00:00"
+  title: "Neuralink e Starlink"
+- t: 3930
+  time: "1:05:30"
+  title: "Wi-Fi sensing: vedere attraverso i muri"
+- t: 4200
+  time: "1:10:00"
+  title: "Il clima passato in sordina"
+- t: 4440
+  time: "1:14:00"
+  title: "Tecnologia, aziende e coerenza"
+- t: 4860
+  time: "1:21:00"
+  title: "Fusione e batterie a stato solido"
+- t: 5100
+  time: "1:25:00"
+  title: "Data center da 120 kW per rack"
+- t: 5250
+  time: "1:27:30"
+  title: "Vibe coding: da 250 a 1800 righe per prompt"
+- t: 5520
+  time: "1:32:00"
+  title: "Scuola e formazione nell'era dell'IA"
+- t: 6540
+  time: "1:49:00"
+  title: "Dove esiste un LLM? Coscienza e Severino"
+- t: 7140
+  time: "1:59:00"
+  title: "Un'intelligenza diversa dalla nostra"
+- t: 7260
+  time: "2:01:00"
+  title: "Etica e dual use dell'IA"
+- t: 7560
+  time: "2:06:00"
+  title: "Cloni e immortalità digitale"
+- t: 7860
+  time: "2:11:00"
+  title: "Il furto del Louvre"
+- t: 7980
+  time: "2:13:00"
+  title: "100 puntate: un bilancio"
+- t: 8100
+  time: "2:15:00"
+  title: "Domande dalla chat: privacy e sovranità dei dati"
+- t: 8670
+  time: "2:24:30"
+  title: "Saluti"
+- t: 8760
+  time: "2:26:00"
+  title: "Sigla finale"

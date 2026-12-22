@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro: una puntata straordinaria"
+- t: 212
+  time: "0:03:32"
+  title: "Cos'è CrowdStrike, il guasto e l'impatto"
+- t: 565
+  time: "0:09:25"
+  title: "Dettagli tecnici, stampa italiana e polemiche"
+- t: 1054
+  time: "0:17:34"
+  title: "Aggiornamenti non testati e gestione delle patch"
+- t: 1405
+  time: "0:23:25"
+  title: "Chi pagherà? Assicurazioni e responsabilità"
+- t: 1890
+  time: "0:31:30"
+  title: "Quali lezioni? Log4j, SBOM e il caso xz"
+- t: 2380
+  time: "0:39:40"
+  title: "Cosa fare: gruppi di test, snapshot e backup"
+- t: 2883
+  time: "0:48:03"
+  title: "Educazione informatica e sistemi da ripristinare"
+- t: 3225
+  time: "0:53:45"
+  title: "Il futuro di CrowdStrike e i dati nel cloud"
+- t: 3914
+  time: "1:05:14"
+  title: "La console web di Falcon"
+- t: 4106
+  time: "1:08:26"
+  title: "Errore umano, il caso GitLab e il crollo del titolo"
+- t: 4456
+  time: "1:14:16"
+  title: "Windows, kernel, eBPF e Rust"
+- t: 4648
+  time: "1:17:28"
+  title: "Dipendenza dalla tecnologia e rimedi per gli utenti"
+- t: 5024
+  time: "1:23:44"
+  title: "AI e machine learning nella sicurezza"
+- t: 5380
+  time: "1:29:40"
+  title: "Considerazioni finali e saluti"

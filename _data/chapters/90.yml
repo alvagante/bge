@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla e presentazione degli ospiti"
+- t: 515
+  time: "0:08:35"
+  title: "Cos'è l'OSINT, mercato e criptovalute"
+- t: 1075
+  time: "0:17:55"
+  title: "Si può fare? TULPS, licenze e limiti legali"
+- t: 1770
+  time: "0:29:30"
+  title: "Pen test, manleve e statuto dei lavoratori"
+- t: 2080
+  time: "0:34:40"
+  title: "Fonti a pagamento, GDPR e due diligence"
+- t: 2635
+  time: "0:43:55"
+  title: "Reati, assicurazione e pressioni del capo"
+- t: 3225
+  time: "0:53:45"
+  title: "Le briciole: Have I Been Pwned e My Ad Center"
+- t: 3645
+  time: "1:00:45"
+  title: "Dalla parte dei cattivi e toolkit Bellingcat"
+- t: 4170
+  time: "1:09:30"
+  title: "Siamo noi il pericolo: privacy, QR code e tè gratis"
+- t: 4590
+  time: "1:16:30"
+  title: "Login Google, EULA e mail personali"
+- t: 5540
+  time: "1:32:20"
+  title: "Rubriche, data breach di Facebook e dati in vendita"
+- t: 6420
+  time: "1:47:00"
+  title: "Chiavette USB, Flipper Zero e porto di strumenti"
+- t: 7130
+  time: "1:58:50"
+  title: "OSINT Italia, awareness e risorse online"
+- t: 7740
+  time: "2:09:00"
+  title: "Wigle, pineapple e reti WiFi false"
+- t: 8790
+  time: "2:26:30"
+  title: "Prossima puntata e saluti"

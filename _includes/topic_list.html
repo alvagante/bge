@@ -1,0 +1,36 @@
+{% assign areas = site.data.topics | map: "area" | uniq %}
+<section class="topics-page">
+  <div class="container">
+    <div class="page-hero">
+      <p class="eyebrow">Archivio · {{ site.data.topics.size }} temi</p>
+      <h1>Di cosa si parla</h1>
+      {% if page.tagline %}<p class="page-lede">{{ page.tagline }}</p>{% endif %}
+      <div class="filter-bar">
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span class="visually-hidden">Cerca nei temi</span>
+          <input type="search" placeholder="Cerca un tema…" autocomplete="off" data-filter-input="#topic-list" data-filter-count="#topic-count">
+          <kbd>/</kbd>
+        </label>
+        <span class="filter-count"><strong id="topic-count">{{ site.data.topics.size }}</strong> temi</span>
+      </div>
+    </div>
+
+    <div id="topic-list">
+      {% for area in areas %}
+      <section data-filter-group>
+        <h2 class="block-title">{{ area }}</h2>
+        <ul class="topic-links">
+          {% assign topics = site.data.topics | where: "area", area %}
+          {% for topic in topics %}
+          {% assign index = site.data.topic_index[topic.slug] %}
+          {% assign total = index.dedicated | plus: index.others %}
+          <li data-filter-item><a href="{{ site.url }}/temi/{{ topic.slug }}/"><span>{{ topic.name | escape }}</span><span class="topic-count">{{ total }}<span class="visually-hidden"> puntat{% if total == 1 %}a{% else %}e{% endif %}</span></span></a></li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endfor %}
+      <p class="filter-empty" data-filter-empty hidden>Nessun tema trovato. Forse non ne abbiamo ancora parlato.</p>
+    </div>
+  </div>
+</section>

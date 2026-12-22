@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla: Località Mentale"
+- t: 92
+  time: "0:01:32"
+  title: "Intro: Michele Sciabarrà e Marco Guardigli"
+- t: 430
+  time: "0:07:10"
+  title: "Cos'è l'AI privata: dati, cloni digitali e controllo"
+- t: 1328
+  time: "0:22:08"
+  title: "Hardware, inferenza locale e agenti"
+- t: 1770
+  time: "0:29:30"
+  title: "GPU, memoria unificata, NPU e TPU"
+- t: 2275
+  time: "0:37:55"
+  title: "Perché l'AI privata: Fight Club ed esfiltrazione"
+- t: 2748
+  time: "0:45:48"
+  title: "Mainframe o personal computer: AI pubblica o privata"
+- t: 3268
+  time: "0:54:28"
+  title: "Modelli piccoli, verticali e a basso consumo"
+- t: 3728
+  time: "1:02:08"
+  title: "Domanda dalla chat: determinismo e quantizzazione"
+- t: 4450
+  time: "1:14:10"
+  title: "Agenti, coding assistito e privacy degli IDE"
+- t: 5095
+  time: "1:24:55"
+  title: "Competenza, CAPEX e interfacce conversazionali"
+- t: 5877
+  time: "1:37:57"
+  title: "Vibe coding e il futuro del programmatore"
+- t: 6972
+  time: "1:56:12"
+  title: "Il paradosso triste e le nostre differenze"
+- t: 7380
+  time: "2:03:00"
+  title: "Coding in locale e demo di Trustable"
+- t: 7924
+  time: "2:12:04"
+  title: "Saluti"

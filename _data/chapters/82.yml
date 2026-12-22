@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 140
+  time: "0:02:20"
+  title: "Intro e presentazioni: Legolas e il Digital Security Festival"
+- t: 630
+  time: "0:10:30"
+  title: "Cos'è la NIS2: resilienza, non informatica"
+- t: 1290
+  time: "0:21:30"
+  title: "Timbri e burocrazia: il rischio dell'adempimento"
+- t: 1710
+  time: "0:28:30"
+  title: "Chi ci rientra: accountability, legge 231 e CdA"
+- t: 2460
+  time: "0:41:00"
+  title: "Supply chain, fornitori e partite IVA"
+- t: 3285
+  time: "0:54:45"
+  title: "Diritto romano, anglosassone e accountability"
+- t: 3600
+  time: "1:00:00"
+  title: "ACN, xirt e rete di emergenza"
+- t: 3840
+  time: "1:04:00"
+  title: "Non è una passeggiata: costi e debito tecnologico"
+- t: 4080
+  time: "1:08:00"
+  title: "Chi è già a posto e il cloud: se il provider brucia"
+- t: 4880
+  time: "1:21:20"
+  title: "Domande dalla chat: DoS, SLA e sindaci revisori"
+- t: 5400
+  time: "1:30:00"
+  title: "Date, settori coinvolti e aziende negazioniste"
+- t: 5970
+  time: "1:39:30"
+  title: "Il rischio non si azzera: la boccia di Zanero"
+- t: 6360
+  time: "1:46:00"
+  title: "Esperti, tariffe e da dove partire"
+- t: 6990
+  time: "1:56:30"
+  title: "Saluti"

@@ -1,0 +1,332 @@
+{
+ "name": "ZX Spectrum e Sinclair",
+ "area": "Storia e cultura geek",
+ "dedicated": 0,
+ "others": 6,
+ "episodes": {
+  "19": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 297,
+     "time": "0:04:57",
+     "chapter": "Intro e presentazioni",
+     "before": "…Oggi abbiamo circa 5.000 pezzi 5000 computer dai piccolini come uno ",
+     "match": "Spectrum",
+     "after": " che piace a qualcuno qua la mia sinistra fino a 32 tonnellate sono per trasportarli ci…"
+    },
+    {
+     "t": 578,
+     "time": "0:09:38",
+     "chapter": "Intro e presentazioni",
+     "before": "…un po' come Ghostbusters per rimanere 32 fantastico usando uno ZX ",
+     "match": "Spectrum",
+     "after": " Allora poco che fare il tecnico Hai cambiato Questo negli anni spesso anni fa di fare il…"
+    },
+    {
+     "t": 1584,
+     "time": "0:26:24",
+     "chapter": "C'è un business dietro il retrocomputing?",
+     "before": "…che noi siamo di parte esempi piuttosto eclatanti e abbiamo un uomo ",
+     "match": "Spectrum",
+     "after": " abbiamo acorn una donna comodo abbiamo uno scenario No perché magari non tutti sanno che…"
+    }
+   ]
+  },
+  "42": {
+   "dedicated": false,
+   "mentions": 42,
+   "moments": [
+    {
+     "t": 311,
+     "time": "0:05:11",
+     "chapter": "Intro e presentazioni",
+     "before": "…quando io avevo 12 anni compravo riviste di computer avevo il mio ",
+     "match": "Spectrum",
+     "after": " programmava sono andato avanti parecchio tempo su questa su questa mia passione Poi ho…"
+    },
+    {
+     "t": 1052,
+     "time": "0:17:32",
+     "chapter": "Intro e presentazioni",
+     "before": "…però nasco nerd più nerd di tutti perché comunque vengo dallo ",
+     "match": "Spectrum",
+     "after": " anch'io come Carlo e come mi diceva anche Quindi siamo in vantaggio stasera e quindi…"
+    },
+    {
+     "t": 1306,
+     "time": "0:21:46",
+     "chapter": "Per chi si scrive di retrocomputing?",
+     "before": "…mio figlio è si diverte di più con i giochi del Commodor e dello ",
+     "match": "Spectrum",
+     "after": " che con la Playstation per esempio quindi credo che ci sia ancora un aspetto forse è…"
+    },
+    {
+     "t": 4457,
+     "time": "1:14:17",
+     "chapter": "Commodore 64 contro ZX Spectrum",
+     "before": "…domanda per per tutti se vogliamo eh vabbè è banale qua ma comodo lo ",
+     "match": "Spectrum",
+     "after": " Santo celo risponde yri Allora allora in realtà Guarda io Come dico nel libro hanno…"
+    },
+    {
+     "t": 4625,
+     "time": "1:17:05",
+     "chapter": "Commodore 64 contro ZX Spectrum",
+     "before": "…già l'ho avuto nell'87 64 io ho pubblicato i primi videogiochi sullo ",
+     "match": "Spectrum",
+     "after": " poi con i soldi che pochi Perché all'epoca in Italia prende poco e niente Mi comprai…"
+    },
+    {
+     "t": 5390,
+     "time": "1:29:50",
+     "chapter": "Scena demo e retroprogrammazione",
+     "before": "…recentemente ho rifatto lo screen della copertina del libro sullo ",
+     "match": "Spectrum",
+     "after": " e c'ho messo un secondo cioè adesso è veramente un attimo fare queste cose e poi…"
+    },
+    {
+     "t": 6317,
+     "time": "1:45:17",
+     "chapter": "La pirateria industriale in Italia",
+     "before": "…horas del personaggio inglese vi ricordate Orazio Orazio horas della ",
+     "match": "Sinclair",
+     "after": " della Sinclair che c'era una ragazza su YouTube che l'ha iniziato a utilizzare come…"
+    },
+    {
+     "t": 7524,
+     "time": "2:05:24",
+     "chapter": "La rivista Retro Computer e domande dalla chat",
+     "before": "…abbiamo sparato un po' di cartucce di quelle che facevano rumore no ",
+     "match": "Spectrum",
+     "after": " contro 64 Bill Gates altri aspetti No e l' msx che magari ha tutta un'utenza che delle…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 602,
+     "time": "0:10:02",
+     "chapter": "Geek code: Vim, Commodore 64, monoliti e Master vs main",
+     "before": "…della puntata perché tu l'hai introdotta dicendo Vim contro emax ",
+     "match": "Spectrum",
+     "after": " comod 64 poi cos'erano le altre due c'erano altre due Vale tutto Vale tutto sono esempi…"
+    },
+    {
+     "t": 5309,
+     "time": "1:28:29",
+     "chapter": "Cloud, Azure DevOps e il sistemista che non muore",
+     "before": "…sono troppo giovane per voi son Porca miseria Quindi come siato se ",
+     "match": "Spectrum",
+     "after": " lasciam perdere No no no Sono sono arrivato dopo sono arrivato Dopo microservizi maiti…"
+    },
+    {
+     "t": 9827,
+     "time": "2:43:47",
+     "chapter": "Codemotion, Talos e monoliti contro microservizi",
+     "before": "…quindi vin ha vinto Comodor ha vinto c'è qualcuno che difendeva lo ",
+     "match": "Spectrum",
+     "after": " troppo giovane No no troppo giovane ma gente giovane monoliti monoliti hanno vinto anche…"
+    }
+   ]
+  },
+  "73": {
+   "dedicated": false,
+   "mentions": 19,
+   "moments": [
+    {
+     "t": 1330,
+     "time": "0:22:10",
+     "chapter": "Radio, mix tape e primo lettore CD",
+     "before": "…il videogioco di Sabrina Salerno eh es non so se lo conoscete per lo ",
+     "match": "Spectrum",
+     "after": " e l' Amstrad cioè videogioco di videogioco di Sabrina Salerno che han fatto in Spagna…"
+    },
+    {
+     "t": 1729,
+     "time": "0:28:49",
+     "chapter": "Primi computer: Commodore, Amiga e PC standard",
+     "before": "…temevo di essere arrivato dopo Yuri ho detto mi collego Lui parla di ",
+     "match": "Spectrum",
+     "after": " Io devo essere l'al Perché senò che facciamo la la rivalità invece son Ma comunque non…"
+    },
+    {
+     "t": 1991,
+     "time": "0:33:11",
+     "chapter": "Primi computer: Commodore, Amiga e PC standard",
+     "before": "…ma in realtà Comodor 64 non faceva girare i giochi del vc20 sullo ",
+     "match": "Spectrum",
+     "after": " non potevo caricare il software dello zx81 Sì il basic lo potevo scrivere era più o meno…"
+    },
+    {
+     "t": 2505,
+     "time": "0:41:45",
+     "chapter": "Atari, MSX, Sinclair QL e i fallimenti 8 bit",
+     "before": "…msx l' amstr z80 in maniera molto più profonda di quanto faceva lo ",
+     "match": "Spectrum",
+     "after": " o o altre macchine similari Però allora Uno secondo me sono arrivati tardi quindi sono…"
+    },
+    {
+     "t": 2814,
+     "time": "0:46:54",
+     "chapter": "Atari, MSX, Sinclair QL e i fallimenti 8 bit",
+     "before": "…questo è ancora dopo dopo 60 anni si caricano cio l'hobbit dello ",
+     "match": "Spectrum",
+     "after": " Suona ancora l'ho messo nello stereo per fare una prova che ricordavo per me lo carica…"
+    },
+    {
+     "t": 3320,
+     "time": "0:55:20",
+     "chapter": "Copie pirata, copyright e riviste con cassetta",
+     "before": "…in realtà il sistema cartucce c'era anche sul Commodor 64 e sullo ",
+     "match": "Spectrum",
+     "after": " ehm sul sullo Spectrum era l'interfaccia due sì sì sì sì io c'ho Jetpack su cartuccia…"
+    },
+    {
+     "t": 7787,
+     "time": "2:09:47",
+     "chapter": "Televisione e musica dei videogiochi",
+     "before": "…i compositori storici erano roba sì e per R Team follin per lo ",
+     "match": "Spectrum",
+     "after": " che ha fatto cose incredibili veramente follin per tutto Team follin ha fatto i…"
+    },
+    {
+     "t": 7929,
+     "time": "2:12:09",
+     "chapter": "Televisione e musica dei videogiochi",
+     "before": "…considerato un genio perché ha sfruttato dei difetti del Biper dello ",
+     "match": "Spectrum",
+     "after": " sai che lo Spectrum c'ha un BPER tipo quello del citofono Sì E però se te mandi un…"
+    }
+   ]
+  },
+  "86": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 1206,
+     "time": "0:20:06",
+     "chapter": "Restauro di nastri, DAT e hard disk con Jurij",
+     "before": "…a ben trent'anni fa in alcuni casi anche quaranta se parliamo dello ",
+     "match": "spectrum",
+     "after": " del commodore nel mezzo c'è stata una quantità mostruosa di supporti perché tutti hanno…"
+    },
+    {
+     "t": 1676,
+     "time": "0:27:56",
+     "chapter": "Restauro di nastri, DAT e hard disk con Jurij",
+     "before": "…in realtà non è analogica è analogica se pensiamo allo ",
+     "match": "Spectrum",
+     "after": " e al Commodore su iDAT è proprio digitale la codifica quindi perché parliamo di dati…"
+    },
+    {
+     "t": 2644,
+     "time": "0:44:04",
+     "chapter": "Le slide di Marco: obsolescenza e cassette dello Spectrum",
+     "before": "…resistente io faccio per sport il restauro delle cassette dello ",
+     "match": "spectrum",
+     "after": " quindi i software che vengono perduti li recupero con un po' di dovizia mi metto lì…"
+    },
+    {
+     "t": 2858,
+     "time": "0:47:38",
+     "chapter": "Le slide di Marco: obsolescenza e cassette dello Spectrum",
+     "before": "…Maiocchi, che era appunto il caporedattore di Run, la rivista, per ",
+     "match": "Spectrum",
+     "after": ". Lui fece uno dei primi esperimenti di salvare su vinile un software, quindi un…"
+    },
+    {
+     "t": 6115,
+     "time": "1:41:55",
+     "chapter": "Tempeste solari, EMP e backup su un altro pianeta",
+     "before": "…li abbiamo e arriva l'EMP, che cazzo succede? Oh! Le cassette dello ",
+     "match": "Spectrum",
+     "after": " ancora funzioneranno. Dopo le MP. Il Nokia. Nel caso di Epocalissi manca la corrente. Io…"
+    }
+   ]
+  },
+  "96": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 820,
+     "time": "0:13:40",
+     "chapter": "Pirateria e protezioni negli anni 80 e 90",
+     "before": "…scusami se non mi ricordo il nome, però fu pubblicato da George ",
+     "match": "Sinclair",
+     "after": ", dalla rivista, direttamente in Inghilterra. Quindi le capacità noi le avevamo, non…"
+    },
+    {
+     "t": 1362,
+     "time": "0:22:42",
+     "chapter": "Runescape Dragonwilds e l'industria italiana",
+     "before": "…è andata oltre ma di brutto nello sviluppo del software sia per lo ",
+     "match": "Spectrum",
+     "after": " che per il Commodore e tantissime software house spagnole nacquero proprio perché loro…"
+    },
+    {
+     "t": 7484,
+     "time": "2:04:44",
+     "chapter": "La vera difficoltà: guadagnarci",
+     "before": "…sviluppati e poi oggi invece sono stati portati sul Commodore, sullo ",
+     "match": "Spectrum",
+     "after": ", sull'MSX, eccetera, eccetera. Cioè comunque almeno vedo in Inghilterra un piccolo…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Carlo Santagostino",
+   "count": 4
+  },
+  {
+   "name": "Jurij Gianluca Ricotti",
+   "count": 4
+  },
+  {
+   "name": "Alessandro Pengue",
+   "count": 2
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 2
+  },
+  {
+   "name": "Luciano Costarelli",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "commodore",
+   "name": "Commodore 64"
+  },
+  {
+   "slug": "collezionismo",
+   "name": "Collezionismo"
+  },
+  {
+   "slug": "retrocomputing",
+   "name": "Retrocomputing"
+  },
+  {
+   "slug": "amiga",
+   "name": "Amiga"
+  },
+  {
+   "slug": "olivetti",
+   "name": "Olivetti"
+  },
+  {
+   "slug": "videogiochi",
+   "name": "Videogiochi"
+  }
+ ]
+}

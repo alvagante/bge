@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla e apertura: una puntata senza tema"
+- t: 155
+  time: "0:02:35"
+  title: "Database, cloud e ottimizzare prima di scalare"
+- t: 713
+  time: "0:11:53"
+  title: "IA, software engineering e basi di programmazione"
+- t: 1028
+  time: "0:17:08"
+  title: "Democratizzazione dell'IA e data science"
+- t: 1239
+  time: "0:20:39"
+  title: "MLOps: pipeline, tracking ed esperimenti"
+- t: 1841
+  time: "0:30:41"
+  title: "DLSS, GPU NVIDIA e Colab"
+- t: 2752
+  time: "0:45:52"
+  title: "General AI"
+- t: 2888
+  time: "0:48:08"
+  title: "MidJourney, AI art e proprietà intellettuale"
+- t: 3480
+  time: "0:58:00"
+  title: "Artisti, AI art e mercato del lavoro"
+- t: 3958
+  time: "1:05:58"
+  title: "Intenzione, interpolazione, allucinazioni e rumore"
+- t: 4692
+  time: "1:18:12"
+  title: "MidJourney in diretta e un cenno alle regole europee"
+- t: 5502
+  time: "1:31:42"
+  title: "Deepfake, sicurezza e fare i conti con l'IA"
+- t: 5757
+  time: "1:35:57"
+  title: "L'IA che scrive codice: limiti, bug e crittografia"
+- t: 6395
+  time: "1:46:35"
+  title: "Bolla o sostanza: futuro, competenze e New Economy"
+- t: 6951
+  time: "1:55:51"
+  title: "Saluti"

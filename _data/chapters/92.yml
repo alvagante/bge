@@ -1,0 +1,42 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla e canzoni di apertura"
+- t: 210
+  time: "0:03:30"
+  title: "Apertura e KubeCon Europa a Londra"
+- t: 280
+  time: "0:04:40"
+  title: "Vozza in Microsoft, KubeCon, AI privata e MCP"
+- t: 561
+  time: "0:09:21"
+  title: "Sai, il nuovo progetto di Alessandro Franceschi"
+- t: 1545
+  time: "0:25:45"
+  title: "MCP, agenti e OpenTelemetry come standard"
+- t: 1726
+  time: "0:28:46"
+  title: "Gateway API, networking e Cilium"
+- t: 2030
+  time: "0:33:50"
+  title: "Sponsor Diamond, boot e swag a KubeCon"
+- t: 2210
+  time: "0:36:50"
+  title: "Tassi zero, startup e mercato del lavoro"
+- t: 2434
+  time: "0:40:34"
+  title: "Prossima KubeCon e il party techno"
+- t: 2580
+  time: "0:43:00"
+  title: "Progetti CNCF e manutentori open source"
+- t: 2785
+  time: "0:46:25"
+  title: "Alternative a Kubernetes: Nomad, Cloud Foundry, Swarm"
+- t: 2953
+  time: "0:49:13"
+  title: "Helm e l'orchestratore come commodity"
+- t: 3095
+  time: "0:51:35"
+  title: "Domande dalla chat: GPU, MIG e Kaito"
+- t: 3360
+  time: "0:56:00"
+  title: "Saluti e canzone finale"

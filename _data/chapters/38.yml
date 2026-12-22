@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazioni degli ospiti"
+- t: 582
+  time: "0:09:42"
+  title: "Da tecnico a CTO: ruolo e soft skill"
+- t: 777
+  time: "0:12:57"
+  title: "Budget, priorità, mani in pasta e delega"
+- t: 1380
+  time: "0:23:00"
+  title: "Utenti, prodotto e le aree di un CTO"
+- t: 1842
+  time: "0:30:42"
+  title: "Gli errori col senno di poi"
+- t: 2113
+  time: "0:35:13"
+  title: "Comunicazione e organizzazioni che crescono"
+- t: 2708
+  time: "0:45:08"
+  title: "Turnover, manager e percorsi di carriera"
+- t: 3177
+  time: "0:52:57"
+  title: "Nuove tecnologie: sperimentare senza rischiare troppo"
+- t: 3700
+  time: "1:01:40"
+  title: "Legacy, CED, cloud e debito tecnico"
+- t: 4316
+  time: "1:11:56"
+  title: "Condivisione della conoscenza e bus factor"
+- t: 5285
+  time: "1:28:05"
+  title: "L'evoluzione del ruolo e la leadership non autoritaria"
+- t: 6190
+  time: "1:43:10"
+  title: "L'intelligenza artificiale e il ruolo del CTO"
+- t: 7147
+  time: "1:59:07"
+  title: "Consigli a chi inizia a fare il CTO"
+- t: 7709
+  time: "2:08:29"
+  title: "Divagazioni finali sull'intelligenza artificiale"
+- t: 8730
+  time: "2:25:30"
+  title: "Saluti"

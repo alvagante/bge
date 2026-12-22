@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazione degli ospiti"
+- t: 172
+  time: "0:02:52"
+  title: "Cos'è il Dark Web: Tor e l'iceberg"
+- t: 300
+  time: "0:05:00"
+  title: "Navigazione sicura: precauzioni, VPN e mail"
+- t: 570
+  time: "0:09:30"
+  title: "Bitcoin, Silk Road e l'esperienza di Paolo Duina"
+- t: 985
+  time: "0:16:25"
+  title: "Cosa c'è nel Dark Web: dati cancellati e leak"
+- t: 1545
+  time: "0:25:45"
+  title: "Forum, fiducia e Telegram"
+- t: 1829
+  time: "0:30:29"
+  title: "Ransomware: come funziona e se pagare"
+- t: 2180
+  time: "0:36:20"
+  title: "NIS2, decriptazione e anonimato con Tor"
+- t: 2580
+  time: "0:43:00"
+  title: "Non solo ransomware: manuali e attivismo"
+- t: 3249
+  time: "0:54:09"
+  title: "Com'è cambiato il Dark Web e come muoversi"
+- t: 4260
+  time: "1:11:00"
+  title: "Siti nascosti, giurisdizioni e blacklist DNS"
+- t: 4920
+  time: "1:22:00"
+  title: "Aneddoti e dati personali esposti"
+- t: 5330
+  time: "1:28:50"
+  title: "Credenziali rubate, leak e password"
+- t: 5860
+  time: "1:37:40"
+  title: "Sanità, NIS2, fattore umano e password manager"
+- t: 6708
+  time: "1:51:48"
+  title: "Chiusura e saluti"

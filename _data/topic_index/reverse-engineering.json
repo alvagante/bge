@@ -1,0 +1,242 @@
+{
+ "name": "Reverse engineering e Fravia",
+ "area": "Sicurezza",
+ "dedicated": 3,
+ "others": 0,
+ "episodes": {
+  "12": {
+   "dedicated": true,
+   "mentions": 17,
+   "moments": [
+    {
+     "t": 10,
+     "time": "0:00:10",
+     "chapter": "Intro: cosa intendiamo per reverse engineering",
+     "before": "…conoscete Cosimo streppone che ci raggiungerà a breve e parleremo di ",
+     "match": "Reverse Engineering",
+     "after": " Reverse Engineering Che vuol dire un po' tutto Ecco questo sono io di qualche secondo fa…"
+    },
+    {
+     "t": 183,
+     "time": "0:03:03",
+     "chapter": "Intro: cosa intendiamo per reverse engineering",
+     "before": "…n'è di meno l'esigenza E sì che poi se vogliamo software Engineering ",
+     "match": "Reverse Engineering",
+     "after": " del software è un po' una pratica che si fa poi magari non a livello di sempre del…"
+    },
+    {
+     "t": 663,
+     "time": "0:11:03",
+     "chapter": "La scatola nera e il format.com blindato",
+     "before": "…se volete posso raccontare per esempio Uno dei dei primi utilizzi di ",
+     "match": "Reverse Engineering",
+     "after": " in campo professionale che ho avuto modo di rotola fortuna anche di lavorare su cui…"
+    },
+    {
+     "t": 1304,
+     "time": "0:21:44",
+     "chapter": "Reverse engineering e legalità",
+     "before": "…che hai detto prima della legalità barra illegalità in realtà il ",
+     "match": "Reverse Engineering",
+     "after": " è illegale in alcuni stati tipo gli Stati Uniti Ma in Italia secondo la legislazione…"
+    },
+    {
+     "t": 1606,
+     "time": "0:26:46",
+     "chapter": "Success story: MAME e le ROM",
+     "before": "…incredibile in questo caso perché non c'è il Bike code che puoi ",
+     "match": "disassemblare",
+     "after": " e sono soltanto dei chip a cui dai degli ingressi e vedi cosa esce e lì hanno replicato…"
+    },
+    {
+     "t": 3016,
+     "time": "0:50:16",
+     "chapter": "Firmware, Bluetooth e troubleshooting",
+     "before": "…che cosa sta succedendo e quindi per diciamo la mia conclusione è il ",
+     "match": "Reverse Engineering",
+     "after": " Inteso in questo senso che magari diciamo un po' un senso generico è una skill…"
+    },
+    {
+     "t": 4020,
+     "time": "1:07:00",
+     "chapter": "Reverse engineering del web e WebAssembly",
+     "before": "…dall'altra e quindi quello era una form una forma di non dico ",
+     "match": "Reverse Engineering",
+     "after": " ma diciamo per capire no avere questo questa idea e per un periodo molto lungo degli…"
+    },
+    {
+     "t": 5118,
+     "time": "1:25:18",
+     "chapter": "Futuro e prompt engineering",
+     "before": "…n'è parlato prima di chiudere qualche considerazione varia così Sul ",
+     "match": "Reverse Engineering",
+     "after": " per quanto generica è banale sia la domanda date qualche risposta che ha più senso che…"
+    }
+   ]
+  },
+  "78": {
+   "dedicated": true,
+   "mentions": 82,
+   "moments": [
+    {
+     "t": 368,
+     "time": "0:06:08",
+     "chapter": "Chi era Fravia e la High Cracking University",
+     "before": "…vecchi Briganti Allora i vecchi Briganti ehm questa sera parliamo di ",
+     "match": "fravia",
+     "after": " fravia come ho detto è stato attivo diciamo dai primi primissimi anni del web E chi è…"
+    },
+    {
+     "t": 952,
+     "time": "0:15:52",
+     "chapter": "Chi era Fravia e la High Cracking University",
+     "before": "…e l'anno in cui ho partecipato io era il secondo anno e ai tempi ",
+     "match": "fravia",
+     "after": " era già un membro Eh uno studente diciamo della prima corte eh di di questa università…"
+    },
+    {
+     "t": 1110,
+     "time": "0:18:30",
+     "chapter": "Chi era Fravia e la High Cracking University",
+     "before": "…High cracking University a essere un po' più in contatto diciamo con ",
+     "match": "fravia",
+     "after": " e col suo sito che in particolare quell'anno e gli anni successivi è cresciuto in modo…"
+    },
+    {
+     "t": 1874,
+     "time": "0:31:14",
+     "chapter": "Pseudonimi, Timo Salmi e Searchlores",
+     "before": "…un urla o un file dietro un urla Ma allora era così in quel periodo ",
+     "match": "fravia",
+     "after": " aveva questa forte spinta Eh diciamo di l'informazione che deve essere libera quindi…"
+    },
+    {
+     "t": 3980,
+     "time": "1:06:20",
+     "chapter": "Il mistero di Orc, l'ultimo incontro e il funerale",
+     "before": "…è presente anche su archive.org e e mi ricordo che c'erano stollman ",
+     "match": "fravia",
+     "after": " e Cory Doctor assieme in quella giornata un'altra persona con cui fravia sicuramente…"
+    },
+    {
+     "t": 4369,
+     "time": "1:12:49",
+     "chapter": "Guadagnarsi la conoscenza: indovinelli e Foobar",
+     "before": "…che Davide hai fatto tu e di quello che fece anche che fece anche e ",
+     "match": "fravia",
+     "after": " e che poi altri hanno invitato eh Esatto in quel periodo ci sono stati tantissimi siti…"
+    },
+    {
+     "t": 7087,
+     "time": "1:58:07",
+     "chapter": "Opera, Oslo e l'eredità di Fravia",
+     "before": "…io se se mi trovo a lavorare in Norvegia Credo di doverlo proprio a ",
+     "match": "fravia",
+     "after": " perché se mi permettete giusto so che Alessandro non vuole che parlo troppo ma per me…"
+    },
+    {
+     "t": 8624,
+     "time": "2:23:44",
+     "chapter": "Dead listing, Voyager e computing within limits",
+     "before": "…spunto che può essere utile ai partecipanti e negli anni in cui ",
+     "match": "fravia",
+     "after": " toccava il suo Massimo splendore io mi accostai anche ad un'altra ad un'altra iniziativa…"
+    }
+   ]
+  },
+  "119": {
+   "dedicated": true,
+   "mentions": 23,
+   "moments": [
+    {
+     "t": 93,
+     "time": "0:01:33",
+     "chapter": "Sigla",
+     "before": "…digitale. Digitale. Digitale. Smontiamo il firmware pezzo per pezzo. ",
+     "match": "Reverse engineering",
+     "after": ". Ma quale prezzo? Niente più bag da scovare la notte, solo promesse e speranze già…"
+    },
+    {
+     "t": 266,
+     "time": "0:04:26",
+     "chapter": "Intro: reverse engineering e AI",
+     "before": "…mondo e in particolare su questa direi recente tendenza di fare ",
+     "match": "reverse engineering",
+     "after": " di tutto e ricreare software come se non ci fosse un domano. E domani anche software…"
+    },
+    {
+     "t": 679,
+     "time": "0:11:19",
+     "chapter": "SaaS sempre più cari: rifarselo in casa",
+     "before": "…Sì, reverse engineer. Vabbè che questo in casa tu hai fatto un ",
+     "match": "reverse engineering",
+     "after": ", però non cioè nel senso hai ricreato le stesse funzionalità, non hai fatto strettamente…"
+    },
+    {
+     "t": 1006,
+     "time": "0:16:46",
+     "chapter": "Chi può davvero ricrearsi un SaaS",
+     "before": "…no? Mi viene in mente una cosa che perché a volte persone a parte ",
+     "match": "reverse engineering",
+     "after": ", no? Uno c'ha un'idea, chi è che non ha avuto delle idee che poi non l'ha non l'ha…"
+    },
+    {
+     "t": 1182,
+     "time": "0:19:42",
+     "chapter": "ArtCraft e il software personalizzato",
+     "before": "…non è che faccio paro paro, ma comunque tornando al discorso del del ",
+     "match": "reverse engineering",
+     "after": ", ecco, innanzitutto non è reverse engineering, cioè se partiamo dal discorso di…"
+    },
+    {
+     "t": 1679,
+     "time": "0:27:59",
+     "chapter": "Interoperabilità e libertà digitale",
+     "before": "…quello che che cosa pensi un po' di questa tendenza ormai emergente ",
+     "match": "Reverse Engineering",
+     "after": " AI based? Bene, personalmente mi diverto tantissimo, nel senso una cosa che mi piace…"
+    },
+    {
+     "t": 2934,
+     "time": "0:48:54",
+     "chapter": "Reverse engineering vero, EULA e clean room",
+     "before": "…però per un SAS, per un software che ti scarica in locale, che puoi ",
+     "match": "decompilare",
+     "after": " e farci cosa sotto, quello lo decompili, ma quello è il vecchio discorso della…"
+    },
+    {
+     "t": 6720,
+     "time": "1:52:00",
+     "chapter": "Lock-in, convertitori, deepfake e censura",
+     "before": "…tornare nel tema e e fare una chiusa, eh questa tendenza eh di fare ",
+     "match": "reverse engineering",
+     "after": ", un po' di tutto, come dire, potenziate che è e resa possibile a quello che sono i…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Davide Eynard",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "frontend",
+   "name": "Frontend e JavaScript"
+  },
+  {
+   "slug": "java",
+   "name": "Java e JVM"
+  },
+  {
+   "slug": "llm",
+   "name": "Modelli linguistici (LLM)"
+  },
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  }
+ ]
+}

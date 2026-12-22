@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Anteprima e sigla"
+- t: 210
+  time: "0:03:30"
+  title: "Vibe coding: esperienze e scetticismo"
+- t: 590
+  time: "0:09:50"
+  title: "Strumenti, modelli e gestione del contesto"
+- t: 1205
+  time: "0:20:05"
+  title: "Revisione del codice e agenti per le pull request"
+- t: 1760
+  time: "0:29:20"
+  title: "AI e infrastruttura: System Initiative"
+- t: 2088
+  time: "0:34:48"
+  title: "Vibe o spec-driven: la demo di Kiro"
+- t: 2865
+  time: "0:47:45"
+  title: "Design document, task e hook in Kiro"
+- t: 3790
+  time: "1:03:10"
+  title: "Autopilot, commit e documentazione generata"
+- t: 4890
+  time: "1:21:30"
+  title: "Gestire il contesto nelle sessioni lunghe"
+- t: 5820
+  time: "1:37:00"
+  title: "Programmare con gli LLM e impatto sul lavoro"
+- t: 6944
+  time: "1:55:44"
+  title: "Server MCP, Solveit e nuovi modi di programmare"
+- t: 8125
+  time: "2:15:25"
+  title: "Claude Code: l'app di Cosimo in tre ore"
+- t: 8590
+  time: "2:23:10"
+  title: "Quali modelli per scrivere codice"
+- t: 8848
+  time: "2:27:28"
+  title: "Demo finale, revisione e prospettive"
+- t: 10111
+  time: "2:48:31"
+  title: "Saluti e sigla finale"

@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazioni"
+- t: 102
+  time: "0:01:42"
+  title: "Breve storia delle minacce informatiche"
+- t: 535
+  time: "0:08:55"
+  title: "Spirito hacker: curiosità contro lucro"
+- t: 957
+  time: "0:15:57"
+  title: "Difendere una PMI e il mito dell'ethical hacker"
+- t: 1924
+  time: "0:32:04"
+  title: "Come spendere il budget per la sicurezza"
+- t: 2690
+  time: "0:44:50"
+  title: "Una campagna di informazione sulla sicurezza"
+- t: 3308
+  time: "0:55:08"
+  title: "Soluzioni tecniche e organizzative, zero trust"
+- t: 3549
+  time: "0:59:09"
+  title: "Cloud: sicurezza delegata e dove stanno i dati"
+- t: 4270
+  time: "1:11:10"
+  title: "Cryptolocker: pagare o no, e incident response"
+- t: 4848
+  time: "1:20:48"
+  title: "Comunicare l'incidente: GDPR, Garante e DPO"
+- t: 5390
+  time: "1:29:50"
+  title: "Dopo l'incidente: formazione e protezione dei PC"
+- t: 6240
+  time: "1:44:00"
+  title: "Difendersi da un attaccante determinato"
+- t: 6488
+  time: "1:48:08"
+  title: "I trend su minacce e rischi"
+- t: 6980
+  time: "1:56:20"
+  title: "Bilanciare sicurezza e produttività"
+- t: 7694
+  time: "2:08:14"
+  title: "Considerazioni conclusive e saluti"

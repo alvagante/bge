@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazione degli ospiti"
+- t: 415
+  time: "0:06:55"
+  title: "Che cos'è il mondo dei radioamatori"
+- t: 630
+  time: "0:10:30"
+  title: "Satelliti, packet radio, FT8 e radioastronomia"
+- t: 1030
+  time: "0:17:10"
+  title: "Gli inizi di Simone, banda CB e differenze"
+- t: 1658
+  time: "0:27:38"
+  title: "La stazione di Giorgio: si può partire con poco"
+- t: 2210
+  time: "0:36:50"
+  title: "Patente, esame e sicurezza"
+- t: 2535
+  time: "0:42:15"
+  title: "Frequenze, propagazione e interferenze"
+- t: 3407
+  time: "0:56:47"
+  title: "Quanti sono, ricevitori SDR ed evoluzione degli apparati"
+- t: 4058
+  time: "1:07:38"
+  title: "Radioamatori nelle emergenze"
+- t: 4815
+  time: "1:20:15"
+  title: "Comunità, spirito radioamatoriale e codice Morse"
+- t: 5220
+  time: "1:27:00"
+  title: "Ritorni alla radio, nuove generazioni e demografia"
+- t: 6080
+  time: "1:41:20"
+  title: "Cosa si trasmette: regole, modi digitali e canali"
+- t: 6885
+  time: "1:54:45"
+  title: "Guerra fredda, amicizie via radio e formazione"
+- t: 7930
+  time: "2:12:10"
+  title: "Linux, SDR, scanner e invito finale"
+- t: 8770
+  time: "2:26:10"
+  title: "Saluti"

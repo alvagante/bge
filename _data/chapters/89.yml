@@ -1,0 +1,54 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 210
+  time: "0:03:30"
+  title: "Intro, ospiti e Building With Public"
+- t: 285
+  time: "0:04:45"
+  title: "Il sito Jekyll, i layout e l'audio della sigla"
+- t: 600
+  time: "0:10:00"
+  title: "Header, main, footer e aside"
+- t: 720
+  time: "0:12:00"
+  title: "Header e menù: container Bootstrap e breakpoint"
+- t: 1710
+  time: "0:28:30"
+  title: "Area cliccabile: 44 o 48 pixel"
+- t: 2010
+  time: "0:33:30"
+  title: "Semantica: H1, aria-label e nav"
+- t: 3090
+  time: "0:51:30"
+  title: "Branch e Codespaces: lavorare in pubblico"
+- t: 4170
+  time: "1:09:30"
+  title: "!important, specificità e cascade"
+- t: 4710
+  time: "1:18:30"
+  title: "Bootstrap Italia, Bootstrap sì o no e spaziature"
+- t: 5790
+  time: "1:36:30"
+  title: "Header sistemato e home: H1, contrasto, spaziatura"
+- t: 7350
+  time: "2:02:30"
+  title: "Letter spacing e font Peace Sans"
+- t: 7950
+  time: "2:12:30"
+  title: "Variable font e Google Fonts"
+- t: 8610
+  time: "2:23:30"
+  title: "Font per le citazioni, Transfonter e woff"
+- t: 10140
+  time: "2:49:00"
+  title: "Blockquote, carousel e video"
+- t: 10770
+  time: "2:59:30"
+  title: "Progettare accessibile, cache CDN e MIME type"
+- t: 11400
+  time: "3:10:00"
+  title: "Formazione, studiare HTML e CSS"
+- t: 12000
+  time: "3:20:00"
+  title: "Saluti"

@@ -1,0 +1,1778 @@
+{
+ "name": "Database",
+ "area": "Software",
+ "dedicated": 1,
+ "others": 44,
+ "episodes": {
+  "3": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3590,
+     "time": "0:59:50",
+     "chapter": "Il futuro dell'IA",
+     "before": "…facciamo conto come fosse un chat GPT che però ha anche accesso a un ",
+     "match": "database",
+     "after": " di eh fatti. Quindi un database di eh frasi oppure fatti da Wikipedia, per esempio, no?…"
+    },
+    {
+     "t": 3722,
+     "time": "1:02:02",
+     "chapter": "Il futuro dell'IA",
+     "before": "…ma mi interesserebbe per lavoro, per altre cose non non legate a ",
+     "match": "database",
+     "after": ". Eh No, la la cosa la cosa che stavo pensando, beh, avevo due due domande, il discorso…"
+    }
+   ]
+  },
+  "4": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1257,
+     "time": "0:20:57",
+     "chapter": "Il talk di Adam Jacob: Infrastructure as Model",
+     "before": "…un'azienda molto Enterprise che hai abitudine networking a questo ",
+     "match": "database",
+     "after": " più ambiente di sviluppo che si chiama Progress che è molto Enterprise la mia banca per…"
+    },
+    {
+     "t": 3760,
+     "time": "1:02:40",
+     "chapter": "Domanda dalla chat: Kubernetes, API e upgrade obbligati",
+     "before": "…la versione successiva poi ti trovi con un'aggressione nel loro ",
+     "match": "database",
+     "after": " o degli altri deprecate addirittura cancellate Quindi il tuo applicativo se un…"
+    },
+    {
+     "t": 3876,
+     "time": "1:04:36",
+     "chapter": "Domanda dalla chat: Kubernetes, API e upgrade obbligati",
+     "before": "…per esempio tu scrivi il tuo PC all'interno formo che tira su i ",
+     "match": "database",
+     "after": " nel cloud Se tu tieni fermo quella che esce la rispolverità da due anni molto…"
+    }
+   ]
+  },
+  "6": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 2040,
+     "time": "0:34:00",
+     "chapter": "Musica generata da IA",
+     "before": "…hai bisogno così come programmi ha studiato tra virgolette su un ",
+     "match": "database",
+     "after": " su una libreria di immagini disponibili devi far fare la cosa la stessa cosa anche…"
+    },
+    {
+     "t": 2138,
+     "time": "0:35:38",
+     "chapter": "Musica generata da IA",
+     "before": "…come so che geniale in modo con cui lo ha fatto Hanno raccolto il ",
+     "match": "database",
+     "after": " di una serie di nidi di musica classica Quindi tutti le fughe le toccate di le…"
+    },
+    {
+     "t": 4938,
+     "time": "1:22:18",
+     "chapter": "Singolarità, IA in medicina e diritto, arriva Marco Foco",
+     "before": "…in questo una diagnosi soprattutto il campo dobbiamo più fare noi da ",
+     "match": "database",
+     "after": " probabilmente anche voi Il dottor House è quello che fa è essere un database vivente di…"
+    }
+   ]
+  },
+  "7": {
+   "dedicated": false,
+   "mentions": 16,
+   "moments": [
+    {
+     "t": 847,
+     "time": "0:14:07",
+     "chapter": "Il Site Reliability Engineer: figura e definizione",
+     "before": "…era fuori tollerantono perché tu puoi montare quello che vuoi 50 ",
+     "match": "database",
+     "after": " un plastica database ma se il signore che ha programmato il driver di My sequel che si…"
+    },
+    {
+     "t": 1506,
+     "time": "0:25:06",
+     "chapter": "Le competenze oggi richieste lato operations",
+     "before": "…sì ma un explain extended devi sapere cos'è figlio mio qualcosa di ",
+     "match": "database",
+     "after": " devi saperla Anche perché noi facciamo sree a come c'è piaciuto farlo da noi facciamo…"
+    },
+    {
+     "t": 3672,
+     "time": "1:01:12",
+     "chapter": "Sicurezza: meglio pervasiva e non invasiva",
+     "before": "…dalla NASA gli chiama il telefono per sapere come accedere al ",
+     "match": "database",
+     "after": " di produzione Pinco Pallo e cose del genere Calcola che ma adesso noi tra Iso e cose…"
+    },
+    {
+     "t": 4289,
+     "time": "1:11:29",
+     "chapter": "Hai bisogno di Kubernetes senza i numeri di Google?",
+     "before": "…scatenare una polemica di quelle fantasmagoriche Come mettere onori ",
+     "match": "database",
+     "after": " in cubernettes ma ha fatto passi da gigante negli ultimi due anni sicuro lo useresti in…"
+    },
+    {
+     "t": 4822,
+     "time": "1:20:22",
+     "chapter": "Hai bisogno di Kubernetes senza i numeri di Google?",
+     "before": "…tutto in cubernetis poi ci sono degli Edge case che possono essere ",
+     "match": "database",
+     "after": " possono essere il vendor che non è Prontissimo ad andare a mettere i software in…"
+    }
+   ]
+  },
+  "8": {
+   "dedicated": false,
+   "mentions": 14,
+   "moments": [
+    {
+     "t": 994,
+     "time": "0:16:34",
+     "chapter": "L'architettura è un costrutto sociale",
+     "before": "…che ne so, ehm far sì che che la mia interfaccia parli con tutti i ",
+     "match": "database",
+     "after": " possibili, lo posso fare, però ha un costo. Ehm e quindi c'è bisogno di prendere alcune…"
+    },
+    {
+     "t": 2958,
+     "time": "0:49:18",
+     "chapter": "Evoluzione delle architetture software",
+     "before": "…l'implementazione del contesto JNDI su file system piuttosto che su ",
+     "match": "database",
+     "after": ", implementazione di connection pool, cose che adesso cioè chi chi nessuno riscrive un un…"
+    },
+    {
+     "t": 3229,
+     "time": "0:53:49",
+     "chapter": "Java, JVM e linguaggi di scripting",
+     "before": "…cioè da quando c'è stata l'acquisizione da Sun Microsystem a ",
+     "match": "Oracle",
+     "after": ", i primi anni di Oracle sono sono stati un disastro totale, mentre adesso, diciamo, e…"
+    },
+    {
+     "t": 3929,
+     "time": "1:05:29",
+     "chapter": "Persistenza dei dati, come è cambiata",
+     "before": "…nel 99% dei casi partivano disegnandomi, descrivendomi il ",
+     "match": "database",
+     "after": ". Adesso quello che si sta vedendo è anche anche il database diventa poliglota, nel senso…"
+    },
+    {
+     "t": 5416,
+     "time": "1:30:16",
+     "chapter": "No code: nulla di nuovo?",
+     "before": "…dubito che eh in un sistema complesso che ha front-end, back-end, eh ",
+     "match": "database",
+     "after": " di qualunque tipo, alla fine tu abbia la possibilità di fare tutto con componenti già…"
+    },
+    {
+     "t": 5800,
+     "time": "1:36:40",
+     "chapter": "Il futuro delle architetture",
+     "before": "…Eh a nel lungo termine, ah cioè adesso si sente parlare di ",
+     "match": "database",
+     "after": " serverless. Eh ma la gente che ne parla eh non non fa i conti, secondo me, con i costi…"
+    }
+   ]
+  },
+  "13": {
+   "dedicated": true,
+   "mentions": 160,
+   "moments": [
+    {
+     "t": 187,
+     "time": "0:03:07",
+     "chapter": "Evoluzione dei database",
+     "before": "…di farci un excursus di quello che a lui ha visto come evoluzione di ",
+     "match": "database",
+     "after": " nel corso della sua carriera chiaramente Io parlo sempre rispetto al mio background che…"
+    },
+    {
+     "t": 1550,
+     "time": "0:25:50",
+     "chapter": "Architetture più snelle e database più piccoli",
+     "before": "…più modulare più snelle dove tu hai bisogno di meno dati e quindi un ",
+     "match": "database",
+     "after": " più piccolo in maniera tale da poter Time to Market essere veloci se si di continuare…"
+    },
+    {
+     "t": 2201,
+     "time": "0:36:41",
+     "chapter": "Database e Kubernetes",
+     "before": "…lo raccogli turno esterno non voglio farlo girare su cobernets il ",
+     "match": "database",
+     "after": " il grosso quanto voglio io lo scalo quanto voglio io ho già tutte le procedure che…"
+    },
+    {
+     "t": 2794,
+     "time": "0:46:34",
+     "chapter": "Database su macchine virtuali, container e operator",
+     "before": "…quindi non so proprio perché non sono esperto appunto del Cloud di ",
+     "match": "Oracle",
+     "after": " non so come poi l'abbiano realizzato se abbiamo usato anche cubernetta anche in quel…"
+    },
+    {
+     "t": 3250,
+     "time": "0:54:10",
+     "chapter": "Database su macchine virtuali, container e operator",
+     "before": "…cose che permettesse perché non sapendo bene come gestire la parte ",
+     "match": "database",
+     "after": " la parte backup Store sapendo bene come gestire la parte anche solo i fassacture del…"
+    },
+    {
+     "t": 5054,
+     "time": "1:24:14",
+     "chapter": "Sul futuro dell'IT",
+     "before": "…a 200 300 quindi magari capito come è tutto relativo per cui come ",
+     "match": "database",
+     "after": " gestisci 3400 di 100 clienti Insomma mentre prima turista stava dal cliente diciamo dal…"
+    },
+    {
+     "t": 5558,
+     "time": "1:32:38",
+     "chapter": "Domande dalla chat: CockroachDB, MySQL e MariaDB",
+     "before": "…Allora prego Tonino parlare di ovviamente di questo tipo di ",
+     "match": "database",
+     "after": " però non ho come dire elementi per per rispondere quindi non posso da questo punto di…"
+    },
+    {
+     "t": 7073,
+     "time": "1:57:53",
+     "chapter": "Il futuro della professione del DBA",
+     "before": "…lì meno persone che magari conoscono che sanno spaccare il bt4 di ",
+     "match": "Oracle",
+     "after": " però quelle poche persone saranno pagatissime come Adesso per esempio Giustamente i…"
+    }
+   ]
+  },
+  "14": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 4413,
+     "time": "1:13:33",
+     "chapter": "Storage e database su Kubernetes",
+     "before": "…e volente dolenti la maggior parte delle applicazioni scrivono su un ",
+     "match": "database",
+     "after": " e i vecchi database no che siano sbagliate assolutamente funzionano benissimo basti…"
+    },
+    {
+     "t": 4602,
+     "time": "1:16:42",
+     "chapter": "Storage e database su Kubernetes",
+     "before": "…l'approccio che si vorrebbe nel futuro è un approccio in cui un ",
+     "match": "database",
+     "after": " in qualche modo o eventualmente l'interfaccia vado a scrivere su un object storage che…"
+    },
+    {
+     "t": 4783,
+     "time": "1:19:43",
+     "chapter": "Storage e database su Kubernetes",
+     "before": "…dire un meccanismo o a quello che ti può fornire un setup per un ",
+     "match": "database",
+     "after": " relazionale non credo No se applica bene per prendere file singoli retrivi al di file…"
+    }
+   ]
+  },
+  "18": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 259,
+     "time": "0:04:19",
+     "chapter": "Intro e presentazioni",
+     "before": "…diciamo di sviluppo software è stata quella di revis che è un ",
+     "match": "database",
+     "after": " Open Source che si è conclusa ormai sono passati da tanto tempo tre anni si è conclusa…"
+    },
+    {
+     "t": 2178,
+     "time": "0:36:18",
+     "chapter": "Fragilità dei prodotti e IA come insegnante",
+     "before": "…l'effetto sull'utente Ok Quindi il mio uso un linguaggio un altro ",
+     "match": "database",
+     "after": " un altro a me Io ti dirò Sì bellissima parliamone fra 5 minuti prima mi fai vedere come…"
+    },
+    {
+     "t": 3968,
+     "time": "1:06:08",
+     "chapter": "I modelli di business open source",
+     "before": "…vari difetti invece guardiamo i sistemi che sono nati da poco ",
+     "match": "mongodb",
+     "after": " ha dovuto cambiare licenza ha pure fatto una modifica di questo Cioè praticamente uno…"
+    }
+   ]
+  },
+  "22": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 1137,
+     "time": "0:18:57",
+     "chapter": "Il talk di Martino: i costi di Kubernetes",
+     "before": "…già raccolte in promitius che è Insomma un pochettino l'ho visto il ",
+     "match": "database",
+     "after": " standard metriche Quindi vanno a finire quanto si più usa ogni singolo container che…"
+    },
+    {
+     "t": 2279,
+     "time": "0:37:59",
+     "chapter": "La scelta di linguaggi e framework",
+     "before": "…motivo era che fa un linguaggi libreria proprio sulla base pesate il ",
+     "match": "database",
+     "after": " No meglio sì quello no Sì quello è una battaglia di 10 anni fa secondo me e la risposta…"
+    },
+    {
+     "t": 2901,
+     "time": "0:48:21",
+     "chapter": "I talk preferiti: Postgres su Kubernetes",
+     "before": "…anche un progetto Open Source per diciamo la gestione di post quindi ",
+     "match": "database",
+     "after": " relazionale per eccellenza Open Source su cuberneties che è una cosa che al suo ancora…"
+    },
+    {
+     "t": 3148,
+     "time": "0:52:28",
+     "chapter": "I talk preferiti: Postgres su Kubernetes",
+     "before": "…Cloud di oggi con ovviamente il potenza e quant'altro quindi sui ",
+     "match": "database",
+     "after": " sequel secondo me non esisteva mai al momento in cui influiranno perché i dati tabellari…"
+    }
+   ]
+  },
+  "23": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1326,
+     "time": "0:22:06",
+     "chapter": "I costi e il valore del cloud",
+     "before": "…dB o per voler fare gli agnostici l'omologo Cosmos speciere cioè un ",
+     "match": "database",
+     "after": " in DNS multi Master il primo Cluster multimaster su regioni differenti e aggiornato…"
+    },
+    {
+     "t": 2064,
+     "time": "0:34:24",
+     "chapter": "Il lock-in sui servizi cloud",
+     "before": "…gli anni 90 e degli anni 90 era la stessa roba il dbms tipicamente ",
+     "match": "Oracle",
+     "after": " di unixar ora ho visto usare solo ansisql e non plsql se ora con alla fine non sei mai…"
+    },
+    {
+     "t": 3779,
+     "time": "1:02:59",
+     "chapter": "Sorgenti di Red Hat e licenze open source",
+     "before": "…ciò una valangata di licenze data l'interprete alla libreria per il ",
+     "match": "database",
+     "after": " a questo a quello a quell'altro e devo uscire pazzo diventa difficile Non lo so è…"
+    }
+   ]
+  },
+  "25": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 500,
+     "time": "0:08:20",
+     "chapter": "Terraform, CloudFormation e uno strumento per ogni scopo",
+     "before": "…i suoi update sono Delete created di un parametro di un ",
+     "match": "database",
+     "after": " si dice Piglia il database Beh del potenza l'ennesima potenza proprio quindi anche noi…"
+    },
+    {
+     "t": 5298,
+     "time": "1:28:18",
+     "chapter": "Pet, cattle, silos e gestione del cambiamento",
+     "before": "…ovvio se il cambio è gli dobbiamo dare al cliente Un accesso esterno ",
+     "match": "database",
+     "after": " via la discussione non si apre nemmeno non esiste Change Management lì già la gente sa…"
+    },
+    {
+     "t": 6184,
+     "time": "1:43:04",
+     "chapter": "CI/CD, testing e ambienti per l'infrastruttura",
+     "before": "…testing per testare bug nell'applicazione una mix configuration di ",
+     "match": "database",
+     "after": " o altro quindi e poi stress test di solito anche tutti i carichi tutti i test che puoi…"
+    },
+    {
+     "t": 6292,
+     "time": "1:44:52",
+     "chapter": "CI/CD, testing e ambienti per l'infrastruttura",
+     "before": "…già analizzati porsi quello che anche io ho visto Di solito è dal ",
+     "match": "database",
+     "after": " di produzione si riprende un sub 7 di xmila entro la seconda di quanto si vuole fare…"
+    },
+    {
+     "t": 6980,
+     "time": "1:56:20",
+     "chapter": "VM, container, multicloud e mainframe",
+     "before": "…che rimane delle stanze virtuali per esempio per la gestione soldi ",
+     "match": "database",
+     "after": " o cose del genere che chiaramente almeno Allo stato attuale ci vengono fornite in…"
+    },
+    {
+     "t": 7215,
+     "time": "2:00:15",
+     "chapter": "VM, container, multicloud e mainframe",
+     "before": "…anche quello però si sta spostando su su cuberneties ho usato anche ",
+     "match": "database",
+     "after": " kernel con croce DB facefully cosa cosa diciamo che è quella quello che abbiamo usato e…"
+    }
+   ]
+  },
+  "26": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 154,
+     "time": "0:02:34",
+     "chapter": "Database, cloud e ottimizzare prima di scalare",
+     "before": "…climatico e diciamo che visti presenti noi possiamo parlare di ",
+     "match": "database",
+     "after": " di database e di cos'altro Tony colleghi Insomma con cui Insomma scambiare l'idea Anzi…"
+    },
+    {
+     "t": 269,
+     "time": "0:04:29",
+     "chapter": "Database, cloud e ottimizzare prima di scalare",
+     "before": "…automatizzare nel cloud e spazio con queste diciamo architetture di ",
+     "match": "database",
+     "after": " sembra essere compresso Ecco questa è la sensazione che io ho avuto poi ascoltando…"
+    },
+    {
+     "t": 632,
+     "time": "0:10:32",
+     "chapter": "Database, cloud e ottimizzare prima di scalare",
+     "before": "…e però Magari persone in questo momento magari distribuiscono i loro ",
+     "match": "database",
+     "after": " giocattoli posti Maria DB all'interno delle loro applicazioni e delle loro architetture…"
+    },
+    {
+     "t": 1303,
+     "time": "0:21:43",
+     "chapter": "MLOps: pipeline, tracking ed esperimenti",
+     "before": "…Qualcosa può essere quello può essere un tipo interno può essere un ",
+     "match": "database",
+     "after": " vettoriale non per forza un sequel relazionale o un crafta data Insomma io posso avere…"
+    },
+    {
+     "t": 2513,
+     "time": "0:41:53",
+     "chapter": "DLSS, GPU NVIDIA e Colab",
+     "before": "…non c'è una feature che manca e quindi non puoi fare una cosa per i ",
+     "match": "database",
+     "after": " per esempio rapids è il progetto nostro che è ti permette di fare una serie di cose di…"
+    },
+    {
+     "t": 6627,
+     "time": "1:50:27",
+     "chapter": "Bolla o sostanza: futuro, competenze e New Economy",
+     "before": "…tuo modello ma se devi fare alcune Berlusconi all'interno anche del ",
+     "match": "database",
+     "after": " No sinceramente mettere se tu sei impegnato nella pipeline No io speriamo che non sono…"
+    }
+   ]
+  },
+  "32": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 2231,
+     "time": "0:37:11",
+     "chapter": "Frontend o backend?",
+     "before": "…pura e quindi poi il Ah oddio devo fare una query su un ",
+     "match": "database",
+     "after": " rischio di spaccare i dati in produzione spaventa tantissimo rispetto al Ok CSS in…"
+    },
+    {
+     "t": 2969,
+     "time": "0:49:29",
+     "chapter": "Cosa imparare: popolarità e longevità dei linguaggi",
+     "before": "…Ma almeno le basi Insomma è necessario altrimenti appena tocchi un ",
+     "match": "database",
+     "after": " anche con un norma con quello che vuoi c'è un problema non riesci a capire il perché il…"
+    },
+    {
+     "t": 3549,
+     "time": "0:59:09",
+     "chapter": "Cosa imparare: popolarità e longevità dei linguaggi",
+     "before": "…un tempo perché ti faceva una Gui molto facilmente E aveva accesso a ",
+     "match": "database",
+     "after": " molto semplici con delle classi ottimizzate quindi assolutamente per e contro…"
+    },
+    {
+     "t": 3678,
+     "time": "1:01:18",
+     "chapter": "Cosa imparare: popolarità e longevità dei linguaggi",
+     "before": "…dire che negli ultimi 20 anni non ho fatto tante applicazioni con ",
+     "match": "database",
+     "after": " Magari adesso c'è uno standard se ci pensi Comunque un database relazionale sequel lo…"
+    }
+   ]
+  },
+  "34": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1387,
+     "time": "0:23:07",
+     "chapter": "Operator, over-engineering e quickstart",
+     "before": "…su cui installi la tua applicazione con tre quattro Pod a fare il ",
+     "match": "postgress",
+     "after": " e l'applicazione di turno ultima Release 4.0 han deciso di tornare a fare un container…"
+    },
+    {
+     "t": 5485,
+     "time": "1:31:25",
+     "chapter": "La sicurezza nel lavoro di tutti i giorni",
+     "before": "…il proprio codice nei confronti delle cve più comuni quelle del ",
+     "match": "database",
+     "after": " presente su internet e quindi da quel punto di vista stavamo valutando Anche se questo…"
+    },
+    {
+     "t": 5786,
+     "time": "1:36:26",
+     "chapter": "RabbitMQ: team, business e aggiornamenti",
+     "before": "…quella esperta della parte di streaming quella della quorum quelle ",
+     "match": "database",
+     "after": " e cerchiamo di di mescolaro poi da lì c'è tutta la parte diciamo di supporto di primo…"
+    }
+   ]
+  },
+  "36": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 4709,
+     "time": "1:18:29",
+     "chapter": "Quando il nuovo arrivato critica tutto",
+     "before": "…e farlo diventare stand alone fare un refactoring eccetera nuovo ",
+     "match": "database",
+     "after": " con percona Master Master roba abbastanza diciamo Secondo me Di buon livello un bel…"
+    }
+   ]
+  },
+  "37": {
+   "dedicated": false,
+   "mentions": 22,
+   "moments": [
+    {
+     "t": 682,
+     "time": "0:11:22",
+     "chapter": "Software a eventi e linguaggi",
+     "before": "…ha consumo Quindi a me viene in mente per esempio non so i classici ",
+     "match": "database",
+     "after": " anche mongodb per esempio adesso ha lanciato la sua linea su Atlas della modalità…"
+    },
+    {
+     "t": 1084,
+     "time": "0:18:04",
+     "chapter": "Software a eventi e linguaggi",
+     "before": "…te ne occupi più sai che il sistema scala da solo l' St ti scala il ",
+     "match": "database",
+     "after": " ti scala la lambda ti scala i log che venivano prodotti anche quelli erano strati in…"
+    },
+    {
+     "t": 1187,
+     "time": "0:19:47",
+     "chapter": "Software a eventi e linguaggi",
+     "before": "…Di solito è un ambiente complesso e oltre al codice c'è un ",
+     "match": "database",
+     "after": " c'è uno storage ci sono delle dei tempi di latenza sono tutta una serie di di di aspetti…"
+    },
+    {
+     "t": 3326,
+     "time": "0:55:26",
+     "chapter": "Startup, POC e monolite",
+     "before": "…tutta la la cura nella nella gestione della parte di sicurezza ",
+     "match": "database",
+     "after": " lo facciamo grossolanamente le funzioni anche lì un po' alla carlona ma arriviamo a…"
+    },
+    {
+     "t": 3759,
+     "time": "1:02:39",
+     "chapter": "Come iniziare e il database dal frontend",
+     "before": "…Security sta roba Ok Ah no perché tu fai così e tu richiami la il ",
+     "match": "database",
+     "after": " dal frontend mi sono fatti il segno Pro al contrario ho detto Me la fai vedere bene…"
+    },
+    {
+     "t": 4479,
+     "time": "1:14:39",
+     "chapter": "Portabilità e lock-in",
+     "before": "…no quando uno diceva beh io uso hibernate così sono indipendente dal ",
+     "match": "database",
+     "after": " no ok Però vuol dire che tu stai usando il massimo comune denominatore delle…"
+    },
+    {
+     "t": 4824,
+     "time": "1:20:24",
+     "chapter": "Pro e contro, ambienti e monitoraggio",
+     "before": "…degli ambienti per sviluppatori No perché prima ha in Dev Oddio Il ",
+     "match": "database",
+     "after": " non è aggiornato non è aggiornato cioè così è molto più lineare è molto più diciamo sicd…"
+    },
+    {
+     "t": 4967,
+     "time": "1:22:47",
+     "chapter": "Pro e contro, ambienti e monitoraggio",
+     "before": "…RDS Magari se io comunque devo pensare al dimensionamento del mio ",
+     "match": "database",
+     "after": " In modo tale che non esploda al alla crescita esponenziale magari dei servizi lambda che…"
+    }
+   ]
+  },
+  "39": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 1820,
+     "time": "0:30:20",
+     "chapter": "Costruire l'agenda: mix di talk e speaker donne",
+     "before": "…cioè da qualcuno che ti parla di un argomento uno qualunque i ",
+     "match": "database",
+     "after": " vettoriali quando tokenize Talk che invece sono Talk delle aziende che ti vengono a…"
+    },
+    {
+     "t": 3338,
+     "time": "0:55:38",
+     "chapter": "I talk da ricordare: AI e machine learning",
+     "before": "…diciamo che ha parlato di algoritmi di utilizzo di di meccanismi di ",
+     "match": "database",
+     "after": " vettoriali di cose che oggettivamente solo se entri nello specifico riesci a capire ha…"
+    },
+    {
+     "t": 4721,
+     "time": "1:18:41",
+     "chapter": "Serverless, esperienze reali e costi",
+     "before": "…storage account ma le transazioni si contano senza arrivare alle dtu ",
+     "match": "database",
+     "after": " o la ftu del appunto di di Fabric è una roba che non te la pu dire il vendor perché le…"
+    },
+    {
+     "t": 5968,
+     "time": "1:39:28",
+     "chapter": "Evoluzione del cloud e piccole imprese",
+     "before": "…con il papà che aveva dato il nome a Red Dog quando è andato in ",
+     "match": "Oracle",
+     "after": " allora E ma distinguiamo distinguiamo perché poi di nuovo qua ha senso magari avere aver…"
+    },
+    {
+     "t": 6448,
+     "time": "1:47:28",
+     "chapter": "Evoluzione del cloud e piccole imprese",
+     "before": "…mai provato un R Cioè mai provato a farlo girare senza un'istanza di ",
+     "match": "database",
+     "after": " installata in locale sulla stessa macchina che deve essere un Windows con queste…"
+    },
+    {
+     "t": 8093,
+     "time": "2:14:53",
+     "chapter": "I servizi Azure più usati e il Marketplace",
+     "before": "…per tradurre dat Lake cioè quando inizio a dire metto una non più il ",
+     "match": "database",
+     "after": " non più il Data Warehouse non più il Data Lake ma metto la qualunque tu puoi…"
+    }
+   ]
+  },
+  "46": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 837,
+     "time": "0:13:57",
+     "chapter": "Le nuove licenze viste da cliente: subscription e portafoglio",
+     "before": "…o prevede vede come ormai la stragrande maggioranza dei vendor ",
+     "match": "Oracle",
+     "after": " Microsoft redat redat lo fa dall notte dei tempi da sempre Esatto segue come modello è…"
+    },
+    {
+     "t": 1189,
+     "time": "0:19:49",
+     "chapter": "Precedenti: Java e la vTax",
+     "before": "…ne può soffrire chi è che si ricorda Cosa è successo a Java con ",
+     "match": "Oracle",
+     "after": " ragazzi da un giorno all da un giorno quell'altro a un certo punto oracol ha detto bene…"
+    },
+    {
+     "t": 1913,
+     "time": "0:31:53",
+     "chapter": "Domande dalla chat: licenze perpetue e free",
+     "before": "…concorrenza che si chiama avs che si chiama maure che si chiama ",
+     "match": "Oracle",
+     "after": " e che hanno fatto delle scelte magari lungimiranti ci hanno preso in pieno su delle…"
+    },
+    {
+     "t": 3039,
+     "time": "0:50:39",
+     "chapter": "Le alternative: Proxmox, Nutanix, OpenShift, OpenStack",
+     "before": "…lo stesso modello stesso modello operativo a questo punto anche in ",
+     "match": "Oracle",
+     "after": " tra parentesi A questo punto io non devo cambiare Cioè Devo praticamente fare delle…"
+    }
+   ]
+  },
+  "48": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1900,
+     "time": "0:31:40",
+     "chapter": "Nuovi tool: System Initiative, Wing e il serverless",
+     "before": "…okay yeah it feels a little bit like you don't have to know what the ",
+     "match": "database",
+     "after": " is kind of yeah and this is what's sort of happening with serverless in general like the…"
+    },
+    {
+     "t": 2280,
+     "time": "0:38:00",
+     "chapter": "Clic su Jenkins, Theo ed enterprise che si muovono",
+     "before": "…the continuous integration infrastructure and I take backups to the ",
+     "match": "database",
+     "after": " and I restore it like any other piece of software because I'm not a chump and like he…"
+    },
+    {
+     "t": 2509,
+     "time": "0:41:49",
+     "chapter": "Modellare il tempo, reconciliation loop e Kubernetes",
+     "before": "…this is like how we used to build our infrastructure like we had the ",
+     "match": "database",
+     "after": " server and the web server and it was like just fix you set it up once and it's done but…"
+    }
+   ]
+  },
+  "49": {
+   "dedicated": false,
+   "mentions": 13,
+   "moments": [
+    {
+     "t": 894,
+     "time": "0:14:54",
+     "chapter": "Tool di terze parti, costi SaaS e Vendr",
+     "before": "…nativi aws se vuoi avere single pain of Glass con Google Cloud Azure ",
+     "match": "Oracle",
+     "after": " e tutto forse può aver senso di Open telemetry che il buon Gary ci suggerisce in chat…"
+    },
+    {
+     "t": 1183,
+     "time": "0:19:43",
+     "chapter": "Tool di terze parti, costi SaaS e Vendr",
+     "before": "…di tools AS per migliaia di aziende in giro per il mondo e hanno un ",
+     "match": "database",
+     "after": " di di di Cori Di insight pazzesco per cui sanno per ogni software Qual è lo sconto che…"
+    },
+    {
+     "t": 1557,
+     "time": "0:25:57",
+     "chapter": "Il framework FinOps",
+     "before": "…risultato lo vedevi magari dopo un anno quando rinnovava le licenze ",
+     "match": "Oracle",
+     "after": " o quando dovevi fare il refresh dell'hardware eh O quando dovevi ricontrattare il…"
+    },
+    {
+     "t": 1938,
+     "time": "0:32:18",
+     "chapter": "Portare il FinOps nei team di sviluppo",
+     "before": "…che Eh aveva evitato tipo 10k al mese di costi su timeshift che è un ",
+     "match": "database",
+     "after": " no sequel eh di quelli che gestiscono le Time Series e e lì è bastato eh abbassare la…"
+    },
+    {
+     "t": 3472,
+     "time": "0:57:52",
+     "chapter": "Cloud repatriation, on-prem e costi nascosti",
+     "before": "…con AW Cioè prendi RDS no che è una stronzata installare un ",
+     "match": "database",
+     "after": " My S quello però le ottimizzazioni che fanno loro Io non ho mai visto un'installazione…"
+    },
+    {
+     "t": 3790,
+     "time": "1:03:10",
+     "chapter": "Cloud repatriation, on-prem e costi nascosti",
+     "before": "…evaporano e che però sono rari insomma eh Adesso c'è Aurora Global ",
+     "match": "database",
+     "after": " che ti replica in maniera forse anche sincrona se vuoi le scritture su un'altra Region…"
+    },
+    {
+     "t": 5273,
+     "time": "1:27:53",
+     "chapter": "Istanze, container, lock-in e sconti",
+     "before": "…in realtà eh Mh il servizio che per docebo è più costoso è RDS Eh i ",
+     "match": "database",
+     "after": " gestiti Eh sì Il secondo è C2 Ehm ok Quindi a questo proposito e cambiare istanza a…"
+    },
+    {
+     "t": 5601,
+     "time": "1:33:21",
+     "chapter": "Istanze, container, lock-in e sconti",
+     "before": "…rischiare di allenarsi troppi alla Mi verrebbe da dire però alla ",
+     "match": "Oracle",
+     "after": " più che io mi ricordo Oracle Vabbè Ehm no negli ultimi anni è vero i i tagli dei prezzi…"
+    }
+   ]
+  },
+  "50": {
+   "dedicated": false,
+   "mentions": 18,
+   "moments": [
+    {
+     "t": 1405,
+     "time": "0:23:25",
+     "chapter": "Come si usa Ansible: playbook, ruoli e controller",
+     "before": "…un ruolo corrisponde a un componente applicativo Come può essere ",
+     "match": "postgress",
+     "after": " o acq o o un particolare componente applicativo e e quindi tipicamente il PlayBook itera…"
+    },
+    {
+     "t": 2785,
+     "time": "0:46:25",
+     "chapter": "Testing e validazione del codice",
+     "before": "…un caso semplice tu hai un ruolo che è quello per configurare il DB ",
+     "match": "postgress",
+     "after": " e in questo ruolo quello che vai a fare tipicamente è installare l'applicativo postgres…"
+    },
+    {
+     "t": 2933,
+     "time": "0:48:53",
+     "chapter": "Testing e validazione del codice",
+     "before": "…cosa che si può fare in più è che per essere veramente sicuro che ",
+     "match": "postgres",
+     "after": " sia stato installato che il DB sia stato creato e che l'utente sia stato Insomma Sio…"
+    },
+    {
+     "t": 5291,
+     "time": "1:28:11",
+     "chapter": "Codice pubblico e codice interno: ruoli e profili",
+     "before": "…magari sei in cloud e quindi hai quello di avs o di Microsoft di ",
+     "match": "Oracle",
+     "after": " o di chip peresso quindi è molto possibile il assolutamente ci sta come infatti a me…"
+    },
+    {
+     "t": 5436,
+     "time": "1:30:36",
+     "chapter": "Gestire la complessità: variabili, inventory e Hiera",
+     "before": "…complesso è che ci siano diversi Team che so Linux Team il ",
+     "match": "database",
+     "after": " Team Java team e così via Ognuno di questi va a creare delle Collection in modo simile a…"
+    },
+    {
+     "t": 5816,
+     "time": "1:36:56",
+     "chapter": "Gestire la complessità: variabili, inventory e Hiera",
+     "before": "…non so anche cose banali come l'endpoint del server My sequel o del ",
+     "match": "database",
+     "after": " endpoint che è la stessa informazione per ti ser in diversi posti No per configurare il…"
+    },
+    {
+     "t": 7540,
+     "time": "2:05:40",
+     "chapter": "Quando conviene l'Infrastructure as Code",
+     "before": "…che hai un'automazione per ritirar su riavviare ritirare su un ",
+     "match": "database",
+     "after": " fare un ristore di un database cose di questo tipo Eh se ti capita alle 2:00 di notte…"
+    },
+    {
+     "t": 8872,
+     "time": "2:27:52",
+     "chapter": "Fra 10 anni: AI, resilienza e competenze",
+     "before": "…Eh il tuo Health check del container cade quando la connessione a ",
+     "match": "postgress",
+     "after": " si interrompe e tutto crasha e e non funziona più niente quindi devi sapere cosa stai…"
+    }
+   ]
+  },
+  "53": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 768,
+     "time": "0:12:48",
+     "chapter": "Operatori: manca uno standard",
+     "before": "…un po' di di di confusione faccio un esempio Cioè se sei esperto del ",
+     "match": "database",
+     "after": " X non significa necessariamente che tu sia esperto anche dell' operator cioè l' operator…"
+    },
+    {
+     "t": 951,
+     "time": "0:15:51",
+     "chapter": "Operatori: manca uno standard",
+     "before": "…se se St anche alle aziende di di standardizzare o le comunità redis ",
+     "match": "postgress",
+     "after": " postgres se non ti dico è un è un È una giungla di di operator variazioni sul tema e…"
+    },
+    {
+     "t": 1099,
+     "time": "0:18:19",
+     "chapter": "Operatori: manca uno standard",
+     "before": "…che vuoi e però da un punto di vista del del cliente e aggiorna il ",
+     "match": "database",
+     "after": " Aggiorna kubernetes Aggiorna l' operator studia di operator insomma questo è un punto…"
+    },
+    {
+     "t": 3722,
+     "time": "1:02:02",
+     "chapter": "Stato, storage e persistenza dei dati",
+     "before": "…cominci subito a guardare i vari servizi del Cloud come il manage ",
+     "match": "postgress",
+     "after": " il manage e quello è il soprattutto se se l'organizzazione non è matura la prima cosa…"
+    }
+   ]
+  },
+  "54": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 7850,
+     "time": "2:10:50",
+     "chapter": "Guerra fredda, amicizie via radio e formazione",
+     "before": "…meet che non è nient'altro che il sito di riferimento forse il ",
+     "match": "database",
+     "after": " più completo di ricevitori SDR online ne conta 1000 più di 1400 ti ho linkato in…"
+    },
+    {
+     "t": 8502,
+     "time": "2:21:42",
+     "chapter": "Linux, SDR, scanner e invito finale",
+     "before": "…abbandonato Vai sulle onde corte sulle bande relative ci sta un bel ",
+     "match": "database",
+     "after": " che ci sono vari database sui internet dove c'è tutta la schedulazione quindi Quando…"
+    }
+   ]
+  },
+  "57": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 882,
+     "time": "0:14:42",
+     "chapter": "Musica: strumenti utili e training su opere protette",
+     "before": "…è stato preso questo materiale perché ci sarà una condivisione dei ",
+     "match": "database",
+     "after": " eccetera eccetera quindi c'è un problema non tanto etico ma proprio legale Però il…"
+    },
+    {
+     "t": 2604,
+     "time": "0:43:24",
+     "chapter": "Come sono addestrati i modelli: il diritto d'autore",
+     "before": "…del large language Model è basata sul lo sfruttamento di un ",
+     "match": "database",
+     "after": " gigantesco di lavori che hanno fatto che ha fatto qualcun altro ma al contrario di…"
+    },
+    {
+     "t": 10111,
+     "time": "2:48:31",
+     "chapter": "Qualità, fumetto, tecnica e poetica",
+     "before": "…queste tecnologie nella resa realistica perché pui accedere a un ",
+     "match": "database",
+     "after": " sconfinato No in questo senso qui nel campo dell'interpretazione o rifà lo stile di…"
+    }
+   ]
+  },
+  "58": {
+   "dedicated": false,
+   "mentions": 41,
+   "moments": [
+    {
+     "t": 1046,
+     "time": "0:17:26",
+     "chapter": "Competenze richieste e colloqui di lavoro",
+     "before": "…era un software per gestire gli e era c'era ovviamente una specie di ",
+     "match": "database",
+     "after": " un indice fatto apposta da me e poi dovevo comprimerli perché doveva stare su un floppy…"
+    },
+    {
+     "t": 1244,
+     "time": "0:20:44",
+     "chapter": "In Norvegia con Opera: milioni di utenti",
+     "before": "…carnaio era un disastro totale cioè funzionava però c'erano diversi ",
+     "match": "database",
+     "after": " replicati Read only replica però esplodevano c'era un database apposta per le query…"
+    },
+    {
+     "t": 1387,
+     "time": "0:23:07",
+     "chapter": "Database, DBA e sysadmin: fino agli SRE",
+     "before": "…l'arrivo del web Eh ci siamo concentrati più sulla parte server e ",
+     "match": "database",
+     "after": " come diceva prima eh come diceva prima Livio bel contributo lo hanno dato a database ma…"
+    },
+    {
+     "t": 3357,
+     "time": "0:55:57",
+     "chapter": "Silos, reti complicate e shadow IT",
+     "before": "…ma fisicamente ne aveva addirittura 910 perché c'era la rete per il ",
+     "match": "database",
+     "after": " la rete per il bilanciatore la rete per il management la rete per quello per quello per…"
+    },
+    {
+     "t": 3863,
+     "time": "1:04:23",
+     "chapter": "DevOps, deploy frequenti e passaggio a Java 17",
+     "before": "…O magari nella funzione c'è C una query SQL devi anche sapere come ",
+     "match": "database",
+     "after": " reagisce quando fai una query di quel tipo e la tabella è piena di 10 milioni di righe…"
+    },
+    {
+     "t": 4056,
+     "time": "1:07:36",
+     "chapter": "DevOps, deploy frequenti e passaggio a Java 17",
+     "before": "…un Benchmark abbastanza sofisticato per testare il nostro ",
+     "match": "database",
+     "after": " Ok quando abbiamo visto i risultati sul Benchmark abbiamo visto dei 34 volte più veloce…"
+    },
+    {
+     "t": 4715,
+     "time": "1:18:35",
+     "chapter": "Full stack e microservizi",
+     "before": "…termine altri problemi nel senso che devi Se hai un che ne so un ",
+     "match": "database",
+     "after": " di utenti nel monolito m eh Poi se Split in microservices microservices a un certo punto…"
+    },
+    {
+     "t": 5035,
+     "time": "1:23:55",
+     "chapter": "Monoliti, costi, database multipli e ritorni",
+     "before": "…ehm 20 anni fa era praticamente inaudito parlare di avere più di un ",
+     "match": "database",
+     "after": " Ok non era una cosa normale sì C'erano dei casi in cui dovevi integrar tipo magari…"
+    }
+   ]
+  },
+  "64": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 4152,
+     "time": "1:09:12",
+     "chapter": "Errore umano, il caso GitLab e il crollo del titolo",
+     "before": "…intern Ma ti ricordi Git Lab qualche tempo fa che un Professional ",
+     "match": "database",
+     "after": " remov Esatto lì per sbaglio era sul database in produzione l'ha ranato via il problema…"
+    }
+   ]
+  },
+  "68": {
+   "dedicated": false,
+   "mentions": 22,
+   "moments": [
+    {
+     "t": 160,
+     "time": "0:02:40",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…Java cotl in scala gruvi e anche altre cose però diciamo Sono stato ",
+     "match": "Oracle",
+     "after": " Professional Services per Java Insomma cose del genere quindi sono sempre più o meno…"
+    },
+    {
+     "t": 1019,
+     "time": "0:16:59",
+     "chapter": "Java Enterprise e l'eredità del COBOL",
+     "before": "…ho lavorato con Bea pure io io io ero dipendente te hai lavorato te ",
+     "match": "Oracle",
+     "after": " quindi forse dopo l'acquisizione Ma io già prima quindi Ok c'ho fatto c'ho fatto anch'io…"
+    },
+    {
+     "t": 2082,
+     "time": "0:34:42",
+     "chapter": "Licenze e governance di Java",
+     "before": "…un po' obbligati a ad acquistare poi il supporto esteso da parte di ",
+     "match": "Oracle",
+     "after": " Scusa Luciano non voglio No ma io l'oracle c'ho lavorato anzi l'ho pure l'ho pure mezz…"
+    },
+    {
+     "t": 2479,
+     "time": "0:41:19",
+     "chapter": "Licenze e governance di Java",
+     "before": "…Cioè chi decide le nuove fature Nelle nuove versioni e così via e ",
+     "match": "Oracle",
+     "after": " c'è una JC jcp Java Community Process Tra l'altro hanno fatto stanno faccendo le lezioni…"
+    },
+    {
+     "t": 3319,
+     "time": "0:55:19",
+     "chapter": "Da WS-Transaction alle architetture moderne",
+     "before": "…sessione tieni tutto in sessione fai gli scambi fronte retro Vai sul ",
+     "match": "database",
+     "after": " Rimetti tutto manda verso frontend e così via a un mondo dove tendenzialmente insomma la…"
+    },
+    {
+     "t": 4893,
+     "time": "1:21:33",
+     "chapter": "Programmare in Java: divertimento, tool e diffusione",
+     "before": "…vedo L'unica cosa che non gira sui su sugli arm della Apple è è il ",
+     "match": "database",
+     "after": " di Oracle cioè la versione free eh cioè la versione c'è una versione che è stata adesso…"
+    },
+    {
+     "t": 5159,
+     "time": "1:25:59",
+     "chapter": "Il futuro di Java e dei linguaggi",
+     "before": "…comprare l'estensione di coso e l' LTS in questi casi non è tanto ",
+     "match": "Oracle",
+     "after": " che ti dà il supporto ma è un sono i vari vendor che stabiliscono Qual è il livello di…"
+    },
+    {
+     "t": 5748,
+     "time": "1:35:48",
+     "chapter": "Il futuro di Java e dei linguaggi",
+     "before": "…di Andrea per Luciano e provare a usare una immagine x86 di ",
+     "match": "Oracle",
+     "after": " per farla girare dentro docker sul Mac vedere se funziona lui ha detto che non ha…"
+    }
+   ]
+  },
+  "69": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 5553,
+     "time": "1:32:33",
+     "chapter": "Credenziali rubate, leak e password",
+     "before": "…Eh fra quelli che ci seguono però va ser È un sito che ha lo stesso ",
+     "match": "database",
+     "after": " che noi usiamo per i nostri clienti ma che a differenza nostra non ti dice le password…"
+    },
+    {
+     "t": 6554,
+     "time": "1:49:14",
+     "chapter": "Sanità, NIS2, fattore umano e password manager",
+     "before": "…Eh no fammi capire no però era che Tati dato Cazzo non No il mio ",
+     "match": "database",
+     "after": " le con le mie password m'aspetto che capito quanto vuoi che quanto tempo pensi che ci si…"
+    },
+    {
+     "t": 6740,
+     "time": "1:52:20",
+     "chapter": "Chiusura e saluti",
+     "before": "…non devono avere per forza mica preso necessariamente il tuo ",
+     "match": "database",
+     "after": " perché mi chiama Alessandro Franceschi dai adess eh ecco esatto Non suggeriamo tanto…"
+    }
+   ]
+  },
+  "70": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 2119,
+     "time": "0:35:19",
+     "chapter": "Automazione, processi e open banking",
+     "before": "…con un introduzione di un'architettura ad eventi Quindi con ",
+     "match": "database",
+     "after": " non relazion canale sotto In mezzo c'era un un vpm e quindi questa cosa era molto…"
+    },
+    {
+     "t": 2383,
+     "time": "0:39:43",
+     "chapter": "Kubernetes: quando dissuadere",
+     "before": "…di di un'azienda che ha tipo un una un un paio di Web Application un ",
+     "match": "database",
+     "after": " di quel server on prem su etn spendono 50 al mese PIN plenty potenza finché vuoi e…"
+    },
+    {
+     "t": 2528,
+     "time": "0:42:08",
+     "chapter": "Kubernetes: quando dissuadere",
+     "before": "…software se un singolo una singola applicazione o due semplici e un ",
+     "match": "database",
+     "after": " no anche perché sui database dentro kubernet ci sarebbe tutta un'altra un'altra serata…"
+    },
+    {
+     "t": 3494,
+     "time": "0:58:14",
+     "chapter": "Cultura prima della tecnologia",
+     "before": "…Però ho sentito n000 discorsi in cui si diceva Eh sì però perché il ",
+     "match": "database",
+     "after": " non può finire su kubernetes perché noi storicamente siamo abituati ad avere il database…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 5267,
+     "time": "1:27:47",
+     "chapter": "Cloud, Azure DevOps e il sistemista che non muore",
+     "before": "…tutte le volte che fai le discussioni del tipo Ah tutto scala tra il ",
+     "match": "database",
+     "after": " Ok ma ti serve scalare il database una volta che hai un database su una che cazzo ne so…"
+    },
+    {
+     "t": 10020,
+     "time": "2:47:00",
+     "chapter": "Codemotion, Talos e monoliti contro microservizi",
+     "before": "…tu Avi il tuo frontend il tuo backend il tuo backend che parlava col ",
+     "match": "database",
+     "after": " il frontend magari erano pagine statiche PHP per i cazzi loro perfettamente struttura…"
+    }
+   ]
+  },
+  "74": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 697,
+     "time": "0:11:37",
+     "chapter": "Il caso Equalize e i dossier OSINT",
+     "before": "…andava a cercare a trovare ulteriori dati per farli però andava sul ",
+     "match": "database",
+     "after": " usato dal magistrature che seguono le indagini per fare questo sembra appunto ripeto…"
+    },
+    {
+     "t": 965,
+     "time": "0:16:05",
+     "chapter": "Dati sensibili, audit e NIS2",
+     "before": "…quando e perché per cui se io pago Alessandro che lavora su questi ",
+     "match": "database",
+     "after": " mi aspetterei che ci sia un controllo un data l prevention un sistema di LP che dice Ma…"
+    },
+    {
+     "t": 1393,
+     "time": "0:23:13",
+     "chapter": "Aggregazione dei dati e anello debole",
+     "before": "…perché de mestiere non faccio quello che che Viola i Data Center i ",
+     "match": "database",
+     "after": " i server non faccio il Middle Man Non faccio tutta questa roba qua di mestiere faccio…"
+    }
+   ]
+  },
+  "75": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 132,
+     "time": "0:02:12",
+     "chapter": "Sigla",
+     "before": "…estinti vestiti vestiti ricordiamo riverberi digitali dimenticati in ",
+     "match": "database",
+     "after": " di memorie andate viviamo il presente Vamo il passato prevediamo il futuro artefici…"
+    },
+    {
+     "t": 265,
+     "time": "0:04:25",
+     "chapter": "Intro e presentazioni degli ospiti",
+     "before": "…sono spostato sui Master del Sole 24 ore in particolar modo modulo ",
+     "match": "database",
+     "after": " in alcuni Master appunto della della piattaforma Ciao io in in bulen Mi occupo un po' di…"
+    },
+    {
+     "t": 2894,
+     "time": "0:48:14",
+     "chapter": "Accelerare l'apprendimento: piano tecnico e tecnologico",
+     "before": "…più Un bel po' di più cioè ma stai fa Stai recuperando dei dati da ",
+     "match": "database",
+     "after": " o dove ti pare ma questi dati che stiamo recuperando da da qualche parte li mettiamo in…"
+    }
+   ]
+  },
+  "76": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4851,
+     "time": "1:20:51",
+     "chapter": "Sicurezza nel codice e code review",
+     "before": "…un'applicazione web dentro i sorgenti abbiamo trovato il la password ",
+     "match": "database",
+     "after": " Ci siamo collegati a database l'utente con cui ci siamo collegati aveva privilegi…"
+    }
+   ]
+  },
+  "81": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1157,
+     "time": "0:19:17",
+     "chapter": "Red teaming statistico e scanner come garak",
+     "before": "…e già ci sono delle classi di attacco banalmente c'è le ability ",
+     "match": "database",
+     "after": " c'è owasp che ha cercato Insomma un pochino di Codificare Alcune categorie e faccio una…"
+    },
+    {
+     "t": 1625,
+     "time": "0:27:05",
+     "chapter": "Red teaming statistico e scanner come garak",
+     "before": "…è un lavoro che sta facendo molto bene Avid che leai vulnerability ",
+     "match": "database",
+     "after": " loro si stanno occupando molto della tassonomia e diciamo della di tener traccia delle…"
+    },
+    {
+     "t": 2503,
+     "time": "0:41:43",
+     "chapter": "RAG, assistenti aziendali e best practice dei prompt",
+     "before": "…Post si è fatto il suo modello Sugli articoli che lui ha nel suo ",
+     "match": "database",
+     "after": " Dopodiché tu puoi interrogarli quindi mi aspetto che si possa rilasciare Alla fine un…"
+    }
+   ]
+  },
+  "83": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 136,
+     "time": "0:02:16",
+     "chapter": "Sigla",
+     "before": "…può capire. L'alternativa al messaggio è diventata parte dei mestri. ",
+     "match": "Database",
+     "after": " di memoria andate. Viviamo il presente, ricordiamo il passato, prevediamo il futuro.…"
+    },
+    {
+     "t": 4328,
+     "time": "1:12:08",
+     "chapter": "Everything, fzf e strumenti Sysinternals",
+     "before": "…lui memorizza tutti i suoi percorsi dei file all'interno di un ",
+     "match": "database",
+     "after": " che indicizza all'inizio, dopodiché quando si fa la ricerca si ricerca direttamente in…"
+    },
+    {
+     "t": 4794,
+     "time": "1:19:54",
+     "chapter": "Everything, fzf e strumenti Sysinternals",
+     "before": "…anche i link che hai visitato. Tra l'altro puoi anche esportare il ",
+     "match": "database",
+     "after": " in CSV, per esempio, se hai una cronologia. Me lo ricordo questo sito. Ma era quello che…"
+    }
+   ]
+  },
+  "90": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2191,
+     "time": "0:36:31",
+     "chapter": "Fonti a pagamento, GDPR e due diligence",
+     "before": "…in maniera efficace queste informazioni e le hanno indicizzate in un ",
+     "match": "database",
+     "after": ". No, lo dico, è la stessa cosa che hai detto tu, però lo dicevo. Hai fatto benissimo…"
+    },
+    {
+     "t": 6383,
+     "time": "1:46:23",
+     "chapter": "Rubriche, data breach di Facebook e dati in vendita",
+     "before": "…sì o no allora queste realtà accedono a tutta una serie di ",
+     "match": "database",
+     "after": " legittimamente in Italia per farla capire il cris di turno cioè il cris di turno che…"
+    },
+    {
+     "t": 7823,
+     "time": "2:10:23",
+     "chapter": "Wigle, pineapple e reti WiFi false",
+     "before": "…di dove ricevi i segnali wifi... No, il problema è che questo è un ",
+     "match": "database",
+     "after": " mondiale e chiunque se ti sta lì là... No, prova a aprirlo che così lo vedi bene. Eh,…"
+    }
+   ]
+  },
+  "93": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1535,
+     "time": "0:25:35",
+     "chapter": "Shodan, VirusTotal e Netcraft",
+     "before": "…e raccogliere e aggiornare nel tempo un immenso, sconfinato ",
+     "match": "database",
+     "after": " con quello che è stato trovato. Andrea, quella la show d'Anna Reson Queries... che…"
+    },
+    {
+     "t": 5210,
+     "time": "1:26:50",
+     "chapter": "CrowdSec, Security Onion e honeypot",
+     "before": "…Buster, però qua invece facciamo Memo, Memo, DBMS, è sicuramente un ",
+     "match": "MySQL",
+     "after": ", è un segreto. utilizzerà i miei sequenti Mi saluto, scusa Maurizio, approfitto per…"
+    },
+    {
+     "t": 5533,
+     "time": "1:32:13",
+     "chapter": "Nmap, sqlmap e Cloudflare",
+     "before": "…tutte. Le prova un po' tutte, in realtà l'ho un po' tunato solo su ",
+     "match": "MySQL",
+     "after": ", però ovviamente tenta tutte quelle che possono... essere SQL injection in più modi,…"
+    }
+   ]
+  },
+  "95": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 999,
+     "time": "0:16:39",
+     "chapter": "Server, client e host: sensi e braccia",
+     "before": "…dato quelle due funzioni, le hai implementate con delle query nel ",
+     "match": "database",
+     "after": ", per esempio, e tu lo potresti chiamare senza nessuna intelligenza artificiale. Tu puoi…"
+    },
+    {
+     "t": 3230,
+     "time": "0:53:50",
+     "chapter": "Costruire un server MCP con LangChain e FastMCP",
+     "before": "…che io ho creato che è questa funzione get current user che va nel ",
+     "match": "database",
+     "after": " ovviamente questo sta nella stessa code base con MCP io prendo questo e le altre cose e…"
+    },
+    {
+     "t": 5569,
+     "time": "1:32:49",
+     "chapter": "Domande dalla chat: RAG, A2A e hype",
+     "before": "…dall'utente, l'applicazione, quindi non l'LLM, va a cercare nel ",
+     "match": "database",
+     "after": ", tipicamente vector database, potrebbe essere qualunque cosa, i tag. diciamo gli…"
+    }
+   ]
+  },
+  "97": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 878,
+     "time": "0:14:38",
+     "chapter": "Shadow IT, codice dell'AI, autenticazione",
+     "before": "…il contesto di quell'asset, un SAS qualunque, un data store, un ",
+     "match": "database",
+     "after": " SAS, eccetera eccetera, un salel di turno, un istante salfel di turno, senza che nessuno…"
+    },
+    {
+     "t": 1282,
+     "time": "0:21:22",
+     "chapter": "Shadow IT, codice dell'AI, autenticazione",
+     "before": "…che prima eravamo abituati al perfiltrare dati mi serve un FTP o un ",
+     "match": "database",
+     "after": " da cui dampare tutto. Dampiamo gli FT, dumpiamo di Myle dump, hotpess dump, c'è un pump,…"
+    },
+    {
+     "t": 3135,
+     "time": "0:52:15",
+     "chapter": "Velocità, complessità e cultura della sicurezza",
+     "before": "…cui cadono tutti è che cosa vuoi proteggere? Spesso non lo sappiamo. ",
+     "match": "Database",
+     "after": ", APII, eh, API è qualcosa di terze parti, il SAP, l'IRP di turno. Eh, che cosa vuoi…"
+    },
+    {
+     "t": 3786,
+     "time": "1:03:06",
+     "chapter": "Shadow IT, formazione e phishing",
+     "before": "…su altri sottodomini o sullo Shodan o sul Chensis di Tur o su tanti ",
+     "match": "database",
+     "after": " di fonti pubbliche che fanno scanning di internet. Una più recente che va per la…"
+    },
+    {
+     "t": 4061,
+     "time": "1:07:41",
+     "chapter": "Shadow IT, formazione e phishing",
+     "before": "…e non con la mail aziendale, ma avere un dump di un ",
+     "match": "database",
+     "after": " di marketing aziendale dentro quel quel ten e lì lo becchi, lì lo becchi se hai…"
+    }
+   ]
+  },
+  "98": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 9410,
+     "time": "2:36:50",
+     "chapter": "Demo finale, revisione e prospettive",
+     "before": "…però mi devi fare il sync delle playlist e buttare tutto in un ",
+     "match": "database",
+     "after": ", e Brum via schema di SQLite, come database usa SQLite, schema di SQLite, sincronizzato,…"
+    }
+   ]
+  },
+  "99": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 155,
+     "time": "0:02:35",
+     "chapter": "Sigla e intro con Luca Bianchi e Luciano Fiandesio",
+     "before": "…Quello che doveva essere l'alternativa al è diventato peggio del mes ",
+     "match": "database",
+     "after": " di memoria andate. Viviamo il presente, ricordiamo il passato, prevediamo il futuro.…"
+    },
+    {
+     "t": 577,
+     "time": "0:09:37",
+     "chapter": "Dalla vecchia AI alla generativa: cosa resta valido",
+     "before": "…ma anche per, diciamo, fare fronte ai contratti che ha firmato con ",
+     "match": "Oracle",
+     "after": ", eccetera eccetera, che sono praticamente più di dei soldi che sono stati messi in…"
+    },
+    {
+     "t": 6216,
+     "time": "1:43:36",
+     "chapter": "Guardrail, memoria e knowledge",
+     "before": "…di Agno, la memoria di base viene fatta tramite un puoi stanziare un ",
+     "match": "database",
+     "after": ". Quindi tu fondamentalmente crei l'agente, gli dici questa è la tua memoria e gli passi…"
+    }
+   ]
+  },
+  "104": {
+   "dedicated": false,
+   "mentions": 15,
+   "moments": [
+    {
+     "t": 4294,
+     "time": "1:11:34",
+     "chapter": "Perché i provider abbandonano il bare metal",
+     "before": "…Quindi, diciamo, io ricordo tanti anni fa, se tu dovevi fare un ",
+     "match": "database",
+     "after": " relazionale lo mettevi su Bal perché il passaggio al virtualizzatore te l'ammazzava, no?…"
+    },
+    {
+     "t": 5510,
+     "time": "1:31:50",
+     "chapter": "Kubernetes sul bare metal: DPU e Mistral",
+     "before": "…che sta sparato sul sul bermetal come si faceva una volta coi ",
+     "match": "database",
+     "after": " oracle dove chi non è giovanissimo si ricorderà che almeno fino a 20 anni fa Oracle non…"
+    },
+    {
+     "t": 5991,
+     "time": "1:39:51",
+     "chapter": "OpenStack, VMware e Broadcom",
+     "before": "…c'è da una parte Broadcom, dall'altra parte IBM IBM, poi c'è sempre ",
+     "match": "Oracle",
+     "after": " che comunque anche Oracle sta facendo il suo con tutta anche la parte di cloud che sta…"
+    },
+    {
+     "t": 7527,
+     "time": "2:05:27",
+     "chapter": "Domande dalla chat: GPU inutilizzate, GTA 6, bare metal",
+     "before": "…Probabilmente da quello che anche diceva prima Antonio su anche ",
+     "match": "database",
+     "after": " che ormai non hanno più bisogno di cioè possono cant girare su macchine virtualizzate,…"
+    }
+   ]
+  },
+  "108": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2565,
+     "time": "0:42:45",
+     "chapter": "Il modulo Puppet per installare Pabawi e il test Docker",
+     "before": "…sequel eh perché c'è pochissima roba, no? Com'è che si chiama? eh il ",
+     "match": "database",
+     "after": " sequel sequel light e però in teoria sarà facile aggiungersi un database un pochino più…"
+    },
+    {
+     "t": 5801,
+     "time": "1:36:41",
+     "chapter": "Copilot, merge e pubblicazione della 0.7",
+     "before": "…non lo usa, sta usando praticamente nessuno e e poi cambiare il ",
+     "match": "database",
+     "after": " è soltanto un lenco, insomma questa cosa me ne frego. E qua bene così. Mi fido, anche…"
+    }
+   ]
+  },
+  "119": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 961,
+     "time": "0:16:01",
+     "chapter": "Chi può davvero ricrearsi un SaaS",
+     "before": "…è che puoi eh che so fare un hosting di post grosa e venderlo come ",
+     "match": "oracle",
+     "after": ", no? Ai prezzi di Oracle, cioè ehm quindi non so neanche fino a che livello ci si possa…"
+    },
+    {
+     "t": 1264,
+     "time": "0:21:04",
+     "chapter": "ArtCraft e il software personalizzato",
+     "before": "…o meno le fa. Ma già replicare le funzionalità di un SAS che ha un ",
+     "match": "database",
+     "after": " dietro, che ha una struttura dentro, eccetera, diventa un pochettino più complicato.…"
+    },
+    {
+     "t": 4492,
+     "time": "1:14:52",
+     "chapter": "Costi dell'AI, token e bolla dei data center",
+     "before": "…per anni e magari poi se ritrovano vuoti. Ma infatti, ma anche ",
+     "match": "Oracle",
+     "after": ", eh, cioè c'ha dei bond junk proprio che no, South Bank, cioè c'è tutto questo problema…"
+    },
+    {
+     "t": 4607,
+     "time": "1:16:47",
+     "chapter": "Costi dell'AI, token e bolla dei data center",
+     "before": "…nessuno. E Open Cloud e tutti questi addirittura i Middleman, anche ",
+     "match": "Oracle",
+     "after": " prenderanno una bella legnata, penso. Verranno acquisiti. Verranno Sì, probabilmente sì.…"
+    },
+    {
+     "t": 5479,
+     "time": "1:31:19",
+     "chapter": "Agenti, AI locale, modelli cinesi e hardware",
+     "before": "…comunque GPT, useranno sempre i clienti, quelli che come usano ",
+     "match": "Oracle",
+     "after": ", no, fino a SAP. fino alla morte e ci saranno quelli che useranno, però tutto quel…"
+    }
+   ]
+  },
+  "124": {
+   "dedicated": false,
+   "mentions": 13,
+   "moments": [
+    {
+     "t": 1206,
+     "time": "0:20:06",
+     "chapter": "Architettura: database locale, server MCP e agente",
+     "before": "…è quella di altri grafi e quindi fondamentalmente tu hai un ",
+     "match": "database",
+     "after": " e quasi sempre usato SQL Lite, ma eh io ne ho sette perché mi sono fatto prendere la…"
+    },
+    {
+     "t": 1384,
+     "time": "0:23:04",
+     "chapter": "Architettura: database locale, server MCP e agente",
+     "before": "…diciamo che a livello a livello narrativo, a livello base, hai un ",
+     "match": "database",
+     "after": " che memorizza il tuo grafo, hai un MCP server davanti, hai un modo di comunicare con…"
+    },
+    {
+     "t": 1664,
+     "time": "0:27:44",
+     "chapter": "Paolo da utente: come si fa la domanda giusta",
+     "before": "…Davide ha parlato e faccio un esempio, tu puoi creare l'embings nel ",
+     "match": "database",
+     "after": " locale utilizzando un modello piccolo, utilizzando l'SP o cose varie. oppure scoprire…"
+    },
+    {
+     "t": 3194,
+     "time": "0:53:14",
+     "chapter": "Domanda dalla chat e la regola TokenSave first di Paolo",
+     "before": "…i file, ma usa MCP per fare la ricerca. l'MCP server collegato al ",
+     "match": "database",
+     "after": " che memorizza tutta la struttura del sorgente e in particolare restituisce il file della…"
+    },
+    {
+     "t": 3461,
+     "time": "0:57:41",
+     "chapter": "Domanda dalla chat e la regola TokenSave first di Paolo",
+     "before": "…aggiungiamo sta cosa poi magari lo vediamo mentre le dimostrate. Il ",
+     "match": "database",
+     "after": " dove vengono salvati i grafi è di solito è dentro il progetto, no? Magari in gitor ma è…"
+    },
+    {
+     "t": 4241,
+     "time": "1:10:41",
+     "chapter": "Perché Rust, statistiche di TokenSave e cambio di branch",
+     "before": "…gestione dei branch perché eh in passato abbiamo visto che avere un ",
+     "match": "database",
+     "after": " gestito da GET non funziona eccetera eccetera. Ci stiamo avvicinando verso un modello…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Andrea Spagnolo",
+   "count": 6
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 6
+  },
+  {
+   "name": "Marco Foco",
+   "count": 6
+  },
+  {
+   "name": "Domenico Martini",
+   "count": 5
+  },
+  {
+   "name": "Maurizio Siracusa",
+   "count": 5
+  },
+  {
+   "name": "Alessandro Vozza",
+   "count": 3
+  },
+  {
+   "name": "Andrea Saltarello",
+   "count": 3
+  },
+  {
+   "name": "Andrea Urbani",
+   "count": 3
+  }
+ ],
+ "related": [
+  {
+   "slug": "container",
+   "name": "Container e Docker"
+  },
+  {
+   "slug": "python",
+   "name": "Python"
+  },
+  {
+   "slug": "java",
+   "name": "Java e JVM"
+  },
+  {
+   "slug": "kubernetes",
+   "name": "Kubernetes"
+  },
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  },
+  {
+   "slug": "linux",
+   "name": "Linux"
+  }
+ ]
+}

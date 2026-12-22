@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro, musica generata dall'IA e problemi audio"
+- t: 360
+  time: "0:06:00"
+  title: "Presentazioni degli ospiti"
+- t: 593
+  time: "0:09:53"
+  title: "Introduzione all'intelligenza artificiale"
+- t: 1035
+  time: "0:17:15"
+  title: "IA generative, GAN e Transformer"
+- t: 1325
+  time: "0:22:05"
+  title: "MusicLM: come le IA generano musica, immagini e testo"
+- t: 1818
+  time: "0:30:18"
+  title: "Risorse di calcolo, training e fine tuning in casa"
+- t: 2225
+  time: "0:37:05"
+  title: "IA generative e machine learning classico"
+- t: 2585
+  time: "0:43:05"
+  title: "L'IA come strumento a supporto delle persone"
+- t: 3191
+  time: "0:53:11"
+  title: "Il futuro dell'IA"
+- t: 3732
+  time: "1:02:12"
+  title: "Limiti di crescita, embodied AI e cervello umano"
+- t: 4400
+  time: "1:13:20"
+  title: "Dati di training, etica ed eye contact artificiale"
+- t: 4611
+  time: "1:16:51"
+  title: "Risorse per approfondire l'IA"
+- t: 4973
+  time: "1:22:53"
+  title: "Le infrastrutture dietro l'IA"
+- t: 5780
+  time: "1:36:20"
+  title: "Considerazioni finali"
+- t: 6810
+  time: "1:53:30"
+  title: "Saluti"

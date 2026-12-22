@@ -1,0 +1,115 @@
+{
+ "name": "OSINT",
+ "area": "Sicurezza",
+ "dedicated": 1,
+ "others": 1,
+ "episodes": {
+  "87": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 3707,
+     "time": "1:01:47",
+     "chapter": "Compliance, portatili e intercettazioni",
+     "before": "…un'unità interna investigativa che fa proprio il lavoro quello di ",
+     "match": "OSINT",
+     "after": " diciamo Open Source Intelligence più o meno, so come introdurre… Ormai l'open source non…"
+    }
+   ]
+  },
+  "90": {
+   "dedicated": true,
+   "mentions": 35,
+   "moments": [
+    {
+     "t": 422,
+     "time": "0:07:02",
+     "chapter": "Sigla e presentazione degli ospiti",
+     "before": "…che scappo dalle forze dell'ordine e invece anche grazie all'",
+     "match": "OSINT",
+     "after": " comunque è sempre stato un modo per collaborare per in qualche modo tenere viva anche…"
+    },
+    {
+     "t": 673,
+     "time": "0:11:13",
+     "chapter": "Cos'è l'OSINT, mercato e criptovalute",
+     "before": "…posto nel mondo ha la necessità di conoscere. E quindi anche lì l'",
+     "match": "OSINT",
+     "after": " sicuramente diventa uno strumento diventa sempre stato uno strumento importante però…"
+    },
+    {
+     "t": 774,
+     "time": "0:12:54",
+     "chapter": "Cos'è l'OSINT, mercato e criptovalute",
+     "before": "…intelligence? Eh, Francesco, io, come sai, in realtà mi occupo di ",
+     "match": "OSINT",
+     "after": " e in particolar modo sono, in realtà, mi occupo molto di OSINT in ambito anche di…"
+    },
+    {
+     "t": 950,
+     "time": "0:15:50",
+     "chapter": "Cos'è l'OSINT, mercato e criptovalute",
+     "before": "…sia una riserva di valore oggi come oggi se noi andiamo a fare ",
+     "match": "OSINT",
+     "after": " su i BTC ci rendiamo conto che in realtà non sono più quel totale che Satoshi Nakamoto…"
+    },
+    {
+     "t": 2099,
+     "time": "0:34:59",
+     "chapter": "Fonti a pagamento, GDPR e due diligence",
+     "before": "…narrativa che magari esce Visto che un po' tutto viene considerato ",
+     "match": "OSINT",
+     "after": ", c'è anche questo misunderstanding che deve essere chiaramente evitato. Quando parliamo…"
+    },
+    {
+     "t": 2657,
+     "time": "0:44:17",
+     "chapter": "Reati, assicurazione e pressioni del capo",
+     "before": "…persone faccio riferimento al fatto che Nel momento in cui facciamo ",
+     "match": "OSINT",
+     "after": ", chiaramente, innanzitutto, come in tutte le cose, la nostra preoccupazione principale…"
+    },
+    {
+     "t": 5570,
+     "time": "1:32:50",
+     "chapter": "Rubriche, data breach di Facebook e dati in vendita",
+     "before": "…rubrica mia e la mia rubrica chissà chi lo condivisa ma tornando all'",
+     "match": "OSINT",
+     "after": " Alessandro tornando all'OSINT il data breach di Facebook di un po' di anni fa penso che…"
+    },
+    {
+     "t": 7510,
+     "time": "2:05:10",
+     "chapter": "OSINT Italia, awareness e risorse online",
+     "before": "…intanto ci sono tutte su open source, il sito che va linkato su ",
+     "match": "OSINT",
+     "after": " è proprio anche un elenco di risorse online, i posti dove si possono quello di…"
+    }
+   ]
+  }
+ },
+ "guests": [],
+ "related": [
+  {
+   "slug": "criptovalute",
+   "name": "Criptovalute e blockchain"
+  },
+  {
+   "slug": "cybersecurity",
+   "name": "Cybersecurity"
+  },
+  {
+   "slug": "apple",
+   "name": "Apple"
+  },
+  {
+   "slug": "social-network",
+   "name": "Social network"
+  },
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  }
+ ]
+}

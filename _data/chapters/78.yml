@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 140
+  time: "0:02:20"
+  title: "Intro: Fravia e gli ospiti"
+- t: 360
+  time: "0:06:00"
+  title: "Chi era Fravia e la High Cracking University"
+- t: 1185
+  time: "0:19:45"
+  title: "Pseudonimi, Timo Salmi e Searchlores"
+- t: 1890
+  time: "0:31:30"
+  title: "Stallman, Linux Day e motori di ricerca"
+- t: 2610
+  time: "0:43:30"
+  title: "Gli incontri con Fravia: Lido e Bruxelles"
+- t: 3360
+  time: "0:56:00"
+  title: "Il mistero di Orc, l'ultimo incontro e il funerale"
+- t: 4050
+  time: "1:07:30"
+  title: "Guadagnarsi la conoscenza: indovinelli e Foobar"
+- t: 4470
+  time: "1:14:30"
+  title: "Wayback Machine, Gopher e small web"
+- t: 4980
+  time: "1:23:00"
+  title: "Progetto Gutenberg e i LLM"
+- t: 5730
+  time: "1:35:30"
+  title: "Eredità di Fravia: pensare con la propria testa"
+- t: 6300
+  time: "1:45:00"
+  title: "Cosa farebbe Fravia con i LLM"
+- t: 7080
+  time: "1:58:00"
+  title: "Opera, Oslo e l'eredità di Fravia"
+- t: 7455
+  time: "2:04:15"
+  title: "Dead listing, Voyager e computing within limits"
+- t: 9165
+  time: "2:32:45"
+  title: "Saluti"

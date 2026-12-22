@@ -1,0 +1,39 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazioni"
+- t: 181
+  time: "0:03:01"
+  title: "Com'è andata questa edizione di HackInBo"
+- t: 503
+  time: "0:08:23"
+  title: "La festa dei 10 anni di HackInBo"
+- t: 778
+  time: "0:12:58"
+  title: "I talk all'HackInBo e il voto del pubblico"
+- t: 1208
+  time: "0:20:08"
+  title: "I numeri di HackInBo e i no-show"
+- t: 1516
+  time: "0:25:16"
+  title: "Come sono evolute le presentazioni di HackInBo"
+- t: 1944
+  time: "0:32:24"
+  title: "I sassolini di Mario"
+- t: 2658
+  time: "0:44:18"
+  title: "Annunci di lavoro, recruiting e suggerimenti per HackInBo"
+- t: 2993
+  time: "0:49:53"
+  title: "Il nuovo libro di Domenico sulla security awareness"
+- t: 3394
+  time: "0:56:34"
+  title: "I forensic games di HackInBo"
+- t: 3864
+  time: "1:04:24"
+  title: "I futuri eventi made in HackInBo"
+- t: 4333
+  time: "1:12:13"
+  title: "Il punto di Marvin su CrowdSec"
+- t: 4526
+  time: "1:15:26"
+  title: "Conclusioni e saluti"

@@ -1,0 +1,466 @@
+{
+ "name": "Amiga",
+ "area": "Storia e cultura geek",
+ "dedicated": 2,
+ "others": 7,
+ "episodes": {
+  "15": {
+   "dedicated": false,
+   "mentions": 19,
+   "moments": [
+    {
+     "t": 163,
+     "time": "0:02:43",
+     "chapter": "Intro e presentazioni",
+     "before": "…trovate su eBay se lo volete comprare e siamo arrivati secondi nella ",
+     "match": "Amiga",
+     "after": " democompo e ringrazio ancora i The Black Lotus per non aver partecipato alla…"
+    },
+    {
+     "t": 792,
+     "time": "0:13:12",
+     "chapter": "Intro e presentazioni",
+     "before": "…ci si conosce un attimo a quel punto e quindi prese la palla di ",
+     "match": "Amiga",
+     "after": " perché io iniziai a lavorare a smanettare quel codice proprio sua nuda e non avevo mai…"
+    },
+    {
+     "t": 891,
+     "time": "0:14:51",
+     "chapter": "Intro e presentazioni",
+     "before": "…sulle balle però Aga sarebbe per chi non lo sa una versione di ",
+     "match": "Amiga",
+     "after": " relativamente recente ma per me molto relativamente recente non è esattamente la parola…"
+    },
+    {
+     "t": 2401,
+     "time": "0:40:01",
+     "chapter": "Come è cambiata la scena demo",
+     "before": "…invece hai situazioni diverse ad esempio l'estremo opposto è ",
+     "match": "Amiga",
+     "after": " su Amiga invece no somiglia io dico sempre ossis quindi a 1.500 più 512 Il computer è…"
+    },
+    {
+     "t": 3167,
+     "time": "0:52:47",
+     "chapter": "Videoclip, tempo reale e limiti creativi",
+     "before": "…limitazioni tecniche o di questioni tecniche relative all'audio e su ",
+     "match": "Amiga",
+     "after": " io ignoravo completamente perché quelli sono i sample una volta che hai massimizzato la…"
+    },
+    {
+     "t": 4781,
+     "time": "1:19:41",
+     "chapter": "I demo party: dagli anni 90 a oggi",
+     "before": "…ed è la parte divertente Infatti secondo me oggigiorno la scena ",
+     "match": "Amiga",
+     "after": " è quella più vera È quella che ancora diciamo un po' il nervo vero le altre sono hanno…"
+    },
+    {
+     "t": 7003,
+     "time": "1:56:43",
+     "chapter": "Come si programma oggi una demo",
+     "before": "…Sì secondo me questo è vero sulle piattaforme moderne e su ",
+     "match": "Amiga",
+     "after": " con un processore che non è il 78.000 ma l'invio nel mio caso Vabbè le cose che ho fatto…"
+    },
+    {
+     "t": 9728,
+     "time": "2:42:08",
+     "chapter": "Considerazioni e nuove collaborazioni",
+     "before": "…di essere stato il primo di a inventarla sicuramente la scena di ",
+     "match": "Amiga",
+     "after": " poi non so qualcuno mi dice no c'era già il mondo PC e una parola No no io nella scena…"
+    }
+   ]
+  },
+  "20": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 1858,
+     "time": "0:30:58",
+     "chapter": "Paolo D'Urso e Passione Amiga",
+     "before": "…edizioni e anche lui vecchia volpe del collezionismo e del mondo ",
+     "match": "Amiga",
+     "after": " cena demo e tutto quanto e adesso non so Fabio come riuscirai almeno a far sentire suo…"
+    },
+    {
+     "t": 2149,
+     "time": "0:35:49",
+     "chapter": "Paolo D'Urso e Passione Amiga",
+     "before": "…è controfigura di Brad Pitt e io sono il capo redattore di passione ",
+     "match": "Amiga",
+     "after": " che è questa rivista cartacea che è l'unica rivista cartacea in italiano al momento…"
+    },
+    {
+     "t": 4500,
+     "time": "1:15:00",
+     "chapter": "Collezionare oggi: edizioni limitate",
+     "before": "…a un certo punto Beh finiranno io seguo in particolar modo il mondo ",
+     "match": "Amiga",
+     "after": " dove ci sono dei titoli che continuano a crescere Zac m Kraken adesso Difficilmente lo…"
+    }
+   ]
+  },
+  "24": {
+   "dedicated": true,
+   "mentions": 27,
+   "moments": [
+    {
+     "t": 23,
+     "time": "0:00:23",
+     "chapter": "Intro",
+     "before": "…quindi Inizierei Cosimo Paolo e partiamo con la vostra esperienza su ",
+     "match": "Amiga",
+     "after": " come dire la vostra infanzia amighista come è stata la mia esperienza è nata sui banchi…"
+    },
+    {
+     "t": 171,
+     "time": "0:02:51",
+     "chapter": "La scoperta dell'Amiga: i ricordi degli ospiti",
+     "before": "…volta ma potete insegnarmi qualcosa su amica e uno di loro aveva l'",
+     "match": "amiga",
+     "after": " e programmava e stava programmando un picchiaduro stile Street Fighter 2 sua amica in…"
+    },
+    {
+     "t": 1026,
+     "time": "0:17:06",
+     "chapter": "Cosimo: l'incontro con l'Amiga",
+     "before": "…breve distanza come nel caso di Pietro tutti i miei amici avevano l'",
+     "match": "amiga",
+     "after": " e quindi ci sorpresina trovava no cavo in un modem per giocare a starter racer insieme…"
+    },
+    {
+     "t": 1666,
+     "time": "0:27:46",
+     "chapter": "Condivisione, Aminet e community",
+     "before": "…più grande al mondo di contenuti di file e file esclusivamente per ",
+     "match": "Amiga",
+     "after": " Adesso fa ridere perché l'archivio di aminet quanto è 7 Giga mi sembra che se tutto qua…"
+    },
+    {
+     "t": 2373,
+     "time": "0:39:33",
+     "chapter": "Giocare insieme con l'Amiga",
+     "before": "…più tanto anche se ci sono ancora però i buon vecchi manopoloni dell'",
+     "match": "amiga",
+     "after": " da quello nativo Diciamo che ovviamente destinati a essere distrutti nel nell'utilizzo…"
+    },
+    {
+     "t": 2730,
+     "time": "0:45:30",
+     "chapter": "AmigaOS, Amiga 500 Mini ed emulazione",
+     "before": "…ma è poco chiara la situazione nel 2008 La vecchia proprietà di ",
+     "match": "Amiga",
+     "after": " i fidò Il compito dello sviluppo del sistema operativo ha iperion una società belga che…"
+    },
+    {
+     "t": 3030,
+     "time": "0:50:30",
+     "chapter": "AmigaOS, Amiga 500 Mini ed emulazione",
+     "before": "…amica mia vediamo un po' questa amica come posso provare a usare ",
+     "match": "Amiga",
+     "after": " sul mio computer due dritte veloci poi mettiamo i link in descrizione perfetto il la…"
+    },
+    {
+     "t": 3332,
+     "time": "0:55:32",
+     "chapter": "Stefania: la presentazione e la magia dell'Amiga",
+     "before": "…vai Stefania fai dì dici il tuo quello che vuoi e libertato tale su ",
+     "match": "Amiga",
+     "after": " per far capire a chi non sa che cos'era che cosa è stato ma tutto quello che ti viene in…"
+    }
+   ]
+  },
+  "27": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2963,
+     "time": "0:49:23",
+     "chapter": "Dalla fotografia al retrocomputing e agli speciali",
+     "before": "…Fumagalli e Paolo D'Urso Paolo d'Urso per parlare del suo passione ",
+     "match": "Amiga",
+     "after": " E comunque la sua interesse al mondo del Collection e Roberto Fumagalli che oltre a…"
+    },
+    {
+     "t": 3242,
+     "time": "0:54:02",
+     "chapter": "Dalla fotografia al retrocomputing e agli speciali",
+     "before": "…lacrime nella pioggia ed è un peccato È però questo è tornare sull'",
+     "match": "amiga",
+     "after": " Questo è un po' legato al mondo della scena demo ma in realtà non si è parlato solo in…"
+    }
+   ]
+  },
+  "31": {
+   "dedicated": true,
+   "mentions": 93,
+   "moments": [
+    {
+     "t": 78,
+     "time": "0:01:18",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…puntata 31 della Brigata dei gck estinti e torniamo a parlare di ",
+     "match": "Amiga",
+     "after": " e parliamo di Amiga e pensando all'oggi e possibilmente al domani con dei protagonisti…"
+    },
+    {
+     "t": 412,
+     "time": "0:06:52",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…e mi chiamo Paolo D'Urso Io ho cominciato a entrare nel mondo ",
+     "match": "Amiga",
+     "after": " nel 91 e ne sono diventato possessore solamente un anno dopo ho cominciato a programmare…"
+    },
+    {
+     "t": 1428,
+     "time": "0:23:48",
+     "chapter": "Da Commodore ad Amiga Corporation: il riassunto",
+     "before": "…Custom Dai magazzini Filippini per per riprendere la produzione di ",
+     "match": "Amiga",
+     "after": " che richiedeva que CH Custom già mi diceva J Miner nel 90 era difficile giallo ora…"
+    },
+    {
+     "t": 1812,
+     "time": "0:30:12",
+     "chapter": "AmigaOS 3, riconciliazione e open source",
+     "before": "…si può è difficile io vorrei fare una R un un ramo Open Source di di ",
+     "match": "Amiga",
+     "after": " Us vorrei rendere gratuito come hanno detto gli sviluppatori che hanno sostenuto il…"
+    },
+    {
+     "t": 2504,
+     "time": "0:41:44",
+     "chapter": "Dario Pelella: l'Amiga come sfida e la demoscene",
+     "before": "…Sì sì lo so La miga 5 No lo dico per così No no la differenza che ",
+     "match": "Amiga",
+     "after": " 500 era è stata la prima secondo me o insomma Amiga in generale a a tirar fuori Diciamo…"
+    },
+    {
+     "t": 3474,
+     "time": "0:57:54",
+     "chapter": "Un nuovo gioco per Amiga: motivazioni e vendite",
+     "before": "…perché mettiamo tutto come Michele manderemo i link Vabbè ",
+     "match": "Amiga",
+     "after": " Forever non ha bisogno di link ma li metteremo anche di quel sito e account Twitter di…"
+    },
+    {
+     "t": 3843,
+     "time": "1:04:03",
+     "chapter": "Amiga Forever: emulazione e preservazione",
+     "before": "…nessuno si è arricchito con questo si si vorrebbe poter fare di più ",
+     "match": "Amiga",
+     "after": " come piattaforma ha preso molto di più di quello che pensavamo c'era l'ambizione di…"
+    },
+    {
+     "t": 6018,
+     "time": "1:40:18",
+     "chapter": "Nuove demo e prossimi demo party",
+     "before": "…di fare il remoto si fa perché costa poco andarci Eh però come ",
+     "match": "Amiga",
+     "after": " è tosta Perché la vita è complicata e per quello che mi riguarda c'ho una flebile…"
+    }
+   ]
+  },
+  "42": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 599,
+     "time": "0:09:59",
+     "chapter": "Intro e presentazioni",
+     "before": "…la quella dove sono stato più tempo è stato in Jackson a scrivere su ",
+     "match": "Amiga",
+     "after": " Magazine nella rivista all'epoca dedicata a computer Amiga e sono stato nel mondo D…"
+    },
+    {
+     "t": 5102,
+     "time": "1:25:02",
+     "chapter": "Scena demo e retroprogrammazione",
+     "before": "…quelle parti lì abbiamo qu avuto dalio pelella che scrive codice sua ",
+     "match": "Amiga",
+     "after": " adesso e lo vede come non un limite la necessità di anzi il dovere cioè la il il…"
+    }
+   ]
+  },
+  "73": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 1615,
+     "time": "0:26:55",
+     "chapter": "Primi computer: Commodore, Amiga e PC standard",
+     "before": "…tu che hai avuto la hai fatto la follia di di produrre un gioco per ",
+     "match": "Amiga",
+     "after": " nel 2024 Ma tu pensa e ì ti sei frizzato diciamolo pure Allora come com'è nata sta cosa…"
+    },
+    {
+     "t": 1743,
+     "time": "0:29:03",
+     "chapter": "Primi computer: Commodore, Amiga e PC standard",
+     "before": "…l'unico che ha prodotto dei videogiochi per vecchi sistemi anche per ",
+     "match": "Amiga",
+     "after": " negli ultimi anni perché non so se qualcuno di voi segue the eight bit Guy su YouTube…"
+    },
+    {
+     "t": 1837,
+     "time": "0:30:37",
+     "chapter": "Primi computer: Commodore, Amiga e PC standard",
+     "before": "…e è un'altra delle cose che mi piacerebbe fare avere un sistema ",
+     "match": "Amiga",
+     "after": " moddato moderno di quelli come si vedono tante persone su YouTube che fanno no di questi…"
+    },
+    {
+     "t": 2159,
+     "time": "0:35:59",
+     "chapter": "Atari, MSX, Sinclair QL e i fallimenti 8 bit",
+     "before": "…sono stato prima per assurdo utente amica quindi ho iniziato con l'",
+     "match": "amiga",
+     "after": " 1000 appena uscito Ah addirittura penso sì E perché C vidi BS and Pipes che era un…"
+    },
+    {
+     "t": 2947,
+     "time": "0:49:07",
+     "chapter": "Atari, MSX, Sinclair QL e i fallimenti 8 bit",
+     "before": "…entrato violentemente il porno nell'informatica subito io mi ricordo ",
+     "match": "Amiga",
+     "after": " subito subito su vi 20 giorno Zero giorno Zero Guarda giorno Zero Guarda c'ho di là c'ho…"
+    }
+   ]
+  },
+  "94": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2195,
+     "time": "0:36:35",
+     "chapter": "Piracy Shield e la fine di Fidonet in Italia",
+     "before": "…che approfondivano non da poco ma anche se più settoriali come ",
+     "match": "Amiga",
+     "after": " Magazine per Amiga ne avevamo veramente tante che completavano un po' mi ricordo i tempi…"
+    },
+    {
+     "t": 4638,
+     "time": "1:17:18",
+     "chapter": "Pirateria in Italia: occasione o danno?",
+     "before": "…che mi ricordo che sono riuscito a comprare è stato la SASC per ",
+     "match": "Amiga",
+     "after": ", ma perché? Perché siccome ero in un giro particolare, andavo alle fiere in Germania e…"
+    }
+   ]
+  },
+  "96": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 457,
+     "time": "0:07:37",
+     "chapter": "Intro e presentazioni",
+     "before": "…modo concettualmente, però vabbè, casomai ne riparliamo dopo. Su ",
+     "match": "Amiga",
+     "after": " One, l'amiga, quello bello, quello vero perché il tredì è per Amiga e su Amiga One ha…"
+    },
+    {
+     "t": 936,
+     "time": "0:15:36",
+     "chapter": "Pirateria e protezioni negli anni 80 e 90",
+     "before": "…non dico che dovrebbe sbavare di fronte all'arrivo di un'",
+     "match": "amiga",
+     "after": ", peraltro in un'epoca non c'era ancora, diciamo di un MSX, era l'ottantacinque. Io avevo…"
+    },
+    {
+     "t": 2476,
+     "time": "0:41:16",
+     "chapter": "Mancata visione: editori, intrattenimento e cinema",
+     "before": "…sarà la tecnologia quella che può fare la differenza, come la fece ",
+     "match": "Amiga",
+     "after": ", però siamo alla fine... noi siamo dei creatori di emozioni, che tu faccia musica, film,…"
+    },
+    {
+     "t": 7593,
+     "time": "2:06:33",
+     "chapter": "La vera difficoltà: guadagnarci",
+     "before": "…che fanno dei lavori eccezionali il Dario che fa magari il codice su ",
+     "match": "Amiga",
+     "after": " strepitoso lo fa perché gli piace non lo fa per guadagnarci qualcosa vedo Livio che…"
+    },
+    {
+     "t": 8562,
+     "time": "2:22:42",
+     "chapter": "Come diventare sviluppatore di giochi",
+     "before": "…PDF e il nuovo numero, Carlo. Sì, esatto. Stiamo finendo lo speciale ",
+     "match": "Amiga",
+     "after": " in questo momento e devo scrivere quaranta pagine entro venerdì, non so come farò. E…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Paolo D'Urso",
+   "count": 4
+  },
+  {
+   "name": "Carlo Santagostino",
+   "count": 3
+  },
+  {
+   "name": "Jurij Gianluca Ricotti",
+   "count": 3
+  },
+  {
+   "name": "Carlo Pastore",
+   "count": 2
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 2
+  },
+  {
+   "name": "Dario Pelella",
+   "count": 2
+  },
+  {
+   "name": "Federico Cito",
+   "count": 2
+  },
+  {
+   "name": "Luciano Costarelli",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "commodore",
+   "name": "Commodore 64"
+  },
+  {
+   "slug": "videogiochi",
+   "name": "Videogiochi"
+  },
+  {
+   "slug": "demoscene",
+   "name": "Demoscene"
+  },
+  {
+   "slug": "collezionismo",
+   "name": "Collezionismo"
+  },
+  {
+   "slug": "spectrum",
+   "name": "ZX Spectrum e Sinclair"
+  },
+  {
+   "slug": "bbs-fidonet",
+   "name": "BBS, FidoNet e Italian Crackdown"
+  }
+ ]
+}

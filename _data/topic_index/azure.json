@@ -1,0 +1,184 @@
+{
+ "name": "Azure",
+ "area": "Cloud e infrastrutture",
+ "dedicated": 1,
+ "others": 5,
+ "episodes": {
+  "39": {
+   "dedicated": true,
+   "mentions": 2,
+   "moments": [
+    {
+     "t": 262,
+     "time": "0:04:22",
+     "chapter": "Intro e presentazioni degli ospiti",
+     "before": "…sono specializzato in tecnologie Cloud Microsoft quindi parliamo di ",
+     "match": "Azure",
+     "after": " mi piace molto eh mi è piaciuta moltissimo l'iniziativa di Andrea io seguo queste cose…"
+    },
+    {
+     "t": 4604,
+     "time": "1:16:44",
+     "chapter": "Serverless, esperienze reali e costi",
+     "before": "…come dire una botta di vita al ala serverless anche su piattaforma ",
+     "match": "Azure",
+     "after": " e quindi quello mi ha divertito parecchio e mi ha DAT dato parecchio in termini di…"
+    }
+   ]
+  },
+  "44": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 4667,
+     "time": "1:17:47",
+     "chapter": "LLM e codice: come cambierà il lavoro nel 2024",
+     "before": "…adotteranno Open ai o meglio però non Open ai Open ai Open hai su ",
+     "match": "Azure",
+     "after": " perché appunto su Azure ti dà la certezza Diciamo che non ti stai fidando di un'azienda…"
+    },
+    {
+     "t": 4768,
+     "time": "1:19:28",
+     "chapter": "LLM e codice: come cambierà il lavoro nel 2024",
+     "before": "…su Open ai quindi tramite le loro api che però di fatto dietro usano ",
+     "match": "Azure",
+     "after": " Eh sì eh o direttamente su Microsoft Azure Dove hai magari versioni più stabili però ehm…"
+    }
+   ]
+  },
+  "49": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 893,
+     "time": "0:14:53",
+     "chapter": "Tool di terze parti, costi SaaS e Vendr",
+     "before": "…nativi aws se vuoi avere single pain of Glass con Google Cloud ",
+     "match": "Azure",
+     "after": " Oracle e tutto forse può aver senso di Open telemetry che il buon Gary ci suggerisce in…"
+    },
+    {
+     "t": 4133,
+     "time": "1:08:53",
+     "chapter": "Tag delle risorse e GreenOps",
+     "before": "…CO2 che emettono i tuoi servizi nessuno dei grossi Player né WS CCP ",
+     "match": "Azure",
+     "after": " c'è c'è arrivato vicino per ora aws ha un tool di reportistica ehm che lo vedi più o…"
+    }
+   ]
+  },
+  "53": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1172,
+     "time": "0:19:32",
+     "chapter": "Operatori per le risorse cloud e alternative",
+     "before": "…Com'è che chire risorse Cloud Eh ci sono operator per aws per ",
+     "match": "Azure",
+     "after": " per un po' di tutto ti creano e hanno i CRD delle risorse Cloud tipo la VM o cose di…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 4474,
+     "time": "1:14:34",
+     "chapter": "Cloud, Azure DevOps e il sistemista che non muore",
+     "before": "…nel dettaglio con questo problema di far scattare un webook su ",
+     "match": "Azure",
+     "after": " devox un webook di un sistema interno da Aure the Box Quindi tu Commit Push o qualcosa…"
+    },
+    {
+     "t": 4734,
+     "time": "1:18:54",
+     "chapter": "Cloud, Azure DevOps e il sistemista che non muore",
+     "before": "…non era possibile raggiungerlo da si voglia dal sistema con i server ",
+     "match": "Azure",
+     "after": " in cui l' webook viene presumibilmente lanciato e il workaround è stato lanciare Quella…"
+    },
+    {
+     "t": 8188,
+     "time": "2:16:28",
+     "chapter": "Basi che mancano, fail fast e post-mortem",
+     "before": "…competenza base cioè magari gente che ti prende 1000 certificazioni ",
+     "match": "Azure",
+     "after": " aws bla bla però poi quando gli chiedi la più semplice delle domande di come funziona il…"
+    }
+   ]
+  },
+  "92": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 523,
+     "time": "0:08:43",
+     "chapter": "Vozza in Microsoft, KubeCon, AI privata e MCP",
+     "before": "…parli MCP, che ormai sono tutti adeguati, quindi anche sistemi come ",
+     "match": "Azure",
+     "after": " AI Foundry, Un modello LM che parla MCP adesso può eseguire comandi kubectl, perché Roet…"
+    },
+    {
+     "t": 1811,
+     "time": "0:30:11",
+     "chapter": "Gateway API, networking e Cilium",
+     "before": "…la gente non aggiorna i cluster, ma se lanci un cluster oggi su ",
+     "match": "Azure",
+     "after": " o anche su GCP o AWS non sono molto ferrato, però sicuramente su GCP e su Azure è tutto…"
+    },
+    {
+     "t": 3154,
+     "time": "0:52:34",
+     "chapter": "Domande dalla chat: GPU, MIG e Kaito",
+     "before": "…pod che si occupa tutto una GPU. L'altra volta abbiamo, non so, in ",
+     "match": "Azure",
+     "after": " per esempio, abbiamo queste VM size con del GPU, con magari quattro GPU su una sola…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Alessandro Vozza",
+   "count": 2
+  },
+  {
+   "name": "Francesco Belacca",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "webassembly",
+   "name": "WebAssembly"
+  },
+  {
+   "slug": "on-premises",
+   "name": "Ritorno on premises"
+  },
+  {
+   "slug": "serverless",
+   "name": "Serverless"
+  },
+  {
+   "slug": "sre",
+   "name": "SRE e osservabilità"
+  },
+  {
+   "slug": "cloud-native",
+   "name": "Cloud native e CNCF"
+  },
+  {
+   "slug": "aws",
+   "name": "AWS"
+  }
+ ]
+}

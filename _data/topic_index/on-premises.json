@@ -1,0 +1,133 @@
+{
+ "name": "Ritorno on premises",
+ "area": "Cloud e infrastrutture",
+ "dedicated": 0,
+ "others": 3,
+ "episodes": {
+  "46": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2394,
+     "time": "0:39:54",
+     "chapter": "Tanzu, Kubernetes e Nutanix",
+     "before": "…spoilero magari una nuova nuova una tua prossima puntata anche la ",
+     "match": "Cloud repatriation",
+     "after": " è una cosa che sulla carta è fighissima ma dopo la devi saper fare ok Tornando a tanzu…"
+    },
+    {
+     "t": 3028,
+     "time": "0:50:28",
+     "chapter": "Le alternative: Proxmox, Nutanix, OpenShift, OpenStack",
+     "before": "…supercloud del vmware on Cloud provider della quale io ho un modello ",
+     "match": "on premises",
+     "after": " porto le mie macchine virtuali in aws in Google in Azure usando ancora lo stesso modello…"
+    },
+    {
+     "t": 3848,
+     "time": "1:04:08",
+     "chapter": "End user computing, Horizon e VDI",
+     "before": "…Working ai ai servizi aziendali Quindi prima c'erano eating client ",
+     "match": "on prem",
+     "after": " e le VPN off prem e invece passi ad avere Vabbè usati il device Che hai e usa il S Dev…"
+    }
+   ]
+  },
+  "49": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1545,
+     "time": "0:25:45",
+     "chapter": "Il framework FinOps",
+     "before": "…si poteva fare cost optimization anche prima anche col Data Center ",
+     "match": "on prem",
+     "after": " solo che la la scala temporale era molto diversa tu prima facevi un Saving e il…"
+    },
+    {
+     "t": 3277,
+     "time": "0:54:37",
+     "chapter": "Cloud repatriation, on-prem e costi nascosti",
+     "before": "…che giustifica la mia esistenza n mondo informatico ancora che è la ",
+     "match": "Cloud repatriation",
+     "after": " ha senso secondo te o è come dire roba per nostalgici che non vogliono mollare il colpo…"
+    },
+    {
+     "t": 3479,
+     "time": "0:57:59",
+     "chapter": "Cloud repatriation, on-prem e costi nascosti",
+     "before": "…ottimizzazioni che fanno loro Io non ho mai visto un'installazione ",
+     "match": "on premise",
+     "after": " che raggiunge le stesse performance mai poi c'è da dire che quelli della nostra…"
+    },
+    {
+     "t": 3580,
+     "time": "0:59:40",
+     "chapter": "Cloud repatriation, on-prem e costi nascosti",
+     "before": "…ristorante ci ci ci tira fuori lo scontrino è cioè L'alternativa l'",
+     "match": "on prem",
+     "after": " è a casa tua c'hai il tuo frigo vai a f la spesa e cerchi di di far da mangiare Cioè aws…"
+    }
+   ]
+  },
+  "53": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1139,
+     "time": "0:18:59",
+     "chapter": "Operatori: manca uno standard",
+     "before": "…diventare estremamente complesso per un'azienda che lo vuole gestire ",
+     "match": "on prem",
+     "after": " il il tutto questo sì Sono completamente d'accordo Certo Infatti anche lì un po' il…"
+    },
+    {
+     "t": 2562,
+     "time": "0:42:42",
+     "chapter": "Il futuro a due anni e il ritorno on prem",
+     "before": "…casa sempre sull'infrastruttura kubernetes sempre con Cub Flow però ",
+     "match": "on prem",
+     "after": " quindi quindi sì Cioè io personalmente l'ho vissuta un po' questo ritorno indietro e poi…"
+    },
+    {
+     "t": 4403,
+     "time": "1:13:23",
+     "chapter": "Sistemi di messaggistica su Kubernetes",
+     "before": "…c'è Pulsar di quelli Diciamo che tu ti scarichi e poi ci sono quelli ",
+     "match": "on prem",
+     "after": " per esempio Azur c'ha Azur Service bus che in pratica è mqp 1.0 Come come come Service…"
+    }
+   ]
+  }
+ },
+ "guests": [],
+ "related": [
+  {
+   "slug": "azure",
+   "name": "Azure"
+  },
+  {
+   "slug": "vmware",
+   "name": "VMware e Broadcom"
+  },
+  {
+   "slug": "cloud-native",
+   "name": "Cloud native e CNCF"
+  },
+  {
+   "slug": "aws",
+   "name": "AWS"
+  },
+  {
+   "slug": "kubernetes",
+   "name": "Kubernetes"
+  },
+  {
+   "slug": "container",
+   "name": "Container e Docker"
+  }
+ ]
+}

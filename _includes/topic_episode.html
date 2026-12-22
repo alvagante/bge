@@ -1,0 +1,18 @@
+{%- comment -%} Puntata in una pagina tema: {% include topic_episode.html episode=episode entry=entry %} {%- endcomment -%}
+<article class="topic-episode">
+  <a class="ep-row-cover" href="{{ site.url }}{{ include.episode.url }}" tabindex="-1" aria-hidden="true">{% include cover.html episode=include.episode %}</a>
+  <div>
+    <p class="ep-row-meta">{% include date_it.html date=include.episode.date %}</p>
+    <h3 class="ep-row-title"><a href="{{ site.url }}{{ include.episode.url }}">BGE {{ include.episode.number }} - {{ include.episode.titolo }}</a></h3>
+    {% if include.entry.moments.size > 0 %}
+    <ul class="moment-list">
+      {% for moment in include.entry.moments %}
+      <li><a href="{{ site.url }}{{ include.episode.url }}#t={{ moment.t }}">
+        <span class="chapter-time">{{ moment.time }}</span>
+        <span>{% if moment.chapter %}<strong>{{ moment.chapter | escape }}</strong>{% endif %}<q>{{ moment.before | escape }}<mark>{{ moment.match | escape }}</mark>{{ moment.after | escape }}</q></span>
+      </a></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </div>
+</article>

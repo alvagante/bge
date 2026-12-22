@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro"
+- t: 132
+  time: "0:02:12"
+  title: "Gli ospiti e le loro esperienze"
+- t: 355
+  time: "0:05:55"
+  title: "A cosa serve il configuration management"
+- t: 926
+  time: "0:15:26"
+  title: "Ansible e Puppet: architetture a confronto"
+- t: 1315
+  time: "0:21:55"
+  title: "Come si usa Ansible: playbook, ruoli e controller"
+- t: 1919
+  time: "0:31:59"
+  title: "Da Chef ad Ansible, velocità ed enforcement"
+- t: 2490
+  time: "0:41:30"
+  title: "Testing e validazione del codice"
+- t: 3583
+  time: "0:59:43"
+  title: "L'esperienza di Andrea: idempotenza, DSL e YAML"
+- t: 4332
+  time: "1:12:12"
+  title: "Codice pubblico e codice interno: ruoli e profili"
+- t: 5341
+  time: "1:29:01"
+  title: "Gestire la complessità: variabili, inventory e Hiera"
+- t: 5936
+  time: "1:38:56"
+  title: "Cloud, immagini immutabili e container"
+- t: 6901
+  time: "1:55:01"
+  title: "Quando conviene l'Infrastructure as Code"
+- t: 8240
+  time: "2:17:20"
+  title: "Fra 10 anni: AI, resilienza e competenze"
+- t: 9365
+  time: "2:36:05"
+  title: "Il flame finale: Puppet contro Ansible"
+- t: 10410
+  time: "2:53:30"
+  title: "Saluti"

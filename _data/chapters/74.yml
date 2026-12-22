@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 90
+  time: "0:01:30"
+  title: "Intro: Max Guadagnoli e Domenico Martini"
+- t: 180
+  time: "0:03:00"
+  title: "Cosa si trova di noi online"
+- t: 525
+  time: "0:08:45"
+  title: "Il caso Equalize e i dossier OSINT"
+- t: 870
+  time: "0:14:30"
+  title: "Dati sensibili, audit e NIS2"
+- t: 1230
+  time: "0:20:30"
+  title: "Aggregazione dei dati e anello debole"
+- t: 1730
+  time: "0:28:50"
+  title: "Digitalizzazione e comodità: il prezzo da pagare"
+- t: 2190
+  time: "0:36:30"
+  title: "Cloud: il problema spostato altrove"
+- t: 2670
+  time: "0:44:30"
+  title: "Il portale INPS e i 19 tracker"
+- t: 3210
+  time: "0:53:30"
+  title: "Open source, xz e supply chain"
+- t: 3390
+  time: "0:56:30"
+  title: "Regole, multe alle Big Tech e TikTok"
+- t: 4820
+  time: "1:20:20"
+  title: "Scuole e consapevolezza digitale"
+- t: 5910
+  time: "1:38:30"
+  title: "Chi ha chiesto lo smartphone?"
+- t: 6120
+  time: "1:42:00"
+  title: "Google, licenze universali e Google Foto"
+- t: 7200
+  time: "2:00:00"
+  title: "Saluti"

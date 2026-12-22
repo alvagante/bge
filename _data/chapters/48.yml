@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro"
+- t: 153
+  time: "0:02:33"
+  title: "Presentazioni incrociate degli ospiti"
+- t: 529
+  time: "0:08:49"
+  title: "Config Management Camp: numeri e nuovi partecipanti"
+- t: 733
+  time: "0:12:13"
+  title: "Come è cambiato il config management in dieci anni"
+- t: 1139
+  time: "0:18:59"
+  title: "C'è ancora spazio per i tool classici?"
+- t: 1320
+  time: "0:22:00"
+  title: "Nuove scintille: LLM, grafo di configurazione, modello dichiarativo"
+- t: 1586
+  time: "0:26:26"
+  title: "Nuovi tool: System Initiative, Wing e il serverless"
+- t: 2024
+  time: "0:33:44"
+  title: "Configurare servizi di terze parti: il problema delle API"
+- t: 2203
+  time: "0:36:43"
+  title: "Clic su Jenkins, Theo ed enterprise che si muovono"
+- t: 2489
+  time: "0:41:29"
+  title: "Modellare il tempo, reconciliation loop e Kubernetes"
+- t: 2783
+  time: "0:46:23"
+  title: "Astrazioni, complessità e competenze"
+- t: 3388
+  time: "0:56:28"
+  title: "AI e operations"
+- t: 3878
+  time: "1:04:38"
+  title: "Prossima edizione del camp e i 15 anni di DevOpsDays"
+- t: 4190
+  time: "1:09:50"
+  title: "DevOps è un job title?"
+- t: 4613
+  time: "1:16:53"
+  title: "Un camp in Italia e saluti"

@@ -1,0 +1,386 @@
+{
+ "name": "Cloud native e CNCF",
+ "area": "Cloud e infrastrutture",
+ "dedicated": 3,
+ "others": 6,
+ "episodes": {
+  "14": {
+   "dedicated": true,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 3191,
+     "time": "0:53:11",
+     "chapter": "Estendibilità: il vantaggio di Kubernetes",
+     "before": "…non seguono comunque un progetto che è stato veramente deprecato da ",
+     "match": "cncf",
+     "after": " che è stato un evento unico forse non so se si è Rocket ricordi Rocket perché è arcait…"
+    },
+    {
+     "t": 4347,
+     "time": "1:12:27",
+     "chapter": "Storage e database su Kubernetes",
+     "before": "…ed è questo il punto fallimentare nel senso che comunque alla fine ",
+     "match": "Cloud Native",
+     "after": " sembra quasi una password una è quasi Probabilmente anche la password però ti obbliga se…"
+    },
+    {
+     "t": 5054,
+     "time": "1:24:14",
+     "chapter": "Storage e database su Kubernetes",
+     "before": "…se tra virgolette e del regalo a infrastruttura l'approccio ",
+     "match": "Cloud Native",
+     "after": " invece dice no l'infrastruttura deve essere totalmente agnostica tu devi consumare un…"
+    }
+   ]
+  },
+  "43": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 7648,
+     "time": "2:07:28",
+     "chapter": "Marco Foco: il suo 2023 tra IA e programmazione",
+     "before": "…discorso dato che io sono nell'orbita Linux Foundation ma parte ",
+     "match": "cncf",
+     "after": " cuber ntis e quant'altro cncf organizza dei mentorship program in cui le persone si…"
+    },
+    {
+     "t": 8566,
+     "time": "2:22:46",
+     "chapter": "Talos Linux, sicurezza e Kubeflow",
+     "before": "…che sono state studiate appositamente per uno sviluppo più ",
+     "match": "Cloud Native",
+     "after": " Mettila così ai tempi c'era coros No non era coreos sì era coreos principalmente era…"
+    }
+   ]
+  },
+  "44": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 6200,
+     "time": "1:43:20",
+     "chapter": "Big data, platform engineering e il ruolo del sistemista",
+     "before": "…che già conosciamo Insomma però andare verso roba Non per forza ",
+     "match": "Cloud Native",
+     "after": " però lasciami dire sempre modulare e sempre astrazione delle dipendenze astrazione della…"
+    },
+    {
+     "t": 6376,
+     "time": "1:46:16",
+     "chapter": "Big data, platform engineering e il ruolo del sistemista",
+     "before": "…questo si continuerà ad estrarre tut i nuove implementazioni saranno ",
+     "match": "Cloud Native",
+     "after": " l'esistente leggevo da qualche parte che diventa troppo oneroso cercare di convertire…"
+    },
+    {
+     "t": 6648,
+     "time": "1:50:48",
+     "chapter": "Big data, platform engineering e il ruolo del sistemista",
+     "before": "…e poi ci sono anche da progettare Arla in maniera tale da avere ",
+     "match": "Cloud Native",
+     "after": " sempre più voglio dire come obiettivo però ci sono un sacco di realtà medio piccole in…"
+    }
+   ]
+  },
+  "46": {
+   "dedicated": false,
+   "mentions": 13,
+   "moments": [
+    {
+     "t": 277,
+     "time": "0:04:37",
+     "chapter": "Il riassunto dell'acquisizione di VMware da parte di Broadcom",
+     "before": "…è il concetto comunque di infrastructure Automation sul concetto di ",
+     "match": "Cloud Native",
+     "after": " application e sul concetto ancora del di quello che è tutto il mondo dell'end user…"
+    },
+    {
+     "t": 676,
+     "time": "0:11:16",
+     "chapter": "Il punto di vista di un partner",
+     "before": "…spostato su vmware e non ha ancora magari fatto un'evoluzione spinta ",
+     "match": "Cloud Native",
+     "after": " o un reseller che fa il 90% di suo fatturato ancora sulle Virtual machine Insomma magari…"
+    },
+    {
+     "t": 2781,
+     "time": "0:46:21",
+     "chapter": "Le alternative: Proxmox, Nutanix, OpenShift, OpenStack",
+     "before": "…di perché perché se ho un consolidato interessante di World Cloud ",
+     "match": "Cloud Native",
+     "after": " con kubernetes barra openshift Non solo è una alternativa interessante potrebbe essere…"
+    },
+    {
+     "t": 3145,
+     "time": "0:52:25",
+     "chapter": "Le alternative: Proxmox, Nutanix, OpenShift, OpenStack",
+     "before": "…delle architetture e arriviamo ancora a parlare del del ",
+     "match": "Cloud Native",
+     "after": " dei container che hanno delle caratteristiche intrinseche che li rendono ben più ibridi…"
+    },
+    {
+     "t": 3389,
+     "time": "0:56:29",
+     "chapter": "Le alternative: Proxmox, Nutanix, OpenShift, OpenStack",
+     "before": "…pochino più moderne quindi torniamo ancora a kubernetes la cittore ",
+     "match": "Cloud Native",
+     "after": " Cioè se vai in quella direzione lì Chiediti seriamente se davvero ti serve ancora più un…"
+    },
+    {
+     "t": 4316,
+     "time": "1:11:56",
+     "chapter": "Ancora su Tanzu e il Cloud Native",
+     "before": "…una cosa di ripeto non di tanzu ma più che altro del del tema del ",
+     "match": "Cloud Native",
+     "after": " come come Lino sa Io ho fatto un decennio più o meno un po' più Il decennio con con il…"
+    },
+    {
+     "t": 5119,
+     "time": "1:25:19",
+     "chapter": "La community VMUG dopo l'acquisizione",
+     "before": "…modo pivotta e va da un'altra parte C è il mondo del Cloud del ",
+     "match": "Cloud Native",
+     "after": " e quindi le cose Cool si vedono su altri su altri fronti quindi inevitabilmente quello…"
+    },
+    {
+     "t": 5843,
+     "time": "1:37:23",
+     "chapter": "Cloud repatriation",
+     "before": "…il mio offering che magari si evolve anche per supportare Cloud ",
+     "match": "Cloud Native",
+     "after": " con tanzu con quello che ne sarà ma ti Ti aspetto a braccia aperte eri fuggito dal Data…"
+    }
+   ]
+  },
+  "50": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 5236,
+     "time": "1:27:16",
+     "chapter": "Codice pubblico e codice interno: ruoli e profili",
+     "before": "…la discussione anche parlando di questi tool poi applicati al mondo ",
+     "match": "Cloud Native",
+     "after": " SL container SL kubernetes per esempio in un mondo kubernetes a me l'informazione del…"
+    },
+    {
+     "t": 5940,
+     "time": "1:39:00",
+     "chapter": "Cloud, immagini immutabili e container",
+     "before": "…volo prima di tutto chiedere una cosa in un ambiente appunto ",
+     "match": "Cloud Native",
+     "after": " o Cloud Dove dove ci sono tutti i servizi Cloud per cui tu non non gesi più un cacchio e…"
+    },
+    {
+     "t": 6404,
+     "time": "1:46:44",
+     "chapter": "Cloud, immagini immutabili e container",
+     "before": "…su quello che dici perché nel mondo ideale è vero però nel mondo ",
+     "match": "Cloud Native",
+     "after": " ad utilizzare gli strumenti come devono essere utilizzati non puoi sperare che la tua…"
+    }
+   ]
+  },
+  "53": {
+   "dedicated": true,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 443,
+     "time": "0:07:23",
+     "chapter": "Kubernetes oggi: dieci anni di evoluzione",
+     "before": "…e si può dire che si è mangiata anche la Linux Foundation cioè la ",
+     "match": "cncf",
+     "after": " in realtà è una subordinata alla Linus Foundation ma in termini di numeri di di…"
+    },
+    {
+     "t": 1647,
+     "time": "0:27:27",
+     "chapter": "AI e Cloud Native dalla KubeCon",
+     "before": "…S quindi c'è c'è una una comunità dentro la comunità che parla di ",
+     "match": "Cloud Native",
+     "after": " e i Come come come interagiscono il mondo Cloud Native e il mondo Ei che che è una via a…"
+    },
+    {
+     "t": 4336,
+     "time": "1:12:16",
+     "chapter": "Sistemi di messaggistica su Kubernetes",
+     "before": "…GL gli strumenti e le approcci più comuni in realtà c'è un progetto ",
+     "match": "cncf",
+     "after": " si chiama naz e è un è un q System è quello ufficiale ma naz è Streaming comunque NZ è…"
+    },
+    {
+     "t": 4613,
+     "time": "1:16:53",
+     "chapter": "Cosa ci appassiona: FOMO, eBPF, Linux ed Envoy",
+     "before": "…a m sa moltissimo quella parte lì adesso sto facendo della roba su ",
+     "match": "ebpf",
+     "after": " per il momento ancora un progetto privato Eh forse un giorno lo pubblicherò forse anche…"
+    },
+    {
+     "t": 4779,
+     "time": "1:19:39",
+     "chapter": "Cosa ci appassiona: FOMO, eBPF, Linux ed Envoy",
+     "before": "…distribuito col kernel Quindi o no no no Allora Allora il programma ",
+     "match": "ebpf",
+     "after": " che fai tu è un programma ovviamente è tuo è tuo che ficchi tramite Insomma eccetera lo…"
+    },
+    {
+     "t": 4930,
+     "time": "1:22:10",
+     "chapter": "Cosa ci appassiona: FOMO, eBPF, Linux ed Envoy",
+     "before": "…perché se tu vai a applicare delle regole proprio al filtro Diciamo ",
+     "match": "ebpf",
+     "after": " quindi senza nessun tipo di copia specialmente su sistemi ad altissime mimo traffico…"
+    },
+    {
+     "t": 5625,
+     "time": "1:33:45",
+     "chapter": "eBPF contro WebAssembly, e la storia dei container",
+     "before": "…e è tutto un mondo a sé ma comunque interagisce molto col mondo ",
+     "match": "Cloud Native",
+     "after": " perché ci sono molte startup che stno autano l'opportunità fiutano il business di far…"
+    }
+   ]
+  },
+  "64": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 907,
+     "time": "0:15:07",
+     "chapter": "Dettagli tecnici, stampa italiana e polemiche",
+     "before": "…interromperti un attimo due mesi fa Cloud Strike es Esatto il modulo ",
+     "match": "ebpf",
+     "after": " del kernel che aveva mandato nel Panic Tra l'altro peraltro Tra l'altro poi c'è la parte…"
+    },
+    {
+     "t": 4522,
+     "time": "1:15:22",
+     "chapter": "Windows, kernel, eBPF e Rust",
+     "before": "…sempre il il post di Greg in futuro anche Windows si aprirà epp ",
+     "match": "ebpf",
+     "after": " quindi potrebbe essere quello quello step successivo che gli permetterà anche a Windows…"
+    }
+   ]
+  },
+  "70": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 184,
+     "time": "0:03:04",
+     "chapter": "UseCase.Conf: gli organizzatori e lo spirito",
+     "before": "…ecco tutto l'ambito Dev vops di conseguenza poi anche ",
+     "match": "Cloud Native",
+     "after": " e da lì un po' la la partenza della della verticalizzazione Ecco da qui anche un po'…"
+    },
+    {
+     "t": 3300,
+     "time": "0:55:00",
+     "chapter": "Automazione su infrastruttura legacy",
+     "before": "…perché comunque si erano utilizzati si erano utilizzate tecnologie ",
+     "match": "Cloud Native",
+     "after": " anche su ambienti non Cloud Native e ed era stato interessante appunto vedere quanto si…"
+    }
+   ]
+  },
+  "92": {
+   "dedicated": true,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 364,
+     "time": "0:06:04",
+     "chapter": "Vozza in Microsoft, KubeCon, AI privata e MCP",
+     "before": "…mio team è specializzato più su GitHub copilot. e su tutta la parte ",
+     "match": "cloud native",
+     "after": " ovviamente, quindi un po' entri nel customer col GitHub co-pilot, parli di produttività,…"
+    },
+    {
+     "t": 1421,
+     "time": "0:23:41",
+     "chapter": "Sai, il nuovo progetto di Alessandro Franceschi",
+     "before": "…gestire queste cose qua deve andare una serie di... adesso lo doni a ",
+     "match": "CNCF",
+     "after": " e anche tu avrai il tuo progetto farmelo sviluppare però so che è tutto fattibile e…"
+    },
+    {
+     "t": 1749,
+     "time": "0:29:09",
+     "chapter": "Gateway API, networking e Cilium",
+     "before": "…devi fare, non è che... No, giusto. Stiamo arrivando un po' al peak ",
+     "match": "cloud native",
+     "after": ", no? che poi appunto se il software fa quello che deve fare non è che c'è bisogno a…"
+    },
+    {
+     "t": 2018,
+     "time": "0:33:38",
+     "chapter": "Gateway API, networking e Cilium",
+     "before": "…si pensava, guarda, si tengono botta. Cisco è dentro il mondo ",
+     "match": "cloud native",
+     "after": " via Isovalent, ci sta. La mia ex azienda che è solo, solo dot.io, anche lì sono arrivati…"
+    },
+    {
+     "t": 2135,
+     "time": "0:35:35",
+     "chapter": "Sponsor Diamond, boot e swag a KubeCon",
+     "before": "…non si vede la fine non c'è Il trend, magari, ovviamente l'industria ",
+     "match": "cloud native",
+     "after": " di software non è isolata, no? Quindi adesso vediamo come sta andando l'economia in…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Alessandro Vozza",
+   "count": 3
+  },
+  {
+   "name": "Andrea Spagnolo",
+   "count": 2
+  },
+  {
+   "name": "Dario Tranchitella",
+   "count": 2
+  },
+  {
+   "name": "Giovanni Toraldo",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "kubernetes",
+   "name": "Kubernetes"
+  },
+  {
+   "slug": "azure",
+   "name": "Azure"
+  },
+  {
+   "slug": "vmware",
+   "name": "VMware e Broadcom"
+  },
+  {
+   "slug": "on-premises",
+   "name": "Ritorno on premises"
+  },
+  {
+   "slug": "container",
+   "name": "Container e Docker"
+  },
+  {
+   "slug": "linux",
+   "name": "Linux"
+  }
+ ]
+}

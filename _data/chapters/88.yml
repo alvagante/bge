@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 220
+  time: "0:03:40"
+  title: "Intro, ospiti e cos'è l'EAA"
+- t: 780
+  time: "0:13:00"
+  title: "Pubblica Amministrazione, PDF e buste paga"
+- t: 1230
+  time: "0:20:30"
+  title: "Numeri OMS, dignità e disabilità temporanee"
+- t: 1860
+  time: "0:31:00"
+  title: "Dark mode, tema e situazioni d'uso"
+- t: 2280
+  time: "0:38:00"
+  title: "Da dove partire: strumenti e priorità"
+- t: 2730
+  time: "0:45:30"
+  title: "Lighthouse dal vivo sul sito della Brigata"
+- t: 3000
+  time: "0:50:00"
+  title: "Semantica HTML: main, section, article, aside"
+- t: 3810
+  time: "1:03:30"
+  title: "Microdata, alt text e ARIA"
+- t: 4530
+  time: "1:15:30"
+  title: "Link, bottoni, focus e colori di sistema"
+- t: 5610
+  time: "1:33:30"
+  title: "Disabilità e mercato: milioni di clienti"
+- t: 6240
+  time: "1:44:00"
+  title: "Sottotitoli, onere sproporzionato e Legge Stanca"
+- t: 7200
+  time: "2:00:00"
+  title: "Tipografia, overlay e linguaggio inclusivo"
+- t: 8280
+  time: "2:18:00"
+  title: "Analisi della pagina episodio, font e design"
+- t: 9180
+  time: "2:33:00"
+  title: "Studiare, budget e saluti"

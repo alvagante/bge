@@ -1,0 +1,326 @@
+{
+ "name": "Web marketing",
+ "area": "Lavoro e società",
+ "dedicated": 1,
+ "others": 6,
+ "episodes": {
+  "28": {
+   "dedicated": true,
+   "mentions": 70,
+   "moments": [
+    {
+     "t": 2,
+     "time": "0:00:02",
+     "chapter": "Apertura: cos'è il web marketing, budget e SEO",
+     "before": "…e io partirei subito per una cosa Visto che voi siete esperti ",
+     "match": "web marketing",
+     "after": " che cosa si intende per web marketing giusto per Simone è la persona più giusta a…"
+    },
+    {
+     "t": 840,
+     "time": "0:14:00",
+     "chapter": "Mitraglia o cecchino: pubblicità, prodotto e recensioni",
+     "before": "…Sì è tutta monnezza Ecco un'altra cosa che magari chi vuole fare ",
+     "match": "web marketing",
+     "after": " deve tenere in considerazione è che come se dice a Roma una volta me può due no ok…"
+    },
+    {
+     "t": 1275,
+     "time": "0:21:15",
+     "chapter": "Lead generation e newsletter",
+     "before": "…le prime 12 pagine della mia super guida per il che ne so o per la ",
+     "match": "newsletter",
+     "after": " con tutte le novità faccio una enorme lì Generation e dopo ma queste sono dati adesso…"
+    },
+    {
+     "t": 1922,
+     "time": "0:32:02",
+     "chapter": "Lasciare un buon ricordo: reputazione e valore",
+     "before": "…è fondamentalmente l'obiettivo principale di qualsiasi attività del ",
+     "match": "web marketing",
+     "after": " Altrimenti altrimenti sono Nazioni è veramente di reputation e vanno fatte continuamente…"
+    },
+    {
+     "t": 3077,
+     "time": "0:51:17",
+     "chapter": "Etica, pubblicità su TikTok e influencer",
+     "before": "…complicata la cosa Però secondo me Comunque no Ada ne vedremo Sì gli ",
+     "match": "influencer",
+     "after": " l'influencer marketing è un po' un casino Io ho smesso di seguire dei Creator Perché…"
+    },
+    {
+     "t": 4656,
+     "time": "1:17:36",
+     "chapter": "Newsletter, personal branding e annunci invadenti",
+     "before": "…americano che ha questa mailing in vista su cioè news E questa delle ",
+     "match": "newsletter",
+     "after": " è un boom è in pieno Boom Cioè ci sono newsletter che vengono create ogni giorno…"
+    },
+    {
+     "t": 5217,
+     "time": "1:26:57",
+     "chapter": "Marketing per i singoli: creator e influencer",
+     "before": "…internet non è gratis diciamo argomento non parliamo più di media ",
+     "match": "Digital marketing",
+     "after": " per aziende micro aziende macro aziende così via apriamoli Digital marketing per singoli…"
+    },
+    {
+     "t": 6349,
+     "time": "1:45:49",
+     "chapter": "Budget, relazioni, economia estrattiva e consapevolezza",
+     "before": "…qualche cosa da fare in organico Affinché si possa parlare ancora di ",
+     "match": "web marketing",
+     "after": " nel 2024 parliamo ancora qualche speranza che sia possibile avere un minimo di…"
+    }
+   ]
+  },
+  "47": {
+   "dedicated": false,
+   "mentions": 15,
+   "moments": [
+    {
+     "t": 1116,
+     "time": "0:18:36",
+     "chapter": "Nicchie, visibilità e algoritmi",
+     "before": "…e di qualità abbastanza loffia va bene sistemato anche in una ",
+     "match": "Seo",
+     "after": " più che decente Scala Le serp Quindi facilmente un contenuto fatto a manella da uno…"
+    },
+    {
+     "t": 3037,
+     "time": "0:50:37",
+     "chapter": "La promessa di internet: espressione, non visibilità",
+     "before": "…e la Compro compro advertising non finta visibilità lo ripeto perché ",
+     "match": "Seo",
+     "after": " si può cioè guard su Facebook e dico spendo €50 per fai vedere di più questo video…"
+    },
+    {
+     "t": 5691,
+     "time": "1:34:51",
+     "chapter": "IA al lavoro, SERP inquinate e responsabilità",
+     "before": "…follia Mat te me lo chiedeva a Google e a causa dei delle battaglie ",
+     "match": "Seo",
+     "after": " il primo risultato era come fare il ragù e il contenuto ti vendeva una pentola cioè lo…"
+    },
+    {
+     "t": 5916,
+     "time": "1:38:36",
+     "chapter": "IA al lavoro, SERP inquinate e responsabilità",
+     "before": "…colpa a Google che dà risultati di merda ho risposto a un post di un ",
+     "match": "Seo",
+     "after": " l'altro giorno che diceva è tutto inquinato Sì colpa dei Seo che cazzo non è…"
+    },
+    {
+     "t": 6187,
+     "time": "1:43:07",
+     "chapter": "IA al lavoro, SERP inquinate e responsabilità",
+     "before": "…l'intelligenza artificiale generativa riesce già a fare pezzi ",
+     "match": "Seo",
+     "after": " frendly per esempio con la stessa facilità con cui aggira i capci articolo recentissimo…"
+    },
+    {
+     "t": 7109,
+     "time": "1:58:29",
+     "chapter": "IA e finzioni: che cosa rivelano di noi",
+     "before": "…dell'agenzia che magari sta vendendo a €3000 al mese un servizio di ",
+     "match": "copywriting",
+     "after": " che siura il Copy e lo sostituisce con l'intelligenza artificiale lì la balla per come…"
+    }
+   ]
+  },
+  "80": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 4358,
+     "time": "1:12:38",
+     "chapter": "Bio dei geek, SEO e copywriting",
+     "before": "…vostra sapienza e conoscenza è fare un po' unal vedere un attimo il ",
+     "match": "Seo",
+     "after": " e e anche le parole no il il copywriting che e soprattutto per esempio a me non piace…"
+    },
+    {
+     "t": 5590,
+     "time": "1:33:10",
+     "chapter": "Promuovere BGE: post, clip e LinkedIn",
+     "before": "…le menzioni lavorare molto bene sul testo proprio in un'ottica ",
+     "match": "Seo",
+     "after": " Se fai un lavoro di questo tipo Allora la visibilità su sui filmati sulle dirette sulle…"
+    },
+    {
+     "t": 7826,
+     "time": "2:10:26",
+     "chapter": "Il web degli altri, l'algoritmo e il target",
+     "before": "…che tu hai messo online Paradossalmente non funziona così quindi la ",
+     "match": "Seo",
+     "after": " e tutti sti cazzi appresso è Aria Fritta oggi nel senso non è che Aria Fritta…"
+    }
+   ]
+  },
+  "85": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 1136,
+     "time": "0:18:56",
+     "chapter": "Gen Z e content creator",
+     "before": "…perché avrei fatto danni, avrei fatto il cazzaro. Si parla tanto di ",
+     "match": "influencer",
+     "after": ", ma in realtà ci sono giovanissimi content creator che non vogliono essere influencer,…"
+    },
+    {
+     "t": 5277,
+     "time": "1:27:57",
+     "chapter": "Napoleone, cultura e cura dell'altro",
+     "before": "…scusate non mi era venuto in mente io seguo Barbero, lo storico ",
+     "match": "influencer",
+     "after": " c'è un reel che mi ha fatto morire perché aveva chiesto al pubblico se sapeva cosa aveva…"
+    },
+    {
+     "t": 8571,
+     "time": "2:22:51",
+     "chapter": "Robot umanoidi e lavori manuali",
+     "before": "…è evidente il collasso non tanto dei content creator quanto degli ",
+     "match": "influencer",
+     "after": " e contemporaneamente, però non è da... più o meno in contemporanea, sì... non è da tanto…"
+    }
+   ]
+  },
+  "88": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 4094,
+     "time": "1:08:14",
+     "chapter": "Microdata, alt text e ARIA",
+     "before": "…usa anche per indicizzarti il documento, cioè ci serve un marco di ",
+     "match": "SEO",
+     "after": " per fare trucchi e trucchetti e ancora una volta, regola uno, prova a fare del markup…"
+    },
+    {
+     "t": 4271,
+     "time": "1:11:11",
+     "chapter": "Microdata, alt text e ARIA",
+     "before": "…gli sparo sopra piuttosto. L'alt viene utilizzato anche a scopi di ",
+     "match": "SEO",
+     "after": " in modo improprio perché chiamo il SEO ovunque e lasciamo perdere poi come vengono…"
+    },
+    {
+     "t": 7408,
+     "time": "2:03:28",
+     "chapter": "Tipografia, overlay e linguaggio inclusivo",
+     "before": "…ha senso scriverla. Io mi sento di dire che usare l'alt per scopi ",
+     "match": "SEO",
+     "after": " è non etico, o comunque almeno. Quello che dice Marco, per esempio, ci sono dei tool…"
+    },
+    {
+     "t": 7687,
+     "time": "2:08:07",
+     "chapter": "Tipografia, overlay e linguaggio inclusivo",
+     "before": "…senso quando si può scrivere un testo quindi anche a livello di ",
+     "match": "copywriting",
+     "after": " esiste il concetto di accessibilità e alla fine per includere tutti è meglio dire…"
+    }
+   ]
+  },
+  "103": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1221,
+     "time": "0:20:21",
+     "chapter": "Cos'è l'AI privata: dati, cloni digitali e controllo",
+     "before": "…Eh, secondo me un rischio è che le hai diventino degli ",
+     "match": "influencer",
+     "after": " di massa, come accennava prima Michele, e che possono essere ehm, come dire controllati…"
+    },
+    {
+     "t": 2620,
+     "time": "0:43:40",
+     "chapter": "Perché l'AI privata: Fight Club ed esfiltrazione",
+     "before": "…ehm che sono, come dire tendenziose e creare un nuovo tipo di ",
+     "match": "SEO",
+     "after": " che, come nel passato per fare la SEO convenzionale creavo tante pagine che puntavano ad…"
+    }
+   ]
+  },
+  "123": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1857,
+     "time": "0:30:57",
+     "chapter": "Lo stack AI e i suoi colli di bottiglia",
+     "before": "…artistico che ho usato per il mio libro, no? E ho fatto quattro ",
+     "match": "newsletter",
+     "after": " che analizzavano tutti i colli di la lo stack ai per capire dove avevo i colli di…"
+    },
+    {
+     "t": 3589,
+     "time": "0:59:49",
+     "chapter": "Stati Uniti e Cina: i veri colli di bottiglia dell'IA",
+     "before": "…per fare la la somma dei quattro articoli, ho detto ci scrivo una ",
+     "match": "newsletter",
+     "after": " o ci faccio un videogioco? Perché magari col videogioco qualcun altro capisce e invece…"
+    },
+    {
+     "t": 5705,
+     "time": "1:35:05",
+     "chapter": "Robot, cucine automatiche e mani robotiche",
+     "before": "…se la morbidezza è giusta con le AI per darla alla persona. ",
+     "match": "Seò",
+     "after": " blocchiamo il piatto, facciamo man. Questa è una robotica già implementata utile e tra…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Max Guadagnoli",
+   "count": 3
+  },
+  {
+   "name": "Simone Bennati",
+   "count": 3
+  },
+  {
+   "name": "Gabriele Gobbo",
+   "count": 2
+  },
+  {
+   "name": "Marco Guardigli",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "privacy",
+   "name": "Privacy e GDPR"
+  },
+  {
+   "slug": "claude",
+   "name": "Claude e Anthropic"
+  },
+  {
+   "slug": "social-network",
+   "name": "Social network"
+  },
+  {
+   "slug": "accessibilita",
+   "name": "Accessibilità e disabilità"
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT e OpenAI"
+  },
+  {
+   "slug": "apple",
+   "name": "Apple"
+  }
+ ]
+}

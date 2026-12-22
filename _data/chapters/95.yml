@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 215
+  time: "0:03:35"
+  title: "Intro: MCP con Donato Capitella"
+- t: 499
+  time: "0:08:19"
+  title: "Che cos'è MCP e che problema risolve"
+- t: 918
+  time: "0:15:18"
+  title: "Server, client e host: sensi e braccia"
+- t: 1392
+  time: "0:23:12"
+  title: "MCP o semplici API?"
+- t: 1889
+  time: "0:31:29"
+  title: "Sicurezza: jailbreak, API esposte e human in the loop"
+- t: 2823
+  time: "0:47:03"
+  title: "Costruire un server MCP con LangChain e FastMCP"
+- t: 3312
+  time: "0:55:12"
+  title: "HTTPS, A2A, token e specifica di MCP"
+- t: 3838
+  time: "1:03:58"
+  title: "Agenti, reliability e futuro degli LLM"
+- t: 4392
+  time: "1:13:12"
+  title: "Da Transformer a ChatGPT: scala e DeepSeek"
+- t: 5003
+  time: "1:23:23"
+  title: "Come ragiona un LLM: pattern e interpolazione"
+- t: 5455
+  time: "1:30:55"
+  title: "Domande dalla chat: RAG, A2A e hype"
+- t: 5985
+  time: "1:39:45"
+  title: "Shell all'LLM, Devin e Manus"
+- t: 6375
+  time: "1:46:15"
+  title: "Modelli locali, quantizzazione e hardware"
+- t: 7135
+  time: "1:58:55"
+  title: "Saluti e brano finale"

@@ -1,0 +1,75 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla: Dalla Brianza a Wall Street"
+- t: 180
+  time: "0:03:00"
+  title: "Intro: Claudio Erba, fondatore di Docebo"
+- t: 240
+  time: "0:04:00"
+  title: "Docebo e la quotazione al NASDAQ"
+- t: 360
+  time: "0:06:00"
+  title: "La nascita di Docebo: Spaghetti Learning e l'open source"
+- t: 600
+  time: "0:10:00"
+  title: "Lasciare l'operativo e aprire in America"
+- t: 1020
+  time: "0:17:00"
+  title: "Cosa fa oggi Claudio: investimenti e consigli agli imprenditori"
+- t: 1320
+  time: "0:22:00"
+  title: "Il SaaS di ieri e di oggi, gli agenti AI"
+- t: 1500
+  time: "0:25:00"
+  title: "Dual use: droni e digital twin"
+- t: 1560
+  time: "0:26:00"
+  title: "Il software diventa una commodity"
+- t: 1860
+  time: "0:31:00"
+  title: "Lo stack AI e i suoi colli di bottiglia"
+- t: 2040
+  time: "0:34:00"
+  title: "Il codice scritto con l'IA: l'anno della svolta"
+- t: 2220
+  time: "0:37:00"
+  title: "Dall'on-premise al SaaS: prezzi e clienti enterprise"
+- t: 2460
+  time: "0:41:00"
+  title: "La fortezza: prima i dipendenti, poi gli azionisti"
+- t: 2580
+  time: "0:43:00"
+  title: "I libri di Claudio: dall'IA alla tecnocrazia"
+- t: 3480
+  time: "0:58:00"
+  title: "Stati Uniti e Cina: i veri colli di bottiglia dell'IA"
+- t: 3780
+  time: "1:03:00"
+  title: "La coscienza come origine della realtà"
+- t: 4440
+  time: "1:14:00"
+  title: "Federico Faggin e lo Z80"
+- t: 4620
+  time: "1:17:00"
+  title: "Coscienza, percezione e scienza di frontiera"
+- t: 5460
+  time: "1:31:00"
+  title: "Robot, cucine automatiche e mani robotiche"
+- t: 6000
+  time: "1:40:00"
+  title: "Le AI hanno autoconsapevolezza?"
+- t: 6840
+  time: "1:54:00"
+  title: "Il senso di sé e la realtà"
+- t: 7440
+  time: "2:04:00"
+  title: "Il futuro: sovrappopolazione, città e welfare"
+- t: 7800
+  time: "2:10:00"
+  title: "Fondi, licenziamenti e AI"
+- t: 7980
+  time: "2:13:00"
+  title: "Saluti"
+- t: 8040
+  time: "2:14:00"
+  title: "Sigla finale"

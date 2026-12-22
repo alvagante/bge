@@ -1,0 +1,48 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 210
+  time: "0:03:30"
+  title: "Apertura e NIS2"
+- t: 450
+  time: "0:07:30"
+  title: "Geopolitica e dipendenza dagli USA"
+- t: 715
+  time: "0:11:55"
+  title: "WSL: Linux dentro Windows"
+- t: 1430
+  time: "0:23:50"
+  title: "Shodan, VirusTotal e Netcraft"
+- t: 2250
+  time: "0:37:30"
+  title: "Liste di tool e reverse shell"
+- t: 2880
+  time: "0:48:00"
+  title: "Nikto contro il sito di prova"
+- t: 3810
+  time: "1:03:30"
+  title: "Aprire una shell dove non si può"
+- t: 4515
+  time: "1:15:15"
+  title: "CrowdSec, Security Onion e honeypot"
+- t: 5390
+  time: "1:29:50"
+  title: "Nmap, sqlmap e Cloudflare"
+- t: 6000
+  time: "1:40:00"
+  title: "Red, blue e purple team"
+- t: 6615
+  time: "1:50:15"
+  title: "Evilginx e MFA"
+- t: 6865
+  time: "1:54:25"
+  title: "Wazuh, XDR e SIEM"
+- t: 7495
+  time: "2:04:55"
+  title: "Legalità e palestre di hacking"
+- t: 7755
+  time: "2:09:15"
+  title: "Eventi di cybersecurity in Italia"
+- t: 8010
+  time: "2:13:30"
+  title: "Saluti"

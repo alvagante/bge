@@ -1,0 +1,57 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazione degli ospiti"
+- t: 630
+  time: "0:10:30"
+  title: "TIOBE Index e popolarità dei linguaggi"
+- t: 940
+  time: "0:15:40"
+  title: "I linguaggi più pagati: remoto e Stack Overflow"
+- t: 1640
+  time: "0:27:20"
+  title: "I ruoli IT più pagati: manager, security, junior"
+- t: 1890
+  time: "0:31:30"
+  title: "Frontend o backend?"
+- t: 2365
+  time: "0:39:25"
+  title: "IDE, assistenti AI e IDE nel browser"
+- t: 2910
+  time: "0:48:30"
+  title: "Cosa imparare: popolarità e longevità dei linguaggi"
+- t: 3806
+  time: "1:03:26"
+  title: "Un progetto da zero: che cosa scegliereste?"
+- t: 4622
+  time: "1:17:02"
+  title: "jQuery, codice legacy e framework web"
+- t: 5294
+  time: "1:28:14"
+  title: "La bomba: Rust, community e Foundation"
+- t: 5769
+  time: "1:36:09"
+  title: "Stipendi: Italia, Germania e Svizzera"
+- t: 6348
+  time: "1:45:48"
+  title: "Lavoro remoto e vita da nomade digitale"
+- t: 6892
+  time: "1:54:52"
+  title: "Linguaggi, mercato e consigli per chi inizia"
+- t: 7469
+  time: "2:04:29"
+  title: "Linguaggi esotici: Zig, Mojo, Svelte, Flutter"
+- t: 8462
+  time: "2:21:02"
+  title: "Infrastruttura, SBOM e supply chain"
+- t: 9222
+  time: "2:33:42"
+  title: "Test, ambienti e infrastructure as code"
+- t: 10220
+  time: "2:50:20"
+  title: "Da quale linguaggio iniziare: Python, Go, Lua"
+- t: 10675
+  time: "2:57:55"
+  title: "Come si standardizza il C++"
+- t: 10974
+  time: "3:02:54"
+  title: "Consigli finali e saluti"

@@ -1,0 +1,228 @@
+{
+ "name": "C e C++",
+ "area": "Software",
+ "dedicated": 0,
+ "others": 6,
+ "episodes": {
+  "8": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 2632,
+     "time": "0:43:52",
+     "chapter": "Evoluzione delle architetture software",
+     "before": "…abbiamo detto, eh sistemi ad oggetti, quindi i vari eh Smalltalk, ",
+     "match": "C++",
+     "after": ", Java, eccetera. E quindi con eh classi, con oggetti e chi più ne ha più ne metta,…"
+    },
+    {
+     "t": 3339,
+     "time": "0:55:39",
+     "chapter": "Java, JVM e linguaggi di scripting",
+     "before": "…que que quella quella roba anch'io da lì, eh. Sì, e poi ho imparato ",
+     "match": "C++",
+     "after": " perché non riuscivo a fare in Pascal quello che volevo fare. Eh, quindi eh è il motivo…"
+    },
+    {
+     "t": 3883,
+     "time": "1:04:43",
+     "chapter": "Java, JVM e linguaggi di scripting",
+     "before": "…in una maniera o nell'altra, i i i i modelli asincroni. Parlo di ",
+     "match": "C++",
+     "after": ", perché ci sono dentro e è stata una cosa del del 20. Abbiamo introdotto le coroutine e…"
+    },
+    {
+     "t": 4259,
+     "time": "1:10:59",
+     "chapter": "Carriera da programmatore: da dove iniziare",
+     "before": "…eh però cambiare linguaggio non ho mai avuto problemi. Pascal a C, a ",
+     "match": "C++",
+     "after": ", C++ a Java, eh Java ancora dietro a C++, poi C#, eh Python, come ho visto l'ho l'ho…"
+    }
+   ]
+  },
+  "12": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 253,
+     "time": "0:04:13",
+     "chapter": "Strumenti e metodi: dal bytecode all'assembly",
+     "before": "…se hai un eseguibile per Windows un ex per intenderci fatto con ",
+     "match": "c++",
+     "after": " Allora quello che deve andare a ingegnerizzare una parola inventata in questo momento è…"
+    },
+    {
+     "t": 3235,
+     "time": "0:53:55",
+     "chapter": "Un mindset: debugging e comportamento indefinito in C++",
+     "before": "…il problema questo Giusto per spiegare perché succede perché in ",
+     "match": "c++",
+     "after": " ci sono delle aree che sono dichiaratamente grigie cioè volutamente non specificato…"
+    },
+    {
+     "t": 4160,
+     "time": "1:09:20",
+     "chapter": "Reverse engineering del web e WebAssembly",
+     "before": "…un back end di un compilatore tradizionale quindi lo puoi attaccare ",
+     "match": "c++",
+     "after": " Comunque come a qualunque altro compilatore se hai una cosa tipo klang non so sempre…"
+    }
+   ]
+  },
+  "77": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1331,
+     "time": "0:22:11",
+     "chapter": "Modelli in locale: Ollama, LM Studio, llamafile",
+     "before": "…semplicemente Sì tra l'altro vedo vedo che è basato su Whisper ",
+     "match": "CPP",
+     "after": " che avevo sperimentato un pochettino anche con quello sempre in locale Eh perché io sono…"
+    },
+    {
+     "t": 7058,
+     "time": "1:57:38",
+     "chapter": "Fra due anni: Voice Mode e robot domestici",
+     "before": "…quello che mostrava Cosimo prima Comunque era basato su Whisper ",
+     "match": "CPP",
+     "after": " Lama CPP e tutti i vari cazzilli che lavorano in locale e lavorano sia su gpu che no…"
+    }
+   ]
+  },
+  "96": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 4220,
+     "time": "1:10:20",
+     "chapter": "Engine: Unity, Unreal e Godot",
+     "before": "…sono eccezioni, non è la regola. Come linguaggi dipende, può essere ",
+     "match": "C++",
+     "after": " o C Sharp, dipende. Però anche qui, per esempio, dipende dalla dimensione. A Real sono…"
+    },
+    {
+     "t": 4567,
+     "time": "1:16:07",
+     "chapter": "Engine: Unity, Unreal e Godot",
+     "before": "…di Livio o qualcuno che per me non saprei però sì diciamo Unreal ",
+     "match": "cpp",
+     "after": " quindi se vuoi puoi fare le schifezze che si possono fare in un linguaggio e quindi far…"
+    },
+    {
+     "t": 8160,
+     "time": "2:16:00",
+     "chapter": "Come diventare sviluppatore di giochi",
+     "before": "…della grafica di dell'engine della delle prestazioni ok quindi uso ",
+     "match": "C++",
+     "after": ", DirectD, Vulkan, alcuni tipi di librerie, eccetera, a basso livello. Chi si occupa del…"
+    }
+   ]
+  },
+  "113": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 3811,
+     "time": "1:03:31",
+     "chapter": "Programmazione sequenziale, processi e OTP",
+     "before": "…Motorola dove diedero la all'università un'applicazione scritta in ",
+     "match": "C++",
+     "after": " e gli hanno detto questa era unapplicazione che veniva usata per le chiamate d'…"
+    },
+    {
+     "t": 5489,
+     "time": "1:31:29",
+     "chapter": "Erlang o Elixir? Chi li usa davvero",
+     "before": "…inizialmente era tutto airl pure lì e e poi hanno riscritto in ",
+     "match": "C++",
+     "after": " eh, quando ecco, soldi non erano più eh un problema. Ehm, c'hanno avuto ci hanno detto…"
+    }
+   ]
+  },
+  "122": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 644,
+     "time": "0:10:44",
+     "chapter": "Tre mesi dopo: più stelle, più modelli",
+     "before": "…molti di più. La gente continua a sviluppare, prende Fork di lama ",
+     "match": "CPP",
+     "after": ". Eh, questo, ecco, questo è un vantaggio che abbiamo sempre tenuto. Noi non siamo un…"
+    },
+    {
+     "t": 1587,
+     "time": "0:26:27",
+     "chapter": "Modelli grandi su una GPU piccola: gerarchia e quantizzazione",
+     "before": "…cioè Georgi Garganovat è informato che è stato inventato per Lama ",
+     "match": "CPP",
+     "after": " che comunque uno è uno standard. Diciamo che eh quando i modelli sono normalmente…"
+    },
+    {
+     "t": 2656,
+     "time": "0:44:16",
+     "chapter": "Cosa sono gli esperti (MoE) e la demo su CPU",
+     "before": "…utente che ci ha fatto un confronto con OAMA, vabbè ma OAMA e Lama ",
+     "match": "CPP",
+     "after": ", quindi supporta quello. Slot. Da quel punto di vista con Aslot? Non abbiamo fatto un…"
+    },
+    {
+     "t": 4632,
+     "time": "1:17:12",
+     "chapter": "La community, il codice in C e le quantizzazioni",
+     "before": "…uno dei vantaggi competitivi di Colibri rispetto per esempio a Lama ",
+     "match": "C++",
+     "after": " perché ho fatto in C++ perché il linguaggio leggero sì è molto più complicato da da…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Cosimo Streppone",
+   "count": 3
+  },
+  {
+   "name": "Marco Foco",
+   "count": 3
+  },
+  {
+   "name": "Fabrizio Fortino",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "frontend",
+   "name": "Frontend e JavaScript"
+  },
+  {
+   "slug": "ai-locale",
+   "name": "IA in locale e Colibrì"
+  },
+  {
+   "slug": "vibe-coding",
+   "name": "Vibe coding e IA per il codice"
+  },
+  {
+   "slug": "java",
+   "name": "Java e JVM"
+  },
+  {
+   "slug": "python",
+   "name": "Python"
+  },
+  {
+   "slug": "architetture",
+   "name": "Architetture, monoliti e microservizi"
+  }
+ ]
+}

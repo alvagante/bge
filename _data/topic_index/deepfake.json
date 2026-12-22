@@ -1,0 +1,77 @@
+{
+ "name": "Deepfake e voci clonate",
+ "area": "Intelligenza artificiale",
+ "dedicated": 0,
+ "others": 3,
+ "episodes": {
+  "52": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 2802,
+     "time": "0:46:42",
+     "chapter": "Conseguenze: lavoro, deepfake, algoritmi e leggi",
+     "before": "…cioè questa è una ripercussione grave Effettivamente tra l'altro il ",
+     "match": "deep fake",
+     "after": " è anche cioè è anche disponibile da più tempo dell'intelligenza artificiale generativa…"
+    },
+    {
+     "t": 3333,
+     "time": "0:55:33",
+     "chapter": "Dual use, fine della verità e formazione",
+     "before": "…le leggi a ciò che c'è oggi ma a quello che arriverà domani domani i ",
+     "match": "Deep fake",
+     "after": " già oggi si possono fare a casa ma è un informatico che li può fare a casa un domani…"
+    }
+   ]
+  },
+  "84": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 453,
+     "time": "0:07:33",
+     "chapter": "Claudio Michelizza e bufale.net",
+     "before": "…sovrimpressione. Come dice Marco, sono Alessandro Franceschi, ma in ",
+     "match": "deepfake",
+     "after": ". Il deepfake non è venuto tanto simile all'originale. Vabbè, mi sono dimenticato di…"
+    },
+    {
+     "t": 5312,
+     "time": "1:28:32",
+     "chapter": "Domanda finale e saluti",
+     "before": "…Gabriele, alla prossima. Forse tornerà Alessandro Franceschi, non in ",
+     "match": "deepfake",
+     "after": ", che sarei io. Ciao a tutti."
+    }
+   ]
+  },
+  "90": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 7259,
+     "time": "2:00:59",
+     "chapter": "OSINT Italia, awareness e risorse online",
+     "before": "…strumenti per contrastare il fenomeno dello stalking online e dei ",
+     "match": "deepfake",
+     "after": ", in particolare dei deepfake pornografici. Non so se avete sentito anche recentemente,…"
+    }
+   ]
+  }
+ },
+ "guests": [],
+ "related": [
+  {
+   "slug": "social-network",
+   "name": "Social network"
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT e OpenAI"
+  }
+ ]
+}

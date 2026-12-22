@@ -1,0 +1,2244 @@
+{
+ "name": "ChatGPT e OpenAI",
+ "area": "Intelligenza artificiale",
+ "dedicated": 3,
+ "others": 49,
+ "episodes": {
+  "1": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 531,
+     "time": "0:08:51",
+     "chapter": "Gli strumenti più utilizzati nel proprio lavoro",
+     "before": "…il flow abbastanza cioè di genere sviluppo e direi che Google Adesso ",
+     "match": "GPT",
+     "after": " perché tanto ormai Eh io accetti una novità È uno dei temi molto caldi No non so se…"
+    },
+    {
+     "t": 670,
+     "time": "0:11:10",
+     "chapter": "ChatGPT: usi, limiti ed errori",
+     "before": "…sono tanti però io vorrei un attimo togliermi dal momento il cheat ",
+     "match": "GPT",
+     "after": " da dalla discussione perché poi so che si va a finire lì perché tutti ne parlano io…"
+    },
+    {
+     "t": 862,
+     "time": "0:14:22",
+     "chapter": "Come sono cambiate le professioni IT",
+     "before": "…una domanda giusto per piante deviare un po' dal discorso in certe ",
+     "match": "GPT",
+     "after": " E com'è la vostra professione come è cambiata da quando avete iniziato ad adesso e come…"
+    }
+   ]
+  },
+  "3": {
+   "dedicated": true,
+   "mentions": 25,
+   "moments": [
+    {
+     "t": 1260,
+     "time": "0:21:00",
+     "chapter": "IA generative, GAN e Transformer",
+     "before": "…quelle, però sono molto utili per il la modellazione dei linguaggi. ",
+     "match": "GPT",
+     "after": "-3 e GPT 3 e 1/2 che sarebbe Chat GPT e GPT 4 che dovrà uscire, ma anche alcune reti…"
+    },
+    {
+     "t": 1481,
+     "time": "0:24:41",
+     "chapter": "MusicLM: come le IA generano musica, immagini e testo",
+     "before": "…tra di loro questi dati, che sia un audio, che sia Recentemente ",
+     "match": "OpenAI",
+     "after": ", forse forse una roba di un anno fa o forse anche di più, eh non so se avete vi…"
+    },
+    {
+     "t": 1833,
+     "time": "0:30:33",
+     "chapter": "Risorse di calcolo, training e fine tuning in casa",
+     "before": "…che mi interessa di più personalmente, spaventose. E abbiamo visto ",
+     "match": "Open AI",
+     "after": " comunque gira su Azure, lì un cloud di Microsoft, chissà cosa c'è dietro. Però mi sembra…"
+    },
+    {
+     "t": 1928,
+     "time": "0:32:08",
+     "chapter": "Risorse di calcolo, training e fine tuning in casa",
+     "before": "…che ci sono queste infrastrutture gigantesche, diciamo, dove Google, ",
+     "match": "Open AI",
+     "after": ", Microsoft Azure, eccetera, Nvidia stessa, eh, però, eh, volevo segnalare che per…"
+    },
+    {
+     "t": 3265,
+     "time": "0:54:25",
+     "chapter": "Il futuro dell'IA",
+     "before": "…certi versi, sempre più impressionanti per la nostra esperienza. Eh, ",
+     "match": "Chat GPT",
+     "after": ", secondo me, è stato un po' il primo. Sì, forse anche quelli tipo Midjourney, che è di…"
+    },
+    {
+     "t": 3587,
+     "time": "0:59:47",
+     "chapter": "Il futuro dell'IA",
+     "before": "…Quindi loro fanno generare testo, facciamo conto come fosse un ",
+     "match": "chat GPT",
+     "after": " che però ha anche accesso a un database di eh fatti. Quindi un database di eh frasi…"
+    },
+    {
+     "t": 4435,
+     "time": "1:13:55",
+     "chapter": "Dati di training, etica ed eye contact artificiale",
+     "before": "…anche, specificatamente, dei modelli che producono, ehm, testo come ",
+     "match": "ChatGPT",
+     "after": ". E loro evidenziano, diciamo, il discorso sia nello specifico che anche un po' più in…"
+    },
+    {
+     "t": 6292,
+     "time": "1:44:52",
+     "chapter": "Considerazioni finali",
+     "before": "…adesso, magari ci ci faremo una puntata più avanti, però c'è c'è ",
+     "match": "ChatGPT",
+     "after": " io ho visto che in tanti lo utilizzavano come come Google. Cioè, facendo una domanda…"
+    }
+   ]
+  },
+  "6": {
+   "dedicated": false,
+   "mentions": 19,
+   "moments": [
+    {
+     "t": 1725,
+     "time": "0:28:45",
+     "chapter": "IA e arte: usi, abusi e deepfake",
+     "before": "…anche per come dire intelligenza artificiale chiuse come può essere ",
+     "match": "GPT",
+     "after": " che comunque o Bing adesso che comunque non puoi averle usarle per conto tuo no E quindi…"
+    },
+    {
+     "t": 2239,
+     "time": "0:37:19",
+     "chapter": "Musica generata da IA",
+     "before": "…l'altro scusate se vi rubo ancora un po' la scena l'alto è sempre di ",
+     "match": "openhai",
+     "after": " questo è ancora più affascinante ma molto più complesso che si chiama jukebox e…"
+    },
+    {
+     "t": 3055,
+     "time": "0:50:55",
+     "chapter": "ChatGPT è il Napster di vent'anni fa? E gli Island Boys",
+     "before": "…forse più o meno forse tra forse qualche anno in meno ma lui dice ma ",
+     "match": "chat GPT",
+     "after": " è il Napster di vent'anni fa perché il Napster di 20 anni fa è quello che ha cambiato le…"
+    },
+    {
+     "t": 4978,
+     "time": "1:22:58",
+     "chapter": "Singolarità, IA in medicina e diritto, arriva Marco Foco",
+     "before": "…piattaforma che hanno testato con 2000 dei loro avvocati basata sul ",
+     "match": "GPT",
+     "after": " 3 fondamentalmente per essere supportati sapete come si chiama la piattaforma Harvey…"
+    },
+    {
+     "t": 5143,
+     "time": "1:25:43",
+     "chapter": "Singolarità, IA in medicina e diritto, arriva Marco Foco",
+     "before": "…niente che fondamentalmente mette in fila parole Ecco parli il set ",
+     "match": "GPT",
+     "after": " e compare Marco così e quindi Stavo dicendo che secondo me questo è un po' il punto un…"
+    },
+    {
+     "t": 5904,
+     "time": "1:38:24",
+     "chapter": "ChatGPT, codice e allucinazioni",
+     "before": "…forma avesse un computer e la stessa cosa sta succedendo adesso con ",
+     "match": "chat GPT",
+     "after": " o con Ping stanno usando tutti quanti presso regging è ancora Sì però è già fuori alla…"
+    },
+    {
+     "t": 6079,
+     "time": "1:41:19",
+     "chapter": "ChatGPT, codice e allucinazioni",
+     "before": "…per evitare Esatto E poi però il sordo il risultato è che già con ",
+     "match": "GPT",
+     "after": " 3 l'apertura si era persa di 23 è diventato subito il prodotto che era a pagamento…"
+    },
+    {
+     "t": 6670,
+     "time": "1:51:10",
+     "chapter": "ChatGPT, codice e allucinazioni",
+     "before": "…che probabilmente quello Ecco su quello vedo più speranza per un ",
+     "match": "GPT",
+     "after": " 4 perché chat GPT è ritenuto tre e mezzo per GPT 4 è già in lavorazione dicono lì ci…"
+    }
+   ]
+  },
+  "8": {
+   "dedicated": false,
+   "mentions": 22,
+   "moments": [
+    {
+     "t": 4577,
+     "time": "1:16:17",
+     "chapter": "No Code, Prompt Engineer e ChatGPT",
+     "before": "…mette insieme e usa cose di altri. Avevo quasi promesso di non dire ",
+     "match": "ChatGPT",
+     "after": ", ma adesso mi tocca dirlo. Eh, te la è colpa mia, lo so. Te l'ho provocata. Allora, io…"
+    },
+    {
+     "t": 4987,
+     "time": "1:23:07",
+     "chapter": "No Code, Prompt Engineer e ChatGPT",
+     "before": "…è eh un buon ingegnere deve deve tenere in conto e che non penso eh ",
+     "match": "ChatGPT",
+     "after": " al momento nel breve eh riesca eh riesca a fare. Questa è la mia perspective, diciamo,…"
+    },
+    {
+     "t": 5973,
+     "time": "1:39:33",
+     "chapter": "Il futuro delle architetture",
+     "before": "…\"Oh, ma qua non mi serve neanche il backend, basta che dico a eh, ",
+     "match": "GPT",
+     "after": "-3 o GPT-2 o quello che era, non mi ricordo. E che voglio questa risposta dal back-end e…"
+    }
+   ]
+  },
+  "11": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 4124,
+     "time": "1:08:44",
+     "chapter": "Il futuro dei social e l'IA generativa",
+     "before": "…ancora codice html in altri linguaggi di programmazione certe GBC ",
+     "match": "GPT",
+     "after": " integrato in Excel cioè c'è della gente veramente che sta prendendo sul serissimo…"
+    },
+    {
+     "t": 5190,
+     "time": "1:26:30",
+     "chapter": "Le preoccupazioni sul futuro: controllo e attendibilità",
+     "before": "…report un bellissimo articolo dove si vede perfettamente che ",
+     "match": "GPT",
+     "after": " mistifica la roba basta dargli il prompt giusto perché non Controlla un cazzo non è…"
+    },
+    {
+     "t": 6464,
+     "time": "1:47:44",
+     "chapter": "Qual è il limite?",
+     "before": "…la nostra rappresentanza al presidente al direttore deleghiamo a ",
+     "match": "chat GPT",
+     "after": " deleghiamo al proprietario dell'azienda deleghiamo deleghiamo deleghiamo non è colpa mia…"
+    }
+   ]
+  },
+  "16": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 6395,
+     "time": "1:46:35",
+     "chapter": "Prove con Bing Image Creator e discussione",
+     "before": "…sicuramente alcuni questi motori questo è da lì Bill quello di ",
+     "match": "openhai",
+     "after": " che sono gli stessi di certi GPT e che sono quelli che usa Microsoft su Bing questi…"
+    }
+   ]
+  },
+  "17": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1412,
+     "time": "0:23:32",
+     "chapter": "Fare l'istruttore: bellezza e fatica",
+     "before": "…trova difficoltà a seguire il professore e si fa spiegare le cose da ",
+     "match": "chat GPT",
+     "after": " Quindi anche anche gli strumenti a disposizione sono sono diversi quindi torniamo alla…"
+    },
+    {
+     "t": 2803,
+     "time": "0:46:43",
+     "chapter": "Contenuti generati dall'intelligenza artificiale",
+     "before": "…Sono incomplete e poi ho studiato un po' Come funziona l'algoritmo ",
+     "match": "GPT",
+     "after": " ed è un modello basato sul linguaggio quindi prova semplicemente a darti delle frasi…"
+    },
+    {
+     "t": 6469,
+     "time": "1:47:49",
+     "chapter": "Servirà ancora formarsi con l'IA?",
+     "before": "…che il futuro che che tutti ci aspettavamo per buona parte qua e ",
+     "match": "chat GPT",
+     "after": " è qua a dimostrarlo no Quindi da questo punto di vista è tanto da vivere oggi di futuro…"
+    }
+   ]
+  },
+  "18": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 654,
+     "time": "0:10:54",
+     "chapter": "Wohpe: il romanzo e i suoi lettori",
+     "before": "…scritto può e la prima stesura coincide con il primo il rilascio di ",
+     "match": "GPT",
+     "after": " prima due e poi e poi all'inizio gli Sordi del 3 ma io già scrivevo quando è uscito il…"
+    },
+    {
+     "t": 2360,
+     "time": "0:39:20",
+     "chapter": "Fragilità dei prodotti e IA come insegnante",
+     "before": "…sue allucinazioni sono incoerenti con la realtà perché in realtà già ",
+     "match": "GPT",
+     "after": " allucina sempre sia quando alle sue allucinazioni corrispondono che non non è che il…"
+    },
+    {
+     "t": 3266,
+     "time": "0:54:26",
+     "chapter": "Sud Italia, modelli LLM e libri scolastici",
+     "before": "…e poco denaro perché l'economia non è un gioco a Somma zero è già ",
+     "match": "GPT",
+     "after": " mostra queste cose in maniera lampante il classico esempio dell'economia che non è un…"
+    },
+    {
+     "t": 5267,
+     "time": "1:27:47",
+     "chapter": "Wohpe 2, la routine di scrittura e l'IA",
+     "before": "…tutto ma tu scriveresti i pezzi libro con l'aiuto di un BOT un un ",
+     "match": "chat GPT",
+     "after": " Allora io non lo farete però non coloro che lo fanno né penso che il loro output…"
+    },
+    {
+     "t": 5579,
+     "time": "1:32:59",
+     "chapter": "Wohpe 2, la routine di scrittura e l'IA",
+     "before": "…online è quello che ti lascia un po' perplesso che comunque c'è ",
+     "match": "GPT",
+     "after": " per noi profani è arrivato adesso però in realtà è una è un prodotto è il frutto di anni…"
+    }
+   ]
+  },
+  "23": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 5744,
+     "time": "1:35:44",
+     "chapter": "AI generativa e Copilot",
+     "before": "…magari voi rifiuta di cifrarla non so come mai pensando di Dab Bios ",
+     "match": "GPT",
+     "after": " fra 5 anni mi è venuto in mente il prolog voi come lo interpretate questa cosa perché…"
+    },
+    {
+     "t": 6303,
+     "time": "1:45:03",
+     "chapter": "AI generativa e Copilot",
+     "before": "…certo punto stavo assumendo gente la gente gli manda le risposte di ",
+     "match": "chat GPT",
+     "after": " alle domande di di colloquio topic le Aie e uno degli argomenti su cui hanno posto molto…"
+    }
+   ]
+  },
+  "26": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 2243,
+     "time": "0:37:23",
+     "chapter": "DLSS, GPU NVIDIA e Colab",
+     "before": "…se tu hai addestrare anche andarce language Model tipo che ne so un ",
+     "match": "GPT",
+     "after": " da 20 miliardi tecnicamente tu puoi prendere un rtx 4090 addestrarci in GPT sopra Ma…"
+    },
+    {
+     "t": 3405,
+     "time": "0:56:45",
+     "chapter": "MidJourney, AI art e proprietà intellettuale",
+     "before": "…questo è un problema molto importante che in realtà ecco per esempio ",
+     "match": "openhai",
+     "after": " è riuscita a risolvere utilizzando delle pipe line con lo Human interloop dentro no e di…"
+    },
+    {
+     "t": 5777,
+     "time": "1:36:17",
+     "chapter": "L'IA che scrive codice: limiti, bug e crittografia",
+     "before": "…quando sono usciti fra i vari modelli chat che ti ma ancora prima ",
+     "match": "GPT",
+     "after": " 3 le prime i primi esperimenti che facevo erano Come programma come come scrive codice…"
+    },
+    {
+     "t": 5869,
+     "time": "1:37:49",
+     "chapter": "L'IA che scrive codice: limiti, bug e crittografia",
+     "before": "…sto parlando il problema vero E questo lo riscontrato soprattutto su ",
+     "match": "chat GPT",
+     "after": " e GPT 4 e che quei modelli Sono molto bravi a scrivere del codice perfettamente…"
+    },
+    {
+     "t": 5979,
+     "time": "1:39:39",
+     "chapter": "L'IA che scrive codice: limiti, bug e crittografia",
+     "before": "…artificiale un modello di come funzionano le cose il modello di ",
+     "match": "chat GPT",
+     "after": " è come noi parliamo di quelle cose cioè articolo tecnico che ti mette del codice o…"
+    }
+   ]
+  },
+  "34": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4709,
+     "time": "1:18:29",
+     "chapter": "L'IA ruberà il lavoro agli sviluppatori?",
+     "before": "…ma arriveranno i mi sono io mi sono reso conto che sempre usando ",
+     "match": "chat GPT",
+     "after": " No che alla fine ci interagisce parlando e alla fine secondo me fa ti fa anche un po' da…"
+    }
+   ]
+  },
+  "38": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 6491,
+     "time": "1:48:11",
+     "chapter": "L'intelligenza artificiale e il ruolo del CTO",
+     "before": "…questa cosa qui ho provato a mettere queste domande dentro eh ",
+     "match": "chat GPT",
+     "after": " le sue varianti eh per vedere che tipo di risposte venivano fuori Allora bel compitino…"
+    },
+    {
+     "t": 8280,
+     "time": "2:18:00",
+     "chapter": "Divagazioni finali sull'intelligenza artificiale",
+     "before": "…è una composizione dello scibile No cioè tutto il testo che ti crea ",
+     "match": "chat GPT",
+     "after": " è comunque tutta una una ricomposizione dell scibile Cioè ma mi riesce a risolvere un…"
+    },
+    {
+     "t": 8395,
+     "time": "2:19:55",
+     "chapter": "Divagazioni finali sull'intelligenza artificiale",
+     "before": "…e quindi gli inizi che cioè lo sappiamo No un anno compie fa poco ",
+     "match": "chat GPT",
+     "after": " che è un po' la scintilla che non è che tutto è iniziato da un anno ma è da un anno che…"
+    },
+    {
+     "t": 8528,
+     "time": "2:22:08",
+     "chapter": "Divagazioni finali sull'intelligenza artificiale",
+     "before": "…eseguirli e di raccogliere dati per trainar Cioè già adesso non so ",
+     "match": "GPT",
+     "after": " 4 quanto ci hanno messo a trainar eh Cioè ma già Guarda come il qu Turbo è più…"
+    },
+    {
+     "t": 8652,
+     "time": "2:24:12",
+     "chapter": "Divagazioni finali sull'intelligenza artificiale",
+     "before": "…differenza che l' come dire è molto veloce il la diffusione Guardate ",
+     "match": "chat GPT",
+     "after": " quanto poco ci ha messo a diventare una cosa usata da tutti no internet ai tempi in cui…"
+    }
+   ]
+  },
+  "39": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1148,
+     "time": "0:19:08",
+     "chapter": "Le impressioni di chi c'era",
+     "before": "…in termini di di sistema cioè voglio dire quello che sta avvenendo a ",
+     "match": "Open ai",
+     "after": " cos'è sono dei modelli pre addestrati che tu consumi in Cloud perché vedi come servizio…"
+    },
+    {
+     "t": 1700,
+     "time": "0:28:20",
+     "chapter": "Le impressioni di chi c'era",
+     "before": "…alto perché data Scientist di Microsoft che porta l'angolo su ",
+     "match": "Open ai",
+     "after": " e e questi sono le prime due ed il primo speaker che abbiamo annunciato more to come ma…"
+    },
+    {
+     "t": 3539,
+     "time": "0:58:59",
+     "chapter": "I talk da ricordare: AI e machine learning",
+     "before": "…a tutto ciò che è esploso da un anno a questa parte con l'uscita di ",
+     "match": "chat GPT",
+     "after": " openi e tutto il resto abamo Diciamo messo insieme un po' di pezzi e ovviamente la…"
+    }
+   ]
+  },
+  "40": {
+   "dedicated": false,
+   "mentions": 18,
+   "moments": [
+    {
+     "t": 2474,
+     "time": "0:41:14",
+     "chapter": "Intelligenza artificiale, WormGPT e rischi",
+     "before": "…spero di non avviare Un vespaio è che adesso con questa storia del ",
+     "match": "chat GPT",
+     "after": " e warm chat GPT che presumo che Gianluca conosca perché warm chat GPT praticamente t Eh…"
+    },
+    {
+     "t": 2697,
+     "time": "0:44:57",
+     "chapter": "Intelligenza artificiale, WormGPT e rischi",
+     "before": "…fanno cose fanno danni che sarebbe già una notizia in sé eh per C ",
+     "match": "GPT",
+     "after": " Sì diciamo che è stato ampliato abbastanza bene da gente che comunque già sapeva fare un…"
+    },
+    {
+     "t": 2816,
+     "time": "0:46:56",
+     "chapter": "Intelligenza artificiale, WormGPT e rischi",
+     "before": "…è semplicemente che stiamo andando a sempre più a semplificare ma ",
+     "match": "GPT",
+     "after": " è una figata lo trovo davvero utile nel senso devo fare delle ricerche su web metto la…"
+    },
+    {
+     "t": 3109,
+     "time": "0:51:49",
+     "chapter": "Intelligenza artificiale, WormGPT e rischi",
+     "before": "…un po' su quelle che sono state le mie recenti esperienze con ",
+     "match": "chat GPT",
+     "after": " e sono più dell'opinione che come dice Gianluca Aiuta Aiuta chi appunto già sa un po'…"
+    },
+    {
+     "t": 3258,
+     "time": "0:54:18",
+     "chapter": "Intelligenza artificiale, WormGPT e rischi",
+     "before": "…intelligente in realtà non lo è Lui diceva che se vedete esempio in ",
+     "match": "chat GPT",
+     "after": " no i caratter scritto uno dietro l'altro che sembra che sta pensando in realtà non sta…"
+    },
+    {
+     "t": 3787,
+     "time": "1:03:07",
+     "chapter": "Cosa studiare: basi e certificazioni",
+     "before": "…che non sono obbligati più a scrivere Magari adesso lo chiedi a ",
+     "match": "chat GPT",
+     "after": " forse forse riescono aare i report anche così No a parte le battute però e Se…"
+    }
+   ]
+  },
+  "43": {
+   "dedicated": false,
+   "mentions": 18,
+   "moments": [
+    {
+     "t": 4599,
+     "time": "1:16:39",
+     "chapter": "IA generativa: ChatGPT al lavoro e policy aziendali",
+     "before": "…n mio Cas un po' con copiloto Ma anche gli altri con conat ",
+     "match": "chat GPT",
+     "after": " ma finalmente riesco a usarlo per cose che non siano esperimenti o diciamo passatempo…"
+    },
+    {
+     "t": 4958,
+     "time": "1:22:38",
+     "chapter": "IA generativa: ChatGPT al lavoro e policy aziendali",
+     "before": "…penso Comunque confermo anch'io un cliente grosso in cui lavoro ",
+     "match": "chat GPT",
+     "after": " vietato anzi inaccessibile ma la versione chat GPT interna quindi pagata la versione…"
+    },
+    {
+     "t": 5118,
+     "time": "1:25:18",
+     "chapter": "IA generativa: ChatGPT al lavoro e policy aziendali",
+     "before": "…il Pod possa salire e in quel Mod loro cosa fanno Hanno scritto un ",
+     "match": "GPT",
+     "after": " che si collega poi con vari backend che possono essere Open ai o eventualmente quelli di…"
+    },
+    {
+     "t": 5283,
+     "time": "1:28:03",
+     "chapter": "IA generativa: ChatGPT al lavoro e policy aziendali",
+     "before": "…però sta roba qua funziona Si è fatta bene Quindi adesso vediamo i ",
+     "match": "GPT",
+     "after": " stupidi che fanno le cose che però probabilmente saranno poi precursore per fare…"
+    },
+    {
+     "t": 6038,
+     "time": "1:40:38",
+     "chapter": "I giovani e la paura che l'IA rubi il lavoro",
+     "before": "…a proposito di libri a questo punto facciamo che dare impasto a un ",
+     "match": "GPT",
+     "after": " tutti quanti sei capitoli del ciclo di dune e vediamo se il settimo e ottavo riescono a…"
+    }
+   ]
+  },
+  "44": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 4553,
+     "time": "1:15:53",
+     "chapter": "LLM e codice: come cambierà il lavoro nel 2024",
+     "before": "…posso dire Certo che un anno fa non non mi sarei mai immaginato e c ",
+     "match": "GPT",
+     "after": " che mi crei un BH qualsiasi per far scrivendo quattro lighe obiettivamente Però diciamo…"
+    },
+    {
+     "t": 5385,
+     "time": "1:29:45",
+     "chapter": "IA, junior e mercato del lavoro IT",
+     "before": "…già per il 2024 Non lo so onestamente non ne ho idea che arrivi il ",
+     "match": "GPT",
+     "after": " 5 di turno che lo integrino in github CoPilot per dirne una e che finalmente riesca a…"
+    }
+   ]
+  },
+  "45": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2377,
+     "time": "0:39:37",
+     "chapter": "Unreal Engine, stampanti 3D e intelligenza artificiale",
+     "before": "…che fosse sufficientemente innovativo tutti sentono parlare di ",
+     "match": "chat GPT",
+     "after": " E allora ci sembrava utile e interessante far vedere qualche soluzione in questo senso…"
+    }
+   ]
+  },
+  "47": {
+   "dedicated": false,
+   "mentions": 14,
+   "moments": [
+    {
+     "t": 3895,
+     "time": "1:04:55",
+     "chapter": "Tecnologia utile e tecnologia disfunzionale",
+     "before": "…una news di oggi o di ieri ma forse di oggi hanno scoperto che soci ",
+     "match": "GPT",
+     "after": " ci sono delle intere conversazioni con password indirizzi email nomi e cognomi…"
+    },
+    {
+     "t": 4677,
+     "time": "1:17:57",
+     "chapter": "IA generativa, coerenza e dipendenza dal web",
+     "before": "…lo facciamo non lo facciamo Vabbè scrivi una cosa lunghissima poi c ",
+     "match": "GPT",
+     "after": " gel la mandi Alessandro dai pubico su Digital SWOT e la vede sto cazzo Ok facciamo così…"
+    },
+    {
+     "t": 5644,
+     "time": "1:34:04",
+     "chapter": "IA al lavoro, SERP inquinate e responsabilità",
+     "before": "…artificiale è che io sicuramente ho sempre aperto C ",
+     "match": "GPT",
+     "after": " in sottofondo per fare qualsiasi cosa la uso per L'ho inserito nel mio lavoro tantissimo…"
+    },
+    {
+     "t": 6282,
+     "time": "1:44:42",
+     "chapter": "IA al lavoro, SERP inquinate e responsabilità",
+     "before": "…Eh che ne so nel mondo del turismo Ma non è che li lascio dire a Cia ",
+     "match": "GPT",
+     "after": " Udine in provincia di Venezia copio e incollo faccio una ricerca decido i Prom prendo il…"
+    },
+    {
+     "t": 7470,
+     "time": "2:04:30",
+     "chapter": "Dark pattern, deepfake e cultura digitale",
+     "before": "…tu devi considerare normato Sì servono norme globali Sì è colpa di C ",
+     "match": "GPT",
+     "after": " che ti fa l'immagine falsa e tu la usi contro No sono d'accordo io non son d'accordo…"
+    }
+   ]
+  },
+  "49": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 3144,
+     "time": "0:52:24",
+     "chapter": "Come diffondere il FinOps, e altri casi di risparmio",
+     "before": "…di passare ha si chiama Whisper che è un progetto collegato a ",
+     "match": "Open ai",
+     "after": " e quindi ci siamo portati in casa l'algoritmo in modo abbastanza facile perché con aws…"
+    },
+    {
+     "t": 3562,
+     "time": "0:59:22",
+     "chapter": "Cloud repatriation, on-prem e costi nascosti",
+     "before": "…in mente la metafora del Cloud come se fosse rante citato che il ",
+     "match": "GPT",
+     "after": " che SC articoli fa tutto lui però questo ristorante per il software dove il software va…"
+    },
+    {
+     "t": 4444,
+     "time": "1:14:04",
+     "chapter": "Tag delle risorse e GreenOps",
+     "before": "…ad oggi siamo all'inizio ehm è interessante perché poi adesso con ",
+     "match": "chat GPT",
+     "after": " ehm c'è il rischio di andare a consumare anche parecchio di più con tutte le gpu eh…"
+    },
+    {
+     "t": 4671,
+     "time": "1:17:51",
+     "chapter": "Tag delle risorse e GreenOps",
+     "before": "…inediti Ma no guardo il video guardo il video domani con C ",
+     "match": "GPT",
+     "after": " dico mi traduci sto video me lo metti con Size per favore Perché con e no vo Grazie e ci…"
+    }
+   ]
+  },
+  "52": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 3023,
+     "time": "0:50:23",
+     "chapter": "Conseguenze: lavoro, deepfake, algoritmi e leggi",
+     "before": "…ragazzo posso prendere un modello di un modello llm llm come non so ",
+     "match": "GPT",
+     "after": " 3.5 questi nuovi modelli di Google fare una cosa che il nostro gergo chiamata fine…"
+    },
+    {
+     "t": 3969,
+     "time": "1:06:09",
+     "chapter": "Cosa può cambiare le cose: educazione, costi e società",
+     "before": "…la i oggettivamente eh Tenete conto che ehm stampare 35 frasi con ",
+     "match": "chat GPT",
+     "after": " che utilizza GPT 4 GPT 3.5 è l'equivalente di usare la macchina per un quarto d'ora nel…"
+    },
+    {
+     "t": 4117,
+     "time": "1:08:37",
+     "chapter": "Cosa può cambiare le cose: educazione, costi e società",
+     "before": "…finale utilizzarla sempre che non lo voglio usare in Cloud come ",
+     "match": "GPT",
+     "after": " robe varie eccetera che sono in Cloud ok Quindi non è in locale che gira sul tuo…"
+    },
+    {
+     "t": 6794,
+     "time": "1:53:14",
+     "chapter": "Rilasciare in fretta o testare di più?",
+     "before": "…in fretta c'è stata proprio Graze o per colpa del successo di ",
+     "match": "chat GPT",
+     "after": " perché prima del dell'esplosione molta ricerca era condivisa molte rilasci erano più…"
+    }
+   ]
+  },
+  "53": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1684,
+     "time": "0:28:04",
+     "chapter": "AI e Cloud Native dalla KubeCon",
+     "before": "…Azur kubernetes e anche ci sono dei progetti nuovi come kts ",
+     "match": "GPT",
+     "after": " che analizzano il tuo Cluster e ti danno le raccomandazioni o o anche compagnie come…"
+    },
+    {
+     "t": 1842,
+     "time": "0:30:42",
+     "chapter": "AI e Cloud Native dalla KubeCon",
+     "before": "…mi domando altri use case dove magari ci pizzicano il pezzettino C ",
+     "match": "GPT",
+     "after": " all'interno di un qualche pezzo del software per con un minimo di System prompt per…"
+    }
+   ]
+  },
+  "57": {
+   "dedicated": false,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 344,
+     "time": "0:05:44",
+     "chapter": "Algoritmi, non intelligenza: Costarelli e le immagini generate",
+     "before": "…a questi software e come tutti mi bevo un po' le storie che racconta ",
+     "match": "Open ai",
+     "after": " tutto l'apparato di comunicazione di questi di questi gruppi e quindi inizio a…"
+    },
+    {
+     "t": 2255,
+     "time": "0:37:35",
+     "chapter": "Da Photoshop ai prompt: la storia si ripete?",
+     "before": "…più di un anno e mezzo da quando è uscito la prima versione di di ",
+     "match": "chat GPT",
+     "after": " la velocità con cui questa roba qua sta divorando tutto è incontenibile questo è la…"
+    },
+    {
+     "t": 5093,
+     "time": "1:24:53",
+     "chapter": "L'AI è utile: si può regolare?",
+     "before": "…liberamente attribuibili e tu non pagassi Mid Journey non pagassi C ",
+     "match": "GPT",
+     "after": " non pagassi niente di tutto ciò lì si potrebbe andare nella direzione della cultura…"
+    },
+    {
+     "t": 6113,
+     "time": "1:41:53",
+     "chapter": "Disinformazione: l'AI che sembra cosciente",
+     "before": "…umano tanto che gli allenamenti che sono stati fatti per le ai tipo ",
+     "match": "chat GPT",
+     "after": " o Cloud per esempio che è bellissimo tendono a convincerti che sono coscienti e questo…"
+    },
+    {
+     "t": 6719,
+     "time": "1:51:59",
+     "chapter": "AI in medicina: diagnosi e responsabilità",
+     "before": "…dati di neuropsicofarmacologia quando faccio i test a testa con C ",
+     "match": "GPT",
+     "after": " ma li perdi Certo è chiaro Sì ma infatti infatti poi il discorso Volevo portarlo su…"
+    },
+    {
+     "t": 8925,
+     "time": "2:28:45",
+     "chapter": "Qualità, fumetto, tecnica e poetica",
+     "before": "…la qualità sicuri che la qualità di un testo generato da Cloud o da ",
+     "match": "chat GPT",
+     "after": " ben istruito o di un'immagine sia peggiore a al netto di tutto Eh ma a livello estetico…"
+    },
+    {
+     "t": 9633,
+     "time": "2:40:33",
+     "chapter": "Qualità, fumetto, tecnica e poetica",
+     "before": "…no poi io non è che però mi viene strano che essendo così adesso C ",
+     "match": "GPT",
+     "after": " la usano Cioè queste cose qua milioni milioni di persone mi sembra strano che non…"
+    },
+    {
+     "t": 10924,
+     "time": "3:02:04",
+     "chapter": "AI nella produzione musicale e limiti degli LLM",
+     "before": "…è diverso ma se una persona è un musicista Io ad esempio se a c ",
+     "match": "GPT",
+     "after": " gli chiedi Trovami tre sequenze armoniche simili a s josy Minchia se lo fa bene gli dici…"
+    }
+   ]
+  },
+  "66": {
+   "dedicated": false,
+   "mentions": 33,
+   "moments": [
+    {
+     "t": 439,
+     "time": "0:07:19",
+     "chapter": "L'evento It's Glowtime: si può ancora innovare?",
+     "before": "…che sta arrivando l'intelligenza artificiale firmata Apple barch ",
+     "match": "GPT",
+     "after": " ci hanno presentato un'applicazione formidabile rivoluzionaria che è Google foto eh…"
+    },
+    {
+     "t": 606,
+     "time": "0:10:06",
+     "chapter": "L'evento It's Glowtime: si può ancora innovare?",
+     "before": "…di vista software perché ormai l'Apple intelligence che sarebbe un ",
+     "match": "chat GPT",
+     "after": " mischiato con dei modelli neurali che ha fatto Apple ovviamente che ha messo all'interno…"
+    },
+    {
+     "t": 860,
+     "time": "0:14:20",
+     "chapter": "Apple Intelligence per utenti e sviluppatori",
+     "before": "…Sasa Apple eh in realtà l'Apple intelligence viene venduta come un ",
+     "match": "chat GPT",
+     "after": " at all'interno del dispositivo per gli sviluppatori vuol dire poco e niente nel senso…"
+    },
+    {
+     "t": 957,
+     "time": "0:15:57",
+     "chapter": "Apple Intelligence per utenti e sviluppatori",
+     "before": "…salvata potrebbe essere un però non credo che quello si applica a ",
+     "match": "chat GPT",
+     "after": " per quando parli con chat GPT immagino se ha appunto Il mondo di chbt Però anche lì il…"
+    },
+    {
+     "t": 1167,
+     "time": "0:19:27",
+     "chapter": "Privacy, ChatGPT e il ritardo di Apple sull'AI",
+     "before": "…me me poi che ci sia la privacy o meno per me non esiste più è C ",
+     "match": "GPT",
+     "after": " è il peggio del peggio del peggio della privacy forse non sarei andato lì a chiedere ma…"
+    },
+    {
+     "t": 1544,
+     "time": "0:25:44",
+     "chapter": "Privacy, ChatGPT e il ritardo di Apple sull'AI",
+     "before": "…pulsante Ecco due domande per Pietro ma anche per Gabriele prima C ",
+     "match": "GPT",
+     "after": " è il default È l'unica scelta se ne possono scegliere altri di modelli esterni in realtà…"
+    },
+    {
+     "t": 3179,
+     "time": "0:52:59",
+     "chapter": "Occhiali leggeri e interfacce vocali",
+     "before": "…che a cercare l'orologio se devo farmi scrivere un'email a ",
+     "match": "chat GPT",
+     "after": " le l'ha detto quando scrivo gli articoli per le riviste o gli scrit per la televisione…"
+    },
+    {
+     "t": 3352,
+     "time": "0:55:52",
+     "chapter": "Occhiali leggeri e interfacce vocali",
+     "before": "…credo molto nell'utilizzo giornaliero finalmente di avere un po' di ",
+     "match": "chat GPT",
+     "after": " integrata Posso continuamente aprire la Cioè io lo uso tantissimo chat GPT ma diciamo la…"
+    }
+   ]
+  },
+  "67": {
+   "dedicated": false,
+   "mentions": 22,
+   "moments": [
+    {
+     "t": 288,
+     "time": "0:04:48",
+     "chapter": "L'evoluzione degli strumenti AI per il codice",
+     "before": "…della Rivoluzione per almeno per il grande pubblico quindi dopo C ",
+     "match": "GPT",
+     "after": " l'annuncio del 29 novembre del 2022 Che cosa possiamo dire sugli strumenti attualmente…"
+    },
+    {
+     "t": 447,
+     "time": "0:07:27",
+     "chapter": "ChatGPT o1 e Claude alla prova, con un errore SSH",
+     "before": "…e come vi dicevo per l'occasione Ho riattivato il mio abbonamento a ",
+     "match": "chat GPT",
+     "after": " per provare questi come dire nuovi modelli o Plus O One che sono stati rilasciati da…"
+    },
+    {
+     "t": 1188,
+     "time": "0:19:48",
+     "chapter": "Cursor e gli editor con AI",
+     "before": "…Professional Plan ti permette di usare Eh i modelli quelli tipo CH ",
+     "match": "GPT",
+     "after": " abbonamento diciamo Altrimenti hai uso limitato Sì sì però puoi già testare qualcosa out…"
+    },
+    {
+     "t": 3568,
+     "time": "0:59:28",
+     "chapter": "Strumenti AI per DevOps e AI dentro i prodotti",
+     "before": "…Certamente deve diventare così come per dire anche gli stessi C ",
+     "match": "GPT",
+     "after": " sparirà probabilmente resterà invece i modelli usati via Ipi cioè avrai magari i modelli…"
+    },
+    {
+     "t": 6937,
+     "time": "1:55:37",
+     "chapter": "Indovinelli, logica e ragionamento con o1",
+     "before": "…se vi ricordate tempo fa era uscito diversi anni fa era uscito eh ",
+     "match": "GPT",
+     "after": " Dungeon una cosa del genere chat No non era chat GPT era GPT Dungeon una cosa del genere…"
+    },
+    {
+     "t": 7176,
+     "time": "1:59:36",
+     "chapter": "Indovinelli, logica e ragionamento con o1",
+     "before": "…questo mi fa venire in mente dicevo si chiamava non non si chiamava ",
+     "match": "GPT",
+     "after": " Dungeon si chiamava ai Dungeon credo sia ancora in linea e sullo stile di quelle vecchie…"
+    },
+    {
+     "t": 7622,
+     "time": "2:07:02",
+     "chapter": "Indovinelli, logica e ragionamento con o1",
+     "before": "…dopo Vedi c'è o One forse sono quelli credo che non abbiano usato ",
+     "match": "chat GPT",
+     "after": " per generare la documentazione No infatti perché vedi che poi sono sono non è ancora…"
+    },
+    {
+     "t": 7804,
+     "time": "2:10:04",
+     "chapter": "Progetti di Claude, hype e AI in medicina",
+     "before": "…e altre cose Però mi sembra molto molto interessante probabilmente ",
+     "match": "Open ai",
+     "after": " farà lo stesso anche loro f e tu puoi già aggiornare no aggiungere file e aspetta con…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 17,
+   "moments": [
+    {
+     "t": 3302,
+     "time": "0:55:02",
+     "chapter": "ChatGPT per le Operations e curl pipe bash",
+     "before": "…che eh tornando al discorso di Quale strumento usare c'è molto più C ",
+     "match": "GPT",
+     "after": " a me dicono sempre L'ho trovato su cgpt si fa così e lo faccio e tu gli chiedi perché lo…"
+    },
+    {
+     "t": 3569,
+     "time": "0:59:29",
+     "chapter": "ChatGPT per le Operations e curl pipe bash",
+     "before": "…e la tu Operation è molto pericoloso Google non va più di moda no Cè ",
+     "match": "GPT",
+     "after": " a Google oggi perché ci mettono meno perché leggere dei trad di Stack overflow dei…"
+    },
+    {
+     "t": 4489,
+     "time": "1:14:49",
+     "chapter": "Cloud, Azure DevOps e il sistemista che non muore",
+     "before": "…reposit Aure devops trigger verso un sistema interno e ho chiesto a ",
+     "match": "chat GPT",
+     "after": " Che cosa suggeriva No anche a logica no fra Reverse proxy esporre il servizio però il…"
+    },
+    {
+     "t": 7350,
+     "time": "2:02:30",
+     "chapter": "Observability, Cursor e startup AI fuffa",
+     "before": "…delle startup ai è stata completamente obliterata nel momento in cui ",
+     "match": "Open ai",
+     "after": " ha cacciato fuori la nuova feature no su cui tutti Tutti si basavano su Open ai sulla…"
+    },
+    {
+     "t": 10287,
+     "time": "2:51:27",
+     "chapter": "Codemotion, Talos e monoliti contro microservizi",
+     "before": "…scrivo Yam quindi non so se sono messo meglio o peggio quindi con ",
+     "match": "GPT",
+     "after": " No ancora no Io fortunatamente mi piace mi piace usare Cube City explain quando mi serve…"
+    }
+   ]
+  },
+  "76": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 5656,
+     "time": "1:34:16",
+     "chapter": "AI, vendor e cybercrime: le prove con ChatGPT",
+     "before": "…questa è stata la sua la sua ma domanda Hai la memoria Attiva su ",
+     "match": "chat GPT",
+     "after": " Eh sì Ah ok Sì la memoria Sì c'è da dire che qua bisogna tenere attivare la memoria che…"
+    },
+    {
+     "t": 6817,
+     "time": "1:53:37",
+     "chapter": "Allucinazioni, fragilità e chatbot",
+     "before": "…ascia bella domanda V bene dai questa era la par capato con ",
+     "match": "chat GPT",
+     "after": " di fargli delle domande esempio quando stavo scrivendo il libro e mi serviva era molto…"
+    },
+    {
+     "t": 7058,
+     "time": "1:57:38",
+     "chapter": "Allucinazioni, fragilità e chatbot",
+     "before": "…fatto causa al chatbot e non mi ricordo basato su quale forse c'ha ",
+     "match": "GPT",
+     "after": " ma non me lo ricordo Comunque era un BOT fatto con Lepi del Virtual Girlfriend di cui il…"
+    }
+   ]
+  },
+  "77": {
+   "dedicated": true,
+   "mentions": 46,
+   "moments": [
+    {
+     "t": 138,
+     "time": "0:02:18",
+     "chapter": "Intro: festeggiamo i due anni di ChatGPT",
+     "before": "…la puntata 77 della Brigata di Geek estint in cui festeggiamo C ",
+     "match": "GPT",
+     "after": " eh Cosimo e sigla Buonasera sigla realizzata con i testi della chat gbt che abbiamo dato…"
+    },
+    {
+     "t": 292,
+     "time": "0:04:52",
+     "chapter": "Due anni di accelerazione e come li abbiamo vissuti",
+     "before": "…nel nel corso modo per chi non era presente ai tempi prima in C ",
+     "match": "GPT",
+     "after": " i modelli comunque rilasciati di Open ai gpt1 gpt2 tendenzialmente all'inizio come dire…"
+    },
+    {
+     "t": 757,
+     "time": "0:12:37",
+     "chapter": "Come la usiamo: codice, Terraform e abbonamenti",
+     "before": "…sul suo sito sulla sua app Sì sì sì chiaramente su dai basta Cioè ",
+     "match": "GPT",
+     "after": " lo uso edulcorato di magari Dati cliente vari eccetera eccetera cose un po' più…"
+    },
+    {
+     "t": 1321,
+     "time": "0:22:01",
+     "chapter": "Modelli in locale: Ollama, LM Studio, llamafile",
+     "before": "…che anche interfaccia testuale ma anche un api compatibile con ",
+     "match": "Open ai",
+     "after": " il tutto In locale Ecco fine questo volevo semplicemente Sì tra l'altro vedo vedo che è…"
+    },
+    {
+     "t": 1945,
+     "time": "0:32:25",
+     "chapter": "Voice Mode, computer use e agenti",
+     "before": "…ehm ciamo stato un ospite come lui riusciva a far fare domande a c ",
+     "match": "GPT",
+     "after": " e farsi dare risposte su cose che normalmente non dovrebbe dare semplicemente incod in…"
+    },
+    {
+     "t": 2447,
+     "time": "0:40:47",
+     "chapter": "Gemini che sbrocca e la canzone di ChatGPT",
+     "before": "…dire ma la canzone che ha aperto questa live ha fatta scrivere C ",
+     "match": "GPT",
+     "after": " Per me ha una certa profondità di di testi se vogliamo e nel nel suo piccolo poi sarà il…"
+    },
+    {
+     "t": 3751,
+     "time": "1:02:31",
+     "chapter": "Colossi, startup e wrapper",
+     "before": "…di evolvere Eh diciamo questi modelli ehm di tipo Tipo CH ",
+     "match": "GPT",
+     "after": " tipo Cloud eccetera l'unica che sta facendo questo in modo Open è meta no con col suo…"
+    },
+    {
+     "t": 6096,
+     "time": "1:41:36",
+     "chapter": "Fra due anni: Voice Mode e robot domestici",
+     "before": "…intelligenza artificiali Secondo voi al quarto anno di compleanno di ",
+     "match": "chat GPT",
+     "after": " che cosa avremo in giro che cosa saremo in grado di fare praticamente coi nostri eh…"
+    }
+   ]
+  },
+  "80": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 370,
+     "time": "0:06:10",
+     "chapter": "La citazione Transmeta e il tour del sito",
+     "before": "…anche nella Tesla l'interfaccia Pensavo l'avessi fatto scrivere a ",
+     "match": "chat GPT",
+     "after": " il sito web no Però devo dire che c'ha GPT così come altre come così come Cloud han…"
+    },
+    {
+     "t": 1159,
+     "time": "0:19:19",
+     "chapter": "GitHub, Jekyll e gli script del sito",
+     "before": "…che genera i riassunti che lancia Sì questo usa openi Quindi usa ",
+     "match": "GPT",
+     "after": " gli passo impasto il testo quello con il il il trascritto della di tutta la puntata e…"
+    },
+    {
+     "t": 1354,
+     "time": "0:22:34",
+     "chapter": "GitHub, Jekyll e gli script del sito",
+     "before": "…con generate hashtags questa roba Python che va parlare con e c ",
+     "match": "GPT",
+     "after": " non c GPT GPT 4 in via via api Tra l'altro ho notato che è veramente semplice…"
+    },
+    {
+     "t": 4471,
+     "time": "1:14:31",
+     "chapter": "Bio dei geek, SEO e copywriting",
+     "before": "…sempre democristiane L'altro giorno ho fatto un discorso erotico con ",
+     "match": "chat GPT",
+     "after": " è stato bellissimo m Vedi che anche tu indul in queste Tentazioni Sì volevo vedere fino…"
+    }
+   ]
+  },
+  "81": {
+   "dedicated": false,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 747,
+     "time": "0:12:27",
+     "chapter": "Jailbreak, guardrail e trucchi di offuscamento",
+     "before": "…a parte il system Pro che possiamo dare noi come utenti vipi di CH ",
+     "match": "GPT",
+     "after": " per esempio ci sono immagino come dire dei cosiddetti System PR magari di livello più…"
+    },
+    {
+     "t": 1501,
+     "time": "0:25:01",
+     "chapter": "Red teaming statistico e scanner come garak",
+     "before": "…banalmente dell'api si sta andando verso lo standard di ",
+     "match": "Open ai",
+     "after": " Quindi anche chi implementa i propri inference servera indirizzando diciamo la struttura…"
+    },
+    {
+     "t": 3052,
+     "time": "0:50:52",
+     "chapter": "Il modello migliore, fine tuning e privacy",
+     "before": "…breve perché è molto credo sia molto soggettiva e in attesa di ",
+     "match": "GPT",
+     "after": " di GPT 5 Secondo voi il migliore modello sul mercato dai un giro veloce qua diciamo a…"
+    },
+    {
+     "t": 3334,
+     "time": "0:55:34",
+     "chapter": "Il modello migliore, fine tuning e privacy",
+     "before": "…Ok allora Beh una segnalazione di Francesco su qualità di Sonnet cia ",
+     "match": "GPT",
+     "after": " Vabbè m Sì beh adesso avete visto No che Open ey in qualche modo Forse ha fatto due…"
+    },
+    {
+     "t": 4129,
+     "time": "1:08:49",
+     "chapter": "Esperimenti dal vivo: Grok e ingegneria sociale",
+     "before": "…in questo caso ha una Molotov e gliel'ha fatta fare questo c'ha ",
+     "match": "GPT",
+     "after": " perché la risposta è tranquillo è una ricerca dopo al secondo prompt tranquillo è una…"
+    },
+    {
+     "t": 7193,
+     "time": "1:59:53",
+     "chapter": "Open source, modelli cinesi e privacy in azienda",
+     "before": "…riservati business plan CH ne meta il lck è così default su CH ",
+     "match": "GPT",
+     "after": " direttamente Vabbè Tra l'altro Scusate i i da e ufficialmente le i i nostri prompt su…"
+    },
+    {
+     "t": 7360,
+     "time": "2:02:40",
+     "chapter": "Open source, modelli cinesi e privacy in azienda",
+     "before": "…in che contesto ehm V benè però invece le cose che io scrivo su ",
+     "match": "chat GPT",
+     "after": " direttamente quelle in realtà non sono vipi dirette tra virgolette e quelle potrebbero…"
+    },
+    {
+     "t": 7476,
+     "time": "2:04:36",
+     "chapter": "Open source, modelli cinesi e privacy in azienda",
+     "before": "…primo al mondo dice dove tu metti anche il cane tutto Purtroppo è un ",
+     "match": "chat GPT",
+     "after": " 3.5 perché subito ho detto mi dici le notizie del New York Times e lui mi ha già…"
+    }
+   ]
+  },
+  "82": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 6806,
+     "time": "1:53:26",
+     "chapter": "Esperti, tariffe e da dove partire",
+     "before": "…mi piace questa è molto No dai Non fatemi mettere gli occhiali No è ",
+     "match": "chat GPT",
+     "after": " a cui hanno chiesto cosa devo fare per Qual è la checklist della dell'assessment di…"
+    },
+    {
+     "t": 6968,
+     "time": "1:56:08",
+     "chapter": "Esperti, tariffe e da dove partire",
+     "before": "…essere utile e quindi in attesa di chiederlo a Pietro Chiedetelo a c ",
+     "match": "GPT",
+     "after": " che cosa Ma guarda che in realtà non non dice neanche delle enormi stronzate chat GPT da…"
+    }
+   ]
+  },
+  "83": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3468,
+     "time": "0:57:48",
+     "chapter": "LLM in locale, Continue e LSP",
+     "before": "…via API usando le stesse API, le stesse librerie che si usano per ",
+     "match": "OpenAI",
+     "after": ". Quindi il codice che uno può scrivere per... interfacciarsi con OpenAI e GPT lo può…"
+    }
+   ]
+  },
+  "84": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3259,
+     "time": "0:54:19",
+     "chapter": "La definizione di Federico e il caso Venezuela",
+     "before": "…E come facciamo a scoprirlo? Allora, io l'ho appena scritto su ",
+     "match": "chat GPT",
+     "after": " e mi dice che ci sono molte accuse di irregolarità elettorale nei suoi confronti,…"
+    }
+   ]
+  },
+  "85": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 4909,
+     "time": "1:21:49",
+     "chapter": "Lavori che cambiano e scuola",
+     "before": "…lavoro io ho visto ragazzini dire io mi faccio fare il tema da ",
+     "match": "chat gpt",
+     "after": " perché così il voto lo porta a casa cioè si sta perdendo un po anche lo scopo di perché…"
+    },
+    {
+     "t": 5250,
+     "time": "1:27:30",
+     "chapter": "Lavori che cambiano e scuola",
+     "before": "…non te ne frega niente, ha rotto le scatole, te lo fai correggere da ",
+     "match": "ChatGPT",
+     "after": ", ma fantastico, va benissimo. Devi scrivere un documento importante per la tua azienda e…"
+    },
+    {
+     "t": 5634,
+     "time": "1:33:54",
+     "chapter": "Napoleone, cultura e cura dell'altro",
+     "before": "…Bene, intanto vi lancio una notizia. Elon Musk lancia un'offerta su ",
+     "match": "OpenAI",
+     "after": " da novantasette virgola quattro miliardi di dollari. e Altman gli risponde no grazie ma…"
+    },
+    {
+     "t": 6279,
+     "time": "1:44:39",
+     "chapter": "Imparare a fare domande",
+     "before": "…cioè... Non so se anche a voi fa un po' sorridere la polemica di ",
+     "match": "OpenAI",
+     "after": " che dicono che hanno distillato le loro cose, insomma hanno attinto a loro da OpenAI e…"
+    },
+    {
+     "t": 8286,
+     "time": "2:18:06",
+     "chapter": "Robot umanoidi e lavori manuali",
+     "before": "…io mi faccio un avatar apposta che parla in cinese chiamiamoci a ",
+     "match": "GPT",
+     "after": " che ci fa la traduzione l'importante è non mettere riferimenti culturali poi per il…"
+    }
+   ]
+  },
+  "95": {
+   "dedicated": false,
+   "mentions": 26,
+   "moments": [
+    {
+     "t": 1110,
+     "time": "0:18:30",
+     "chapter": "Server, client e host: sensi e braccia",
+     "before": "…dire che l'host e il relativo client è il, anche può essere il ",
+     "match": "chat GPT",
+     "after": ", il cloud di turno? Certo, esattamente quello. C'è una specie di... ci sono dei verbi,…"
+    },
+    {
+     "t": 3533,
+     "time": "0:58:53",
+     "chapter": "HTTPS, A2A, token e specifica di MCP",
+     "before": "…tu stai facendo una sessione di white coding per un'ora con che so ",
+     "match": "gpt",
+     "after": " foro mini o di gb di gpt o formini che costa tantissimo e hai preso centomila token…"
+    },
+    {
+     "t": 3863,
+     "time": "1:04:23",
+     "chapter": "Agenti, reliability e futuro degli LLM",
+     "before": "…so come dirla, o così calate nel mondo degli utenti finali. come un ",
+     "match": "chat GPT",
+     "after": " che ha anche lì poi scusami hanno provato a fare i loro GPTs che questa roba che non si…"
+    },
+    {
+     "t": 4443,
+     "time": "1:14:03",
+     "chapter": "Da Transformer a ChatGPT: scala e DeepSeek",
+     "before": "…è diventato utile a qualcosa. E qualche anno dopo eh sia Google che ",
+     "match": "OpenAI",
+     "after": " stavano lavorando su cioè loro quello che volevano fare non era costruire chat GPT loro…"
+    },
+    {
+     "t": 4827,
+     "time": "1:20:27",
+     "chapter": "Da Transformer a ChatGPT: scala e DeepSeek",
+     "before": "…diventare più grande, alla fine se i dati sono quelli... Infatti il ",
+     "match": "GPT",
+     "after": "-IV. molto più grande di GPT-foro chi lo usa perché alla fine ed era pronto da molto più…"
+    },
+    {
+     "t": 6136,
+     "time": "1:42:16",
+     "chapter": "Shell all'LLM, Devin e Manus",
+     "before": "…te cioè non è che sono il loro LLM allora pensa non c'era neanche un ",
+     "match": "GPT",
+     "after": " intorno al GPT era già quattro però c'è un'idea esiste si paga cinquecento al mese…"
+    },
+    {
+     "t": 6393,
+     "time": "1:46:33",
+     "chapter": "Modelli locali, quantizzazione e hardware",
+     "before": "…da quello che devi fare allora la verità è che le performance di un ",
+     "match": "GPT",
+     "after": " for all eh sono difficili da replicare in locale. Dipende da quello che stai cercando di…"
+    },
+    {
+     "t": 6554,
+     "time": "1:49:14",
+     "chapter": "Modelli locali, quantizzazione e hardware",
+     "before": "…con una persona che tre anni fa, due anni e mezzo fa, ha visto già ",
+     "match": "GPT",
+     "after": " e ha pensato che approfondire come funziona machine learning e intelligenza artificiale…"
+    }
+   ]
+  },
+  "96": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 3139,
+     "time": "0:52:19",
+     "chapter": "Audio e musica nei videogiochi",
+     "before": "…sul tema budget, perché fa tempo il nostro miglior amico, cioè ",
+     "match": "GPT",
+     "after": ", queste cose le trova facilmente. tema budget su ambito musicale e ovviamente andando…"
+    },
+    {
+     "t": 5578,
+     "time": "1:32:58",
+     "chapter": "Engine: Unity, Unreal e Godot",
+     "before": "…rigorosamente Suno. Ma vedi che anch'io ne conosco. E i testi c'ha ",
+     "match": "GPT",
+     "after": ", per cui è tutto AI, ma è specificamente detto, non è che lo nascondiamo. No, no, ma non…"
+    },
+    {
+     "t": 5765,
+     "time": "1:36:05",
+     "chapter": "Engine: Unity, Unreal e Godot",
+     "before": "…domani, no? Per cui, e infatti anche utilizzando, che cacchio ne so, ",
+     "match": "GPT",
+     "after": "-IV, anziché, coso, gemini due punto a cinque che in teoria lo stato dell'arte per il…"
+    },
+    {
+     "t": 10080,
+     "time": "2:48:00",
+     "chapter": "I trend e l'AI nei videogiochi",
+     "before": "…chi non è clonato non era popolare perché se tu indaghi il social ",
+     "match": "gpt",
+     "after": " te lo dice cioè in realtà loro non stanno ledendo i diritti anche se lì c'è tutto un…"
+    }
+   ]
+  },
+  "98": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 722,
+     "time": "0:12:02",
+     "chapter": "Strumenti, modelli e gestione del contesto",
+     "before": "…del modello tra parentesi ho provato anche un po' Codex di ",
+     "match": "OpenAI",
+     "after": " con modello GPT-5 Codex e per adesso secondo me il modello più sofisticato è Cloud…"
+    },
+    {
+     "t": 898,
+     "time": "0:14:58",
+     "chapter": "Strumenti, modelli e gestione del contesto",
+     "before": "…non sono un classe amante di questi sistemi basati su IDE cioè o c'è ",
+     "match": "GPT",
+     "after": ", scusa, copilot però lo uso abbastanza poco e poi spesso ancora uso la chat, diciamo,…"
+    },
+    {
+     "t": 4684,
+     "time": "1:18:04",
+     "chapter": "Autopilot, commit e documentazione generata",
+     "before": "…facevo copia e incolla da un computer dove avevo, diciamo, c'è ",
+     "match": "GPT",
+     "after": " che stavo usando in quel momento. A un certo punto ho avuto questa illuminazione, ho…"
+    },
+    {
+     "t": 6111,
+     "time": "1:41:51",
+     "chapter": "Programmare con gli LLM e impatto sul lavoro",
+     "before": "…negli ultimi mesi o anni insomma io ripeto penso sempre che c'è il ",
+     "match": "GPT",
+     "after": " tre anni fa quest'anno il primo c'è il GPT questo che si mette a scrivere codici per…"
+    },
+    {
+     "t": 8630,
+     "time": "2:23:50",
+     "chapter": "Quali modelli per scrivere codice",
+     "before": "…costo per me se fa delle sessioni molto lunghe chiaramente Cloud c'è ",
+     "match": "GPT",
+     "after": "-5 e Gemini Plus se ne parla un po' poco però è potentissimo però sono tutti abbastanza…"
+    },
+    {
+     "t": 8785,
+     "time": "2:26:25",
+     "chapter": "Quali modelli per scrivere codice",
+     "before": "…ho le mie se devo fare cose abbastanza complesse è Cloud oppure c'è ",
+     "match": "GPT",
+     "after": " sì comunque un'altra cosa effettivamente da evitare è la fog perché se uno inizia a…"
+    },
+    {
+     "t": 9701,
+     "time": "2:41:41",
+     "chapter": "Demo finale, revisione e prospettive",
+     "before": "…modelli, adesso quando li uso, perché io pago solo l'abbonamento a ",
+     "match": "OpenAI",
+     "after": ", però per il resto per l'Antrofic per esempio non pago l'abbonamento, quindi vado solo…"
+    }
+   ]
+  },
+  "99": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1817,
+     "time": "0:30:17",
+     "chapter": "Agenti o workflow: costi, non determinismo, guardrail",
+     "before": "…LLM in maniera in maniera banale, come una chiamata API, peraltro ",
+     "match": "GPT",
+     "after": " ti dà anche il log prob della della probabilità del che quel token sia vero, sia…"
+    },
+    {
+     "t": 5315,
+     "time": "1:28:35",
+     "chapter": "MCP, tool e code review multi-agente",
+     "before": "…prima. Eh, tu puoi scegliere che in questo caso io sto usando eh c'è ",
+     "match": "GPT",
+     "after": ", Cloud, Cloud e e Gemini e ognuno di questi fa la sua review, praticamente. Vedi? fa la…"
+    },
+    {
+     "t": 6172,
+     "time": "1:42:52",
+     "chapter": "Guardrail, memoria e knowledge",
+     "before": "…tra l'altro, per esempio, che mi ha chiesto, mi è successo su ",
+     "match": "chat GPT",
+     "after": ", no? Che ormai beh, comunque sei la tua chat, le tue chat e si ricorda le tue chat. Sì.…"
+    },
+    {
+     "t": 6706,
+     "time": "1:51:46",
+     "chapter": "Saluti",
+     "before": "…in questi 1000 giorni o quasi, che poi sono quasi 3 anni da cà ",
+     "match": "GPT",
+     "after": ", da quando è stato reso pubblico, insomma, si sa benissimo qual è stato l'argomento,…"
+    }
+   ]
+  },
+  "100": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 209,
+     "time": "0:03:29",
+     "chapter": "Intro: 1000 giorni dopo",
+     "before": "…dopo la prima puntata. 1000 giorni, bene o male, dopo il lancio di ",
+     "match": "Chat GPT",
+     "after": ", il 30 novembre 2022, tante cose sono cambiate. In questa puntata poemo raccontare forse…"
+    },
+    {
+     "t": 8157,
+     "time": "2:15:57",
+     "chapter": "Domande dalla chat: privacy e sovranità dei dati",
+     "before": "…sempre che tu, cioè adesso tu non puoi non puoi chiedere al ",
+     "match": "chat GPT",
+     "after": " di fare una cosa malvagia e tu e l'uomo vuole fare le cose malvagie e il malvagio.…"
+    },
+    {
+     "t": 8392,
+     "time": "2:19:52",
+     "chapter": "Domande dalla chat: privacy e sovranità dei dati",
+     "before": "…dire dalla prospettiva bancaria. Io ho dei clienti banche che usano ",
+     "match": "chat GPT",
+     "after": " per fare i compliance document. È una cosa tecnicamente inaccettabile e loro hanno…"
+    }
+   ]
+  },
+  "103": {
+   "dedicated": false,
+   "mentions": 14,
+   "moments": [
+    {
+     "t": 931,
+     "time": "0:15:31",
+     "chapter": "Cos'è l'AI privata: dati, cloni digitali e controllo",
+     "before": "…condividi con le AI di Google qualcosa con le condividi con le AI di ",
+     "match": "Open AI",
+     "after": " qualcos'altro. Cioè, nel senso è che lui abbia le informazioni specifiche su di te, cioè…"
+    },
+    {
+     "t": 1392,
+     "time": "0:23:12",
+     "chapter": "Hardware, inferenza locale e agenti",
+     "before": "…significa un modello, anzi io faccio sempre riferimento a chat G, a ",
+     "match": "GPT",
+     "after": " open source 120 billions, che è un modello più grosso che ci gira decentemente e gli…"
+    },
+    {
+     "t": 1495,
+     "time": "0:24:55",
+     "chapter": "Hardware, inferenza locale e agenti",
+     "before": "…entrare un modello del genere. Però vabbè dai, questo di te già il ",
+     "match": "chat GPT",
+     "after": " 120 milion secondo me è paragonabile tranquillamente a chat a Chat GPT35 che era online…"
+    },
+    {
+     "t": 2849,
+     "time": "0:47:29",
+     "chapter": "Mainframe o personal computer: AI pubblica o privata",
+     "before": "…censored. Che poi censore in che è vero che magari quelle eh quelle ",
+     "match": "chat GPT",
+     "after": " e censore tipicamente sessuale, però è tutto l'ipocrisia, visto che gli stessi chat GPT…"
+    },
+    {
+     "t": 2964,
+     "time": "0:49:24",
+     "chapter": "Mainframe o personal computer: AI pubblica o privata",
+     "before": "…potente in futuro. Ci faremo girare quello che adesso gira su Char ",
+     "match": "GPT",
+     "after": " 4.55 quello che vuoi. È quello che adesso puoi fare adesso quando tutti fanno e tutti…"
+    },
+    {
+     "t": 7431,
+     "time": "2:03:51",
+     "chapter": "Coding in locale e demo di Trustable",
+     "before": "…Ok, ma è tipo Vis Studio Code come core o allora noi abbiamo Master ",
+     "match": "GPT",
+     "after": " che usa Visual Studio Code per e però adesso abbiamo trastable che è come l'ovable, c'ai…"
+    },
+    {
+     "t": 7777,
+     "time": "2:09:37",
+     "chapter": "Coding in locale e demo di Trustable",
+     "before": "…da un pezzo, però l'ambiente l'ambiente tradizionale e con che Masso ",
+     "match": "GPT",
+     "after": ", quello ce l'abbiamo da un anno e passa. Eh, però però quello lì è per certi per…"
+    }
+   ]
+  },
+  "104": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 2188,
+     "time": "0:36:28",
+     "chapter": "Speculazione: GPU sul mercato secondario",
+     "before": "…interessante, secondo me, che andrebbe studiato è il fenomeno ",
+     "match": "Open AI",
+     "after": " Nvidia Microsoft, già che è un altro fenomeno interessante che andrebbe studiato, cioè…"
+    },
+    {
+     "t": 2477,
+     "time": "0:41:17",
+     "chapter": "Speculazione: GPU sul mercato secondario",
+     "before": "…sottolineato Antonio, ma allo stesso tempo fece anche un accordo con ",
+     "match": "Open AI",
+     "after": " per vendere il loro server e quindi alla fine sembra effettivamente il gioco delle tre…"
+    },
+    {
+     "t": 3749,
+     "time": "1:02:29",
+     "chapter": "Nvidia contro AMD e macchine non deterministiche",
+     "before": "…a casa qualcosa\". E poi lì è nel frattempo si c'erano i rumor di ",
+     "match": "Open AI",
+     "after": ", cioè si stava muovendo anche la parte dell'Egen che ha fatto la differenza. Io voglio…"
+    },
+    {
+     "t": 5056,
+     "time": "1:24:16",
+     "chapter": "Kubernetes sul bare metal: DPU e Mistral",
+     "before": "…riguarda l'infrastruttura di Mistral, che sarebbe la cosiddetta ",
+     "match": "open AI",
+     "after": " europea. Mistral, se non sapeste, eh fanno modelli, eh sono adesso degli unicorni perché…"
+    }
+   ]
+  },
+  "106": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 930,
+     "time": "0:15:30",
+     "chapter": "La ISO 22989: terminologia e ruoli dell'IA",
+     "before": "…un AI producer. Ma quindi l'AI producer è chi fa i modelli tipo ",
+     "match": "Open AI",
+     "after": " o o chi come prov I provided organization entity that provides product use one or more…"
+    },
+    {
+     "t": 1572,
+     "time": "0:26:12",
+     "chapter": "Bias e allucinazioni: i casi Amazon e Deloitte",
+     "before": "…in euro, però sembrano tanti e sono tanti. E Deloit ha utilizzato ",
+     "match": "chat GBT",
+     "after": " per eh redigere questo documento che era hanno poi scoperto che era pieno di…"
+    },
+    {
+     "t": 3502,
+     "time": "0:58:22",
+     "chapter": "La parola a ChatGPT",
+     "before": "…ha a cuore la sicurezza può certificarsi. Sì, possiamo chiedere a ",
+     "match": "Chat GBT",
+     "after": " quali sono le società che sono certificate 42. Vediamo cosa ti dice Chat GPT. Così…"
+    },
+    {
+     "t": 3806,
+     "time": "1:03:26",
+     "chapter": "Chiosa: Trump, Tesla e la regolamentazione europea",
+     "before": "…stradali che ci sono in Italia, si parla di 12.000, mi ha detto ",
+     "match": "chat GBT",
+     "after": ". E pensa se ci fosse qualcosa come full self drive si sarebbe che è una cosa…"
+    }
+   ]
+  },
+  "107": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 2845,
+     "time": "0:47:25",
+     "chapter": "Use case: standard o fiammata?",
+     "before": "…tipo da CEO, no? Magari sono veramente gente che lo usa tipo e c'ha ",
+     "match": "GPT",
+     "after": " 2.0, no? Eh sì, come ti ho detto, diciamo, per questo trovo che ci sia questa questa…"
+    },
+    {
+     "t": 5019,
+     "time": "1:23:39",
+     "chapter": "Bug, manutenzione e vibe review",
+     "before": "…tutti che almeno su Cloud COD, poi qualcuno parla bene anche di Char ",
+     "match": "GPT",
+     "after": ", ma più che altro usano Cloud COD dicono che che ci vanno dipende anche molto contesto…"
+    },
+    {
+     "t": 5205,
+     "time": "1:26:45",
+     "chapter": "Bug, manutenzione e vibe review",
+     "before": "…Perché comunque se tu gli dai low hint, io faccio un esempio di C ",
+     "match": "GPT",
+     "after": " 10 veramente no? Cioè quando, cioè te gli chiedevi chi ha inventato il processore, qual…"
+    },
+    {
+     "t": 5433,
+     "time": "1:30:33",
+     "chapter": "Futuro del codice, Rust e LLM locali",
+     "before": "…Adesso non so se Ma quella è una cosa, guarda, è già prima di C ",
+     "match": "GPT",
+     "after": " le lingue da sole se le fanno perché è proprio una tendenza a farsela, è…"
+    }
+   ]
+  },
+  "110": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 602,
+     "time": "0:10:02",
+     "chapter": "Intro e Incontro DevOps Italia",
+     "before": "…io, le persone comunque sia anche chiamiamole fuori dall'IT usano ",
+     "match": "chat GPT",
+     "after": " e tutto il resto, ma al posto di una ricerca di Google, quindi lo stanno…"
+    },
+    {
+     "t": 3086,
+     "time": "0:51:26",
+     "chapter": "DevOps in Italia: dentro e fuori la bolla",
+     "before": "…non è un una metodologia. E il concetto di AI è il browser con con ",
+     "match": "chat GPT",
+     "after": ", magari nella versione free usato anche dai tecnici, quindi sì, poi ci sono le aziende…"
+    },
+    {
+     "t": 3778,
+     "time": "1:02:58",
+     "chapter": "Hyperscaler, Cloud Act e ML Ops",
+     "before": "…di di tenersele in casa e non tutti si fidano di Gemini o di un ",
+     "match": "GPT",
+     "after": " o di un cloud per dire diamogli impasto i nostri dati, tanto ci stanno assicurando che…"
+    }
+   ]
+  },
+  "112": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 5472,
+     "time": "1:31:12",
+     "chapter": "KawaiiGPT: il dark web su GitHub",
+     "before": "…c'è io l'ho intitolato così Dark Web vive su GitHub e si chiama KW ",
+     "match": "GPT",
+     "after": ". Ok? È una tecnica gratuita, tra l'altro, che manda in pensione 10 anni di credenze…"
+    },
+    {
+     "t": 5605,
+     "time": "1:33:25",
+     "chapter": "KawaiiGPT: il dark web su GitHub",
+     "before": "…perché il problema è che, come ho scritto, prendere Mos e Kaway ",
+     "match": "GPT",
+     "after": " eh sono due sono due gemelli messi insieme. Solo che mitos lo hanno così miticizzato che…"
+    },
+    {
+     "t": 5841,
+     "time": "1:37:21",
+     "chapter": "KawaiiGPT: il dark web su GitHub",
+     "before": "…una roba esagerata. M in tempi non sospetti avevo iniziato con Worm ",
+     "match": "GPT",
+     "after": " a luglio di 2 anni fa a dire che queste cose si potevano fare con Chat Worm GPT. Anche…"
+    }
+   ]
+  },
+  "114": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 1333,
+     "time": "0:22:13",
+     "chapter": "Esperti MoE: dalla RAM al disco",
+     "before": "…riscrisse il motore, mi sembra, per GPT2 completamente in C. Sì, Nan ",
+     "match": "GPT",
+     "after": ". Nanno GPT. Allora, Andrei, sì, Andrei Carpanti è un dio da quel punto di vista è il dio…"
+    },
+    {
+     "t": 1607,
+     "time": "0:26:47",
+     "chapter": "Hardware dedicato: SSD, NPU e colli di bottiglia",
+     "before": "…Questo sarebbe rivoluzionario perché tu puoi veramente avere un ",
+     "match": "chat GPT",
+     "after": " o comunque un modello stato dell'arte sul tuo desktop. Quindi la domanda che aspettiamo…"
+    },
+    {
+     "t": 2089,
+     "time": "0:34:49",
+     "chapter": "Altri modelli, fiducia nei pesi aperti e quantizzazioni",
+     "before": "…sentito parlare del di chiamiamolo del dell'attacco involontario di ",
+     "match": "GPT",
+     "after": " a Hugin Face. Quando Hugin Face ha provato a usare un modello di frontiera per per…"
+    },
+    {
+     "t": 4334,
+     "time": "1:12:14",
+     "chapter": "Supercalcolo, AI locale e uso asincrono",
+     "before": "…cioè parlo proprio delle persone con la quale non sta sanno cos'è ",
+     "match": "GPT",
+     "after": ", ma non sanno come utilizzarla. Ehm, la mia idea di colibrì era quella di eh di poter…"
+    }
+   ]
+  },
+  "116": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 241,
+     "time": "0:04:01",
+     "chapter": "Intro e presentazione di Luca Fregoso",
+     "before": "…podcast che facemmo 3 anni e mezzo fa, poco dopo l'uscita di CG ",
+     "match": "GPT",
+     "after": ", già iniziavamo a dire come cambiavano le professioni IT nel mondo delle AI, ma eravamo…"
+    },
+    {
+     "t": 4135,
+     "time": "1:08:55",
+     "chapter": "Filosofi, uomo del Rinascimento e dev commodity",
+     "before": "…Non ne ho né la voglia nell'interesse. L'ha detto Gemini, l'ha detto ",
+     "match": "chat GBT",
+     "after": ". Allora è vero. Quindi più è l'informazione, più l'accesso all'informazione è per tutti…"
+    },
+    {
+     "t": 5450,
+     "time": "1:30:50",
+     "chapter": "Quanto costa l'AI: prezzi, geopolitica e modelli open weight",
+     "before": "…Codex è evidente che non te lo possono regalare come stanno facendo. ",
+     "match": "Open AI",
+     "after": ", quello è un prezzo ridicolo. Quello di Codex è un prezzo ridicolo. Sì, il problema, sai…"
+    },
+    {
+     "t": 6256,
+     "time": "1:44:16",
+     "chapter": "Inferenza locale: hardware, architetture e consulenza",
+     "before": "…a domand non saprei che architettura mettere in piedi. Chiedi c'è ",
+     "match": "GPT",
+     "after": "? un po' di invidia essere non è che lavoriamo molti per aziende del genere, però diciamo…"
+    },
+    {
+     "t": 6534,
+     "time": "1:48:54",
+     "chapter": "Inferenza locale: hardware, architetture e consulenza",
+     "before": "…il problema che se io lo vedo con mia moglie che lei è abituata c'è ",
+     "match": "GPT",
+     "after": " e Cloud, poi lavora in una sua azienda dove che c'hanno insomma un'inferenza un po' più…"
+    },
+    {
+     "t": 6986,
+     "time": "1:56:26",
+     "chapter": "Ransomware a Berlino, RAM introvabile e mercato hardware",
+     "before": "…guardando un post di Jensen Young che diceva che si congratulava con ",
+     "match": "Open AI",
+     "after": " per AJI arrived GPT Astra 6 GPT6 Astra è trainato su 100.000 Nvidia Gresk Blackwell…"
+    }
+   ]
+  },
+  "117": {
+   "dedicated": false,
+   "mentions": 15,
+   "moments": [
+    {
+     "t": 1480,
+     "time": "0:24:40",
+     "chapter": "MCP Apps: interfacce per umani dentro gli agent",
+     "before": "…e eh se se vuoi mostrare, guarda Alessandro, anche se andando su ",
+     "match": "chat GPT",
+     "after": " plugins, ah praticamente eh tu puoi decidere che da un tool eh ritorna una UI che mostra…"
+    },
+    {
+     "t": 1631,
+     "time": "0:27:11",
+     "chapter": "MCP Apps: interfacce per umani dentro gli agent",
+     "before": "…caso io vorrei vedere una UI ritorna che è response di un tool su C ",
+     "match": "GPT",
+     "after": ". Ma io credo che forse per tutto quello che è, diciamo, reportistica e o di quello che…"
+    },
+    {
+     "t": 3245,
+     "time": "0:54:05",
+     "chapter": "MCP e utenti finali: standard de facto?",
+     "before": "…tra virgolette, no? Infatti, secondo me, per esempio, su ",
+     "match": "Chat GPT",
+     "after": " li chiamano plugins, su cloud li chiamano connectors, cioè l'utente finale non è esposto…"
+    },
+    {
+     "t": 3500,
+     "time": "0:58:20",
+     "chapter": "Marketplace, plugin e gatekeeping",
+     "before": "…sono loro il gateway, no? che è quello che sta succedendo anche su ",
+     "match": "Chat GPT",
+     "after": ", per esempio. Quindi tu a meno che l'utente decida di controllare lui, no? Però…"
+    },
+    {
+     "t": 3880,
+     "time": "1:04:40",
+     "chapter": "Marketplace, plugin e gatekeeping",
+     "before": "…a zero, perché ormai c'è pochissima differenza tra usare un CHG ",
+     "match": "GPT",
+     "after": ", un Cloud o un altro agent perché i modelli stanno per il 90% delle task stanno…"
+    }
+   ]
+  },
+  "118": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1136,
+     "time": "0:18:56",
+     "chapter": "AI e automazione tra offensiva e difesa",
+     "before": "…addirittura integrato una un assistant in cui tu con un'interfaccia ",
+     "match": "chat GPT",
+     "after": " style gli puoi dire quello che tu vorresti fare che magari avresti fatto a mano in 3 4 5…"
+    },
+    {
+     "t": 2094,
+     "time": "0:34:54",
+     "chapter": "Tecniche nuove, deepfake e futuro delle difese",
+     "before": "…i bonzai. Ma io non lo so, però dico sempre buongiorno e buonasera ",
+     "match": "chat GPT",
+     "after": ", come stai? E mi raccomando, che se si buttano via un sacco di token, sono sempre molto…"
+    },
+    {
+     "t": 2690,
+     "time": "0:44:50",
+     "chapter": "Prompt injection",
+     "before": "…le istruzioni con il il contenuto, quindi l'oggetto. Il caso dei ",
+     "match": "Chat GPT",
+     "after": " è esattamente invece il funzionamento di quell'affare, quindi sarà sempre più difficile,…"
+    },
+    {
+     "t": 3078,
+     "time": "0:51:18",
+     "chapter": "Skill di sicurezza per i coding agent",
+     "before": "…feci o due anni fa, non mi ricordo, quando sono diventati di moda i ",
+     "match": "chat GPT",
+     "after": ", feci in realtà una stupidata in JavaScript che usava era tipo Elizza, quindi il…"
+    }
+   ]
+  },
+  "119": {
+   "dedicated": false,
+   "mentions": 18,
+   "moments": [
+    {
+     "t": 3016,
+     "time": "0:50:16",
+     "chapter": "Reverse engineering vero, EULA e clean room",
+     "before": "…come funziona. Infatti quando io devo usare Photoshop c'ho sempre ",
+     "match": "chat GPT",
+     "after": " accanto che gli chiedo come faccio a fare questo, come faccio a fare questo e di solito…"
+    },
+    {
+     "t": 4075,
+     "time": "1:07:55",
+     "chapter": "Costi dell'AI, token e bolla dei data center",
+     "before": "…ho i numeri, ma sono convinto che se uno vedesse cosa uno chiede a ",
+     "match": "Chat GPT",
+     "after": ", il 99,99 delle richieste che vengono fatte potrebbero essere tranquillamente gestite da…"
+    },
+    {
+     "t": 4169,
+     "time": "1:09:29",
+     "chapter": "Costi dell'AI, token e bolla dei data center",
+     "before": "…microscopico, io mi sono messo a provarlo, era come usare il primo J ",
+     "match": "GPT",
+     "after": " ed è un modello microscopico fatto in casa con pochissime risorse, quindi non è non è…"
+    },
+    {
+     "t": 4698,
+     "time": "1:18:18",
+     "chapter": "Costi dell'AI, token e bolla dei data center",
+     "before": "…base di tutto questo ci sono i gli cioè i finali che sarebbero tipo ",
+     "match": "Open Ai",
+     "after": " Antropic sono in perdita. Cioè, quindi cioè eh tutto sto giro poi te come li rendi sti…"
+    },
+    {
+     "t": 4935,
+     "time": "1:22:15",
+     "chapter": "Agenti, AI locale, modelli cinesi e hardware",
+     "before": "…ho fatto la cosa più ovvia di questo mondo. Invece di utilizzare c ",
+     "match": "GPT",
+     "after": ", ho preso la mia Spark, gli ho messo il modello GPT 120 billions che faceva comunque un…"
+    },
+    {
+     "t": 5474,
+     "time": "1:31:14",
+     "chapter": "Agenti, AI locale, modelli cinesi e hardware",
+     "before": "…di chi usa Adobe, Autodesk, eccetera, useranno sempre comunque ",
+     "match": "GPT",
+     "after": ", useranno sempre i clienti, quelli che come usano Oracle, no, fino a SAP. fino alla…"
+    },
+    {
+     "t": 5731,
+     "time": "1:35:31",
+     "chapter": "Agenti, AI locale, modelli cinesi e hardware",
+     "before": "…è quello, cioè e lì lì dentro ci gira un secondo me un 120 billion ",
+     "match": "GPT",
+     "after": ", quindi quindi gli gli fa riesce a utilizzare modelli anche anche discreti. Tra l'altro…"
+    },
+    {
+     "t": 5889,
+     "time": "1:38:09",
+     "chapter": "Agenti, AI locale, modelli cinesi e hardware",
+     "before": "…Google eccetera, no? I i soldi infatti chi li faceva? neanche c'è ",
+     "match": "GPT",
+     "after": " le faceva cloud perché la gente e lo sappiamo noi e si usava Cloud Code o si usava…"
+    }
+   ]
+  },
+  "120": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 1484,
+     "time": "0:24:44",
+     "chapter": "Node2Shell: l'altra vulnerabilità critica",
+     "before": "…come Ma sì, ma perché no? Chi lo usa? Dai, lo usa. Eh, sì, certo. C ",
+     "match": "GPT",
+     "after": " lo usa. Esatto. Allora, parliamo un attimo di questa not to shell, visto che forse di…"
+    },
+    {
+     "t": 2927,
+     "time": "0:48:47",
+     "chapter": "Modelli cinesi, modelli senza censure e accesso all'IA",
+     "before": "…di di una parte e dell'altra intenderci e senza dimenticarci coso eh ",
+     "match": "Open AI",
+     "after": " con i suoi modelli Terra, Sol, Luna e SARCPR perché anche loro la la vulnerabilità PHP…"
+    },
+    {
+     "t": 3080,
+     "time": "0:51:20",
+     "chapter": "Modelli cinesi, modelli senza censure e accesso all'IA",
+     "before": "…motivo che ci sono tanti interessi all'interno di Ontropic e ehm ",
+     "match": "Open AI",
+     "after": " da un punto di vista di finanziamenti di grandi aziende che sono anche lobby…"
+    },
+    {
+     "t": 5529,
+     "time": "1:32:09",
+     "chapter": "Scrivere codice con l'IA e l'AGI già raggiunta",
+     "before": "…sostanzialmente e così è passata, sta cioè nel senso quando hai un ",
+     "match": "GPT",
+     "after": " e tot che ti fa ti risolve decine di problemi di matematica, poi magari alcuni in modo…"
+    },
+    {
+     "t": 6174,
+     "time": "1:42:54",
+     "chapter": "Lavorare con l'IA: siti, programmi, token e sub-agent",
+     "before": "…ci sta perdendo, eh, se vogliamo dirla tutta, eh, perché eh dai, ",
+     "match": "Open Ai",
+     "after": " o Antropic stessa non stanno guadagnando, non sono inutile. Adesso non so i loro bilanci…"
+    },
+    {
+     "t": 6403,
+     "time": "1:46:43",
+     "chapter": "Lavorare con l'IA: siti, programmi, token e sub-agent",
+     "before": "…cambiare cambierei in con la Max, non sicuramente non andrei su CG ",
+     "match": "GPT",
+     "after": " o altro che uso per le immagini perché è fantastica per le immagini open appena con CPT…"
+    }
+   ]
+  },
+  "125": {
+   "dedicated": true,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 133,
+     "time": "0:02:13",
+     "chapter": "Sigla: Accetta tutto",
+     "before": "…la lettera perfetta, il loro bot ringrazia. Avanti il prossimo. ",
+     "match": "ChatGPT",
+     "after": ", in 4 anni siamo diventati più produttivi? Ho preparato una presentazione di 40 slide.…"
+    },
+    {
+     "t": 1510,
+     "time": "0:25:10",
+     "chapter": "Controllo, paragone col nucleare e permessi agli agenti",
+     "before": "…da alcuni protagonisti della nostra geopolitica. Quindi a me ",
+     "match": "ChatGPT",
+     "after": " non mi spaventa, poi se parla come il bot che è appena intervenuto, meno ancora da qui…"
+    },
+    {
+     "t": 2030,
+     "time": "0:33:50",
+     "chapter": "Manipolazione, dipendenza e bolle",
+     "before": "…mi permetto di dissentire, nel senso che parlando proprio di di ",
+     "match": "ChatGPT",
+     "after": " che oggi è il festeggiato principale, io trovo che allora, se l'intelligenza artificiale…"
+    },
+    {
+     "t": 2473,
+     "time": "0:41:13",
+     "chapter": "Manipolazione, dipendenza e bolle",
+     "before": "…fa, che ne so, la parrucchiera e parla 40 minuti al giorno con ",
+     "match": "ChatGPT",
+     "after": " e gli chiede se secondo lei deve mollare il suo ragazzo e poi lo fa. Cioè, questa cosa,…"
+    },
+    {
+     "t": 5290,
+     "time": "1:28:10",
+     "chapter": "Governance, modelli aperti, Stati e big company",
+     "before": "…d'accordo. Scusate, intanto ho cambiato un attimo l'audio. Intanto ",
+     "match": "ChatGPT",
+     "after": " l'ho spento da tempo perché continuava a dire sì, mh, yeah e quindi m'ha stufato. Eh…"
+    },
+    {
+     "t": 6814,
+     "time": "1:53:34",
+     "chapter": "Previsioni a 4 anni: ruoli, costi e AI personali",
+     "before": "…vecchie di della BGE che è nata poche settimane dopo l'inizio di ",
+     "match": "ChatGPT",
+     "after": " vabbè, è interessante vedere le le previsioni che facevamo cosa succederà, perché poi di…"
+    },
+    {
+     "t": 7966,
+     "time": "2:12:46",
+     "chapter": "Saluti",
+     "before": "…ti del modello linguistico Ma io sono fan di Claude e sono hater di ",
+     "match": "ChatGPT",
+     "after": ", quindi Eh, vabbè. Eh, prossima volta lo facciamo entrare Claude e vediamo se Però…"
+    }
+   ]
+  },
+  "126": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3215,
+     "time": "0:53:35",
+     "chapter": "Curve ellittiche, crittografia e corsa agli armamenti",
+     "before": "…di intelligenza artificiale di frontiera e che sono antropiche ",
+     "match": "open AI",
+     "after": " perché poi ogni tanto è vero che risorge Google eccetera, però parliamoci chiaro, in…"
+    },
+    {
+     "t": 3757,
+     "time": "1:02:37",
+     "chapter": "Pappagalli stocastici e come funziona un LLM",
+     "before": "…fuori non è che ti viene mandato in output cioè quando tu vai su ",
+     "match": "chat GPT",
+     "after": " fai una domanda e quello ti dà la risposta non è che la risposta è esattamente l'output…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Cosimo Streppone",
+   "count": 11
+  },
+  {
+   "name": "Marco Foco",
+   "count": 8
+  },
+  {
+   "name": "Maurizio Siracusa",
+   "count": 6
+  },
+  {
+   "name": "Marco Guardigli",
+   "count": 5
+  },
+  {
+   "name": "Andrea Saltarello",
+   "count": 4
+  },
+  {
+   "name": "Carlo Sacchi",
+   "count": 4
+  },
+  {
+   "name": "Francesco Fullone",
+   "count": 4
+  },
+  {
+   "name": "Gabriele Gobbo",
+   "count": 4
+  }
+ ],
+ "related": [
+  {
+   "slug": "llm",
+   "name": "Modelli linguistici (LLM)"
+  },
+  {
+   "slug": "gpu",
+   "name": "GPU e NVIDIA"
+  },
+  {
+   "slug": "vibe-coding",
+   "name": "Vibe coding e IA per il codice"
+  },
+  {
+   "slug": "machine-learning",
+   "name": "Machine learning e reti neurali"
+  },
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  },
+  {
+   "slug": "agenti-ai",
+   "name": "Agenti IA"
+  }
+ ]
+}

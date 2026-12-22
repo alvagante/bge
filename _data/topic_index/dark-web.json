@@ -1,0 +1,266 @@
+{
+ "name": "Dark web",
+ "area": "Sicurezza",
+ "dedicated": 2,
+ "others": 3,
+ "episodes": {
+  "40": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1422,
+     "time": "0:23:42",
+     "chapter": "Le competenze di base per iniziare",
+     "before": "…la cavi Ecco questa poi c'è anche l'alone la lur del Ah il deep il ",
+     "match": "Dark web",
+     "after": " Ah su giù dove Adesso veramente potrei iniziare una sequenza infinita di di discorsi che…"
+    },
+    {
+     "t": 2789,
+     "time": "0:46:29",
+     "chapter": "Intelligenza artificiale, WormGPT e rischi",
+     "before": "…Comunque poi adesso avevamo Google più una serie di ricerche per il ",
+     "match": "deep web",
+     "after": " Pio senza andare nel Dark stamente nel Deep comunque ci arrivavamo eccetera adesso…"
+    },
+    {
+     "t": 3896,
+     "time": "1:04:56",
+     "chapter": "Cosa studiare: basi e certificazioni",
+     "before": "…pross grazie Mil Michela Io vorrei coinvolgerti una puntata sul ",
+     "match": "Dark web",
+     "after": " se vorrai e potrebbe essere interessante volentieri Grazie mille ancora buona…"
+    }
+   ]
+  },
+  "69": {
+   "dedicated": true,
+   "mentions": 33,
+   "moments": [
+    {
+     "t": 104,
+     "time": "0:01:44",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…arrivati alla puntata 69 della Brigata dei gek estinti parliamo di ",
+     "match": "darkweb",
+     "after": " lo facciamo con Veri esperti del campo come Micaela odoli Paolo Duina che invito tosto a…"
+    },
+    {
+     "t": 568,
+     "time": "0:09:28",
+     "chapter": "Bitcoin, Silk Road e l'esperienza di Paolo Duina",
+     "before": "…lui però al meno protegge un attimino di più Ricordiamoci che nel ",
+     "match": "Dark web",
+     "after": " non si paga né in euro né tanto meno in dollari si paga in Bitcoin sistema per non…"
+    },
+    {
+     "t": 665,
+     "time": "0:11:05",
+     "chapter": "Bitcoin, Silk Road e l'esperienza di Paolo Duina",
+     "before": "…ha tentato di fare un altro colpo grosso viene chiamato il re del ",
+     "match": "Dark web",
+     "after": " si chiama Alp byy è uno che ha fatto 10 volte di più il fatturato di Silk Road adesso…"
+    },
+    {
+     "t": 831,
+     "time": "0:13:51",
+     "chapter": "Bitcoin, Silk Road e l'esperienza di Paolo Duina",
+     "before": "…che sono riuscito a a non farmi Coinvolgere più di tanto navigo nel ",
+     "match": "Dark web",
+     "after": " così poco molto poco contor per per curiosità Non certo per fini illegali Vabbè uno…"
+    },
+    {
+     "t": 1278,
+     "time": "0:21:18",
+     "chapter": "Cosa c'è nel Dark Web: dati cancellati e leak",
+     "before": "…soprattutto poi se viene appoggiato in posizioni tali dove anche il ",
+     "match": "Dark web",
+     "after": " dà delle problematiche non indifferenti ehm allora un po' di domandine correlate fin…"
+    },
+    {
+     "t": 1844,
+     "time": "0:30:44",
+     "chapter": "Ransomware: come funziona e se pagare",
+     "before": "…vittima di un ransomware ad esempio per pagare devi andare nel ",
+     "match": "Dark web",
+     "after": " Allora in automatico quando tu vieni colpito dal ransomware tu hai quello che viene…"
+    },
+    {
+     "t": 2049,
+     "time": "0:34:09",
+     "chapter": "Ransomware: come funziona e se pagare",
+     "before": "…sistemato il danno Allora po domand adesso arriviamo un attimo dal ",
+     "match": "Dark web",
+     "after": " però il discorso ranser comunque in qualche modo è collegato intanto ben trovato e ben…"
+    },
+    {
+     "t": 2665,
+     "time": "0:44:25",
+     "chapter": "Non solo ransomware: manuali e attivismo",
+     "before": "…già abbondantemente chiarito dall'inizio Insomma varie cose che ",
+     "match": "Dark web",
+     "after": " non è soltanto cose misto crimine e e pedofilia e hacking e carte di credito però va…"
+    }
+   ]
+  },
+  "74": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 201,
+     "time": "0:03:21",
+     "chapter": "Cosa si trova di noi online",
+     "before": "…Domenico Martini e Max Guadagnoli online nel nel web e magari nel ",
+     "match": "Dark web",
+     "after": " se avete avuto modo di di cercare ma di me Trova sicuramente i link alle pubblicazioni…"
+    },
+    {
+     "t": 587,
+     "time": "0:09:47",
+     "chapter": "Il caso Equalize e i dossier OSINT",
+     "before": "…di una persona di un argomento di un'azienda sia sul sul web che sul ",
+     "match": "Deep Web",
+     "after": " che sul Dark web Eh devo spiegare la differenza fra Deep va bene e e quindi è un…"
+    }
+   ]
+  },
+  "83": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 6425,
+     "time": "1:47:05",
+     "chapter": "Password manager e Have I Been Pwned",
+     "before": "…ad adesso, così come sono stati vantati dai vari gruppi nel ",
+     "match": "dark web",
+     "after": ", dove si possono monitorare le loro blog page. Lo conosci Maurizio? e aspetta sto…"
+    },
+    {
+     "t": 6732,
+     "time": "1:52:12",
+     "chapter": "Mail temporanee, RansomFeed e Thor",
+     "before": "…tanto adesso le fibre vanno a missile e i dati si rivendono nel ",
+     "match": "dark web",
+     "after": " su chi deve addestrare delle AI che ormai hanno addestrato tutto con quello che c'era…"
+    },
+    {
+     "t": 6846,
+     "time": "1:54:06",
+     "chapter": "Mail temporanee, RansomFeed e Thor",
+     "before": "…no, no, no. Tor è The Onion Router, il software di navigazione sul ",
+     "match": "dark web",
+     "after": ". Io parlo di THOR, della Nextron, che è un software che se uno vuole lo può pagare, ma…"
+    }
+   ]
+  },
+  "112": {
+   "dedicated": true,
+   "mentions": 14,
+   "moments": [
+    {
+     "t": 158,
+     "time": "0:02:38",
+     "chapter": "Sigla e accoglienza di Michaela",
+     "before": "…Umano in macchina non più confine, la sutura tessuto cicatriale. ",
+     "match": "Dark Web",
+     "after": " non è dove andiamo, è quello che siamo diventati. Ah. E quindi puntata 112, la Brigata…"
+    },
+    {
+     "t": 365,
+     "time": "0:06:05",
+     "chapter": "Dark AI e le quattro famiglie",
+     "before": "…complesse, ma soprattutto molto molto ehm snelle. Adesso il ",
+     "match": "dark web",
+     "after": " non è più il, diciamo, il parco dell'orrore digitale, ma è un centro di servizi del…"
+    },
+    {
+     "t": 824,
+     "time": "0:13:44",
+     "chapter": "Signorine finte, deepfake e cyber models",
+     "before": "…immagino che questi modelli che sono in vendita ASA Service, eh nel ",
+     "match": "dark web",
+     "after": ", eh insomma se sono in vendita e qualcuno li compra, vuol dire che fanno bene il loro…"
+    },
+    {
+     "t": 1091,
+     "time": "0:18:11",
+     "chapter": "Siamo tutti attaccabili? Telefonate mute",
+     "before": "…se stavamo parlando se sono attaccabili anche chi non entra nel ",
+     "match": "dark web",
+     "after": ". Beh, credo che il punto è siamo tutti attaccabili in quanto persone, quindi poi nel…"
+    },
+    {
+     "t": 4885,
+     "time": "1:21:25",
+     "chapter": "AI acceleratore, lavoro e regole",
+     "before": "…park dell'orrore, ricordiamoci che un'intelligenza artificiale nel ",
+     "match": "dark web",
+     "after": " con solo otto foto di benedetti bambini che continuate a mettere online porca di quella…"
+    },
+    {
+     "t": 5214,
+     "time": "1:26:54",
+     "chapter": "AI acceleratore, lavoro e regole",
+     "before": "…l'anthropic di turno con i suoi modelli che comunque i suoi dire il ",
+     "match": "dark web",
+     "after": " insegna, cioè voglio dire perdonate il dark eh là sotto comunque di modelli senza…"
+    },
+    {
+     "t": 5469,
+     "time": "1:31:09",
+     "chapter": "KawaiiGPT: il dark web su GitHub",
+     "before": "…così in modo vago e rimane allora eh c'è io l'ho intitolato così ",
+     "match": "Dark Web",
+     "after": " vive su GitHub e si chiama KW GPT. Ok? È una tecnica gratuita, tra l'altro, che manda in…"
+    },
+    {
+     "t": 5655,
+     "time": "1:34:15",
+     "chapter": "KawaiiGPT: il dark web su GitHub",
+     "before": "…cosa del genere? Che senso ha? sono repositori che vai a vedere e il ",
+     "match": "dark web",
+     "after": " viene assorbito su questo genere di sistemi vari e produce una capacità criminale che…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Domenico Martini",
+   "count": 3
+  },
+  {
+   "name": "Michaela Odderoli",
+   "count": 3
+  }
+ ],
+ "related": [
+  {
+   "slug": "ransomware",
+   "name": "Ransomware"
+  },
+  {
+   "slug": "privacy",
+   "name": "Privacy e GDPR"
+  },
+  {
+   "slug": "password",
+   "name": "Password e autenticazione"
+  },
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  },
+  {
+   "slug": "cybersecurity",
+   "name": "Cybersecurity"
+  },
+  {
+   "slug": "database",
+   "name": "Database"
+  }
+ ]
+}

@@ -1,0 +1,1622 @@
+{
+ "name": "Kubernetes",
+ "area": "Cloud e infrastrutture",
+ "dedicated": 4,
+ "others": 27,
+ "episodes": {
+  "3": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 5111,
+     "time": "1:25:11",
+     "chapter": "Le infrastrutture dietro l'IA",
+     "before": "…delle mie mie applicazioni che ehm ho scritto diciamo per lavoro su ",
+     "match": "Kubernetes",
+     "after": " avere un pod con supporto GPU in Kubernetes non è una cosa triviale, diciamo, è è un…"
+    },
+    {
+     "t": 5211,
+     "time": "1:26:51",
+     "chapter": "Le infrastrutture dietro l'IA",
+     "before": "…alla fine eh, ho fatto il deploy di queste cose in un container di ",
+     "match": "Kubernetes",
+     "after": " senza usare la GPU. Quindi fa, diciamo, il training l'ho fatto sul su GPU, però poi…"
+    },
+    {
+     "t": 5439,
+     "time": "1:30:39",
+     "chapter": "Le infrastrutture dietro l'IA",
+     "before": "…una o due macchine con la GPU. Tutto questo è gestito su su cluster ",
+     "match": "Kubernetes",
+     "after": " e e dietro abbiamo cose abbastanza classiche, Elastic {barra} Open Search per per le…"
+    },
+    {
+     "t": 5744,
+     "time": "1:35:44",
+     "chapter": "Le infrastrutture dietro l'IA",
+     "before": "…e ritiri su. E tutto il resto container anche anche quello. Comunque ",
+     "match": "Kubernetes",
+     "after": " dappertutto? Eh Kubernetes. Kubernetes Open Mosix è Emiliano, non ancora, diciamo, visto…"
+    }
+   ]
+  },
+  "4": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 2750,
+     "time": "0:45:50",
+     "chapter": "Puppet, Chef, Terraform e il configuration management",
+     "before": "…però insomma dipende Cioè se la semplicità è cubernetasa e ",
+     "match": "kubernet",
+     "after": " si porta dietro il suo strato di complessità no che è vero che fa tante cose e anche…"
+    },
+    {
+     "t": 3024,
+     "time": "0:50:24",
+     "chapter": "Kubernetes: complessità, troubleshooting e osservabilità",
+     "before": "…piccola azienda sconsiglierei assolutamente di andare di andare su ",
+     "match": "cubernet",
+     "after": " a meno che tu non te ne prenda uno totalmente gestito tipo fare Gate se sei grande e hai…"
+    },
+    {
+     "t": 3558,
+     "time": "0:59:18",
+     "chapter": "Domanda dalla chat: Kubernetes, API e upgrade obbligati",
+     "before": "…la community di Nomad che potrebbe fare cose anche compatibili con ",
+     "match": "cuberneties",
+     "after": " o comunque avere dei punti di averla app critica da sempre certi atteggiamenti certe…"
+    },
+    {
+     "t": 3769,
+     "time": "1:02:49",
+     "chapter": "Domanda dalla chat: Kubernetes, API e upgrade obbligati",
+     "before": "…il tuo applicativo se un applicativo Diciamo che non interagisce con ",
+     "match": "cubernetis",
+     "after": " sta serego se è un terrore applicativo che interagisce con i piedi cuberneti si…"
+    }
+   ]
+  },
+  "7": {
+   "dedicated": false,
+   "mentions": 22,
+   "moments": [
+    {
+     "t": 1492,
+     "time": "0:24:52",
+     "chapter": "Le competenze oggi richieste lato operations",
+     "before": "…di quello che viene ti dice Io sono sono certificato con ",
+     "match": "cubernet",
+     "after": " se faccio coubernet però faccio solo quello sì ma un explain extended devi sapere cos'è…"
+    },
+    {
+     "t": 1907,
+     "time": "0:31:47",
+     "chapter": "Selezione e ricerca di personale IT",
+     "before": "…niente di Linux ci Group e New spaces quelli di Linux sono quelli di ",
+     "match": "coubernets",
+     "after": " Exedra che sono la base della contenerizzazione però dieci anni fa era più semplice No…"
+    },
+    {
+     "t": 2763,
+     "time": "0:46:03",
+     "chapter": "SRE: niente di nuovo sotto il sole?",
+     "before": "…milioni di utenti con parco macchine diciamo sia Permette al ",
+     "match": "cubernets",
+     "after": " chi più ne ha più ne metta E The Blues Google è una cosa da pazzi in quattro persone e…"
+    },
+    {
+     "t": 2940,
+     "time": "0:49:00",
+     "chapter": "SRE: niente di nuovo sotto il sole?",
+     "before": "…perform ma dopo bisogna mantenerle quelle soluzioni va bene facciamo ",
+     "match": "cubernets",
+     "after": " ma se cubernet simpalla oggi abbiamo avuto per esempio un caso dove il load banner di…"
+    },
+    {
+     "t": 4171,
+     "time": "1:09:31",
+     "chapter": "Hai bisogno di Kubernetes senza i numeri di Google?",
+     "before": "…con sistemi più tradizionali c'è un momento in cui ha senso dire ",
+     "match": "cubernetes",
+     "after": " ha senso e per questo tipo di infrastruttura prima Probabilmente no perché comunque…"
+    },
+    {
+     "t": 4596,
+     "time": "1:16:36",
+     "chapter": "Hai bisogno di Kubernetes senza i numeri di Google?",
+     "before": "…ampliamo Lo spettro negli ultimi anni abbiamo tolto Sì cose di ",
+     "match": "cubernet",
+     "after": " essendo Non può essere non nell'impresa dovresti Dove sto adesso ma ci sono cose che un…"
+    },
+    {
+     "t": 4997,
+     "time": "1:23:17",
+     "chapter": "Cloud provider, servizi gestiti e vendor lock-in",
+     "before": "…meno che non ti monti tutto tutto tutto tutto tutto tutto dentro il ",
+     "match": "cubernets",
+     "after": " e poi come dormi tu perché alla fine se sei in Google tutta la parte di gestione dei…"
+    },
+    {
+     "t": 6508,
+     "time": "1:48:28",
+     "chapter": "Infrastrutture e sistemi fra 10 anni",
+     "before": "…in alta disponibilità adesso se non hai almeno 20 Cluster di ",
+     "match": "coubernet",
+     "after": " con 500 nodi non sei nessuno se partito citando il levs quindi il percorso è stato…"
+    }
+   ]
+  },
+  "8": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 5895,
+     "time": "1:38:15",
+     "chapter": "Il futuro delle architetture",
+     "before": "…dettato, secondo me, dal fatto che a tutti piace essere l'esperto di ",
+     "match": "Kubernetes",
+     "after": ", no? Eh, ah, Kubernetes, ah, sì, adesso tutti cercano gente che sa Kubernetes, quindi io…"
+    }
+   ]
+  },
+  "9": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 169,
+     "time": "0:02:49",
+     "chapter": "Intro e presentazioni",
+     "before": "…vesti Community metà Community Insomma tutto quello che è il mondo ",
+     "match": "cubernetis",
+     "after": " se partecipate un evento copernentesi in Italia in qualche maniera probabilmente c'è il…"
+    },
+    {
+     "t": 1591,
+     "time": "0:26:31",
+     "chapter": "Strumenti, tendenze e idee emerse nell'evento",
+     "before": "…e no molto interessante anche questo fatto delle evoluzioni di ",
+     "match": "cubernetsk",
+     "after": " che sta diventando appunto qualcosa di più dell'occhio di estrazione di container e…"
+    },
+    {
+     "t": 2524,
+     "time": "0:42:04",
+     "chapter": "Il mondo legacy e le sue opportunità",
+     "before": "…come ce li aspettiamo oggi e non puoi pretende di farci girare su ",
+     "match": "cubernetis",
+     "after": " Non lo so non credo però sta di fatto che comunque è una tecnologia che in questo…"
+    },
+    {
+     "t": 2637,
+     "time": "0:43:57",
+     "chapter": "Il mondo legacy e le sue opportunità",
+     "before": "…mi stupirà Fra dieci anni fra 10 anni e ancora i mainframe di vedere ",
+     "match": "cubernetsk",
+     "after": " virtuali fisiche container funzioni tutto quanto ci sarà tutto ancora di tutto magari…"
+    },
+    {
+     "t": 3130,
+     "time": "0:52:10",
+     "chapter": "Ritorno on premises, grandi provider e pratiche",
+     "before": "…anche abbiamo anche noi internamente cioè noi di mestiere facciamo ",
+     "match": "coubernet",
+     "after": " facciamo solo quello però l'ultima conversazione è stata oggi di pigliamo portiamo…"
+    },
+    {
+     "t": 5491,
+     "time": "1:31:31",
+     "chapter": "I prossimi eventi in calendario",
+     "before": "…Allora abbiamo sicuramente il 16 di giugno che di Italy quindi ",
+     "match": "cubernetis",
+     "after": " Community Days Italia evento della serie CF che stiamo organizzando insieme a Top di…"
+    },
+    {
+     "t": 5698,
+     "time": "1:34:58",
+     "chapter": "I prossimi eventi in calendario",
+     "before": "…l'undici faremo dei workshop in ambito Security for container Quindi ",
+     "match": "cubernets",
+     "after": " o docker quello che deve essere il 12 facciamo il content Day e il 13 facciamo il…"
+    },
+    {
+     "t": 5987,
+     "time": "1:39:47",
+     "chapter": "I prossimi eventi in calendario",
+     "before": "…gente ovviamente sulle tematiche sempre quelle infrastrutture Cloud ",
+     "match": "cubernetis",
+     "after": " modelli operativi anche hacking se qualcuno piace il mondo del Come si dice…"
+    }
+   ]
+  },
+  "13": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 138,
+     "time": "0:02:18",
+     "chapter": "Intro e presentazioni",
+     "before": "…mesos Marathon i primi orchestrator e adesso sono fisso su ",
+     "match": "coubernets",
+     "after": " da praticamente cinque anni direi prima con openshift lavorando in redhat adesso con…"
+    },
+    {
+     "t": 1671,
+     "time": "0:27:51",
+     "chapter": "Architetture più snelle e database più piccoli",
+     "before": "…ma pronti per determinati per determinati architetture i primis ",
+     "match": "cubernetsk",
+     "after": " Quindi tutta parte Calmati se non addirittura spostarsi su database non relazionali…"
+    },
+    {
+     "t": 2833,
+     "time": "0:47:13",
+     "chapter": "Database su macchine virtuali, container e operator",
+     "before": "…domanda perché adesso arriva il punto cobernets se tu immagini un ",
+     "match": "cubernets",
+     "after": " come gira nel 99% dei casi Oggi giorno ovvero su virtuale quindi tu hai le tue belle e…"
+    },
+    {
+     "t": 3690,
+     "time": "1:01:30",
+     "chapter": "Backup, e quando Kubernetes non è la risposta",
+     "before": "…del Cloud proprio L'uomo che si avvalga di prodotti diciamo tipo ",
+     "match": "cubernet",
+     "after": " o no sono due shift qualcosa del genere voglio dire insomma che ti permetta di fare il…"
+    },
+    {
+     "t": 3874,
+     "time": "1:04:34",
+     "chapter": "Backup, e quando Kubernetes non è la risposta",
+     "before": "…un po' di distinzione tra utilizzare il cloud utilizzare soluzioni ",
+     "match": "cubernetsk",
+     "after": " Perché per quanto il paradigma sia sempre clonative che porta ad utilizzare il software…"
+    },
+    {
+     "t": 4011,
+     "time": "1:06:51",
+     "chapter": "Backup, e quando Kubernetes non è la risposta",
+     "before": "…informazione in effetti ho ancora fatto E sta facendo cose per ",
+     "match": "cubernets",
+     "after": " oppure no Tra l'altro io penso lo stesso veramente no Comunque vedo se se fate un po'…"
+    },
+    {
+     "t": 4286,
+     "time": "1:11:26",
+     "chapter": "Backup, e quando Kubernetes non è la risposta",
+     "before": "…un problema assolutamente anche perché comunque è in soluzioni sia ",
+     "match": "cubernets",
+     "after": " che poi anche lì è sotto ricorrente si possono scindere in diversi contesti diversi…"
+    }
+   ]
+  },
+  "14": {
+   "dedicated": true,
+   "mentions": 38,
+   "moments": [
+    {
+     "t": 952,
+     "time": "0:15:52",
+     "chapter": "Platform engineering, DevOps e Open Source",
+     "before": "…solo solo ovviamente i manager Service come Azur Amazon vendono ",
+     "match": "cubernets",
+     "after": " ma l'indotto è un'azienda è un prodotto è un fatturato di non so non so milioni di…"
+    },
+    {
+     "t": 1125,
+     "time": "0:18:45",
+     "chapter": "Platform engineering, DevOps e Open Source",
+     "before": "…Open e Assolutamente senza i guai dal punto di vista anche di ",
+     "match": "cubernetsk",
+     "after": " cioè Pensateci un attimo cubernatese è contribuito tantissime persone con scelte magari…"
+    },
+    {
+     "t": 1661,
+     "time": "0:27:41",
+     "chapter": "Breve storia di Kubernetes e l'Orchestrators war",
+     "before": "…operator tutti e poi far girare poi puoi creare risorse quote con ",
+     "match": "cubernet",
+     "after": " Cioè se non fa la se non ti ordina la pizza o fa il caffè secondo la complessità Tra…"
+    },
+    {
+     "t": 2025,
+     "time": "0:33:45",
+     "chapter": "Breve storia di Kubernetes e l'Orchestrators war",
+     "before": "…K 0 e k0s di minanti scappa 3 S di Rangers cosa abbiamo anche micro ",
+     "match": "k8s",
+     "after": " microcates di Ubuntu canonical Quindi in realtà principalmente non bisogna farsi…"
+    },
+    {
+     "t": 2367,
+     "time": "0:39:27",
+     "chapter": "Performance di Kubernetes vs bare metal",
+     "before": "…persone e ho fatto anche un pochino di provocazioni tu usi ",
+     "match": "kubernets",
+     "after": " per avere i servizi con uno SLA con tantissimi nove non vuoi le performance perché tanto…"
+    },
+    {
+     "t": 2568,
+     "time": "0:42:48",
+     "chapter": "Performance di Kubernetes vs bare metal",
+     "before": "…tutte queste cose poi non ti servono perché è tutto il tuo substrato ",
+     "match": "kubernets",
+     "after": " non è il mio sogno sarebbe di aver recuperato sul ferro Brutale e utilizzando andare in…"
+    },
+    {
+     "t": 2912,
+     "time": "0:48:32",
+     "chapter": "Estendibilità: il vantaggio di Kubernetes",
+     "before": "…di classe dei piai come ha detto Alessandro il vantaggio di ",
+     "match": "cubernets",
+     "after": " è che oltre ad offrire tutto quanto un SDK un framework per gli sviluppatori il le…"
+    },
+    {
+     "t": 4017,
+     "time": "1:06:57",
+     "chapter": "Architetture cloud native distribuite: pro e contro",
+     "before": "…copernetsk come una commodity e che quindi loro non hanno bisogno di ",
+     "match": "cubernets",
+     "after": " a livello infrastrutturale o almeno lo utilizzano come servizio Vado Sui tablet e tutto…"
+    }
+   ]
+  },
+  "17": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 3688,
+     "time": "1:01:28",
+     "chapter": "Competenze in continuo cambiamento",
+     "before": "…vuoto per pieno 2012-2018 più o meno no 6 7 6 7 anni ha esagerato ",
+     "match": "cubernets",
+     "after": " in container sembrano essere qualcosa di più però alla fine della fiera si ritorna…"
+    },
+    {
+     "t": 3930,
+     "time": "1:05:30",
+     "chapter": "Competenze in continuo cambiamento",
+     "before": "…Quindi quello che resta è che il distribuito funziona quindi che sia ",
+     "match": "cubernets",
+     "after": " che sia un openstack alla fine era l'esercizio per andare sul distribuito Siamo arrivati…"
+    },
+    {
+     "t": 4240,
+     "time": "1:10:40",
+     "chapter": "Monoliti, microservizi e Kubernetes",
+     "before": "…Non lo so se sei l'ideale Quindi Non lo so ritornando poi a ",
+     "match": "cubernetis",
+     "after": " come stavamo parlando prima se una tecnologia che rimarrà Io penso che per la prima…"
+    },
+    {
+     "t": 4502,
+     "time": "1:15:02",
+     "chapter": "Puppet, Ansible e gestione dell'hardware",
+     "before": "…che fece Management utilizzi anche Lost su cui fai girare il ",
+     "match": "cubernets",
+     "after": " non fai una volta e in qualche modo e poi te li dimentichi boh cioè io perché se è…"
+    }
+   ]
+  },
+  "22": {
+   "dedicated": true,
+   "mentions": 20,
+   "moments": [
+    {
+     "t": 66,
+     "time": "0:01:06",
+     "chapter": "Intro e presentazioni",
+     "before": "…Martino Fornasa sono spesso scherzando dico che sono uno che uso ",
+     "match": "cubernet",
+     "after": " è sempre produzione da prima che fosse saggio farlo magari con l'età che ho adesso…"
+    },
+    {
+     "t": 444,
+     "time": "0:07:24",
+     "chapter": "La maturità di Kubernetes",
+     "before": "…è che ormai siamo concretamente finalmente nella fase di maturità di ",
+     "match": "cubernetsk",
+     "after": " e tecnologia collegati non è più l'ultima cosa però chi lo sa se la userò ma è ormai…"
+    },
+    {
+     "t": 827,
+     "time": "0:13:47",
+     "chapter": "Il talk di Martino: i costi di Kubernetes",
+     "before": "…del tuo Talk Ma allora nel il talk era Come controllare i costi di ",
+     "match": "coubernets",
+     "after": " con Open cost è un progetto Open Source In verità poi l'ho presa larga e ho voluto più…"
+    },
+    {
+     "t": 1082,
+     "time": "0:18:02",
+     "chapter": "Il talk di Martino: i costi di Kubernetes",
+     "before": "…tool che che sono più per la parte Cloud hanno anche un pezzo di ",
+     "match": "cubernet",
+     "after": " siamo tutti quelli che io ho intravisto hanno un po' la limitazione che sono poco…"
+    },
+    {
+     "t": 2905,
+     "time": "0:48:25",
+     "chapter": "I talk preferiti: Postgres su Kubernetes",
+     "before": "…di post quindi database relazionale per eccellenza Open Source su ",
+     "match": "cuberneties",
+     "after": " che è una cosa che al suo ancora io ancora io ho qualche dubbio cioè nel passato l'idea…"
+    },
+    {
+     "t": 3173,
+     "time": "0:52:53",
+     "chapter": "I talk preferiti: Postgres su Kubernetes",
+     "before": "…chiuderlo Sennò possiamo anche andare avanti su un po' sgress su ",
+     "match": "cubernetes",
+     "after": " perché vabbè il buon Gabriele l'avevo anche invitato non è potuto partecipare magari…"
+    },
+    {
+     "t": 3369,
+     "time": "0:56:09",
+     "chapter": "Kubernetes per gestire ogni oggetto IT",
+     "before": "…Martina scusa a riguardo hai esempi di cose che puoi gestire con ",
+     "match": "cubernetsk",
+     "after": " che non sono scontiene sia di cose per i quali esistono già progetti sia cose per i…"
+    },
+    {
+     "t": 3524,
+     "time": "0:58:44",
+     "chapter": "Kubernetes per gestire ogni oggetto IT",
+     "before": "…macro no gestire le risorse alla terra forma e gestire risorse alla ",
+     "match": "cubernets",
+     "after": " Inizialmente era facevano modifica Schiaccio un bottone e viene applicata Ma però anche…"
+    }
+   ]
+  },
+  "23": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 598,
+     "time": "0:09:58",
+     "chapter": "Complessità e competenze nel cloud",
+     "before": "…hai la stessa caratteristica fisica però poi devi gestirti tutto ",
+     "match": "cubernetis",
+     "after": " Devi sapere cosa stai tirando in piedi devi valutare bene costo risorse umane persone…"
+    },
+    {
+     "t": 1740,
+     "time": "0:29:00",
+     "chapter": "I costi e il valore del cloud",
+     "before": "…uno Stack Cloud Native abbastanza standard abbastanza agnostico e ",
+     "match": "cubernetis",
+     "after": " argosdi di Sin Secrets Trafic sostanzialmente in modo da avere egit Lab in modo da avere…"
+    },
+    {
+     "t": 1892,
+     "time": "0:31:32",
+     "chapter": "I costi e il valore del cloud",
+     "before": "…e CS Ok mentre per esempio Microsoft gli Apps Plan sotto usano ",
+     "match": "cuberneties",
+     "after": " e sopra si sono costruiti da loro distro Certo che ti blocca alle all'ufficio Ma quando…"
+    },
+    {
+     "t": 2902,
+     "time": "0:48:22",
+     "chapter": "Al Summit: Red Hat, IBM e OpenShift",
+     "before": "…la Value proposition che abbiamo è quella di dire viviamo un cluster ",
+     "match": "cubernet",
+     "after": " dove abbiamo degli esseri dedicati che in automatico come fate lo spawning ci guarda…"
+    }
+   ]
+  },
+  "25": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 315,
+     "time": "0:05:15",
+     "chapter": "Sigla e presentazioni: gli strumenti di ognuno",
+     "before": "…toccarlo un po' visto che comunque mi occupo quasi esclusivamente di ",
+     "match": "coubernets",
+     "after": " Alla fine tutto il mondo che gira attorno configuration Management anziball più lumi…"
+    },
+    {
+     "t": 832,
+     "time": "0:13:52",
+     "chapter": "Terraform, CloudFormation e uno strumento per ogni scopo",
+     "before": "…ad esempio con terra fa un po' configurare puoi configurare anche ",
+     "match": "cubernet",
+     "after": " se fare diployments e c'è una linea che di solito preferiamo quando quando facciamo il…"
+    },
+    {
+     "t": 1633,
+     "time": "0:27:13",
+     "chapter": "Terraform nei team grandi: come dividere gli stack",
+     "before": "…quello che infrastruttura platform Team per i deploy con deploy ",
+     "match": "cubernetes",
+     "after": " quello che vuoi però permessi networking e tutto quello che tocca internet piattaforme…"
+    },
+    {
+     "t": 2530,
+     "time": "0:42:10",
+     "chapter": "Terraform Enterprise, segreti, state, provider e costi",
+     "before": "…discorso sbagliato Non basta la pillola blu immagino intendo a ",
+     "match": "cubernet",
+     "after": " Cioè lui va beh è inutile dire bernese la soluzione di tutti di tutti e in effetti come…"
+    },
+    {
+     "t": 3563,
+     "time": "0:59:23",
+     "chapter": "VM, Crossplane, dichiarativo e imperativo",
+     "before": "…ultimamente Ranger che è uscita fuori con il loro k0s che sarebbe ",
+     "match": "cubernetis",
+     "after": " che è un execuble che puoi eseguire sulla sulla tua istanza e ci sto ancora giocando…"
+    },
+    {
+     "t": 4639,
+     "time": "1:17:19",
+     "chapter": "Blue/green, ambienti e aggiornamenti senza disservizi",
+     "before": "…è completamente differente è solo che se oggi dai in mano un cluster ",
+     "match": "cubernetis",
+     "after": " ha un sistemista che viene fuori ancora dalla vecchia scuola degli switch è chiaro che…"
+    },
+    {
+     "t": 6889,
+     "time": "1:54:49",
+     "chapter": "VM, container, multicloud e mainframe",
+     "before": "…su ambienti via in guerra dove andiamo a portare la nostra soluzione ",
+     "match": "cubernetsk",
+     "after": " quindi lavoro 100%, sono macchine virtuali Beh però ok macchine virtuali che però…"
+    },
+    {
+     "t": 7210,
+     "time": "2:00:10",
+     "chapter": "VM, container, multicloud e mainframe",
+     "before": "…se hai un volt ad esempio anche quello però si sta spostando su su ",
+     "match": "cuberneties",
+     "after": " ho usato anche database kernel con croce DB facefully cosa cosa diciamo che è quella…"
+    }
+   ]
+  },
+  "27": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 2091,
+     "time": "0:34:51",
+     "chapter": "Database, KubeCon, Kubernetes e scena demo",
+     "before": "…all'ultimo momento ci siamo un po' sbizzarriti a parlare di ",
+     "match": "cubernets",
+     "after": " cubernets per me è un po' la chimera è quello che vorrei imparare ma non ho potuto è un…"
+    },
+    {
+     "t": 3120,
+     "time": "0:52:00",
+     "chapter": "Dalla fotografia al retrocomputing e agli speciali",
+     "before": "…speaker degli eventi dell'evento Beh qui va da sé l'argomento era ",
+     "match": "cubernets",
+     "after": " e succubernet ci siamo un po' didagati e dilungati E anche sulla conferenza…"
+    }
+   ]
+  },
+  "34": {
+   "dedicated": false,
+   "mentions": 41,
+   "moments": [
+    {
+     "t": 943,
+     "time": "0:15:43",
+     "chapter": "Operator, over-engineering e quickstart",
+     "before": "…nuova però insomma eh mi sembra una cosa in espansione No nel mondo ",
+     "match": "kubernetes",
+     "after": " Eh sì è in espansione E appunto io nel Talk parlavo operator Sì operator no quando e e…"
+    },
+    {
+     "t": 1241,
+     "time": "0:20:41",
+     "chapter": "Operator, over-engineering e quickstart",
+     "before": "…me questo è uno dei motivi per cui si tende spesso a specialmente su ",
+     "match": "kubernetes",
+     "after": " dove davvero l'ennesimo pezzo in più è alla distanza di un Cub CTL apply o elmal e…"
+    },
+    {
+     "t": 1812,
+     "time": "0:30:12",
+     "chapter": "Il prossimo hype: IA e metaverso",
+     "before": "…che ti possa aiutare tantissimo e spesso certe volte utilizzare ",
+     "match": "kubernetes",
+     "after": " come poi diceva anche Alessandro è un po' provare a sparare una mosca con un cannone…"
+    },
+    {
+     "t": 2345,
+     "time": "0:39:05",
+     "chapter": "Operator: usi, abusi e persistenza dei dati",
+     "before": "…io glieli voglio ficcare per forza perché devo far figo che va su su ",
+     "match": "kubernetes",
+     "after": " quindi use case per esempio non ho avuto modo di parlare durante il mio Talk però anni…"
+    },
+    {
+     "t": 2626,
+     "time": "0:43:46",
+     "chapter": "Operator: usi, abusi e persistenza dei dati",
+     "before": "…operator operator ma più In generale Se sta roba che fai girare su ",
+     "match": "kubernetes",
+     "after": " ha senso che cioè alla fine si riduce sul può scalare orizzontalmente ok perché far…"
+    },
+    {
+     "t": 2972,
+     "time": "0:49:32",
+     "chapter": "Alfresco su Kubernetes",
+     "before": "…su nodi fisici o macchine virtuali o avere l'installazione su su ",
+     "match": "kubernetes",
+     "after": " chiaramente le limitazioni sono documentate Quindi scordati la scalabilità automatica…"
+    },
+    {
+     "t": 3126,
+     "time": "0:52:06",
+     "chapter": "Alfresco su Kubernetes",
+     "before": "…la situazione non è non è così così semplice però comunque Gira su ",
+     "match": "kubernetes",
+     "after": " e ci sono clienti che lo usano su kubernetes perché per alcuni per alcune ragioni ha…"
+    },
+    {
+     "t": 3486,
+     "time": "0:58:06",
+     "chapter": "Basso livello, fondamenta e astrazioni",
+     "before": "…la latenza elevata da mi si è Non lo so distrutto il Cluster ",
+     "match": "kubernetes",
+     "after": " ho rotto tutto con un aggiornamento No semplicemente non va giusto e e lì ogni tanto…"
+    }
+   ]
+  },
+  "39": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 956,
+     "time": "0:15:56",
+     "chapter": "Cloud Day 2023: numeri e community",
+     "before": "…prova e il lead developer di Green Cube che è l'operatore per per ",
+     "match": "kubernetes",
+     "after": " per misurare stimare la produzione di CO2 equivalente no E quindi abbiamo avuto…"
+    },
+    {
+     "t": 4468,
+     "time": "1:14:28",
+     "chapter": "Serverless, esperienze reali e costi",
+     "before": "…che paga di più come prezzo di Sima quello che se fa un cluster ",
+     "match": "kubernetes",
+     "after": " magari ci mette sotto 3 4 5 600 Pod e quindi ti va di lusso come dire poter raccontare…"
+    },
+    {
+     "t": 6731,
+     "time": "1:52:11",
+     "chapter": "Dai primi ruoli di Azure a PaaS e serverless",
+     "before": "…di di di astrazione quanto non voglio farti vedere che sotto c'è ",
+     "match": "kubernetes",
+     "after": " o nel caso degli app Service for Windows Service Fabric l' orchestratore nativo di…"
+    },
+    {
+     "t": 7358,
+     "time": "2:02:38",
+     "chapter": "Cloud nelle PMI, multicloud e server in casa",
+     "before": "…gestire un come dire la securizzato perché là sotto il Cluster ",
+     "match": "kubernetes",
+     "after": " di Microsoft si chiama Aure Stack hci che costa una fucilata pure quella nell'impresa un…"
+    }
+   ]
+  },
+  "41": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 2239,
+     "time": "0:37:19",
+     "chapter": "Lurker, obiettivi e cosa definisce una community",
+     "before": "…a me viene in mente per esempio la la community che abbiamo di ",
+     "match": "kubernetes",
+     "after": " su telegram che è un costante lamentarsi di quanto faccio schifo kubernetes e di quanto…"
+    },
+    {
+     "t": 3845,
+     "time": "1:04:05",
+     "chapter": "Leader, lurker e senso di appartenenza",
+     "before": "…anche parlato Io per esempio gestivo questa community su telegram su ",
+     "match": "kubernetes",
+     "after": " e principalmente riuscivamo a organizzare degli eventi in cui c'erano tante facce nuove…"
+    },
+    {
+     "t": 4085,
+     "time": "1:08:05",
+     "chapter": "Leader, lurker e senso di appartenenza",
+     "before": "…conoscenze cioè io mi immagino Dario ha la chat telegram di ",
+     "match": "kubernetes",
+     "after": " con l'obiettivo che la gente possa essere libera di condividere proprie esperienze su…"
+    }
+   ]
+  },
+  "43": {
+   "dedicated": false,
+   "mentions": 26,
+   "moments": [
+    {
+     "t": 2426,
+     "time": "0:40:26",
+     "chapter": "Open source, licenze e il caso HashiCorp",
+     "before": "…capitato di aziende che hanno preferito che ne so parliamo del mondo ",
+     "match": "kubernetes",
+     "after": " tantissime aziende preferiscono acquistare Open shift per il semplice fatto che hanno il…"
+    },
+    {
+     "t": 2901,
+     "time": "0:48:21",
+     "chapter": "Open source, licenze e il caso HashiCorp",
+     "before": "…nome Da dove è partito e poi alla fine vince che è un po' anche come ",
+     "match": "kubernetes",
+     "after": " che alla fine perché è diventato così utilizzato e insomma alla fine ora dietro…"
+    },
+    {
+     "t": 4118,
+     "time": "1:08:38",
+     "chapter": "Con Dario: platform engineering e modello open source",
+     "before": "…codice che utilizziamo tutti i giorni anche della codebase di ",
+     "match": "kubernetes",
+     "after": " o kubernetes che dirsi voglia e i in tanto Rimango un pochino allibito Nel senso che…"
+    },
+    {
+     "t": 5094,
+     "time": "1:24:54",
+     "chapter": "IA generativa: ChatGPT al lavoro e policy aziendali",
+     "before": "…CPT e principalmente è una roba che gira all'interno di un cluster ",
+     "match": "kubernetes",
+     "after": " gli fai delle domande e lui ti dice guarda c'è questo Pod che non riesce a stare su E la…"
+    },
+    {
+     "t": 7933,
+     "time": "2:12:13",
+     "chapter": "Talos Linux, sicurezza e Kubeflow",
+     "before": "…per un tot di tempo poi mi sputa fuori i risultati è un utilizzo di ",
+     "match": "kubernetes",
+     "after": " che è un po' un po' è applicato No no no è applicato però lo fanno molto molto in pochi…"
+    },
+    {
+     "t": 8125,
+     "time": "2:15:25",
+     "chapter": "Talos Linux, sicurezza e Kubeflow",
+     "before": "…me Io sto parlando con un cliente in cui dice vogliamo fare Cluster ",
+     "match": "kubernetes",
+     "after": " tutti quanti con Talos perché in questo modo la sicurezza è più elevata per quale motivo…"
+    },
+    {
+     "t": 8393,
+     "time": "2:19:53",
+     "chapter": "Talos Linux, sicurezza e Kubeflow",
+     "before": "…la la la condizione quindi è S mi domando io da da ignorante su ",
+     "match": "kubernetes",
+     "after": " adesso Magari non ha più il problema di sminchiare il sistema operativo ma comunque il…"
+    },
+    {
+     "t": 8742,
+     "time": "2:25:42",
+     "chapter": "Talos Linux, sicurezza e Kubeflow",
+     "before": "…stanno ci stanno però a questo punto io una domanda per gli esperti ",
+     "match": "kubernetes",
+     "after": " e machine Learning ma cu Cube Flow V la pena è bello si usa quanto è usato aggiungo che…"
+    }
+   ]
+  },
+  "46": {
+   "dedicated": false,
+   "mentions": 14,
+   "moments": [
+    {
+     "t": 1488,
+     "time": "0:24:48",
+     "chapter": "Domande dalla chat: licenze perpetue e free",
+     "before": "…segue per cui diamo spazio a loro Allora prima di entrare nel mondo ",
+     "match": "kubernetes",
+     "after": " che Dario giustamente su cui Dario giustamente chiede domande un pochino più legate al…"
+    },
+    {
+     "t": 2108,
+     "time": "0:35:08",
+     "chapter": "Il canale e i partner",
+     "before": "…sprizzando l'occhio Chiaramente come ti dicevo No più al cloudnet i ",
+     "match": "kubernetes",
+     "after": " queste tecnologie qua Ritengo che comunque quando sei un rivenditore di tecnologie tu…"
+    },
+    {
+     "t": 2295,
+     "time": "0:38:15",
+     "chapter": "Tanzu, Kubernetes e Nutanix",
+     "before": "…che cosa succederà a tanzu Secondo voi e a tutto l'ecosistema ",
+     "match": "kubernetes",
+     "after": " io non so quanto kubernetes come sistema ne verrà influenzato però tanzu avrà CAP…"
+    },
+    {
+     "t": 2410,
+     "time": "0:40:10",
+     "chapter": "Tanzu, Kubernetes e Nutanix",
+     "before": "…vedo in Europa ad aver implementato praticamente tutti i Flavor di ",
+     "match": "kubernetes",
+     "after": " Enterprise qu cinque principali perlomeno senza far nomi tra cui tanzu è chiaro che il…"
+    },
+    {
+     "t": 2782,
+     "time": "0:46:22",
+     "chapter": "Le alternative: Proxmox, Nutanix, OpenShift, OpenStack",
+     "before": "…se ho un consolidato interessante di World Cloud Cloud Native con ",
+     "match": "kubernetes",
+     "after": " barra openshift Non solo è una alternativa interessante potrebbe essere molto…"
+    },
+    {
+     "t": 2956,
+     "time": "0:49:16",
+     "chapter": "Le alternative: Proxmox, Nutanix, OpenShift, OpenStack",
+     "before": "…delle macchine virtuali poi vanno in astrazione con la parte ",
+     "match": "kubernetes",
+     "after": " però macchina virtuale tu macchina virtuale effettivamente che nutanix ne stia…"
+    },
+    {
+     "t": 3387,
+     "time": "0:56:27",
+     "chapter": "Le alternative: Proxmox, Nutanix, OpenShift, OpenStack",
+     "before": "…eh caratteristiche un pochino più moderne quindi torniamo ancora a ",
+     "match": "kubernetes",
+     "after": " la cittore Cloud Native Cioè se vai in quella direzione lì Chiediti seriamente se…"
+    },
+    {
+     "t": 4377,
+     "time": "1:12:57",
+     "chapter": "Ancora su Tanzu e il Cloud Native",
+     "before": "…che stava forgiando opens shift sulle sulla sullo scheletro di di ",
+     "match": "kubernetes",
+     "after": " e poi abbiamo visto com'è andata e lì oggettivamente pmr ha dato l'idea di provarci a…"
+    }
+   ]
+  },
+  "48": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 791,
+     "time": "0:13:11",
+     "chapter": "Come è cambiato il config management in dieci anni",
+     "before": "…the edge Docker not a thing yet right still a couple years away uh ",
+     "match": "kubernetes",
+     "after": " for sure not a thing right um and I think when you sort of and and even the provisioning…"
+    },
+    {
+     "t": 1088,
+     "time": "0:18:08",
+     "chapter": "Come è cambiato il config management in dieci anni",
+     "before": "…B config management oh orchestration oh provisioning oh uh Bitcoin ",
+     "match": "kubernetes",
+     "after": " whatever yaml um and I think that was what was always missing for me um I remember I was…"
+    },
+    {
+     "t": 2628,
+     "time": "0:43:48",
+     "chapter": "Modellare il tempo, reconciliation loop e Kubernetes",
+     "before": "…like well the way we deploy is we did we start with building a new ",
+     "match": "kubernetes",
+     "after": " cluster and then we move all the data into that cluster and then we deprecate the old…"
+    },
+    {
+     "t": 2948,
+     "time": "0:49:08",
+     "chapter": "Astrazioni, complessità e competenze",
+     "before": "…way right you know if under the hood it spins up like seven ",
+     "match": "kubernetes",
+     "after": " clusters to just make sure that I can do the hello world probably not like you know the…"
+    }
+   ]
+  },
+  "49": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 211,
+     "time": "0:03:31",
+     "chapter": "Francesco Cambiaso: dalla frugalità ligure a Docebo",
+     "before": "…e praticamente avevo fatto Bin packing quello che che si fa oggi con ",
+     "match": "kubernetes",
+     "after": " e mia mamma però non aveva capito che poi mi avrebbero pagato per fare questo genere di…"
+    },
+    {
+     "t": 2981,
+     "time": "0:49:41",
+     "chapter": "Come diffondere il FinOps, e altri casi di risparmio",
+     "before": "…molto il la superficie di attacco e altra cosa aggiornare i Cluster ",
+     "match": "kubernet",
+     "after": " evitare di avere ancora un sacco di 1.21 in giro vuol dire migliorare la sicurezza e…"
+    },
+    {
+     "t": 5374,
+     "time": "1:29:34",
+     "chapter": "Istanze, container, lock-in e sconti",
+     "before": "…o pochino in più mh scusa hai detto ci girano container Ma su un ",
+     "match": "kubernetes",
+     "after": " o su Class kubernetes o per conto loro in altri modi Allora il grosso ce l'abbiamo…"
+    }
+   ]
+  },
+  "50": {
+   "dedicated": false,
+   "mentions": 17,
+   "moments": [
+    {
+     "t": 3654,
+     "time": "1:00:54",
+     "chapter": "L'esperienza di Andrea: idempotenza, DSL e YAML",
+     "before": "…il singolo apci prendo il singolo ngin prendo il singolo container ",
+     "match": "kubernetes",
+     "after": " o Cosa vuoi Cosa vuoi utilizzare e configuro solo quello cioè meno voglia di smanacciare…"
+    },
+    {
+     "t": 3831,
+     "time": "1:03:51",
+     "chapter": "L'esperienza di Andrea: idempotenza, DSL e YAML",
+     "before": "…per lo più nell'aiutare i clienti a creare le proprie infrastrutture ",
+     "match": "kubernetes",
+     "after": " Quindi io faccio parte dell'architettura che poi il cliente utilizza poi a seconda del…"
+    },
+    {
+     "t": 5220,
+     "time": "1:27:00",
+     "chapter": "Codice pubblico e codice interno: ruoli e profili",
+     "before": "…vedere la cosa perché per esempio lato container tu in realtà o lato ",
+     "match": "kubernetes",
+     "after": " non funziona così cioè lato kubernetes il come tu ragioni è completamente diverso laato…"
+    },
+    {
+     "t": 6257,
+     "time": "1:44:17",
+     "chapter": "Cloud, immagini immutabili e container",
+     "before": "…team di sviluppo è basata tutta su docker quindi immagini docker poi ",
+     "match": "kubernetes",
+     "after": " eccetera quindi è un un ambiente separato rispetto a quello che gestiamo il nostro team…"
+    },
+    {
+     "t": 6529,
+     "time": "1:48:49",
+     "chapter": "Cloud, immagini immutabili e container",
+     "before": "…e quello Vabbè in parallelo però te la butto lì però Lost ",
+     "match": "kubernetes",
+     "after": " su cui gira il tuo Cluster quello Come lo gestisci se lo se ce lo ce lo gestii te…"
+    },
+    {
+     "t": 8809,
+     "time": "2:26:49",
+     "chapter": "Fra 10 anni: AI, resilienza e competenze",
+     "before": "…ma lo sviluppatore X eh Non è che abbia poi tante competenze Ah sì ",
+     "match": "kubernetes",
+     "after": " fa tutto lui in realtà E beh ma ser kubernetes realtà lo sviluppatore così può pushare…"
+    },
+    {
+     "t": 9227,
+     "time": "2:33:47",
+     "chapter": "Fra 10 anni: AI, resilienza e competenze",
+     "before": "…maggior parte dei sistemisti gestiscono Cluster di roba magari con ",
+     "match": "kubernetes",
+     "after": " con scheduler eh distribuiti geograficamente cioè 20 anni fa era tutto qua al mix a…"
+    }
+   ]
+  },
+  "53": {
+   "dedicated": true,
+   "mentions": 98,
+   "moments": [
+    {
+     "t": 313,
+     "time": "0:05:13",
+     "chapter": "Kubernetes oggi: dieci anni di evoluzione",
+     "before": "…è rimasta scioccata pensa un po' come le le vie della vita Allora ",
+     "match": "kubernetes",
+     "after": " ehm stato dell'arte cos'è Com'è oggi kubernetes come si può considerare a livello di…"
+    },
+    {
+     "t": 703,
+     "time": "0:11:43",
+     "chapter": "Operatori: manca uno standard",
+     "before": "…vuole e quindi ci sono operator opinionapp parliamo Quanto è figo ",
+     "match": "kubernetes",
+     "after": " bellissimo e sono d'accordo ma io sono uno smanettone diciamo anche volendo anche un po'…"
+    },
+    {
+     "t": 1100,
+     "time": "0:18:20",
+     "chapter": "Operatori: manca uno standard",
+     "before": "…da un punto di vista del del cliente e aggiorna il database Aggiorna ",
+     "match": "kubernetes",
+     "after": " Aggiorna l' operator studia di operator insomma questo è un punto abbastanza importante…"
+    },
+    {
+     "t": 1596,
+     "time": "0:26:36",
+     "chapter": "AI e Cloud Native dalla KubeCon",
+     "before": "…e leai non ci ha ancora messo piede non sa come gestire un classe ",
+     "match": "kubernetes",
+     "after": " grazie grazie al cielo però stiamo lì eh Sta arrivando anche lì influenza hai Ale e ho…"
+    },
+    {
+     "t": 2559,
+     "time": "0:42:39",
+     "chapter": "Il futuro a due anni e il ritorno on prem",
+     "before": "…compriamo 34 gpu e ce li facciamo a casa sempre sull'infrastruttura ",
+     "match": "kubernetes",
+     "after": " sempre con Cub Flow però on prem quindi quindi sì Cioè io personalmente l'ho vissuta un…"
+    },
+    {
+     "t": 2946,
+     "time": "0:49:06",
+     "chapter": "Fra 5 e 10 anni: cluster che scompaiono",
+     "before": "…altro no Esatto quindi la tua idea è far diventare il Cluster ",
+     "match": "kubernetes",
+     "after": " qualcosa che non non devi neanche vedere ma tecnicamente non è bene o male già così nel…"
+    },
+    {
+     "t": 3324,
+     "time": "0:55:24",
+     "chapter": "Quanti cluster, quanti nodi e alta disponibilità",
+     "before": "…solo i noi quindi il minimo diciamo Perché tanta gente dà la colpa a ",
+     "match": "kubernetes",
+     "after": " magari fa il deployment con una con replica uno e allora se ti va giù il nodo sei a…"
+    },
+    {
+     "t": 4456,
+     "time": "1:14:16",
+     "chapter": "Cosa ci appassiona: FOMO, eBPF, Linux ed Envoy",
+     "before": "…Ehm cos'è la cosa più più interessante che poi vi trovate a fare con ",
+     "match": "kubernetes",
+     "after": " cioè la cosa che vi interessa personalmente qua non si parla di kubernetes si parla di…"
+    }
+   ]
+  },
+  "56": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 564,
+     "time": "0:09:24",
+     "chapter": "Da webmaster ai ruoli del frontend di oggi",
+     "before": "…a mezzo colpo non avevi bisogno del libro della Sensini su ",
+     "match": "kubernetes",
+     "after": " tutto funzionava subito eh ed eri webmaster Oggi invece anche qui i nomi son Cambiati…"
+    },
+    {
+     "t": 1552,
+     "time": "0:25:52",
+     "chapter": "Il frontend segue le mode?",
+     "before": "…parla di web Scus io io ti posso rispondere con una sola parola ",
+     "match": "kubernetes",
+     "after": " cioè E che c'entra Come che c'entra C'entra tantissimo Nel senso che no no no no ti…"
+    },
+    {
+     "t": 2684,
+     "time": "0:44:44",
+     "chapter": "Compatibilità dei browser e dominio di Chromium",
+     "before": "…tra virgolette è stato superato Con la sanazione un po' come ",
+     "match": "kubernetes",
+     "after": " alla fine come si diceva prima le mode all'inizio sono Mode poi diventano eh standard de…"
+    },
+    {
+     "t": 5804,
+     "time": "1:36:44",
+     "chapter": "W3C, Google e gli standard del web",
+     "before": "…sa il frontend non sarebbe quello di oggi grazie a Google abbiamo ",
+     "match": "kubernetes",
+     "after": " o così come grazie a Microsoft abbiamo typescript cioè va sempre un po' secondo me…"
+    }
+   ]
+  },
+  "68": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1279,
+     "time": "0:21:19",
+     "chapter": "Java Enterprise e l'eredità del COBOL",
+     "before": "…noi ma ai tempi era la stessa cosa tutto questo Guardate che ora con ",
+     "match": "kubernetes",
+     "after": " e compagnia cantante si sta replicando cioè ed è stato replicato pari pari hai…"
+    },
+    {
+     "t": 1526,
+     "time": "0:25:26",
+     "chapter": "I linguaggi sulla JVM e Java nativo",
+     "before": "…interessante per applicazioni che poi fai far girare in ambiente ",
+     "match": "kubernet",
+     "after": " perché ha un memory Foot più basso E soprattutto se anche vuoi utilizzare un ambiente…"
+    },
+    {
+     "t": 3376,
+     "time": "0:56:16",
+     "chapter": "Da WS-Transaction alle architetture moderne",
+     "before": "…chare applicazioni molto che le deploy mezzo secondo in un cluster ",
+     "match": "kubernet",
+     "after": " con Memory footprint abbastanza basso e quindi in quel senso in quel senso Sì sì qua and…"
+    }
+   ]
+  },
+  "70": {
+   "dedicated": false,
+   "mentions": 30,
+   "moments": [
+    {
+     "t": 235,
+     "time": "0:03:55",
+     "chapter": "UseCase.Conf: gli organizzatori e lo spirito",
+     "before": "…poi platform come si chiama adesso eh sempre lavorato molto su ",
+     "match": "kubernetes",
+     "after": " su cloud Native sul Cloud da dagli albori dei WS in poi adesso faccio il consulente…"
+    },
+    {
+     "t": 1904,
+     "time": "0:31:44",
+     "chapter": "Infrastructure as code: push o pull?",
+     "before": "…particolare Io mi trovo a fare inf Cod su su infrastruttura cloud o ",
+     "match": "kubernetes",
+     "after": " o kubernet su cloud che è un po' un po' un po' quello che che che che che si che che va…"
+    },
+    {
+     "t": 2207,
+     "time": "0:36:47",
+     "chapter": "Kubernetes: quando dissuadere",
+     "before": "…sono Sono un estimatore un utilizzatore da tempi non sospetti di ",
+     "match": "kubernetes",
+     "after": " non dico un esperto però uno che pratica Insomma però prima cosa che faccio quando e…"
+    },
+    {
+     "t": 2365,
+     "time": "0:39:25",
+     "chapter": "Kubernetes: quando dissuadere",
+     "before": "…insomma curiosità Martino Quali sono i casi in cui tu eh sconsigli ",
+     "match": "kubernetes",
+     "after": " Uh Che domanda incredibile Eh l'altro ci sono i casi facili l'altro giorno mi è stato…"
+    },
+    {
+     "t": 3243,
+     "time": "0:54:03",
+     "chapter": "Automazione su infrastruttura legacy",
+     "before": "…diciamo automatizzato il rilascio di applicazioni su ambienti ",
+     "match": "kubernetes",
+     "after": " e quindi fin lì Diciamo che praticamente era un Greenfield o comunque era venuto tutto…"
+    },
+    {
+     "t": 3496,
+     "time": "0:58:16",
+     "chapter": "Cultura prima della tecnologia",
+     "before": "…in cui si diceva Eh sì però perché il database non può finire su ",
+     "match": "kubernetes",
+     "after": " perché noi storicamente siamo abituati ad avere il database fuori vogliamo nostra bella…"
+    },
+    {
+     "t": 4424,
+     "time": "1:13:44",
+     "chapter": "Docker e i container come abilitatori",
+     "before": "…che i container sia stato l' abilitatore container docker ma anche ",
+     "match": "kubernetes",
+     "after": " o comunque queste cose qua Questo tipo di tecnologie qua sono state l'abilità della…"
+    }
+   ]
+  },
+  "71": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 3246,
+     "time": "0:54:06",
+     "chapter": "NoSlide Conf, dissing e Platform Engineering Conf",
+     "before": "…vi contro emax Se vogliamo tornare nei pri ordi o comunque che ne so ",
+     "match": "kubernetes",
+     "after": " contro dockers swm Vabbè qua il vincitore è chiaro però per dirla e poi metti contro tra…"
+    },
+    {
+     "t": 3428,
+     "time": "0:57:08",
+     "chapter": "NoSlide Conf, dissing e Platform Engineering Conf",
+     "before": "…sai io sono indietro su platform Engineering Eh se S si intende ",
+     "match": "kubernetes",
+     "after": " è poco quello che si costruisce su kubernetes Si intende anche quello ma non solo quello…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 21,
+   "moments": [
+    {
+     "t": 5259,
+     "time": "1:27:39",
+     "chapter": "Cloud, Azure DevOps e il sistemista che non muore",
+     "before": "…massimo al mese ti voglio dire Eh sì però hai un un cluster ",
+     "match": "kubernetes",
+     "after": " super scalabile a milioni di utenti Sì ma infatti tutte le volte che fai le discussioni…"
+    },
+    {
+     "t": 7012,
+     "time": "1:56:52",
+     "chapter": "Observability, Cursor e startup AI fuffa",
+     "before": "…oramai Visto che ormai sono dedicato Vertical missimo al mondo ",
+     "match": "kubernetes",
+     "after": " nell specifico la parte kubernetes di vmware tu di monitoraggio sono sempre gli stessi…"
+    },
+    {
+     "t": 7573,
+     "time": "2:06:13",
+     "chapter": "Observability, Cursor e startup AI fuffa",
+     "before": "…belle ma quello c'è sempre stato ci sarà sempre mi ricordo l'ultimo ",
+     "match": "kubecon",
+     "after": " che sono andato di presenza che è stato da Barcellona ormai cosa 4-5 anni fa e lì non si…"
+    },
+    {
+     "t": 7773,
+     "time": "2:09:33",
+     "chapter": "Observability, Cursor e startup AI fuffa",
+     "before": "…a farlo diventare panac di sviluppo informatico ce ne vuole ma anche ",
+     "match": "kubernetes",
+     "after": " così kubernetes è nato per fare determinate cose Adesso chiunque vuole kubernetes è una…"
+    },
+    {
+     "t": 8268,
+     "time": "2:17:48",
+     "chapter": "Basi che mancano, fail fast e post-mortem",
+     "before": "…perché sta facendo dei test che hanno stanno facendo andare su ",
+     "match": "kubernetes",
+     "after": " software di merda e non scala perché non è che scalando la macchina dando più Hardware…"
+    },
+    {
+     "t": 8462,
+     "time": "2:21:02",
+     "chapter": "Basi che mancano, fail fast e post-mortem",
+     "before": "…è popolare perché c'è un team che si occupa degi cazzi e mazzi ",
+     "match": "kubernetes",
+     "after": " deployment eccetera Gli sviluppatori cosa fanno semplicemente fanno un Commit e boom il…"
+    },
+    {
+     "t": 9436,
+     "time": "2:37:16",
+     "chapter": "Codemotion, Talos e monoliti contro microservizi",
+     "before": "…niente a che fare quindi Considera che io invece con il fatto di ",
+     "match": "kubernetes",
+     "after": " questo genere di nuovo sviluppo clati sono arrivato al punto che nel sistema operativo…"
+    }
+   ]
+  },
+  "92": {
+   "dedicated": true,
+   "mentions": 31,
+   "moments": [
+    {
+     "t": 211,
+     "time": "0:03:31",
+     "chapter": "Apertura e KubeCon Europa a Londra",
+     "before": "…alla puntata novantadue della Brigata dei Geek Estinti, l'universo ",
+     "match": "Kubernetes",
+     "after": " che è un po' deserto da queste parti e dovrebbero esserci, potrebbero arrivare persone…"
+    },
+    {
+     "t": 395,
+     "time": "0:06:35",
+     "chapter": "Vozza in Microsoft, KubeCon, AI privata e MCP",
+     "before": "…Senti, ma a proposito di mondi che si aprono, come lo vedi il mondo ",
+     "match": "Kubernetes",
+     "after": " di questi tempi? Bene, attivo, vivo, molto vivo. Sì, sì, c'erano tredici mila persone,…"
+    },
+    {
+     "t": 1494,
+     "time": "0:24:54",
+     "chapter": "Sai, il nuovo progetto di Alessandro Franceschi",
+     "before": "…fatto prendere, no, compilare compila. In realtà la puntata è su ",
+     "match": "Kubernetes",
+     "after": ", Alessandro, tra l'altro scusate, ciao a Carlo, Marco, Livio, Alessandro e compagnia.…"
+    },
+    {
+     "t": 1712,
+     "time": "0:28:32",
+     "chapter": "MCP, agenti e OpenTelemetry come standard",
+     "before": "…e ormai ha preso piede. Si parla quasi di più di quello che è di ",
+     "match": "Kubernetes",
+     "after": ", che alla fine Kubernetes nel suo mondo è arrivato all'Unet-System. Nuove feature non ce…"
+    },
+    {
+     "t": 2077,
+     "time": "0:34:37",
+     "chapter": "Sponsor Diamond, boot e swag a KubeCon",
+     "before": "…crescere fino al livello Diamond, che per essere Diamond sponsor a ",
+     "match": "KubeCon",
+     "after": " vuol dire che hai... Conto cacci. Così non saprei, però potrebbe essere, non so, più di…"
+    },
+    {
+     "t": 2549,
+     "time": "0:42:29",
+     "chapter": "Prossima KubeCon e il party techno",
+     "before": "…noi due che ci raccontiamo, anche perché... lo sai quando scrivi ",
+     "match": "Kubernetes",
+     "after": " io mi butto questo fatto di avere un po' la cosa aperta che puoi dare a chiunque andare…"
+    },
+    {
+     "t": 2787,
+     "time": "0:46:27",
+     "chapter": "Alternative a Kubernetes: Nomad, Cloud Foundry, Swarm",
+     "before": "…progettino oscuro. Ascolta, chiedi Marco quali sono le alternative a ",
+     "match": "Kubernetes",
+     "after": " di fatto sul mercato. Lo chiedi a... Non ci sono... Nomad può essere una use case…"
+    },
+    {
+     "t": 3225,
+     "time": "0:53:45",
+     "chapter": "Domande dalla chat: GPU, MIG e Kaito",
+     "before": "…fatto solo degli esperimenti con questo schema che si chiama Kaito ",
+     "match": "Kubernetes",
+     "after": " AI Toolchain Operator che ha bisogno di nodi con gpu ma li prende tutti cioè prende…"
+    }
+   ]
+  },
+  "104": {
+   "dedicated": false,
+   "mentions": 54,
+   "moments": [
+    {
+     "t": 387,
+     "time": "0:06:27",
+     "chapter": "Intro e presentazioni",
+     "before": "…e al momento mi occupo di consulenza DevOps. Ho lavorato molto su ",
+     "match": "Cubernetes",
+     "after": ", ma sono il primo a tentare di dissuadere le persone dall'usarlo e devono convincermi…"
+    },
+    {
+     "t": 3558,
+     "time": "0:59:18",
+     "chapter": "Nvidia contro AMD e macchine non deterministiche",
+     "before": "…cliente che aveva la necessità di far girare applicativi in ambito ",
+     "match": "cubernitis",
+     "after": " con RCAM, che sarebbe una sorta di analogo per Nvidia ed è stato un bagno di sangue…"
+    },
+    {
+     "t": 4329,
+     "time": "1:12:09",
+     "chapter": "Perché i provider abbandonano il bare metal",
+     "before": "…A me per esempio piace molto, visto che prima parlavate di ",
+     "match": "Kubernetes",
+     "after": ", a me piace molto l'approccio, diciamo così, single stack di Kubernetes, dove a quel…"
+    },
+    {
+     "t": 5107,
+     "time": "1:25:07",
+     "chapter": "Kubernetes sul bare metal: DPU e Mistral",
+     "before": "…audace che a me piace perché è tutta quanta basata interamente su ",
+     "match": "Cubernitis",
+     "after": ", cioè loro gli inventori eh di tutte quante le macchine è gestito tramite Cubernities,…"
+    },
+    {
+     "t": 5980,
+     "time": "1:39:40",
+     "chapter": "OpenStack, VMware e Broadcom",
+     "before": "…quindi cercare anche di portare tutto quello che è container, ",
+     "match": "cubernetes",
+     "after": " anche in un mondo legacy, chiamiamolo così, di macchine un po' particolari e quindi c'è…"
+    },
+    {
+     "t": 6864,
+     "time": "1:54:24",
+     "chapter": "Licenze open source e il valore della subscription",
+     "before": "…con la subscription, vale anche per tutto quello che gira attorno a ",
+     "match": "Cubernetes",
+     "after": ", si vede sì, open shift redet, tu dividi questa cosa qua sostanzialmente. Quindi mi…"
+    },
+    {
+     "t": 7614,
+     "time": "2:06:54",
+     "chapter": "Domande dalla chat: GPU inutilizzate, GTA 6, bare metal",
+     "before": "…dell'esperienza che ho avuto io ovviamente è quasi tutto virtualizz ",
+     "match": "Cubernet",
+     "after": " sopra virtualizzazione. M anche perché ho lavorato in una banca lì non lo potevi proprio…"
+    }
+   ]
+  },
+  "110": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 896,
+     "time": "0:14:56",
+     "chapter": "L'AI nel DevOps: il caso Amazon, IaC e debug",
+     "before": "…a emulare neanche per sbaglio. Puoi fargli fare cose, sei un cluster ",
+     "match": "cubernetes",
+     "after": ", quello ti chiama i comandi cubtl per andare a vedere cosa non sta funzionando. Quindi a…"
+    },
+    {
+     "t": 2574,
+     "time": "0:42:54",
+     "chapter": "Founder tecnici e agenti in produzione",
+     "before": "…per leggersi log o le metriche oppure chiamare le pi ",
+     "match": "cubernetes",
+     "after": " per vedere lo stato del cluster eccetera. Questo sì, è più per la fase di debugging…"
+    },
+    {
+     "t": 4186,
+     "time": "1:09:46",
+     "chapter": "Il futuro del DevOps: Kubernetes e VM",
+     "before": "…stiamo vedendo è la la tendenza tanta tendenza alla convergenza su ",
+     "match": "Cubernetes",
+     "after": " per varie cose. Eh Unifi Plane è la parola che gira un po', no? che che è un tema un po'…"
+    }
+   ]
+  },
+  "115": {
+   "dedicated": false,
+   "mentions": 29,
+   "moments": [
+    {
+     "t": 1747,
+     "time": "0:29:07",
+     "chapter": "Proxmox, Docker, un Synology da recuperare e Talos",
+     "before": "…tutte le mie virtual machine. Quelle virtual machine hanno cluster ",
+     "match": "cubernetes",
+     "after": " fatto con Thalos e lì dentro gira tutto il mio workload, quindi praticamente è tutto lì…"
+    },
+    {
+     "t": 1976,
+     "time": "0:32:56",
+     "chapter": "Backup e storage: Synology o TrueNAS",
+     "before": "…setup milioni di volte. Avevo Tronas che faceva girare direttamente ",
+     "match": "Cubernetes",
+     "after": ", Tronas che faceva girare direttamente VM, Tronas che faceva girare container. Poi ho…"
+    },
+    {
+     "t": 2219,
+     "time": "0:36:59",
+     "chapter": "Pabawi e l'infrastruttura di Andrea Spagnolo",
+     "before": "…abbastanza facile, anche perché avevi già documentato come farlo su ",
+     "match": "Kubernetes",
+     "after": ". Quindi, allora, vabbè, a questo punto vi spiego un po' com'è la mia infrastruttura…"
+    },
+    {
+     "t": 2704,
+     "time": "0:45:04",
+     "chapter": "LackRack, TrueNAS, Netboot.XYZ e monitoraggio",
+     "before": "…quest sono tutte è Uncharted, no? Tutte sti servizi sono tutti in ",
+     "match": "cubernetes",
+     "after": ". Allora, allora quelli che giro io in Kubernetes, che tra l'altro non ha una dashboard,…"
+    },
+    {
+     "t": 2826,
+     "time": "0:47:06",
+     "chapter": "Kubernetes in homelab, GitOps e automazione",
+     "before": "…posso prendere e spostarlo. Quindi perché ho deciso di fare tutto su ",
+     "match": "Kubernetes",
+     "after": "? Esattamente per questo motivo. Se un giorno non voglio più usare Talos, ma voglio…"
+    },
+    {
+     "t": 3158,
+     "time": "0:52:38",
+     "chapter": "Kubernetes in homelab, GitOps e automazione",
+     "before": "…la collisione con l'ipv6 che uso su Talos perché ho IPv6 anche su ",
+     "match": "Cubernet",
+     "after": ", tra l'altro questa opzione da UI è nascosta ma da API la puoi la puoi utilizzare. E…"
+    },
+    {
+     "t": 5401,
+     "time": "1:30:01",
+     "chapter": "NAS e virtualizzazione: Synology, Proxmox, Hyper-V",
+     "before": "…orchestrore perché è KBM. Esatto. Allora, la l'alternativa è metti ",
+     "match": "Kubernet",
+     "after": " sul metallo e vai con Cube Virt o vai semplicemente hai un cluster Cubernetes più la…"
+    },
+    {
+     "t": 5947,
+     "time": "1:39:07",
+     "chapter": "Container, sicurezza e DevOps",
+     "before": "…in un'azienda dove siamo 120 dipendenti ed è tutto su AVS, tutto ",
+     "match": "Kubernet",
+     "after": ", tutto. Arrivo da VNWR. In Bwana andavo in giro anche nella pubblica amministrazione…"
+    }
+   ]
+  },
+  "117": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 752,
+     "time": "0:12:32",
+     "chapter": "AGNTCon, MCPCon e il nuovo MCP stateless",
+     "before": "…risorse cloud, cloud native, tutti non so tutto il mondo ",
+     "match": "cubernetes",
+     "after": " è un ci si dice sempre reinventiamo le la ruota, no? si applicano le conoscenze, pattern…"
+    },
+    {
+     "t": 2882,
+     "time": "0:48:02",
+     "chapter": "Nuovi tool, bolla e l'onda agentica",
+     "before": "…Internet col suo boom, a livello di cloud col suo boom, a livello di ",
+     "match": "kubernetes",
+     "after": ", ragazzi, cubernetes che che tiene in piedi tutto il computing, il 95% del computing di…"
+    },
+    {
+     "t": 6431,
+     "time": "1:47:11",
+     "chapter": "Saluti",
+     "before": "…tante ruote reinventate, però eh è questo il The Next wave. dopo ",
+     "match": "Kubernet",
+     "after": " io mi sono perso la la l'ho ondata Kubernetes, no? Tutto l'ype, il ciclo di mondo legato…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Andrea Spagnolo",
+   "count": 6
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 6
+  },
+  {
+   "name": "Alessandro Vozza",
+   "count": 5
+  },
+  {
+   "name": "Dario Tranchitella",
+   "count": 4
+  },
+  {
+   "name": "Marco Foco",
+   "count": 4
+  },
+  {
+   "name": "Martino Fornasa",
+   "count": 4
+  },
+  {
+   "name": "Andrea Saltarello",
+   "count": 3
+  },
+  {
+   "name": "Francesco Fullone",
+   "count": 3
+  }
+ ],
+ "related": [
+  {
+   "slug": "container",
+   "name": "Container e Docker"
+  },
+  {
+   "slug": "devops",
+   "name": "DevOps"
+  },
+  {
+   "slug": "configuration-management",
+   "name": "Configuration management"
+  },
+  {
+   "slug": "database",
+   "name": "Database"
+  },
+  {
+   "slug": "aws",
+   "name": "AWS"
+  },
+  {
+   "slug": "sre",
+   "name": "SRE e osservabilità"
+  }
+ ]
+}

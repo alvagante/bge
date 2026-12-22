@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 114
+  time: "0:01:54"
+  title: "UseCase.Conf: gli organizzatori e lo spirito"
+- t: 570
+  time: "0:09:30"
+  title: "Organizzare una conferenza: sfide e consigli"
+- t: 972
+  time: "0:16:12"
+  title: "Gli speaker e la proposta di una DissingConf"
+- t: 1242
+  time: "0:20:42"
+  title: "Git Flow, flessibilità e workflow preferiti"
+- t: 1833
+  time: "0:30:33"
+  title: "Infrastructure as code: push o pull?"
+- t: 2030
+  time: "0:33:50"
+  title: "Automazione, processi e open banking"
+- t: 2190
+  time: "0:36:30"
+  title: "Kubernetes: quando dissuadere"
+- t: 2836
+  time: "0:47:16"
+  title: "Greenfield o brownfield: partire con l'automazione"
+- t: 3178
+  time: "0:52:58"
+  title: "Automazione su infrastruttura legacy"
+- t: 3470
+  time: "0:57:50"
+  title: "Cultura prima della tecnologia"
+- t: 3780
+  time: "1:03:00"
+  title: "Puppet e gli scheletri negli armadi"
+- t: 4078
+  time: "1:07:58"
+  title: "Il saluto di Diego, la CFP e le puntate a microfono aperto"
+- t: 4410
+  time: "1:13:30"
+  title: "Docker e i container come abilitatori"
+- t: 4630
+  time: "1:17:10"
+  title: "Chiusura e saluti"

@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro: il tema e gli ospiti"
+- t: 248
+  time: "0:04:08"
+  title: "Che cosa significa serverless"
+- t: 570
+  time: "0:09:30"
+  title: "Software a eventi e linguaggi"
+- t: 1222
+  time: "0:20:22"
+  title: "Microservizi, complessità e tracing"
+- t: 1668
+  time: "0:27:48"
+  title: "Infrastructure as Code e test in locale"
+- t: 1952
+  time: "0:32:32"
+  title: "Step Functions, orchestrazione e web"
+- t: 2492
+  time: "0:41:32"
+  title: "Debugging, controllo e sicurezza"
+- t: 3112
+  time: "0:51:52"
+  title: "Startup, POC e monolite"
+- t: 3377
+  time: "0:56:17"
+  title: "Come iniziare e il database dal frontend"
+- t: 3847
+  time: "1:04:07"
+  title: "Monorepo, stato e limiti di scala"
+- t: 4336
+  time: "1:12:16"
+  title: "Portabilità e lock-in"
+- t: 4633
+  time: "1:17:13"
+  title: "Pro e contro, ambienti e monitoraggio"
+- t: 5438
+  time: "1:30:38"
+  title: "Cosa non fare in serverless"
+- t: 5939
+  time: "1:38:59"
+  title: "Il caso d'uso ideale"
+- t: 6166
+  time: "1:42:46"
+  title: "Consigli finali e saluti"

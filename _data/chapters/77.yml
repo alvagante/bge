@@ -1,0 +1,48 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 140
+  time: "0:02:20"
+  title: "Intro: festeggiamo i due anni di ChatGPT"
+- t: 210
+  time: "0:03:30"
+  title: "Due anni di accelerazione e come li abbiamo vissuti"
+- t: 475
+  time: "0:07:55"
+  title: "Come la usiamo: codice, Terraform e abbonamenti"
+- t: 865
+  time: "0:14:25"
+  title: "Modelli in locale: Ollama, LM Studio, llamafile"
+- t: 1710
+  time: "0:28:30"
+  title: "Voice Mode, computer use e agenti"
+- t: 2030
+  time: "0:33:50"
+  title: "Gemini che sbrocca e la canzone di ChatGPT"
+- t: 2845
+  time: "0:47:25"
+  title: "Testi e immagini generati: li riconosciamo?"
+- t: 3295
+  time: "0:54:55"
+  title: "Harari, NotebookLM e i RAG in locale"
+- t: 3690
+  time: "1:01:30"
+  title: "Colossi, startup e wrapper"
+- t: 4080
+  time: "1:08:00"
+  title: "Agenti, controllo e dipendenza dai computer"
+- t: 4825
+  time: "1:20:25"
+  title: "Impatto ambientale e rischio di restare indietro"
+- t: 5400
+  time: "1:30:00"
+  title: "Watermark e realtà mediata dagli schermi"
+- t: 6080
+  time: "1:41:20"
+  title: "Fra due anni: Voice Mode e robot domestici"
+- t: 7400
+  time: "2:03:20"
+  title: "Tesla Autopilot e dilemma etico"
+- t: 7975
+  time: "2:12:55"
+  title: "Chiusura e ritorno alla sigla"

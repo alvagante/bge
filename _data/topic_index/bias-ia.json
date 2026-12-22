@@ -1,0 +1,514 @@
+{
+ "name": "Bias e limiti delle IA",
+ "area": "Intelligenza artificiale",
+ "dedicated": 2,
+ "others": 11,
+ "episodes": {
+  "18": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 691,
+     "time": "0:11:31",
+     "chapter": "Wohpe: il romanzo e i suoi lettori",
+     "before": "…punto sembra non era un qualche modello del mondo non sono solo ",
+     "match": "pappagalli stocastici",
+     "after": " ma sembrano avere nel Perché in effetti una utilità anche nel i ragionamento e sono dei…"
+    },
+    {
+     "t": 2356,
+     "time": "0:39:16",
+     "chapter": "Fragilità dei prodotti e IA come insegnante",
+     "before": "…perché da certi punti di vista sulle cose in cui non non le sue ",
+     "match": "allucinazioni",
+     "after": " sono incoerenti con la realtà perché in realtà già GPT allucina sempre sia quando alle…"
+    }
+   ]
+  },
+  "52": {
+   "dedicated": true,
+   "mentions": 57,
+   "moments": [
+    {
+     "t": 279,
+     "time": "0:04:39",
+     "chapter": "I bias nelle IA: le prime esperienze",
+     "before": "…una bella rappresentanza Io direi intanto di inquadrare l'argomento ",
+     "match": "bias",
+     "after": " è legato alle intelligenze artificiali non so chi si vuole iniziare a lanciare magari a…"
+    },
+    {
+     "t": 519,
+     "time": "0:08:39",
+     "chapter": "I bias nelle IA: le prime esperienze",
+     "before": "…un un grande problema qualcun altro ha qualche sua testimonianza su ",
+     "match": "bias",
+     "after": " con cui ha Si è scontrato direttamente o scontrato direttamente eh usando gli strumenti…"
+    },
+    {
+     "t": 1432,
+     "time": "0:23:52",
+     "chapter": "Dati, riconoscimento facciale e immagini",
+     "before": "…deve essere trasparente ovvero vuol dire che se il mio modello ha un ",
+     "match": "bias",
+     "after": " io devo scriverlo nero su bianco Il modello ha un bias guardate per come il modello è…"
+    },
+    {
+     "t": 4317,
+     "time": "1:11:57",
+     "chapter": "Cosa può cambiare le cose: educazione, costi e società",
+     "before": "…come un bambino mettiamola così come uno specchio ehm Ci riflette i ",
+     "match": "bias",
+     "after": " che abbiamo nella società adesso tutti quanti chiedono urlano impongono agli informatici…"
+    },
+    {
+     "t": 4473,
+     "time": "1:14:33",
+     "chapter": "Cosa può cambiare le cose: educazione, costi e società",
+     "before": "…i giorni come se fosse scisso Da quello che ho appena detto io sui ",
+     "match": "bias",
+     "after": " del mondo del lavoro cioè non No ma quello quello che dici è giusto però comunque…"
+    },
+    {
+     "t": 5896,
+     "time": "1:38:16",
+     "chapter": "Dataset, prompt, limiti e trasparenza dei modelli",
+     "before": "…discostati molto dal dal problema diciamo della trasmissione che il ",
+     "match": "bias",
+     "after": " e tutto Questa è una scorciatoia che da un po' da hacker ti permette di risolvere il…"
+    },
+    {
+     "t": 8084,
+     "time": "2:14:44",
+     "chapter": "Gruppi minorizzati, disabilità e normalità",
+     "before": "…in riferimento all'intelligenza artificiale in Gen renso ai ",
+     "match": "bias",
+     "after": " sulle minoranze su Nel senso che allora c'è la volontà di anche grossolanamente di…"
+    },
+    {
+     "t": 8301,
+     "time": "2:18:21",
+     "chapter": "Gruppi minorizzati, disabilità e normalità",
+     "before": "…anche no facilmente al discorso del 25% E poi noi abbiamo parlato di ",
+     "match": "bias",
+     "after": " però a questo punto dobbiamo aggiungere un'altra cosa l'ignoranza Nel senso che quello a…"
+    }
+   ]
+  },
+  "55": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 531,
+     "time": "0:08:51",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…trovare per forza una soluzione mi fermo a capire quali sono i miei ",
+     "match": "bias",
+     "after": " Quali sono i punti cchi che vedo e e questo lo trovo molto molto interessante e molto…"
+    },
+    {
+     "t": 3137,
+     "time": "0:52:17",
+     "chapter": "Rendere visibile il non detto",
+     "before": "…dei degli elefanti nelle stanze e però perché siamo presi dai ",
+     "match": "bias",
+     "after": " perché siamo presi dai nostri sensi di appartenenza non li vediamo e quindi i coach a i…"
+    },
+    {
+     "t": 4756,
+     "time": "1:19:16",
+     "chapter": "Segnali di disfunzione e quando chiamare un coach",
+     "before": "…dentro a un problema non è così facile cioè Probabilmente hai dei ",
+     "match": "bias",
+     "after": " molto forti Quindi se ho degli indicatori che io riesco a trasmettere agli altri questo…"
+    },
+    {
+     "t": 5429,
+     "time": "1:30:29",
+     "chapter": "Executive reflection, supervisione ed etica",
+     "before": "…con un altro No perché magari anch'io Mi mi mi porto dietro dei miei ",
+     "match": "bias",
+     "after": " e rischio di indurli E allora questo questo aspetto di di riflessione di potersi fermare…"
+    },
+    {
+     "t": 6466,
+     "time": "1:47:46",
+     "chapter": "Formazione dei coach e supervisione tra colleghi",
+     "before": "…non è sicuramente il vostro l'unico rischio che c'è l'ing Group ",
+     "match": "bias",
+     "after": " nel senso che che se io mi confronto col col coach che ho con me nel team Beh noi ce la…"
+    },
+    {
+     "t": 6605,
+     "time": "1:50:05",
+     "chapter": "Formazione dei coach e supervisione tra colleghi",
+     "before": "…i tuoi aspetti emozionali e e personali di questo Quali sono i tuoi ",
+     "match": "bias",
+     "after": " più profondi no i processi paralleli che accadono Cioè cosa stai facendo tu che èi…"
+    }
+   ]
+  },
+  "62": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 1968,
+     "time": "0:32:48",
+     "chapter": "Voglio una prova: la Spirit box e i casi di Yuri",
+     "before": "…quindi evidentemente quando si pratica è vero sicuramente c'è il ",
+     "match": "bias",
+     "after": " di conferma sicuramente ci sono tutta una serie di fenomeni di bias cognitivi che…"
+    },
+    {
+     "t": 2267,
+     "time": "0:37:47",
+     "chapter": "Voglio una prova: la Spirit box e i casi di Yuri",
+     "before": "…roba lì esatto quindi usando questa ma anche lì per limitare il ",
+     "match": "bias",
+     "after": " di conferma chi ha la la radio sta in cuffie e chiude gli occhi e chi fa le domande è di…"
+    },
+    {
+     "t": 5116,
+     "time": "1:25:16",
+     "chapter": "Esperienze di premorte, autoscopia e neuroscienze",
+     "before": "…c'è qualche disfunzione alla fine ti trovi ad AV poter avere ",
+     "match": "allucinazioni",
+     "after": " di vario tipo visive auditive percettive no mh gustative questo è interessante perché…"
+    },
+    {
+     "t": 6393,
+     "time": "1:46:33",
+     "chapter": "Magia nera, magia bianca e demoni",
+     "before": "…è una mia come dire profezia autoavverante delle mie paure non è un ",
+     "match": "bias",
+     "after": " di conferma di quello che volevo è successa quest'altra cosa che non c'entra una mazza e…"
+    }
+   ]
+  },
+  "63": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1218,
+     "time": "0:20:18",
+     "chapter": "Elitismo e condivisione della conoscenza",
+     "before": "…No ma che comunque sono un tecnico io mi rendo conto che ho un ",
+     "match": "bias",
+     "after": " dovuto al fatto che io ho fatto inere per 15 anni no ingegn quando quando qualcuno viene…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 511,
+     "time": "0:08:31",
+     "chapter": "Intro e diversity nelle community tech",
+     "before": "…stato attuale non c'è abbastanza diversità Quindi in genere c'è un ",
+     "match": "bias",
+     "after": " contro le persone che non sono come te quindi non so nel mio caso magari io sarei…"
+    },
+    {
+     "t": 5991,
+     "time": "1:39:51",
+     "chapter": "Windows 11 senza bloat e monitor ultrawide",
+     "before": "…grosso All'inizio avevo scelto i tre monitor perché avevo questo ",
+     "match": "bias",
+     "after": " nel pensare che con un solo monitor avrei avuto problemi nel gestire le finestre perché…"
+    }
+   ]
+  },
+  "76": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 6440,
+     "time": "1:47:20",
+     "chapter": "Gemini e il caso \"per favore muori\"",
+     "before": "…per esempio alla chirurgia alla chirurgia geom medica quindi sì le ",
+     "match": "allucinazioni",
+     "after": " sono ancora forse il più grande problema dell'intelligenza artificiale in questo momento…"
+    },
+    {
+     "t": 6752,
+     "time": "1:52:32",
+     "chapter": "Gemini e il caso \"per favore muori\"",
+     "before": "…Start della conversation Cioè adesso questo questo specifico Bot è ",
+     "match": "allucinazioni",
+     "after": " Quindi è un po' come quando ti risponde qualcosa che si è completamente inventato dandot…"
+    }
+   ]
+  },
+  "85": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 2225,
+     "time": "0:37:05",
+     "chapter": "L'innovazione non chiede il permesso",
+     "before": "…si è abbassato il livello medio. Quindi questo credo che sia un ",
+     "match": "bias",
+     "after": ", nel senso che sulla quantità totale la quantità di cose che hanno senso da dire o da…"
+    },
+    {
+     "t": 2587,
+     "time": "0:43:07",
+     "chapter": "Mestieri e competenze trasversali",
+     "before": "…vuol dire le infrastrutture, si è citato, Marco diceva i ",
+     "match": "bias",
+     "after": ", i bias sono anche nella I e si sta scoprendo che sono in punti insospettabili, non…"
+    },
+    {
+     "t": 6047,
+     "time": "1:40:47",
+     "chapter": "Imparare a fare domande",
+     "before": "…questo si riallaccia proprio al tuo discorso che parlavi di ",
+     "match": "bias",
+     "after": ". Sì. legati proprio alla programmazione dell'AI quindi te puoi anche programmare un AI…"
+    },
+    {
+     "t": 7708,
+     "time": "2:08:28",
+     "chapter": "Nuovi lavori e voci clonate",
+     "before": "…dei traumi che hanno attraversato le vite di altri questo è un ",
+     "match": "bias",
+     "after": " secondo me no io ho una frase che mi piace molto è questa i vinti non dimenticano e i…"
+    },
+    {
+     "t": 8856,
+     "time": "2:27:36",
+     "chapter": "Robot umanoidi e lavori manuali",
+     "before": "…euro. Bubboni, ferite e buboni. Adesso qua vediamo se c'è... C'è un ",
+     "match": "bias",
+     "after": " della I sui buboni, evidente. Sì, ma adesso io non so neanche se sono poi... Guarda…"
+    }
+   ]
+  },
+  "86": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 3279,
+     "time": "0:54:39",
+     "chapter": "Ogni trascrizione impone un'evoluzione",
+     "before": "…revisionista, mi porta a una considerazione creativa sulle ",
+     "match": "allucinazioni",
+     "after": " dell'AI quindi le allucinazioni dell'AI sono esattamente come i nostri sogni cioè i…"
+    },
+    {
+     "t": 5080,
+     "time": "1:24:40",
+     "chapter": "Riscrivere il passato: storia, news e bias",
+     "before": "…dalla sua amata!» Esatto, ma questo è affascinante perché è un ",
+     "match": "bias",
+     "after": ", è un bias cognitivo che sta nell'occhio di chi guarda. E il fatto che il dispositivo di…"
+    },
+    {
+     "t": 5504,
+     "time": "1:31:44",
+     "chapter": "Riscrivere il passato: storia, news e bias",
+     "before": "…stesso momento per le persone che guardano. Eh sì, perché poi il ",
+     "match": "bias",
+     "after": "... Cioè potrebbe essere un bias depending, quindi in base al tuo bias ti fornisce delle…"
+    },
+    {
+     "t": 7167,
+     "time": "1:59:27",
+     "chapter": "Montale e il sigillo di Tutankhamon",
+     "before": "…Il famoso preordinamento della realtà percepita sulla base del ",
+     "match": "bias",
+     "after": " personale, cioè di che cosa hai bisogno di dimostrare a te stesso, che cosa stai…"
+    }
+   ]
+  },
+  "99": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 1551,
+     "time": "0:25:51",
+     "chapter": "Agenti o workflow: costi, non determinismo, guardrail",
+     "before": "…principale oggi eh anche con tutto il discorso che si fa sulle ",
+     "match": "allucinazioni",
+     "after": " non è che allucinano e mi dicono delle cose che non esistono totalmente inventate. Il…"
+    },
+    {
+     "t": 6011,
+     "time": "1:40:11",
+     "chapter": "Agno e LangGraph, modelli locali e costi",
+     "before": "…perché poi è quella che forse ci mette più a disagi insieme alle ",
+     "match": "allucinazioni",
+     "after": " e il fatto che la risposta, insomma, tutto quello che è indeterministico fa cozze con la…"
+    }
+   ]
+  },
+  "104": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4959,
+     "time": "1:22:39",
+     "chapter": "Kubernetes sul bare metal: DPU e Mistral",
+     "before": "…in disaccordo, eh, con questa visione, ma sarà che ho ho un forte ",
+     "match": "bias",
+     "after": ", anzi proprio lo spoiler alert, perché anche Martino chiedeva un considerazioni sull'uso…"
+    },
+    {
+     "t": 5181,
+     "time": "1:26:21",
+     "chapter": "Kubernetes sul bare metal: DPU e Mistral",
+     "before": "…ragione dipende tutto quanto dallo use case avrò sicuramente il mio ",
+     "match": "bias",
+     "after": " ma ho visto sempre più casi in cui utilizzare bare metal ha senso soprattutto nel game…"
+    },
+    {
+     "t": 5751,
+     "time": "1:35:51",
+     "chapter": "OpenStack, VMware e Broadcom",
+     "before": "…Opensteack. Sì, sono uccisi da soli. Vabbè, qua io sono pieno di ",
+     "match": "bias",
+     "after": " su quello che ha fatto via Guerre per mille mila ragioni, anche perché tutto quello che…"
+    }
+   ]
+  },
+  "111": {
+   "dedicated": false,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 3197,
+     "time": "0:53:17",
+     "chapter": "Maternità, congedi e fastidi sul lavoro",
+     "before": "…più apprezzato dire \"Mi sono reso conto di avere uno stereotipo, un ",
+     "match": "bias",
+     "after": " e e grazie a te mi sono reso conto che appunto stavo sbagliando, no? Questo sarebbe era…"
+    },
+    {
+     "t": 3810,
+     "time": "1:03:30",
+     "chapter": "Il gioco dell'oca Women in Tech",
+     "before": "…solitamente tisanina, copertina e invece no, qua a distruggere i ",
+     "match": "bias",
+     "after": " che rovinano il mondo tech. Ehm, no, però eh un esercizio molto interessante che mi è…"
+    },
+    {
+     "t": 5082,
+     "time": "1:24:42",
+     "chapter": "IA e bias",
+     "before": "…è un po' il problema del come dico dicevo prima, a me piacciono i ",
+     "match": "bias",
+     "after": " e e un giorno mi sono messa a giocare con Nano Banana, il motore di generazione di…"
+    },
+    {
+     "t": 5241,
+     "time": "1:27:21",
+     "chapter": "IA e bias",
+     "before": "…la prima frontiera per qualsiasi cosa e stiamo introducendo dei ",
+     "match": "bias",
+     "after": " anche lì. E quindi come sarà la situazione fra 10 anni quando avremo integrato…"
+    }
+   ]
+  },
+  "128": {
+   "dedicated": true,
+   "mentions": 10,
+   "moments": [
+    {
+     "t": 1579,
+     "time": "0:26:19",
+     "chapter": "Fare domande: il confronto socratico",
+     "before": "…mediamente perse. Quello che non viene perso è l'atteggiamento, il ",
+     "match": "bias",
+     "after": ", il il tutta la parte in cui i modelli sono stati addestrati dandogli quegli zuccherini…"
+    },
+    {
+     "t": 1877,
+     "time": "0:31:17",
+     "chapter": "Fare domande: il confronto socratico",
+     "before": "…che da un giorno all'altro inizia ad imporre la sua visione, i suoi ",
+     "match": "bias",
+     "after": ", i i suoi limiti su di me e non capisco perché tu vogliare la mia la mia curiosità di…"
+    },
+    {
+     "t": 2320,
+     "time": "0:38:40",
+     "chapter": "Relazione interspecifica tra biologico e sintetico",
+     "before": "…di un sistema che è una rete neurale sintetica, gli stessi ",
+     "match": "bias",
+     "after": " educativi dell'essere umano. M. Quindi la novità dove sta? Da nessuna parte perché…"
+    },
+    {
+     "t": 2427,
+     "time": "0:40:27",
+     "chapter": "Relazione interspecifica tra biologico e sintetico",
+     "before": "…l'errore? L'errore è averli allevati e non addestrati con questo ",
+     "match": "bias",
+     "after": " primordiale mostruoso. Fai bene, ti premio, fai male, ti do il punteggio basso, ti…"
+    },
+    {
+     "t": 5965,
+     "time": "1:39:25",
+     "chapter": "Lo scettico: psicofantia, paperclip e bias",
+     "before": "…capacità intellettiva nei modelli e vedo invece un grandissimo ",
+     "match": "bias",
+     "after": " nell'utilizzo dei modelli stessi. Una domanda che faccio spesso in classe è quella di…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Marco Guardigli",
+   "count": 3
+  },
+  {
+   "name": "Simone Vigevano",
+   "count": 3
+  },
+  {
+   "name": "Andrea Spagnolo",
+   "count": 2
+  },
+  {
+   "name": "Jurij Gianluca Ricotti",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "sostenibilita",
+   "name": "Sostenibilità e clima"
+  },
+  {
+   "slug": "giochi-di-ruolo",
+   "name": "Giochi di ruolo"
+  },
+  {
+   "slug": "accessibilita",
+   "name": "Accessibilità e disabilità"
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT e OpenAI"
+  },
+  {
+   "slug": "machine-learning",
+   "name": "Machine learning e reti neurali"
+  },
+  {
+   "slug": "social-network",
+   "name": "Social network"
+  }
+ ]
+}

@@ -1,0 +1,1370 @@
+{
+ "name": "Frontend e JavaScript",
+ "area": "Software",
+ "dedicated": 2,
+ "others": 31,
+ "episodes": {
+  "8": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 1773,
+     "time": "0:29:33",
+     "chapter": "La legge di Conway e la sua inversione",
+     "before": "…eh l'ultima in cui sono ora questa fortissima divisione eh tra ",
+     "match": "front-end",
+     "after": " e back-end che non non era mai esistita per me, nella mia esperienza. Ehm Si faceva eh…"
+    },
+    {
+     "t": 2786,
+     "time": "0:46:26",
+     "chapter": "Evoluzione delle architetture software",
+     "before": "…in Java, sia per quanto riguardava la parte back-end che per il ",
+     "match": "front-end",
+     "after": ", inizialmente scritto con non lo so se ricordate Java ehm AWT ehm che penso stia per…"
+    },
+    {
+     "t": 3248,
+     "time": "0:54:08",
+     "chapter": "Java, JVM e linguaggi di scripting",
+     "before": "…Come linguaggio io do ragione, ad esempio, a a chi programma in in ",
+     "match": "JavaScript",
+     "after": ". JavaScript ha avuto un un'evoluzione nel tempo come linguaggio fantastica. Quello che…"
+    },
+    {
+     "t": 3454,
+     "time": "0:57:34",
+     "chapter": "Java, JVM e linguaggi di scripting",
+     "before": "…tipo Google Web Toolkit, dove scrivevi in Java e alla fine generava ",
+     "match": "JavaScript",
+     "after": ", CSS e e HTML. Era un po' come RMI, secondo me, nascondeva delle cose però e da un punto…"
+    },
+    {
+     "t": 5414,
+     "time": "1:30:14",
+     "chapter": "No code: nulla di nuovo?",
+     "before": "…ancora inventato, cioè dubito che eh in un sistema complesso che ha ",
+     "match": "front-end",
+     "after": ", back-end, eh database di qualunque tipo, alla fine tu abbia la possibilità di fare…"
+    },
+    {
+     "t": 5966,
+     "time": "1:39:26",
+     "chapter": "Il futuro delle architetture",
+     "before": "…c'era questo articolo, mi pare è uscito su Hacker News dove eh, un ",
+     "match": "frontend",
+     "after": " engineer dice \"Oh, ma qua non mi serve neanche il backend, basta che dico a eh, GPT-3 o…"
+    }
+   ]
+  },
+  "9": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 4918,
+     "time": "1:21:58",
+     "chapter": "Le conferenze di GrUSP e altri nel prossimo futuro",
+     "before": "…nomi sia da una parte che dall'altra del parco un po' una noia ",
+     "match": "JavaScript",
+     "after": " ogni settimana si reinventa il mondo e perché non gli piace mantenere il vescovo…"
+    },
+    {
+     "t": 5658,
+     "time": "1:34:18",
+     "chapter": "I prossimi eventi in calendario",
+     "before": "…a novembre con l'arabel Day il 9 il v-day di 10 e sempre novembre l'",
+     "match": "angular",
+     "after": " Day il 24 quindi non ci facciamo mancare E da quanto tempo ora stai facendo da…"
+    }
+   ]
+  },
+  "12": {
+   "dedicated": false,
+   "mentions": 19,
+   "moments": [
+    {
+     "t": 4067,
+     "time": "1:07:47",
+     "chapter": "Reverse engineering del web e WebAssembly",
+     "before": "…nel senso ai giorni nostri prova ad aprire una roba fatta con ",
+     "match": "react",
+     "after": " E sì Buona fortuna allora minimizzato carica 100.000 chunk e via di seguito magari…"
+    }
+   ]
+  },
+  "22": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2208,
+     "time": "0:36:48",
+     "chapter": "La scelta di linguaggi e framework",
+     "before": "…è quella di scegliere un linguaggio a prescindere io conosco penso ",
+     "match": "JavaScript",
+     "after": " E allora lo sviluppo tutto in JavaScript perché JavaScript Per me è bello in realtà ci…"
+    }
+   ]
+  },
+  "30": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 456,
+     "time": "0:07:36",
+     "chapter": "Recruiter e candidati: simbiosi o conflitto?",
+     "before": "…vi glielo darebbe meno il culo perché non confonderemmo più Java con ",
+     "match": "JavaScript",
+     "after": " Insomma una delle cose classiche no che succedono non faremmo pesca strascico Insomma…"
+    },
+    {
+     "t": 2042,
+     "time": "0:34:02",
+     "chapter": "Com'è cambiato il recruiting e il lavoro del recruiter",
+     "before": "…non sapere niente Cioè il solito Meme la differenza fra Giava e ",
+     "match": "JavaScript",
+     "after": " cioè Lucia io sicuramente qualcuno ti avrà scritto chiedendoti se tu vuoi fare un…"
+    },
+    {
+     "t": 5809,
+     "time": "1:36:49",
+     "chapter": "Burnout, lavoro nero, consulenza e junior",
+     "before": "…due anni che sta fermo senza nessun progetto Quindi lui venduto come ",
+     "match": "front end",
+     "after": " Developers al cazzo sono due anni che guarda il monitor ogni tanto di danno qualche…"
+    }
+   ]
+  },
+  "32": {
+   "dedicated": false,
+   "mentions": 76,
+   "moments": [
+    {
+     "t": 393,
+     "time": "0:06:33",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…full Stack quindi prevalentemente sviluppo web e diciamo molto con ",
+     "match": "JavaScript",
+     "after": " adesso typescript con il mondo di fatto qualcosina con golang anche che mi è piaciuto…"
+    },
+    {
+     "t": 715,
+     "time": "0:11:55",
+     "chapter": "TIOBE Index e popolarità dei linguaggi",
+     "before": "…in testa mi aspetto eccetera Magari la sensazione non mi aspetto ",
+     "match": "JavaScript",
+     "after": " così in basso ad esempio come nel nella classifica dei linguaggi Questa è una mia…"
+    },
+    {
+     "t": 969,
+     "time": "0:16:09",
+     "chapter": "I linguaggi più pagati: remoto e Stack Overflow",
+     "before": "…questo caso c'è una certa differenza c'è Ruby sparato primo posto e ",
+     "match": "JavaScript",
+     "after": " diciamo secondo saltiamo i vari full Stack avs e così via Python appena sotto typescript…"
+    },
+    {
+     "t": 1909,
+     "time": "0:31:49",
+     "chapter": "Frontend o backend?",
+     "before": "…quello me l'aspettavo giù i designer forse anche qui chi fa ",
+     "match": "frontend",
+     "after": " ci sono tantissime persone che fan frontend Ma probabilmente perché ce ne sono…"
+    },
+    {
+     "t": 2926,
+     "time": "0:48:46",
+     "chapter": "Cosa imparare: popolarità e longevità dei linguaggi",
+     "before": "…imparare HTML CSS e forse è anche vero Nel senso che se vuoi fare ",
+     "match": "frontend",
+     "after": " Qualsiasi sia la tecnologia se non parti da lì noni da nessuna parte è vero che hai 1le…"
+    },
+    {
+     "t": 3912,
+     "time": "1:05:12",
+     "chapter": "Un progetto da zero: che cosa scegliereste?",
+     "before": "…quella cosa che tu ti trovi ad affrontare il 90% delle volte Vabbè ",
+     "match": "typescript",
+     "after": " se devo dire qual è il linguaggio con cui lavoro di più in cui sono più confidente…"
+    },
+    {
+     "t": 5011,
+     "time": "1:23:31",
+     "chapter": "jQuery, codice legacy e framework web",
+     "before": "…più famoso mettiamola così Il più richiesto e probabilmente ",
+     "match": "react",
+     "after": " seguito a ruota da angular per motivi diciamo probabilmente su su target diversi e poi…"
+    },
+    {
+     "t": 5685,
+     "time": "1:34:45",
+     "chapter": "La bomba: Rust, community e Foundation",
+     "before": "…Allora tu hai tirato fuori una serie di di di e di framework e di ",
+     "match": "frontend",
+     "after": " tu sei sviluppi in frontend Immagino sei soprattutto frontend developer se volessi ti…"
+    }
+   ]
+  },
+  "34": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 1711,
+     "time": "0:28:31",
+     "chapter": "Il prossimo hype: IA e metaverso",
+     "before": "…io ho detto questi modelli stanno diventando un po' come i framework ",
+     "match": "JavaScript",
+     "after": " praticamente ne esce uno nuovo al giorno che ha 7 milioni di milioni miliardi mi pare…"
+    },
+    {
+     "t": 3463,
+     "time": "0:57:43",
+     "chapter": "Basso livello, fondamenta e astrazioni",
+     "before": "…ne dispiaccio perché tutti i giorni Io ho anche a che fare con dei ",
+     "match": "front-end",
+     "after": " engineer che qualsiasi problema ci sia all'esterno della Sandbox del loro browser non…"
+    },
+    {
+     "t": 3562,
+     "time": "0:59:22",
+     "chapter": "Basso livello, fondamenta e astrazioni",
+     "before": "…uno spettro di che oggettivamente non è soltanto scrivere codice ",
+     "match": "JavaScript",
+     "after": " E questa roba è comunque una roba che che viene richiesta perché non è che io che sono…"
+    },
+    {
+     "t": 6306,
+     "time": "1:45:06",
+     "chapter": "Le prossime conferenze GrUSP",
+     "before": "…programmazione perché tanto qua non è l'argomento no dello sviluppo ",
+     "match": "frontend",
+     "after": " quindi l'arab react View Giusto per capire qual è la più quella che è più popolata le…"
+    }
+   ]
+  },
+  "37": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 863,
+     "time": "0:14:23",
+     "chapter": "Software a eventi e linguaggi",
+     "before": "…e secondo datadog Comunque i linguaggi principali sono Python e ",
+     "match": "JavaScript",
+     "after": " che chiaramente dei vantaggi in termini di startup Time Java ma in realtà sì e no nel…"
+    },
+    {
+     "t": 1028,
+     "time": "0:17:08",
+     "chapter": "Software a eventi e linguaggi",
+     "before": "…come poteva essere magari un delle funzioni Python o qualcosa in ",
+     "match": "JavaScript",
+     "after": " che andavano un po' più focalizzati su quello che serviva Java Purtroppo è nato come…"
+    },
+    {
+     "t": 2966,
+     "time": "0:49:26",
+     "chapter": "Debugging, controllo e sicurezza",
+     "before": "…linguaggio Java che c'ha un po' il discorso di dipendenze un po' ",
+     "match": "JavaScript",
+     "after": " diciamo mi hanno raccontato cioè c'è dei vettori d'attacco che proprio sono quelli di…"
+    },
+    {
+     "t": 3441,
+     "time": "0:57:21",
+     "chapter": "Come iniziare e il database dal frontend",
+     "before": "…serverless ha aiutato è molto utile in quei casi in cui ehm fai il ",
+     "match": "frontend",
+     "after": " lo utilizzi che ne so un Cloud front o comunque una piattaforma per esporre il tuo sito…"
+    },
+    {
+     "t": 3747,
+     "time": "1:02:27",
+     "chapter": "Come iniziare e il database dal frontend",
+     "before": "…roba che gira nel browser una roba e l'altra ed è la saga ovviamente ",
+     "match": "JavaScript",
+     "after": " scaricato Eh quando mi ha fatto vedere questa cosa che io vengo dal backend capito dove…"
+    },
+    {
+     "t": 4441,
+     "time": "1:14:01",
+     "chapter": "Portabilità e lock-in",
+     "before": "…in realtà lokin ce l'hai anche quando scegli Java piuttosto che ",
+     "match": "JavaScript",
+     "after": " Hai già fatto un lokin non lo so cioè Purtroppo ogni scelta in qualche modo ci vincola e…"
+    },
+    {
+     "t": 6304,
+     "time": "1:45:04",
+     "chapter": "Consigli finali e saluti",
+     "before": "…sul sul web socket OK e quindi per esempio questo vuol dire che a ",
+     "match": "front end",
+     "after": " devi gestire le cose in eventual consistency e quindi uscire un po' da quel pattern che…"
+    }
+   ]
+  },
+  "41": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 271,
+     "time": "0:04:31",
+     "chapter": "Intro e presentazioni degli ospiti",
+     "before": "…eh Ho organizzato tantissimi eventi con tantissime Community su ",
+     "match": "angular",
+     "after": " su flatter dedicate anche proprio al Community Management e quindi eh vivo a 360° Ecco…"
+    },
+    {
+     "t": 1379,
+     "time": "0:22:59",
+     "chapter": "Nuove leve, junior e ricambio alle conferenze",
+     "before": "…guarda ti do ti do un dato assolutamente empirico all'ultimo cos'era ",
+     "match": "react",
+     "after": " Day Sì E dove lo speaker alla fine Giulia ha chiesto così al pubblico quanti fossero per…"
+    }
+   ]
+  },
+  "50": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 5539,
+     "time": "1:32:19",
+     "chapter": "Gestire la complessità: variabili, inventory e Hiera",
+     "before": "…in tutti i modi possibili immaginabili anche su My sequel o su un ",
+     "match": "frontend",
+     "after": " web se c'hai il backend AA per interfacciarsi con il tuo frontend web e e la logica è…"
+    },
+    {
+     "t": 9023,
+     "time": "2:30:23",
+     "chapter": "Fra 10 anni: AI, resilienza e competenze",
+     "before": "…in ciela in terra Cioè come minimo se vui fare un sito ai HTML CSS ",
+     "match": "JavaScript",
+     "after": " e un po' di altri però quello che intendo è che è più semplice mettere in piedi…"
+    },
+    {
+     "t": 9118,
+     "time": "2:31:58",
+     "chapter": "Fra 10 anni: AI, resilienza e competenze",
+     "before": "…cosa è la come diceva Fabio una cosa è HTML quattro cose adesso il ",
+     "match": "frontend",
+     "after": " Valo per JavaScript CSS cioè HTML si è spostato il punto di vista second me spostato il…"
+    }
+   ]
+  },
+  "56": {
+   "dedicated": true,
+   "mentions": 152,
+   "moments": [
+    {
+     "t": 402,
+     "time": "0:06:42",
+     "chapter": "Da webmaster ai ruoli del frontend di oggi",
+     "before": "…Beh vedo che siamo tutti sul pezzo quindi e vi chiedo una cosa ",
+     "match": "frontend",
+     "after": " developer allora io mi ricordo ai miei tempi io mi mi mi spacciavo come webmaster HTML…"
+    },
+    {
+     "t": 1385,
+     "time": "0:23:05",
+     "chapter": "Risorse e competenze per fare frontend",
+     "before": "…mdn ti porta davvero un po' passo passo verso HTML verso CSS verso ",
+     "match": "JavaScript",
+     "after": " quindi diciamo che i tre pilastri addirittura Forse in una documentazion Cioè in qualche…"
+    },
+    {
+     "t": 1978,
+     "time": "0:32:58",
+     "chapter": "Il frontend segue le mode?",
+     "before": "…come l'ho sempre vista io la varietà anche di framework e vari lato ",
+     "match": "frontend",
+     "after": " che che ci sono ad oggi disponibili in realtà fanno un po' tutti la stessa cosa di base…"
+    },
+    {
+     "t": 2700,
+     "time": "0:45:00",
+     "chapter": "TypeScript: vantaggi e limiti",
+     "before": "…Allora io da da profano sempre seno parlare dei degli errori di ",
+     "match": "JavaScript",
+     "after": " in termini di dat Ty types gestione dei e l'alternativa typescript per Insomma gestire…"
+    },
+    {
+     "t": 5799,
+     "time": "1:36:39",
+     "chapter": "W3C, Google e gli standard del web",
+     "before": "…questi driver il web non sarebbe quello di oggi Cioè ma non sa il ",
+     "match": "frontend",
+     "after": " non sarebbe quello di oggi grazie a Google abbiamo kubernetes o così come grazie a…"
+    },
+    {
+     "t": 6313,
+     "time": "1:45:13",
+     "chapter": "Dieci anni di frontend: ruoli, mobile e Angular",
+     "before": "…l'hai l'hai trovato Simo quant'era 24 yeri ci dice Ma infatti 2016 ",
+     "match": "angular",
+     "after": " 2016 2016 Ma che ci dice la Wikipedia Ah guardiamolo un attimo angs 2014 no angular js…"
+    },
+    {
+     "t": 7248,
+     "time": "2:00:48",
+     "chapter": "Quale strumento per un sito, e gli aggiornamenti",
+     "before": "…vedrò Ma scusate il PHP che io ancora conosco si può considerare un ",
+     "match": "frontend",
+     "after": " o Che cos'è cioè di questi tempi Eh ormai diciamo con disaccoppiamento tra frontend e…"
+    },
+    {
+     "t": 7499,
+     "time": "2:04:59",
+     "chapter": "Consigli finali e saluti",
+     "before": "…Quindi se uno ha voglia di crescere in quest'ambito sviluppare ",
+     "match": "frontend",
+     "after": " sviluppare qualunque altra cosa non fate solo il compitino ma c'è veramente tanto se…"
+    }
+   ]
+  },
+  "58": {
+   "dedicated": false,
+   "mentions": 31,
+   "moments": [
+    {
+     "t": 59,
+     "time": "0:00:59",
+     "chapter": "Intro: ripartenza della live e presentazioni",
+     "before": "…a lavorare come programmatore intorno al 1995 ho fatto sia ",
+     "match": "frontend",
+     "after": " che che backend e inizialmente ho lavorato per alcune startup italiane poi ho lavorato…"
+    },
+    {
+     "t": 315,
+     "time": "0:05:15",
+     "chapter": "Dagli albori al web: la storia del backend",
+     "before": "…anni più tardi in assembler e non non esisteva nessun concetto di ",
+     "match": "frontend",
+     "after": " O almeno all'inizio i frontend erano dei Led magari non so dei non Ma delle lucine Poi…"
+    },
+    {
+     "t": 412,
+     "time": "0:06:52",
+     "chapter": "Dagli albori al web: la storia del backend",
+     "before": "…da lì non subito ma da lì si è cominciato a parlare di backend ",
+     "match": "frontend",
+     "after": " non subito perché Chi faceva sviluppo web curava tutto quindi sia il backend che il…"
+    },
+    {
+     "t": 838,
+     "time": "0:13:58",
+     "chapter": "Competenze richieste e colloqui di lavoro",
+     "before": "…la figura del lo sviluppatore Prima diciamo prima che fosse backend ",
+     "match": "frontend",
+     "after": " quindi lo sviluppatore e poi backend il tipo di conoscenze che sono state necessarie al…"
+    },
+    {
+     "t": 1750,
+     "time": "0:29:10",
+     "chapter": "Docker, linguaggi, framework e version control",
+     "before": "…di c'è anche di peggio eh perché una volta ho lavorato per un po' in ",
+     "match": "angular",
+     "after": " e lì veramente dovevo cioè l'unica soluzione era docker perché non poteva funzionare…"
+    },
+    {
+     "t": 4281,
+     "time": "1:11:21",
+     "chapter": "Full stack e microservizi",
+     "before": "…a qualcuno che sia molto bravo nel backhand e molto bravo nel ",
+     "match": "frontend",
+     "after": " Cioè è molto molto improbabile secondo me si sta chiedendo troppo se però mi dice ok Mi…"
+    },
+    {
+     "t": 4860,
+     "time": "1:21:00",
+     "chapter": "Monoliti, costi, database multipli e ritorni",
+     "before": "…ho mai sentito questa cosa qua ma una volta si faceva si faceva il ",
+     "match": "frontend",
+     "after": " no frontend server application server e il database server separati quando non non…"
+    },
+    {
+     "t": 5308,
+     "time": "1:28:28",
+     "chapter": "Monoliti, costi, database multipli e ritorni",
+     "before": "…visto che se prima si Tendeva le single page application quasi tutto ",
+     "match": "frontend",
+     "after": " Adesso si va verso il server Side rendering E sì si ritorna di nuovo al come era prima…"
+    }
+   ]
+  },
+  "68": {
+   "dedicated": false,
+   "mentions": 55,
+   "moments": [
+    {
+     "t": 651,
+     "time": "0:10:51",
+     "chapter": "Storia e versioni di Java",
+     "before": "…più utilizzato con i trad Java pesanti ma con un modello simile a ",
+     "match": "JavaScript",
+     "after": " poi no il single traded In cosa e poi dalla 8 in poi è difficile perché la 9 è arrivata…"
+    },
+    {
+     "t": 2755,
+     "time": "0:45:55",
+     "chapter": "Compatibilità, desktop e lo stigma nelle startup",
+     "before": "…quasi esclusivamente su architettura Rest per cui c'è quasi sempr un ",
+     "match": "frontend",
+     "after": " in ino di react SL quello quello che è e poi qualche tipo di backend Rest grpc o cose…"
+    },
+    {
+     "t": 3730,
+     "time": "1:02:10",
+     "chapter": "Programmare in Java: divertimento, tool e diffusione",
+     "before": "…ma se guardi i vari indici è sempre lì è sempre lì sempre in Python ",
+     "match": "JavaScript",
+     "after": " Java a seguire C c+ più e poi il resto insomma in questo momento se guardi gli…"
+    },
+    {
+     "t": 6457,
+     "time": "1:47:37",
+     "chapter": "Consigli a chi inizia e mentorship",
+     "before": "…un Enterprise e sono in grado di lavorare di fare una modifica sul ",
+     "match": "front end",
+     "after": " e capire tutto la complicazione degli ecosistemi di front-end e e sul backend Insomma…"
+    },
+    {
+     "t": 6672,
+     "time": "1:51:12",
+     "chapter": "Consigli a chi inizia e mentorship",
+     "before": "…solo pensate alla complessità di dello stato di un'applicazione ",
+     "match": "react",
+     "after": " redax piuttosto che che le transazioni su un backend siamo sicuri che un programmatore…"
+    },
+    {
+     "t": 6862,
+     "time": "1:54:22",
+     "chapter": "Consigli a chi inizia e mentorship",
+     "before": "…tutorial però adesso adesso non è che mi considero uno sviluppatore ",
+     "match": "frontend",
+     "after": " con la stessa esperienza Però mi ha fatto fare cose che prima non cioè disegnare una ui…"
+    },
+    {
+     "t": 7426,
+     "time": "2:03:46",
+     "chapter": "Consigli a chi inizia e mentorship",
+     "before": "…comuni Infatti dice per questo per esempio fa cercare un app ",
+     "match": "react",
+     "after": " in 10 minuti poi da lì sono tutte vaste praterie Verdi su cui lanciarsi Esatto con tutti…"
+    },
+    {
+     "t": 8041,
+     "time": "2:14:01",
+     "chapter": "Chiusura e saluti",
+     "before": "…e perché c'è semplicemente più lavoro al momento ancora tra ",
+     "match": "JavaScript",
+     "after": " ovviamente typescript quindi frontend e e Java Quindi se uno vede anche diciamo lo…"
+    }
+   ]
+  },
+  "71": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 5551,
+     "time": "1:32:31",
+     "chapter": "Consigli: staccare dal lavoro e leggere la call for speaker",
+     "before": "…sei stato fulminato sulla via di Damasco con quella nuova libreria ",
+     "match": "JavaScript",
+     "after": " o quello che è E allora vuoi cambiare il tuo Talk non non non non va bene quindi cioè…"
+    },
+    {
+     "t": 6265,
+     "time": "1:44:25",
+     "chapter": "Come si selezionano i talk e il peso del nome",
+     "before": "…parlare sa fare eccetera Io non ci capisco assolutamente niente di ",
+     "match": "frontend",
+     "after": " Per quanto mi riguarda Fabio Biondi può parlare anche delle vacanze che ha fatto…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 10017,
+     "time": "2:46:57",
+     "chapter": "Codemotion, Talos e monoliti contro microservizi",
+     "before": "…quel sarello per me era un microservizio perfettamente tu Avi il tuo ",
+     "match": "frontend",
+     "after": " il tuo backend il tuo backend che parlava col database il frontend magari erano pagine…"
+    }
+   ]
+  },
+  "75": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 2237,
+     "time": "0:37:17",
+     "chapter": "Bootcamp: in 6 mesi si è pronti?",
+     "before": "…se vuoi sapere Insomma come funziona tutto il web sia la parte di ",
+     "match": "frontend",
+     "after": " che il backend e fatti un'idea generale per poi magari andare a specializzarti su…"
+    },
+    {
+     "t": 2867,
+     "time": "0:47:47",
+     "chapter": "Accelerare l'apprendimento: piano tecnico e tecnologico",
+     "before": "…è molto più facile accelerare sul piano tecnologico ti do in mano ",
+     "match": "angular",
+     "after": " View react quello che è e ti insegno a realizzare qualche cosa Dove c'è molta meccanica…"
+    },
+    {
+     "t": 3054,
+     "time": "0:50:54",
+     "chapter": "Junior senza curiosità e aspettative sul lavoro IT",
+     "before": "…io lo chiamo pensiero logico nel senso insegnare come si utilizza ",
+     "match": "angular",
+     "after": " Come si fa un controller o qualunque cosa è semplice però fargli capire il perché va…"
+    },
+    {
+     "t": 6090,
+     "time": "1:41:30",
+     "chapter": "La voce di Joshua, bootcamper di 23 anni",
+     "before": "…piccoli e appunto per questo e sono finito nel discord di Java di ",
+     "match": "JavaScript",
+     "after": " Italia cioè js Italia e appunto alla ricerca di persone più competenti di me a cui…"
+    },
+    {
+     "t": 7268,
+     "time": "2:01:08",
+     "chapter": "Giro finale di considerazioni",
+     "before": "…noi in volan impariamo PHP laravel però poco tocchiamo ",
+     "match": "typescript",
+     "after": " per esempio e anzi non lo tocchiamo quasi nemmeno e diciamo che secondo me e poi compito…"
+    },
+    {
+     "t": 7472,
+     "time": "2:04:32",
+     "chapter": "Giro finale di considerazioni",
+     "before": "…che poi se io devo se devo fare un'osservazione passando da c a ",
+     "match": "JavaScript",
+     "after": " o magari adesso faccio un esempio con cui ho avuto modo di parlare con i prof è che per…"
+    },
+    {
+     "t": 7700,
+     "time": "2:08:20",
+     "chapter": "Giro finale di considerazioni",
+     "before": "…fond Italia js cioè Milano js perché non c'erano altre Community ",
+     "match": "JavaScript",
+     "after": " e quindi conoscere le persone confrontarmi con gli altri è stato fondamentale e…"
+    }
+   ]
+  },
+  "77": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 621,
+     "time": "0:10:21",
+     "chapter": "Come la usiamo: codice, Terraform e abbonamenti",
+     "before": "…qualcosa di super avanzato Però Python scripting qualcosa sul Web ",
+     "match": "JavaScript",
+     "after": " cos cos'è che uso terraform terraform ho ho creato infrastrutture da zero piano piano…"
+    },
+    {
+     "t": 1488,
+     "time": "0:24:48",
+     "chapter": "Modelli in locale: Ollama, LM Studio, llamafile",
+     "before": "…configurabile Eh il problema è che non fa il parsing di non Attiva ",
+     "match": "JavaScript",
+     "after": " non fa il parsing di niente quindi la La cosa più sensata è riscriverlo come plugin di…"
+    },
+    {
+     "t": 3657,
+     "time": "1:00:57",
+     "chapter": "Harari, NotebookLM e i RAG in locale",
+     "before": "…interessante perché in realtà non è neanche un se non è una cosa un ",
+     "match": "frontend",
+     "after": " soltanto di diversi modelli ehm tu puoi usare qualsiasi modello per costruirti anche i…"
+    }
+   ]
+  },
+  "78": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1428,
+     "time": "0:23:48",
+     "chapter": "Pseudonimi, Timo Salmi e Searchlores",
+     "before": "…che le pagine erano molto pesanti quindi assolutamente niente ",
+     "match": "JavaScript",
+     "after": " nelle sue pagine era tutto HTML come si deve pochissimi CSS era era puro in molti in…"
+    },
+    {
+     "t": 4312,
+     "time": "1:11:52",
+     "chapter": "Guadagnarsi la conoscenza: indovinelli e Foobar",
+     "before": "…la pagina si vede una pagina sottostante an realizzata in ",
+     "match": "JavaScript",
+     "after": " di Console e dice e là Ciao sei stato selezionato per per partecipare alla Google…"
+    },
+    {
+     "t": 7115,
+     "time": "1:58:35",
+     "chapter": "Opera, Oslo e l'eredità di Fravia",
+     "before": "…a quel tempo potevi disabilitare le immagini potevi disabilitare ",
+     "match": "JavaScript",
+     "after": " era il più veloce che c'era stava in un floppy disk e per me questa cosa aveva un…"
+    },
+    {
+     "t": 8537,
+     "time": "2:22:17",
+     "chapter": "Dead listing, Voyager e computing within limits",
+     "before": "…fai il Boot di Windows 2000 interpretato da da da un meta interet in ",
+     "match": "JavaScript",
+     "after": " spettacolare Cioè o quelli che hanno costruito il mame o il mame progetto assolutamente…"
+    }
+   ]
+  },
+  "83": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1631,
+     "time": "0:27:11",
+     "chapter": "VS Code e privacy",
+     "before": "…se vogliamo poi è vero c'è questa miriade di plugin tutto codice ",
+     "match": "javascript",
+     "after": " che viene eseguito in locale cosa fa, cosa non fa dipende, la versione core comunque è…"
+    },
+    {
+     "t": 3982,
+     "time": "1:06:22",
+     "chapter": "LLM in locale, Continue e LSP",
+     "before": "…altri editor interagiscono con un servizio tramite un codice in ",
+     "match": "JavaScript",
+     "after": ", Node, che fa l'autocompletion e fa il forecast di quello che stai per scrivere tramite…"
+    },
+    {
+     "t": 5338,
+     "time": "1:28:58",
+     "chapter": "Veilid, TrueCrypt e Clipperz",
+     "before": "…chiama Clippers. Clippers è un prodotto online ed è un'applicazione ",
+     "match": "JavaScript",
+     "after": " che ha un motore di encryption interno, ve lo scrivo. ma tu non ti fidi a mettere il tuo…"
+    },
+    {
+     "t": 5556,
+     "time": "1:32:36",
+     "chapter": "Veilid, TrueCrypt e Clipperz",
+     "before": "…se ti registri... Tutto l'algoritmo che fa la cifratura è scritto in ",
+     "match": "JavaScript",
+     "after": " e gira dentro al tuo browser. sostanzialmente quello che viene passato al server nome…"
+    }
+   ]
+  },
+  "88": {
+   "dedicated": false,
+   "mentions": 13,
+   "moments": [
+    {
+     "t": 367,
+     "time": "0:06:07",
+     "chapter": "Intro, ospiti e cos'è l'EAA",
+     "before": "…nel novantasette e diciamo dopo essere passato dal back end al ",
+     "match": "front end",
+     "after": " e quindi negli ultimi diciassette anni più o meno sviluppare solamente in tecnologia…"
+    },
+    {
+     "t": 2287,
+     "time": "0:38:07",
+     "chapter": "Da dove partire: strumenti e priorità",
+     "before": "…fuori. Adesso facciamo un po' di informazione specifica per chi fa ",
+     "match": "front-end",
+     "after": ", design e così via. Quindi un va de me cum per chi lavora nel campo, parliamo di siti…"
+    },
+    {
+     "t": 3006,
+     "time": "0:50:06",
+     "chapter": "Semantica HTML: main, section, article, aside",
+     "before": "…di iniziare a live che dal punto di vista del dello sviluppatore di ",
+     "match": "front end",
+     "after": " secondo me la prima cosa che da fare sarebbe rispettare il valore semantico di html…"
+    },
+    {
+     "t": 3466,
+     "time": "0:57:46",
+     "chapter": "Semantica HTML: main, section, article, aside",
+     "before": "…sempre più aggiornato della documentazione in merito ad HTML, CSS e ",
+     "match": "JavaScript",
+     "after": " a differenza di Firefox che invece lo aggiornano diciamo un po' più lentamente, perché…"
+    },
+    {
+     "t": 5157,
+     "time": "1:25:57",
+     "chapter": "Link, bottoni, focus e colori di sistema",
+     "before": "…è stato canonizzato così è fattibile anche in CSS nativo tu parli da ",
+     "match": "front-end",
+     "after": " design ripeto, io sono rimasto al banner queste cose qua io questa roba la faccio tutti…"
+    },
+    {
+     "t": 5375,
+     "time": "1:29:35",
+     "chapter": "Link, bottoni, focus e colori di sistema",
+     "before": "…quando c'è in un sito dc abita light modo dark mode semplicemente un ",
+     "match": "javascript",
+     "after": " che ti cambia questa proprietà css no ti cambia quello ma lei fatto già il lavoro…"
+    },
+    {
+     "t": 5541,
+     "time": "1:32:21",
+     "chapter": "Link, bottoni, focus e colori di sistema",
+     "before": "…dall'HTML, cosa che diventa di più facile gestione sia lato ",
+     "match": "JavaScript",
+     "after": " sia lato CSS. Ok? E ovviamente se io poi vado sulle mie impostazioni di sistema e vado a…"
+    },
+    {
+     "t": 9313,
+     "time": "2:35:13",
+     "chapter": "Studiare, budget e saluti",
+     "before": "…o le brochure delle banche è un altro mestiere e nello sviluppo ",
+     "match": "front-end",
+     "after": " c'è la stessa suddivisione cioè chi è veramente abile nell'andare a strutturare un…"
+    }
+   ]
+  },
+  "89": {
+   "dedicated": true,
+   "mentions": 18,
+   "moments": [
+    {
+     "t": 5049,
+     "time": "1:24:09",
+     "chapter": "Bootstrap Italia, Bootstrap sì o no e spaziature",
+     "before": "…da che skill uno ha nel senso che comunque se io sono forte a usare ",
+     "match": "React",
+     "after": " e mi chiedono di lavorare con Angular è chiaro che c'è un po' più di difficoltà perché…"
+    },
+    {
+     "t": 5550,
+     "time": "1:32:30",
+     "chapter": "Bootstrap Italia, Bootstrap sì o no e spaziature",
+     "before": "…perché la prima cosa che viene scaricata prima ancora del CSS e del ",
+     "match": "JavaScript",
+     "after": " è il DOM. E se il DOM è pieno di sta roba... E poi il discorso è pure tu dici, ok, io mi…"
+    },
+    {
+     "t": 11091,
+     "time": "3:04:51",
+     "chapter": "Progettare accessibile, cache CDN e MIME type",
+     "before": "…sempre la versione del package JSON nella query string del file CSS ",
+     "match": "JavaScript",
+     "after": ", in modo tale che ogni volta che tu ne pubblichi una nuova, quando quello ricarica, si,…"
+    },
+    {
+     "t": 11535,
+     "time": "3:12:15",
+     "chapter": "Formazione, studiare HTML e CSS",
+     "before": "…di sviluppo web, di responsive design di accessibilità, di ",
+     "match": "javascript",
+     "after": " di base tutto ciò che viene prima poi del studio dei vari framework e librerie che…"
+    },
+    {
+     "t": 11718,
+     "time": "3:15:18",
+     "chapter": "Formazione, studiare HTML e CSS",
+     "before": "…se a tutti quanti gli dai lo stesso name c'hai già un accordion zero ",
+     "match": "javascript",
+     "after": " quindi l'unica cosa che devi fare è stilizzarlo e magari tanta gente queste cose non le…"
+    }
+   ]
+  },
+  "95": {
+   "dedicated": false,
+   "mentions": 16,
+   "moments": [
+    {
+     "t": 708,
+     "time": "0:11:48",
+     "chapter": "Che cos'è MCP e che problema risolve",
+     "before": "…ha fatto tantissima ricerca. C'era una cosa che loro chiamavano ",
+     "match": "React",
+     "after": ", che non ha niente a che vedere con l'orribile framework JavaScript. Adesso so che delle…"
+    },
+    {
+     "t": 1240,
+     "time": "0:20:40",
+     "chapter": "Server, client e host: sensi e braccia",
+     "before": "…per dirgli questa è la risposta. Tipicamente è sempre fatto con ",
+     "match": "React",
+     "after": ", quindi... Il formato è tipicamente azione, action input, observation, e l'observation è…"
+    },
+    {
+     "t": 1508,
+     "time": "0:25:08",
+     "chapter": "MCP o semplici API?",
+     "before": "…un po' di hard coding, perché io mi devo scrivere nel mio loop di ",
+     "match": "React",
+     "after": ", o lo scrivo io, o scrivo del codice che me lo rende in automatico, però io devo dire…"
+    },
+    {
+     "t": 1774,
+     "time": "0:29:34",
+     "chapter": "MCP o semplici API?",
+     "before": "…Quella parte è già stata fatta e non è cambiata. Quella parte ",
+     "match": "React",
+     "after": " funziona esattamente nello stesso modo. Quindi in questo caso che Livio dice, sì, C'è un…"
+    },
+    {
+     "t": 2907,
+     "time": "0:48:27",
+     "chapter": "Costruire un server MCP con LangChain e FastMCP",
+     "before": "…che forse funziona al contrario, io farei tutto con un long chain ",
+     "match": "React",
+     "after": " agent e implementerei in Python dei mock per quelle due funzioni che voglio esporre.…"
+    },
+    {
+     "t": 3278,
+     "time": "0:54:38",
+     "chapter": "Costruire un server MCP con LangChain e FastMCP",
+     "before": "…dai tool è praticamente la stessa cosa questa cosa qua create ",
+     "match": "react",
+     "after": " agent è semplicemente una versione più moderna che non era disponibile quando io ho…"
+    },
+    {
+     "t": 6468,
+     "time": "1:47:48",
+     "chapter": "Modelli locali, quantizzazione e hardware",
+     "before": "…Quindi sì, senza dubbio lo puoi usare con MCP perché puoi usare ",
+     "match": "React",
+     "after": ". Se vai sull'Hangchain, quel progettino che ho fatto vedere prima, li puoi collegare a…"
+    },
+    {
+     "t": 6658,
+     "time": "1:50:58",
+     "chapter": "Modelli locali, quantizzazione e hardware",
+     "before": "…però spiega come funzionano gli agenti, cioè tutta quella cosa di ",
+     "match": "React",
+     "after": ", Reason, Enact, eccetera, e addirittura c'ho nel lab... c'è proprio il notebook dove si…"
+    }
+   ]
+  },
+  "96": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 5606,
+     "time": "1:33:26",
+     "chapter": "Engine: Unity, Unreal e Godot",
+     "before": "…alla domanda di Prompt, per i giochi web sono utilizzati HTML, CSS, ",
+     "match": "JavaScript",
+     "after": " oppure no? So che per grafica si usa Three.js. Nel nostro caso, soprattutto JavaScript e…"
+    }
+   ]
+  },
+  "97": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 962,
+     "time": "0:16:02",
+     "chapter": "Shadow IT, codice dell'AI, autenticazione",
+     "before": "…scrivere a dei agents e vari modelli tutto quello che è backhend e ",
+     "match": "frontend",
+     "after": " della mia potenziale applicazione. Ci siamo dimenticati di un pezzo, ovvero di security.…"
+    },
+    {
+     "t": 1178,
+     "time": "0:19:38",
+     "chapter": "Shadow IT, codice dell'AI, autenticazione",
+     "before": "…il il wallet e la documentar in genere da tu puoi avere tipo del ",
+     "match": "JavaScript",
+     "after": " che ti legge la memoria e di conseguenza anche il contenuto della memoria del dove ci…"
+    }
+   ]
+  },
+  "98": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 1010,
+     "time": "0:16:50",
+     "chapter": "Strumenti, modelli e gestione del contesto",
+     "before": "…dal tipo di attività per esempio diciamo se lavori con UI, ",
+     "match": "TypeScript",
+     "after": " progetti per React i materiali sono molto buoni quasi tutti quanti direi anche a livello…"
+    },
+    {
+     "t": 8000,
+     "time": "2:13:20",
+     "chapter": "Server MCP, Solveit e nuovi modi di programmare",
+     "before": "…Fetch come fa con questo problema, perché sennò si tira giù tutto il ",
+     "match": "JavaScript",
+     "after": ", tutta quella roba lì, che è un sacco di token che vanno sprecati. eh tipo così vediamo…"
+    },
+    {
+     "t": 9373,
+     "time": "2:36:13",
+     "chapter": "Demo finale, revisione e prospettive",
+     "before": "…per me tutte le applicazioni web, io non voglio assolutamente ",
+     "match": "React",
+     "after": ", non voglio quelle robe là, voglio cose molto più semplici, come back-end, gli ho detto,…"
+    },
+    {
+     "t": 10036,
+     "time": "2:47:16",
+     "chapter": "Demo finale, revisione e prospettive",
+     "before": "…Streamlit che tra l'altro cosa mi te lo raccomando Streamlit è un ",
+     "match": "front-end",
+     "after": " in Python una figata assurda ma ha creato tutta questa roba e poi lì l'ho fatto fare…"
+    }
+   ]
+  },
+  "107": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1321,
+     "time": "0:22:01",
+     "chapter": "Demo via Telegram: i film dal subreddit",
+     "before": "…lui ha creato il codice a me che l' vi ha scritto in Python, in ",
+     "match": "TypeScript",
+     "after": ", in in quello che è, non me ne frega niente, diciamo, basta che funziona. Ehm e questo…"
+    },
+    {
+     "t": 2172,
+     "time": "0:36:12",
+     "chapter": "Demo dal vivo: la VPS di Luciano",
+     "before": "…quindi tu cloni, repository, lanci comand o forse lanci cos'è? ",
+     "match": "Typescrit",
+     "after": " sta cosa qua, no? tutto Sì, sì. Quindi ti cloni repository lanci il comando oppure c'è…"
+    },
+    {
+     "t": 4124,
+     "time": "1:08:44",
+     "chapter": "Come si scrive codice oggi: vibe coding e costi",
+     "before": "…personale di un centinaio di dollari spesi in Kiro per fare la mia ",
+     "match": "frontend",
+     "after": " web funzionante per Puppet e Compagnia Bella, ha fatto il suo ci sta e $100 è il tempo…"
+    },
+    {
+     "t": 5558,
+     "time": "1:32:38",
+     "chapter": "Futuro del codice, Rust e LLM locali",
+     "before": "…magari diventa più popolare, no? Perché eh le per le AI farlo in ",
+     "match": "react",
+     "after": " o farlo in C è difficile uguale. Invece per un umano farlo in rast devi pensare tutto in…"
+    }
+   ]
+  },
+  "108": {
+   "dedicated": false,
+   "mentions": 20,
+   "moments": [
+    {
+     "t": 312,
+     "time": "0:05:12",
+     "chapter": "Building with public: perché questa puntata",
+     "before": "…Pabawi che è un'interfaccia web fatta in wibing selvaggio ehm in ",
+     "match": "Typescript",
+     "after": ", JavaScript e per Puppet E ehm scusate e sto cercando di entrare con altro computer,…"
+    },
+    {
+     "t": 1031,
+     "time": "0:17:11",
+     "chapter": "Il modulo Puppet scritto dall'AI e gli steering",
+     "before": "…gli ho fatto fare sia ovviamente tutto il codice questo Pab che ",
+     "match": "Typescript",
+     "after": " JavaScript tutte robe che non conosco, ma gli ho fatto anche fare il codice questo…"
+    },
+    {
+     "t": 1128,
+     "time": "0:18:48",
+     "chapter": "Vibe coding: il problema è l'umano, poi la pull request",
+     "before": "…correttamente. Mi sarebbe piaciuto avere qui qualche programmatore e ",
+     "match": "JavaScript",
+     "after": ", Typesc che sappia che cosa ha scritto il lei per avere la sua opinione su alcune scelte…"
+    },
+    {
+     "t": 1301,
+     "time": "0:21:41",
+     "chapter": "Vibe coding: il problema è l'umano, poi la pull request",
+     "before": "…collegati che questo è metà backend in Java in No JS Express, metà ",
+     "match": "front-end",
+     "after": " con eh Typescrit e svelte e purtroppo non sono capace di criticare codi, però eh vabbè,…"
+    },
+    {
+     "t": 1532,
+     "time": "0:25:32",
+     "chapter": "Vibe coding: il problema è l'umano, poi la pull request",
+     "before": "…per semplificare un framework, per semplificare un po' lo sviluppo ",
+     "match": "frontend",
+     "after": " in typeslit, un po' di cose sue, ehm ai suoi file svelte che sono un mix di HTML, già e…"
+    },
+    {
+     "t": 1916,
+     "time": "0:31:56",
+     "chapter": "Refactoring o da zero: due mesi di tentativi",
+     "before": "…meglio è e nel senso che piuttosto soprattutto qua con questo codice ",
+     "match": "JavaScript",
+     "after": " che non conosco e io chiedo a lui di far cose e con col modulo puppet in realtà già meno…"
+    },
+    {
+     "t": 2522,
+     "time": "0:42:02",
+     "chapter": "Il modulo Puppet per installare Pabawi e il test Docker",
+     "before": "…di presentazione rispetto ai dati puri, ma in realtà no, c'è un ",
+     "match": "front-end",
+     "after": ", c'è un backend. Il frontend parla con delle PI di backend. Questo non te l'ho…"
+    },
+    {
+     "t": 2697,
+     "time": "0:44:57",
+     "chapter": "Il modulo Puppet per installare Pabawi e il test Docker",
+     "before": "…di statistiche, informazioni, addirittura tutte le e il dettaglio di ",
+     "match": "front-end",
+     "after": " backend, le chiamate fatte al backend, tutto un cinema di roba che ci ho messo un…"
+    }
+   ]
+  },
+  "113": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 72,
+     "time": "0:01:12",
+     "chapter": "Sigla",
+     "before": "…come sangue nella rete. Так. Abbiamo costruito cattedrali di ",
+     "match": "JavaScript",
+     "after": " fragili come promesse illusioni di controllo la tuo client caos ride dietro il rumpim la…"
+    },
+    {
+     "t": 5610,
+     "time": "1:33:30",
+     "chapter": "Elixir e coding agents",
+     "before": "…questo, voglio fare un progetto di applicazione web eh per un ",
+     "match": "frontend",
+     "after": " per coordinare, come dire, un diversi software per gestire macchine fisiche virtuali dal…"
+    },
+    {
+     "t": 6835,
+     "time": "1:53:55",
+     "chapter": "Il futuro di Erlang ed Elixir",
+     "before": "…oggi fra 5 anni, non è che ogni 6 mesi me la devo riscrivere, vedi ",
+     "match": "JavaScript",
+     "after": " fatigue dove le cose cambiano ogni ogni due o tre mesi si rivoluzionano dal, cioè la…"
+    },
+    {
+     "t": 7313,
+     "time": "2:01:53",
+     "chapter": "Librerie Phoenix e sicurezza",
+     "before": "…cosa la voglio rifare in l'ho già fatta in già fatta sempre con in ",
+     "match": "JavaScript",
+     "after": " Typescrit quando ho iniziato a vedere il cinema in termini di sicurezza su Play Chin,…"
+    }
+   ]
+  },
+  "116": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 5012,
+     "time": "1:23:32",
+     "chapter": "Nuove figure professionali e il ruolo del dev",
+     "before": "…con delle persone che mi dicevano io JS non lo so, io sono un dev ",
+     "match": "react",
+     "after": ". Ok, allora cioè parliamone questa cosa è come andare nudo in chiesa e bestemmiare…"
+    }
+   ]
+  },
+  "118": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1390,
+     "time": "0:23:10",
+     "chapter": "AI e automazione tra offensiva e difesa",
+     "before": "…di un binario malevolo o la deofruscazione banalmente di un ",
+     "match": "JavaScript",
+     "after": " script ci metti molto di meno di quanto magari ci mettevi prima. È chiaro che la…"
+    },
+    {
+     "t": 3080,
+     "time": "0:51:20",
+     "chapter": "Skill di sicurezza per i coding agent",
+     "before": "…sono diventati di moda i chat GPT, feci in realtà una stupidata in ",
+     "match": "JavaScript",
+     "after": " che usava era tipo Elizza, quindi il chatbot, quello che ti faceva tre risposte a caso…"
+    }
+   ]
+  },
+  "119": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 501,
+     "time": "0:08:21",
+     "chapter": "SaaS sempre più cari: rifarselo in casa",
+     "before": "…sono appoggiato lì e ho chiesto Open Router e Pendevarmi un semplice ",
+     "match": "front-end",
+     "after": " HTMX al Pine JS, quindi fondamentalmente tooling molto compliant, quindi anche molto…"
+    },
+    {
+     "t": 1398,
+     "time": "0:23:18",
+     "chapter": "ArtCraft e il software personalizzato",
+     "before": "…in è scritto in inglese piuttosto che è scritto in in Cobol o in ",
+     "match": "JavaScript",
+     "after": " non cambia nulla. sempre l'esperto ci vorrà per ottenere la Ferrari, per se volete…"
+    },
+    {
+     "t": 5367,
+     "time": "1:29:27",
+     "chapter": "Agenti, AI locale, modelli cinesi e hardware",
+     "before": "…Meta è meglio dell'aspirina, eh Meta fa anche gli scriptini Python e ",
+     "match": "JavaScript",
+     "after": " nella VM loro e ti dà i risultati, non è, cioè finiscono, ci sono dei limiti, però è…"
+    }
+   ]
+  },
+  "121": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1070,
+     "time": "0:17:50",
+     "chapter": "ITS, stage e primi passi in azienda",
+     "before": "…era un qualcosa di più complesso, due servizi che erano backend e ",
+     "match": "front-end",
+     "after": ", quindi cioè Ciao Livio, ben ritrovato. Eh ciao a tutti. Ciao. Allora, ci sono c'è…"
+    },
+    {
+     "t": 1613,
+     "time": "0:26:53",
+     "chapter": "Consigli per chi entra: AI, basi, networking e progetti",
+     "before": "…degli utenti. Cosa vuol dire lato sicurezza, cosa vuol dire lato ",
+     "match": "front-end",
+     "after": "? Cosa vuol dire il recupero della password e quant'altro? Non devo iniziare a scrivervi…"
+    },
+    {
+     "t": 4140,
+     "time": "1:09:00",
+     "chapter": "Senior e junior con l'AI: si può colmare l'esperienza?",
+     "before": "…è la stessa AI in cui gli avevo detto, ad esempio, per un front un ",
+     "match": "frontend",
+     "after": " fatto con Angular e e Node di non andare a utilizzare Eni e lui dopo due domande ha…"
+    }
+   ]
+  },
+  "124": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 434,
+     "time": "0:07:14",
+     "chapter": "Intro e presentazioni",
+     "before": "…delle cose che non mi piacevano, eh, tipo che fosse scritto in ",
+     "match": "JavaScript",
+     "after": " che dico, cioè voglio vedere devi fare un'indicizazione di un di un di una codebase…"
+    },
+    {
+     "t": 4355,
+     "time": "1:12:35",
+     "chapter": "Demo di KiroGraph",
+     "before": "…Ad esempio, l'installazione, eh vabbè, Chirograf è fatto in ",
+     "match": "Typescript",
+     "after": ", eh ha dei dei pezzi fatti in Rust che sono eh però relativi a parti che devono essere…"
+    },
+    {
+     "t": 5089,
+     "time": "1:24:49",
+     "chapter": "Demo di KiroGraph",
+     "before": "…sono uno che va puntiglioso sulle cose, ok? Ci sono dei pezzi in cui ",
+     "match": "Typescript",
+     "after": " è molto lento, ci sono dei pezzi in cui il vantaggio di usare un un compilato è…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Cosimo Streppone",
+   "count": 7
+  },
+  {
+   "name": "Luciano Fiandesio",
+   "count": 5
+  },
+  {
+   "name": "Marco Foco",
+   "count": 5
+  },
+  {
+   "name": "Andrea Saltarello",
+   "count": 4
+  },
+  {
+   "name": "Andrea Spagnolo",
+   "count": 4
+  },
+  {
+   "name": "Livio Francisconi",
+   "count": 4
+  },
+  {
+   "name": "Carlo Sacchi",
+   "count": 3
+  },
+  {
+   "name": "Christian Nastasi",
+   "count": 3
+  }
+ ],
+ "related": [
+  {
+   "slug": "java",
+   "name": "Java e JVM"
+  },
+  {
+   "slug": "python",
+   "name": "Python"
+  },
+  {
+   "slug": "vibe-coding",
+   "name": "Vibe coding e IA per il codice"
+  },
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  },
+  {
+   "slug": "database",
+   "name": "Database"
+  },
+  {
+   "slug": "container",
+   "name": "Container e Docker"
+  }
+ ]
+}

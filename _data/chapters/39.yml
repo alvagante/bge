@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazioni degli ospiti"
+- t: 495
+  time: "0:08:15"
+  title: "Cloud Day 2023: numeri e community"
+- t: 990
+  time: "0:16:30"
+  title: "Le impressioni di chi c'era"
+- t: 1765
+  time: "0:29:25"
+  title: "Costruire l'agenda: mix di talk e speaker donne"
+- t: 2640
+  time: "0:44:00"
+  title: "Meetup, community e primi talk"
+- t: 3200
+  time: "0:53:20"
+  title: "I talk da ricordare: AI e machine learning"
+- t: 3800
+  time: "1:03:20"
+  title: "Video dei talk, green e platform engineering"
+- t: 4332
+  time: "1:12:12"
+  title: "Serverless, esperienze reali e costi"
+- t: 4844
+  time: "1:20:44"
+  title: "WebAssembly, mentorship e blocchi dell'agenda"
+- t: 5895
+  time: "1:38:15"
+  title: "Evoluzione del cloud e piccole imprese"
+- t: 6493
+  time: "1:48:13"
+  title: "Dai primi ruoli di Azure a PaaS e serverless"
+- t: 6980
+  time: "1:56:20"
+  title: "Cloud nelle PMI, multicloud e server in casa"
+- t: 7440
+  time: "2:04:00"
+  title: "Piccole aziende, DevOps e vendor lock-in"
+- t: 7820
+  time: "2:10:20"
+  title: "I servizi Azure più usati e il Marketplace"
+- t: 8566
+  time: "2:22:46"
+  title: "Ultimi annunci e saluti"

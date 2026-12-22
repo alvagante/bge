@@ -1,0 +1,178 @@
+{
+ "name": "FinOps e costi del cloud",
+ "area": "Cloud e infrastrutture",
+ "dedicated": 1,
+ "others": 2,
+ "episodes": {
+  "49": {
+   "dedicated": true,
+   "mentions": 29,
+   "moments": [
+    {
+     "t": 1027,
+     "time": "0:17:07",
+     "chapter": "Tool di terze parti, costi SaaS e Vendr",
+     "before": "…un framework un tentativo almeno di standardizzare il concetto di ",
+     "match": "finops",
+     "after": " no o un associazione un qualcosa dietro adesso non sono afferra issimo sul concetto come…"
+    },
+    {
+     "t": 1346,
+     "time": "0:22:26",
+     "chapter": "Il framework FinOps",
+     "before": "…non for non non crei la business unit di docebo che consulenza ",
+     "match": "finops",
+     "after": " a terzi eh vè gratis Eh non ti pago No allora no vabbè ma scherzi a parte pur essendo…"
+    },
+    {
+     "t": 1500,
+     "time": "0:25:00",
+     "chapter": "Il framework FinOps",
+     "before": "…la pagano e e promuove quindi la collaborazione fra diversi Team il ",
+     "match": "finops",
+     "after": " è un po' come il mediatore culturale che abbatte i ponti abbatte i silos tutto preso…"
+    },
+    {
+     "t": 1704,
+     "time": "0:28:24",
+     "chapter": "Portare il FinOps nei team di sviluppo",
+     "before": "…non sono più operativo in produzione quindi eh è un po' più un ruolo ",
+     "match": "finops",
+     "after": " di analisi e io Analizzo i costi e propongo delle soluzioni Che poi saranno implementate…"
+    },
+    {
+     "t": 4031,
+     "time": "1:07:11",
+     "chapter": "Tag delle risorse e GreenOps",
+     "before": "…capisce anche il motivo della domanda qualche esperienza di uso di ",
+     "match": "finops",
+     "after": " in abbinamento con Green coding e o Policy esg che dal basso della mia ignoranza non so…"
+    },
+    {
+     "t": 4254,
+     "time": "1:10:54",
+     "chapter": "Tag delle risorse e GreenOps",
+     "before": "…pensavo molto peggio eh Comunque sì c'è questa nuova corrente del ",
+     "match": "Green Ops",
+     "after": " che propone anche coding Green forse Avi detto tu prima il termine corretto Green coding…"
+    },
+    {
+     "t": 4549,
+     "time": "1:15:49",
+     "chapter": "Tag delle risorse e GreenOps",
+     "before": "…classici eh eh eh ci sarà da divertirsi ci probabilmente ci sarà l'M ",
+     "match": "finops",
+     "after": " perché de cons e non solo no prompt Esatto il phops e ti risponde YouTube Sì poi vi…"
+    },
+    {
+     "t": 5816,
+     "time": "1:36:56",
+     "chapter": "Istanze, container, lock-in e sconti",
+     "before": "…Beh intanto Comunque tenetevi aggiornati Cioè se fate se siete ",
+     "match": "finops",
+     "after": " che poi non sarebbe proprio il job title ma ormai anche lì devops finops sono diventati…"
+    }
+   ]
+  },
+  "101": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 389,
+     "time": "0:06:29",
+     "chapter": "GreenOps e carbon accounting",
+     "before": "…colpa degli utenti, sta piattaforma non nostra che eriamo. Quindi va ",
+     "match": "Green Ops",
+     "after": " è molto spostiamo sul client evitiamo di consumare noi spegniamo servizi e e cose che…"
+    },
+    {
+     "t": 3783,
+     "time": "1:03:03",
+     "chapter": "Green IT in pratica: FinOps e GreenOps",
+     "before": "…e tutto di più che poi appunto come dicevi giustamente Ale prima, ",
+     "match": "Greenops",
+     "after": " e anche Finops insomma, nel mondo informatico, quantomeno, no? le due cose coincidono.…"
+    },
+    {
+     "t": 4675,
+     "time": "1:17:55",
+     "chapter": "L'IT e l'attenzione alla sostenibilità",
+     "before": "…per metterti in colpa, ma sapendolo perché ero attaccato ai temi di ",
+     "match": "Finops",
+     "after": " e quindi per farti risparmiare o per farti gestire meglio del dato o per farti gestire…"
+    }
+   ]
+  },
+  "110": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 418,
+     "time": "0:06:58",
+     "chapter": "Intro e Incontro DevOps Italia",
+     "before": "…toccare. Mi ha meravigliato che ci fossero pochi talk in ambito ",
+     "match": "Finops",
+     "after": ", visto che negli ultimi due anni è un po' trending topic in tutto il resto del mondo,…"
+    },
+    {
+     "t": 1356,
+     "time": "0:22:36",
+     "chapter": "Slop: pull request enormi e documentazione fuori sync",
+     "before": "…viene preso da Cloud MD come reference e oppure adesso in ambito di ",
+     "match": "Greenops",
+     "after": " ho fatto un un skills che dentro tutte le best practics della Green Software Foundation…"
+    },
+    {
+     "t": 3934,
+     "time": "1:05:34",
+     "chapter": "Hyperscaler, Cloud Act e ML Ops",
+     "before": "…di questo genere, uno dei temi non non così chiari è un tema di ",
+     "match": "Finops",
+     "after": ", perché tenere in piedi un'infrastrutture di quel genere a livello di costi energetici,…"
+    },
+    {
+     "t": 4536,
+     "time": "1:15:36",
+     "chapter": "FinOps, Green Ops e temi di Incontro DevOps",
+     "before": "…E l'altro tema è che almeno in Italia, ripeto, tutta la parte di ",
+     "match": "Finops",
+     "after": " ancora non è così evidente come lo sta diventando all'estero, dove i temi principali…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Francesco Fullone",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "sre",
+   "name": "SRE e osservabilità"
+  },
+  {
+   "slug": "data-center",
+   "name": "Data center e bare metal"
+  },
+  {
+   "slug": "devops",
+   "name": "DevOps"
+  },
+  {
+   "slug": "machine-learning",
+   "name": "Machine learning e reti neurali"
+  },
+  {
+   "slug": "kubernetes",
+   "name": "Kubernetes"
+  },
+  {
+   "slug": "container",
+   "name": "Container e Docker"
+  }
+ ]
+}

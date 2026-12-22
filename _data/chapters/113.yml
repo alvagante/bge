@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 270
+  time: "0:04:30"
+  title: "Intro e presentazione degli ospiti"
+- t: 700
+  time: "0:11:40"
+  title: "Erlang ed Elixir: cosa sono e come nascono"
+- t: 1145
+  time: "0:19:05"
+  title: "Videogiochi, deploy e tooling di Elixir"
+- t: 1665
+  time: "0:27:45"
+  title: "Let it crash, gradual typing e la BEAM"
+- t: 2220
+  time: "0:37:00"
+  title: "Phoenix, Plug, Ecto e 2 milioni di connessioni"
+- t: 2955
+  time: "0:49:15"
+  title: "Cambiare mentalità: processi e pattern matching"
+- t: 3485
+  time: "0:58:05"
+  title: "Programmazione sequenziale, processi e OTP"
+- t: 4235
+  time: "1:10:35"
+  title: "Messaggi, mailbox e location transparency"
+- t: 5100
+  time: "1:25:00"
+  title: "Erlang o Elixir? Chi li usa davvero"
+- t: 5605
+  time: "1:33:25"
+  title: "Elixir e coding agents"
+- t: 6225
+  time: "1:43:45"
+  title: "Framework e dominio applicativo"
+- t: 6575
+  time: "1:49:35"
+  title: "Il futuro di Erlang ed Elixir"
+- t: 7135
+  time: "1:58:55"
+  title: "Librerie Phoenix e sicurezza"
+- t: 7550
+  time: "2:05:50"
+  title: "Saluti"

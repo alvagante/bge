@@ -1,0 +1,426 @@
+{
+ "name": "Fantascienza e cyberpunk",
+ "area": "Storia e cultura geek",
+ "dedicated": 1,
+ "others": 12,
+ "episodes": {
+  "1": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4720,
+     "time": "1:18:40",
+     "chapter": "Singolarità, fantascienza e presente",
+     "before": "…che il computer sono nati molto più velocemente di quanto la ",
+     "match": "fantascienza",
+     "after": " pensava Allora se Guardate Guerre Stellari o tutti i film di fantascienza dei tempi…"
+    },
+    {
+     "t": 5229,
+     "time": "1:27:09",
+     "chapter": "Saluti",
+     "before": "…interessa Cioè lo so bene più di intelligenza artificiale e futuro e ",
+     "match": "fantascienza",
+     "after": " immagino comunque no veramente teme che stavi per me Almeno non sono molto Cioè mi dai…"
+    }
+   ]
+  },
+  "18": {
+   "dedicated": true,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 530,
+     "time": "0:08:50",
+     "chapter": "Wohpe: il romanzo e i suoi lettori",
+     "before": "…alcune migliaia di copie Il che è nella nel contesto italiano della ",
+     "match": "fantascienza",
+     "after": " è già raro ma in generale nel contesto italiano della narrativa perché a volte è uno dei…"
+    },
+    {
+     "t": 2255,
+     "time": "0:37:35",
+     "chapter": "Fragilità dei prodotti e IA come insegnante",
+     "before": "…liberamente un dispositivo che mi avevano passato dalla Cina che da ",
+     "match": "Star Trek",
+     "after": " perché Jobs aveva da un lato una visione e poi aveva la capacità di capire se un…"
+    },
+    {
+     "t": 4842,
+     "time": "1:20:42",
+     "chapter": "Wohpe 2, la routine di scrittura e l'IA",
+     "before": "…non è diciamo è trattato male sia dai romanzi che dalla persino ",
+     "match": "fantascienza",
+     "after": " se non è una hacker che Viola sistemi informatici poi chi se ne fossero del…"
+    },
+    {
+     "t": 5970,
+     "time": "1:39:30",
+     "chapter": "Cinema, lettori, nuovi progetti e appello finale",
+     "before": "…discorso è questo io non volevo scrivere la scienza come si scrive ",
+     "match": "fantascienza",
+     "after": " normalmente in Italia diciamo incentrata prontamente sulla storytelling e sulla trama a…"
+    }
+   ]
+  },
+  "24": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1636,
+     "time": "0:27:16",
+     "chapter": "Condivisione, Aminet e community",
+     "before": "…sorgente scriptv che adesso in realtà Ma allora era una fantasia ",
+     "match": "fantascienza",
+     "after": " fantascienza proprio era anche la storia dei tempi comunque nell'equità che comunque ha…"
+    },
+    {
+     "t": 5714,
+     "time": "1:35:14",
+     "chapter": "La scena demo",
+     "before": "…film di un filmato che con lo zoom eccetera che ai tempi era quasi ",
+     "match": "fantascienza",
+     "after": " perché cerchiamo Scusa Stefania Cosa cerco su YouTube Qual era il nome da dei Monti ah…"
+    }
+   ]
+  },
+  "51": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 7766,
+     "time": "2:09:26",
+     "chapter": "Modello di business, dati e potere politico",
+     "before": "…negli anni 80 Linch Ecco fatto E comunque io ormai mi ritiro nella ",
+     "match": "fantascienza",
+     "after": " per vedere un futuro non distopico perché in Dune non vedi nessun social media in Star…"
+    },
+    {
+     "t": 8976,
+     "time": "2:29:36",
+     "chapter": "Se non è online non esiste? Memoria e amicizia",
+     "before": "…Alessandro con Max eccetera ma questa è qualche cosa che è realmente ",
+     "match": "fantascienza",
+     "after": " Se ci pensate e potrebbe essere che noi quattro non ci che magari non so non ci…"
+    }
+   ]
+  },
+  "53": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2116,
+     "time": "0:35:16",
+     "chapter": "AI e Cloud Native dalla KubeCon",
+     "before": "…è il momento migliore dove stanno succedendo D cose da da film di ",
+     "match": "fantascienza",
+     "after": " esatto di fantascienza sta sviluppandosi sotto i nostri occhi ehm E allora A proposito…"
+    }
+   ]
+  },
+  "57": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 6958,
+     "time": "1:55:58",
+     "chapter": "AI in medicina: diagnosi e responsabilità",
+     "before": "…quello che è la la la propria credenza di quello che verrà cioè la ",
+     "match": "fantascienza",
+     "after": " rispetto alla realtà attuale perché sono due cose diverse sul fatto che ci son E tu hai…"
+    },
+    {
+     "t": 8271,
+     "time": "2:17:51",
+     "chapter": "Coscienza delle macchine e mancanza di educazione",
+     "before": "…umano è un elemento davvero da all secondo me qui siamo troppo nella ",
+     "match": "Fantascienza",
+     "after": " ormai Quindi ormai siamo entrati a gamba tesa Sì sì ma lo stato attuale per quanto…"
+    },
+    {
+     "t": 10969,
+     "time": "3:02:49",
+     "chapter": "AI nella produzione musicale e limiti degli LLM",
+     "before": "…no che se sai però che cosa cerchi lo trovi chi è che vedeva ",
+     "match": "Star Trek",
+     "after": " qua chi è che conosce bene Star Tre non vi sembra il computer dell'enterprise che si…"
+    }
+   ]
+  },
+  "60": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 2866,
+     "time": "0:47:46",
+     "chapter": "Arriva Yuri Abietti: il lavoro del master",
+     "before": "…vecchio Però io Mi sono appassionata recentissimamente è un gioco ",
+     "match": "cyberpunk",
+     "after": " Quindi io scarico da internet le piantine reali di edifici veri In modo tale che sono…"
+    },
+    {
+     "t": 3286,
+     "time": "0:54:46",
+     "chapter": "Cyberpunk, morte dei personaggi e narrazione",
+     "before": "…quello che avrei dovuto fare io e tra l'altro pinoia Complex tulu ",
+     "match": "cyberpunk",
+     "after": " 2020 che poi è quello da cui è nato è venuto fuori il gioco no e il gioco il videogioco…"
+    },
+    {
+     "t": 4698,
+     "time": "1:18:18",
+     "chapter": "Il gioco di ruolo come palestra, master e gruppo",
+     "before": "…e ci siamo trovati Poi alla fine in una un'ambientazione simil ",
+     "match": "cyberpunk",
+     "after": " con i nostri personaggi però che venivano da da dal dnd classico Quindi anche con tutti…"
+    },
+    {
+     "t": 6724,
+     "time": "1:52:04",
+     "chapter": "Effetti sulla vita, LARP, identità e cooperazione",
+     "before": "…chiamare un gioco di ruolo legio Settimo che era un gioco Fantasy ",
+     "match": "fantascienza",
+     "after": " bellissimo fatto da anche in Italia tra l'altro ma aspetta di chi erao E allora era di…"
+    },
+    {
+     "t": 7062,
+     "time": "1:57:42",
+     "chapter": "La quarta edizione di D&D, i dadi e le novità",
+     "before": "…non dei classici come quelli che avete citato prima a parte dnd tulu ",
+     "match": "cyberpunk",
+     "after": " ma qualcosa veramente innovativo che è uscito magari non cioè proprio qualcosa che ha…"
+    }
+   ]
+  },
+  "73": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1859,
+     "time": "0:30:59",
+     "chapter": "Primi computer: Commodore, Amiga e PC standard",
+     "before": "…a casa loro ma questo Cioè una roba che a me sembrava capito la ",
+     "match": "fantascienza",
+     "after": " più pura poi quando ho visto la prima pagina del www ho detto vabbè ok Sembra un altro…"
+    },
+    {
+     "t": 4286,
+     "time": "1:11:26",
+     "chapter": "Cinema: WarGames, Tron e i film cult",
+     "before": "…sì nell'83 Cè ritorno lo Jedi poi abbiamo Robe come Ghostbuster et ",
+     "match": "Blade Runner",
+     "after": " sempre 82 sempre per citare sempre per citare quella data no incontro fine anni 70 79…"
+    },
+    {
+     "t": 6637,
+     "time": "1:50:37",
+     "chapter": "Libri, fumetti e anime",
+     "before": "…molto più Gam è proio lì Tomino è ispirato invece dai romanzi di ",
+     "match": "fantascienza",
+     "after": " fanteria dello spazio fanteria dello spazio non so avete non so se avete non so se avete…"
+    }
+   ]
+  },
+  "77": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 2557,
+     "time": "0:42:37",
+     "chapter": "Gemini che sbrocca e la canzone di ChatGPT",
+     "before": "…come cosa come l'ha presa questa gli devono aver dato impasto a ",
+     "match": "Blade Runner",
+     "after": " ha capito ma il Prom era un po' io ho scritto semplicemente di fare una canzone Un po'…"
+    },
+    {
+     "t": 4653,
+     "time": "1:17:33",
+     "chapter": "Agenti, controllo e dipendenza dai computer",
+     "before": "…nel senso non non riesco a vedere cioè Ovviamente se se vogliamo di ",
+     "match": "fantascienza",
+     "after": " ce n'è a tonnellate che ci dice che il rischio di un mondo peggiore non c'è c'è però…"
+    },
+    {
+     "t": 4814,
+     "time": "1:20:14",
+     "chapter": "Agenti, controllo e dipendenza dai computer",
+     "before": "…potenziali più possib cioè più possibili tra virgolette meno e pura ",
+     "match": "fantascienza",
+     "after": " no Eh potrebbe accadere Poi potrebbe accadere e lo vogliamo fare un bel commentino…"
+    },
+    {
+     "t": 6514,
+     "time": "1:48:34",
+     "chapter": "Fra due anni: Voice Mode e robot domestici",
+     "before": "…lo distruggeranno è un tema molto popol sei proprio appassionato di ",
+     "match": "fantascienza",
+     "after": " eh Scherzi a parte la realtà è che gli esperti lavorano sodo per garantire che…"
+    }
+   ]
+  },
+  "79": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3002,
+     "time": "0:50:02",
+     "chapter": "Il futuro della sanità pubblica",
+     "before": "…occidentale ci siamo molto abituati a delle cose che sono davvero ",
+     "match": "fantascienza",
+     "after": " se le vediamo no con l'ottica di una persona di 150 anni fa in questo senso il presente…"
+    },
+    {
+     "t": 5466,
+     "time": "1:31:06",
+     "chapter": "Il denaro, tra potere e convenzione",
+     "before": "…Cioè sarebbe bello avere quelle eh società distopiche utopiche alla ",
+     "match": "Star Trek",
+     "after": " eccetera eccetera ma non è così cioè noi viviamo nel 2024 in Italia e il nostro sistema…"
+    },
+    {
+     "t": 6991,
+     "time": "1:56:31",
+     "chapter": "Selezione naturale, alieni e backup",
+     "before": "…non in un cinghiale Eh quindi dentro di me le le serie televisive da ",
+     "match": "Star Trek",
+     "after": " in avanti hanno lavorato potentemente quindi io non vedo l'ora di trovarmi davanti a…"
+    }
+   ]
+  },
+  "90": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 7094,
+     "time": "1:58:14",
+     "chapter": "Chiavette USB, Flipper Zero e porto di strumenti",
+     "before": "…Ma oltre a questo, parliamo di quanto ha fatto Einstein, anche ",
+     "match": "Asimov",
+     "after": ", e anche Einstein, Asimov nella sua, tutta la saggistica di Asimov, lui diceva, io sto…"
+    }
+   ]
+  },
+  "105": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 4172,
+     "time": "1:09:32",
+     "chapter": "Spin-off, Londra e l'effetto sul gioco di ruolo",
+     "before": "…c'è tutto il mondo intorno. Certo, però non è che ha fatto forse la ",
+     "match": "fantascienza",
+     "after": ", non lo so, non però non ha cambiato i suoi i costumi, come dire, sotto certi aspetti…"
+    },
+    {
+     "t": 4977,
+     "time": "1:22:57",
+     "chapter": "Il sangue di Henry, Montauk e lo spazio per continuare",
+     "before": "…la forza eh di estendersi stile segno degli anelli, guerre stellari, ",
+     "match": "Star Trek",
+     "after": ", eh per vabbè guerra installare ormai sta diventando una Guarda, la forza di questa…"
+    },
+    {
+     "t": 7412,
+     "time": "2:03:32",
+     "chapter": "Vecna decapitato, il coming out e gli attori",
+     "before": "…è uscito il videogioco, cioè è come quando è uscito il videogioco ",
+     "match": "Cyberpunk",
+     "after": ", no? che gli l'hanno blastato male e però alla fine Cyberpunk quando è uscito c' aveva…"
+    }
+   ]
+  },
+  "127": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 6217,
+     "time": "1:43:37",
+     "chapter": "Max Payne: lo dimo o lo famo",
+     "before": "…Sì, guarda infinita proprio. Se poi mi dici cosa preferisco tra ",
+     "match": "Cyberpunk",
+     "after": " e Steampunk, sono combattuto, però è fantastica. Cioè, e quindi dico Infinite è il mio…"
+    },
+    {
+     "t": 6412,
+     "time": "1:46:52",
+     "chapter": "Remake e nostalgia",
+     "before": "…messo appunto spezzoni di video che era un disastro anche più di ",
+     "match": "Cyberpunk",
+     "after": " almeno da quando mi ricordo all'epoca lo proprio lo massacrò dicendo \"Sto remake è un…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Valerio Rosso",
+   "count": 4
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 3
+  },
+  {
+   "name": "Michele di Paola",
+   "count": 3
+  },
+  {
+   "name": "Alessandro Pengue",
+   "count": 2
+  },
+  {
+   "name": "Carlo Santagostino",
+   "count": 2
+  },
+  {
+   "name": "Emiliano Pisu",
+   "count": 2
+  },
+  {
+   "name": "Federico Cito",
+   "count": 2
+  },
+  {
+   "name": "Jurij Gianluca Ricotti",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "videogiochi",
+   "name": "Videogiochi"
+  },
+  {
+   "slug": "apple",
+   "name": "Apple"
+  },
+  {
+   "slug": "social-network",
+   "name": "Social network"
+  },
+  {
+   "slug": "giochi-di-ruolo",
+   "name": "Giochi di ruolo"
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT e OpenAI"
+  },
+  {
+   "slug": "amiga",
+   "name": "Amiga"
+  }
+ ]
+}

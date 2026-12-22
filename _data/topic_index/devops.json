@@ -1,0 +1,1038 @@
+{
+ "name": "DevOps",
+ "area": "Cloud e infrastrutture",
+ "dedicated": 3,
+ "others": 24,
+ "episodes": {
+  "2": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 4058,
+     "time": "1:07:38",
+     "chapter": "DevOps, CI/CD, continuous compliance e tempi dei change",
+     "before": "…anche un discepolo di jazz Jungle e di altri teorici filosofi del ",
+     "match": "devops",
+     "after": " e una delle domande scomode che dice che loro ti dicono All'inizio dei sacri testi che…"
+    },
+    {
+     "t": 4183,
+     "time": "1:09:43",
+     "chapter": "DevOps, CI/CD, continuous compliance e tempi dei change",
+     "before": "…inevitabile che la differenza la differenza è che con le metodologie ",
+     "match": "devops",
+     "after": " la contengono e quant'altro lì non è che stai Come dire prendendo delle scorciatoie stai…"
+    },
+    {
+     "t": 4416,
+     "time": "1:13:36",
+     "chapter": "DevOps, CI/CD, continuous compliance e tempi dei change",
+     "before": "…di vista e è una delle cose che mi piace di più di tutto il filone ",
+     "match": "devops",
+     "after": " è il fatto che lì c'è una risposta misurabile pragmatica e che non è funzionale solo la…"
+    },
+    {
+     "t": 4864,
+     "time": "1:21:04",
+     "chapter": "Platform engineering e stato delle infrastrutture",
+     "before": "…puppet per quello A proposito di proliferazione di server adesso che ",
+     "match": "devops",
+     "after": " sta diventando una parola in disuso si parla di platform Engineering e quindi tutto…"
+    }
+   ]
+  },
+  "5": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 275,
+     "time": "0:04:35",
+     "chapter": "DevSecOps: dal penetration test all'automazione",
+     "before": "…parlando e ho risolto un Gap che avevo anche io che pensavo che il ",
+     "match": "devops",
+     "after": " poi dopo giustamente il terzo box che fossero delle figure o solo delle persone vuoi…"
+    },
+    {
+     "t": 410,
+     "time": "0:06:50",
+     "chapter": "Il valore del DevSecOps in azienda",
+     "before": "…poi nel dettaglio Però io dicevo dico che anche solo introdurre il ",
+     "match": "devops",
+     "after": " proprio da un punto di vista organizzativo potrebbe essere molto semplice un'azienda…"
+    },
+    {
+     "t": 531,
+     "time": "0:08:51",
+     "chapter": "Il valore del DevSecOps in azienda",
+     "before": "…un altro posto ancora in realtà poi ho visto emergere il valore del ",
+     "match": "devops",
+     "after": " No da un punto di vista dell'automazione della scalabilità della qualità per cui in…"
+    },
+    {
+     "t": 1337,
+     "time": "0:22:17",
+     "chapter": "Automatizzare i test e Security Champions",
+     "before": "…fare un parallelo di qualche generazione terminologie No forse il ",
+     "match": "devops",
+     "after": " Finalmente sta mettendo quello che il Rider diceva secoli FAG la sicurezza è un processo…"
+    },
+    {
+     "t": 2586,
+     "time": "0:43:06",
+     "chapter": "Formazione e programmazione sicura",
+     "before": "…Gianluca visto che comunque tu hai capito benissimo e tutto il mondo ",
+     "match": "devops",
+     "after": " molto meglio di molti altri che magari E no perché prima quando hai parlato di non è…"
+    }
+   ]
+  },
+  "7": {
+   "dedicated": false,
+   "mentions": 21,
+   "moments": [
+    {
+     "t": 985,
+     "time": "0:16:25",
+     "chapter": "Esistono ancora sistemi da gestire?",
+     "before": "…che non è quasi nessuno si riferisce più ormai c'era della parola ",
+     "match": "devops",
+     "after": " Antani che devops di una supercazzola però diciamo si sono tutti convertiti un po' di lì…"
+    },
+    {
+     "t": 1092,
+     "time": "0:18:12",
+     "chapter": "Esistono ancora sistemi da gestire?",
+     "before": "…che vogliamo però non è che è proprio solo l'automazione del mondo ",
+     "match": "devops",
+     "after": " un sistemista bravo nel 2000 nel 2000 automatizzava il più possibile magari con cfg…"
+    },
+    {
+     "t": 1324,
+     "time": "0:22:04",
+     "chapter": "Le competenze oggi richieste lato operations",
+     "before": "…però e questo te lo compro quello che dico io che il L'unicorno del ",
+     "match": "devops",
+     "after": " secondo il concetto creato dai nostri recruiter Bari è un po' sbagliato un poco perché…"
+    },
+    {
+     "t": 1610,
+     "time": "0:26:50",
+     "chapter": "Le competenze oggi richieste lato operations",
+     "before": "…quattro però un punto di partenza un punto di comunicazione la ",
+     "match": "devops",
+     "after": " alla fine lasciando perdere il termine devops usato da Ray Charles che quello è una…"
+    },
+    {
+     "t": 2156,
+     "time": "0:35:56",
+     "chapter": "Selezione e ricerca di personale IT",
+     "before": "…quando faccio selezione faccio selezione di additivi i profili ",
+     "match": "devops",
+     "after": " comunque orientati all'accordo Automation per me se io vedo a interesse in questa…"
+    },
+    {
+     "t": 2914,
+     "time": "0:48:34",
+     "chapter": "SRE: niente di nuovo sotto il sole?",
+     "before": "…No diciamo il buon senso del vecchio Sisal min che poi è diventato ",
+     "match": "devops",
+     "after": " che adesso si chiama Sri è sempre quello le cose non cambiano e sono d'accordissimo sul…"
+    },
+    {
+     "t": 3029,
+     "time": "0:50:29",
+     "chapter": "L'ineffabile e controverso \"DevOps Engineer\"",
+     "before": "…poi a gente che ne sa di più Poi vabbè Gianluca giustamente dice ",
+     "match": "devops",
+     "after": " è una forma mentis non è una figura lavorativa sul devops Engineering io c'ho anche…"
+    },
+    {
+     "t": 3416,
+     "time": "0:56:56",
+     "chapter": "Sicurezza: meglio pervasiva e non invasiva",
+     "before": "…quello che hai nella piattaforma meglio di security ti tocca il ",
+     "match": "devops",
+     "after": " engineer che va unirsi al tuo tipo al tuo team per forza deve sapere qualcosa anche di…"
+    }
+   ]
+  },
+  "9": {
+   "dedicated": true,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 181,
+     "time": "0:03:01",
+     "chapter": "Intro e presentazioni",
+     "before": "…zampino da qualche parte e quindi i Tap copernentis Milano incontro ",
+     "match": "devops",
+     "after": " è uno dei Insomma delle delle conferenze che più mi sta a cuore perché forse è stato è…"
+    },
+    {
+     "t": 636,
+     "time": "0:10:36",
+     "chapter": "Una cosa da portare a casa dall'evento",
+     "before": "…FTP ma sono a posto così e tutti i drammi che ho visto negli occhi e ",
+     "match": "devops",
+     "after": " di quest'anno lontani da me lo sbomma è spaventato tanto se vogliamo Jacopo Ma allora…"
+    },
+    {
+     "t": 783,
+     "time": "0:13:03",
+     "chapter": "Una cosa da portare a casa dall'evento",
+     "before": "…quanto ma nel tu non c'eri Ci sei stato nel passato all'incontro ",
+     "match": "devops",
+     "after": " Sì sì è difficile pandemia quindi adesso è un attimo difficile immaginare come sia stato…"
+    },
+    {
+     "t": 5829,
+     "time": "1:37:09",
+     "chapter": "I prossimi eventi in calendario",
+     "before": "…cominciato anche noi a Come si dice a portarci verso le Community ",
+     "match": "devops",
+     "after": " quindi l'idea probabilmente quella di organizzare qualche cosa di coding il giorno prima…"
+    },
+    {
+     "t": 6725,
+     "time": "1:52:05",
+     "chapter": "Considerazioni finali",
+     "before": "…e infrastrutture oggi ci sono anche gente che opera nel cloud ",
+     "match": "devops",
+     "after": " e così via quindi capite bene che come dire la scena è cambiata quindi per questo motivo…"
+    }
+   ]
+  },
+  "13": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1073,
+     "time": "0:17:53",
+     "chapter": "Stiamo perdendo le competenze di un DBA?",
+     "before": "…che sono molto legate al legacy però tutto quello che nuovo va verso ",
+     "match": "devops",
+     "after": " buzzword fantastica che ricordiamo devo Option è un metodo una metodologia di lavoro non…"
+    },
+    {
+     "t": 7133,
+     "time": "1:58:53",
+     "chapter": "Il futuro della professione del DBA",
+     "before": "…perché adesso anche il database administrator deve conoscere il ",
+     "match": "devops",
+     "after": " deve conoscere i Cloud deve conoscere questi architetture non deve conoscere niente se…"
+    },
+    {
+     "t": 7246,
+     "time": "2:00:46",
+     "chapter": "Il futuro della professione del DBA",
+     "before": "…su cui per esempio la lavorare clonative lavorare con metodologia ",
+     "match": "devops",
+     "after": " In teoria si parte proprio di avere un team pieno di competenze completamente diverse…"
+    }
+   ]
+  },
+  "14": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 614,
+     "time": "0:10:14",
+     "chapter": "Platform engineering, DevOps e Open Source",
+     "before": "…penso è d'accordo plasma Engineering è il nuovo the new Black nuovo ",
+     "match": "devops",
+     "after": " nuovo Series Oggi giorno Anzi c'è anche sforzo da parte dei work in gruppo e stai Gi di…"
+    },
+    {
+     "t": 785,
+     "time": "0:13:05",
+     "chapter": "Platform engineering, DevOps e Open Source",
+     "before": "…che abbiamo visto col the Box dove Altrimenti diciamo dobbiamo fare ",
+     "match": "devops",
+     "after": " Dobbiamo fare devops quando principalmente facevamo devops ancora prima che posso…"
+    },
+    {
+     "t": 4156,
+     "time": "1:09:16",
+     "chapter": "Architetture cloud native distribuite: pro e contro",
+     "before": "…Quindi secondo me ha facilitato e tutto è stato tutto un trend no ",
+     "match": "devops",
+     "after": " clannitiv il passaggio a microservice sono stati dei treni che sono aiutati a vicenda…"
+    }
+   ]
+  },
+  "22": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 393,
+     "time": "0:06:33",
+     "chapter": "L'evento KCD Italy 2023",
+     "before": "…non mi insomma E quindi insomma come come è stato con l'incontro ",
+     "match": "devops",
+     "after": " qualche mese fa anche lì insomma è stato un po' un ritorno Anche questa è stata molto…"
+    },
+    {
+     "t": 1808,
+     "time": "0:30:08",
+     "chapter": "Costi del cloud: esperienze e risorse da spegnere",
+     "before": "…serie di lascia di quello che sta succedendo perché noi parliamo di ",
+     "match": "devops",
+     "after": " da tanti anni però nella realtà molto spesso Comunque c'è ancora la famosa separazione…"
+    },
+    {
+     "t": 3264,
+     "time": "0:54:24",
+     "chapter": "Kubernetes per gestire ogni oggetto IT",
+     "before": "…ma il fatto che come diceva credo un Massimo referrea l'incontro ",
+     "match": "devops",
+     "after": " lui ha detto il concetto sotto quella volta dicendo che Qualcuno ha detto che cubernets…"
+    },
+    {
+     "t": 4930,
+     "time": "1:22:10",
+     "chapter": "Socialità e partecipazione alle community",
+     "before": "…decidono il team mix che è il venerdì il tal dei tali vanno a Ivi ",
+     "match": "devops",
+     "after": " su questo perché abbiamo nominata m volte e poi magari rimangono a Bologna anche sabato…"
+    }
+   ]
+  },
+  "25": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 591,
+     "time": "0:09:51",
+     "chapter": "Terraform, CloudFormation e uno strumento per ogni scopo",
+     "before": "…poi un po' quello è un po' questa cosa è stata creata quando il ",
+     "match": "devops",
+     "after": " era la cosa nuova per lo più il più meglio assai e tutti i devops senza sapere cos'è una…"
+    },
+    {
+     "t": 1487,
+     "time": "0:24:47",
+     "chapter": "Terraform nei team grandi: come dividere gli stack",
+     "before": "…costruisci di fatto un template e fa in modo che per esempio i team ",
+     "match": "devops",
+     "after": " Delivery in questo template effettivamente una delle cose cui bisogna stare attenti è…"
+    },
+    {
+     "t": 3396,
+     "time": "0:56:36",
+     "chapter": "Terraform Enterprise, segreti, state, provider e costi",
+     "before": "…infrastrutturale a quello soldi assistenza per conto dei Team ",
+     "match": "devops",
+     "after": " e così via per cui voglio dire come esperienza Se uno vuole imparare effettivamente o…"
+    }
+   ]
+  },
+  "27": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1460,
+     "time": "0:24:20",
+     "chapter": "FOSDEM, Puppet, grafica 3D, Operations e DevOps",
+     "before": "…che loro trattano e qui si è parlato un po' di questo incontro ",
+     "match": "devops",
+     "after": " Italia Il buon vecchio devops che torna su cui Torniamo a parlare per me devops non è…"
+    }
+   ]
+  },
+  "32": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 8698,
+     "time": "2:24:58",
+     "chapter": "Infrastruttura, SBOM e supply chain",
+     "before": "…si diceva qualche puntata fa il sistemista non esiste più c'è il ",
+     "match": "devop",
+     "after": " Eh ma forse anche chi c'è adesso qual è qual è l'evoluzione del sistemista di oggi Beh…"
+    },
+    {
+     "t": 11051,
+     "time": "3:04:11",
+     "chapter": "Consigli finali e saluti",
+     "before": "…noi siamo partner comun i partner dei vari eventi del grus quindi ",
+     "match": "devop",
+     "after": " Days container Days e così via il devops Days che ci sarà l'anno prossimo così come…"
+    }
+   ]
+  },
+  "34": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 183,
+     "time": "0:03:03",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…Dev vops era ancora per me un lontano Miraggio e e oggi lavoro come ",
+     "match": "devops",
+     "after": " engineer per Highland che è un'azienda americana e io in particolare lavoro nella…"
+    },
+    {
+     "t": 474,
+     "time": "0:07:54",
+     "chapter": "Com'è andata: ContainerDay e DevSecOpsDay",
+     "before": "…buona parte diciamo del della mia carriera si è incentrata at su sul ",
+     "match": "devops",
+     "after": " Insomma su queste tecnologie proprio perché un bel po' di anni fa cominciai a a…"
+    },
+    {
+     "t": 5131,
+     "time": "1:25:31",
+     "chapter": "La sicurezza nel lavoro di tutti i giorni",
+     "before": "…Come vengono risolti voi che fate queste cose Giovanni Tu che fai il ",
+     "match": "devops",
+     "after": " engineer in al fresco eh Cè quindi proprio io no dovrei essere il primo Allora in al…"
+    },
+    {
+     "t": 6360,
+     "time": "1:46:00",
+     "chapter": "Le prossime conferenze GrUSP",
+     "before": "…possiamo parlarne eh parliamo di no no però non sono legati ai temi ",
+     "match": "devops",
+     "after": " quello che si fino adesso ci piace divagare insomma sì sì no per me l'importante è che…"
+    }
+   ]
+  },
+  "35": {
+   "dedicated": true,
+   "mentions": 54,
+   "moments": [
+    {
+     "t": 141,
+     "time": "0:02:21",
+     "chapter": "Intro e presentazioni",
+     "before": "…Ciao a tutti Buonasera sono Michele ferracin ero tra gli speaker al ",
+     "match": "devops",
+     "after": " Heroes sono founder di lwar società da poco nata di consulenza sviluppo e pratiche e…"
+    },
+    {
+     "t": 1190,
+     "time": "0:19:50",
+     "chapter": "Il punto di vista di chi ha partecipato",
+     "before": "…detto anche nella mia sessione non Io sono uscito all'università che ",
+     "match": "devops",
+     "after": " lo conoscevo poco niente eventi del genere mi sarebbero stati molto utile quindi forse…"
+    },
+    {
+     "t": 2108,
+     "time": "0:35:08",
+     "chapter": "Portare la cultura DevOps in azienda",
+     "before": "…e che spian ava la strada su moltissimi fronti e dove un un'adozione ",
+     "match": "devops",
+     "after": " sembrava impossibile invece in realtà stava andando molto più liscia del previsto quindi…"
+    },
+    {
+     "t": 2820,
+     "time": "0:47:00",
+     "chapter": "Resistenza al cambiamento, feedback e metriche",
+     "before": "…cosa per Francesco Secondo me un'altra problematica nel diffondere ",
+     "match": "devops",
+     "after": " in situazioni come quelle che hai incontrato è il fatto che devops magari non ti sembra…"
+    },
+    {
+     "t": 5380,
+     "time": "1:29:40",
+     "chapter": "Oltre il DevOps: forma mentis e definizioni",
+     "before": "…tranquillo e grazie per la partecipazione ciao ad esempio visto che ",
+     "match": "devops",
+     "after": " per alcuni è già vecchio pensate quanto poi l'informatica corre e e ed è un continuo…"
+    },
+    {
+     "t": 5567,
+     "time": "1:32:47",
+     "chapter": "Oltre il DevOps: forma mentis e definizioni",
+     "before": "…che muove tutto dietro è quello S Mol molti strumenti metodologie ",
+     "match": "devops",
+     "after": " esistono dall'alba dei tempi cioè dall'alba dell'informatica se non dall'alba dei tempi…"
+    },
+    {
+     "t": 6047,
+     "time": "1:40:47",
+     "chapter": "Il futuro: giovani, fiducia e accompagnamento",
+     "before": "…la bandiera dovrebbe dovrà essere portata da i i Pati dermi di ",
+     "match": "devops",
+     "after": " quindi chi devops lo conosce fin dai suoi albori O comunque chi ci ha studiato molto e…"
+    },
+    {
+     "t": 6800,
+     "time": "1:53:20",
+     "chapter": "Il futuro: automazione, qualità e nuove figure",
+     "before": "…Appunto eh che riprendo anch'io Quale sarà il futuro del del ",
+     "match": "devops",
+     "after": " del mondo informatico m Ecco una una discussione che c'è già stata qualche anno fa…"
+    }
+   ]
+  },
+  "39": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 2966,
+     "time": "0:49:26",
+     "chapter": "Meetup, community e primi talk",
+     "before": "…anche in modo differente poi mi sono scontrato con la cultura ",
+     "match": "devops",
+     "after": " eravamo con Alessandro ci siamo visti per la prima volta al devops Heroes a Parma quindi…"
+    },
+    {
+     "t": 5613,
+     "time": "1:33:33",
+     "chapter": "WebAssembly, mentorship e blocchi dell'agenda",
+     "before": "…Quella è la parte platform Engineering in tutte le sue declinazioni ",
+     "match": "devops",
+     "after": " gitops e quant'altro Ok quindi io ti do un motivo per stare lì in quel blocco perché ti…"
+    },
+    {
+     "t": 7555,
+     "time": "2:05:55",
+     "chapter": "Piccole aziende, DevOps e vendor lock-in",
+     "before": "…divisione che si crea e da lì mi sono avvicinato anche al Team ",
+     "match": "devops",
+     "after": " tra Dev e Ops Perché nel momento in cui tu ragioni a gran numeri di VM possibilmente…"
+    }
+   ]
+  },
+  "43": {
+   "dedicated": false,
+   "mentions": 14,
+   "moments": [
+    {
+     "t": 160,
+     "time": "0:02:40",
+     "chapter": "Intro",
+     "before": "…vivo a Lucca capanori per la precisione e Attualmente lavoro come ",
+     "match": "devops",
+     "after": " engineer per un'azienda americana si chiama Highland e lavoro nella divisione prodotto…"
+    },
+    {
+     "t": 268,
+     "time": "0:04:28",
+     "chapter": "Il 2023: supply chain e la CVE di ActiveMQ in Alfresco",
+     "before": "…Vabbè ovviamente dal punto di vista Atico Beh allora su ambito ",
+     "match": "devops",
+     "after": " l'argomento più ricorrente di tutto l'anno è stato ovviamente la supply chain Attack ed…"
+    },
+    {
+     "t": 3809,
+     "time": "1:03:29",
+     "chapter": "Platform engineering e internal developer platform",
+     "before": "…vabbè che l'hanno come dire non non è contrapposizione però mettere ",
+     "match": "devops",
+     "after": " e eccolo che arriva e devops e flatform Engineering non sono due cose una che è…"
+    },
+    {
+     "t": 3942,
+     "time": "1:05:42",
+     "chapter": "Con Dario: platform engineering e modello open source",
+     "before": "…che dice il platform Engineering nel 2015 avamo Gardner diceva ",
+     "match": "devops",
+     "after": " devops adesso abbiamo Gardner che dice platform Engineering e io quello che vedo è che…"
+    },
+    {
+     "t": 6775,
+     "time": "1:52:55",
+     "chapter": "Burnout, stress e lavoro non pagato",
+     "before": "…argomento che che tra l'altro è stato anche discusso nel in vari ",
+     "match": "devops",
+     "after": " of report specificamente quello di Dora Matrix che riguarda il barnout da questo punto…"
+    }
+   ]
+  },
+  "44": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 6241,
+     "time": "1:44:01",
+     "chapter": "Big data, platform engineering e il ruolo del sistemista",
+     "before": "…a quello che dici tu cioè come voglio dire evoluzione del ",
+     "match": "devops",
+     "after": " in cloud e quindi dell'infrastruttura che viene creata e gestita appunto da figure ultra…"
+    }
+   ]
+  },
+  "46": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 542,
+     "time": "0:09:02",
+     "chapter": "Il punto di vista di un partner",
+     "before": "…l'automazione Vabbè l'automazione poi sappiamo cosa è successo dal ",
+     "match": "devops",
+     "after": " in poi però in sintesi il successo di vmware il fatto che vmware abbia vinto su…"
+    },
+    {
+     "t": 2523,
+     "time": "0:42:03",
+     "chapter": "Tanzu, Kubernetes e Nutanix",
+     "before": "…nel 2012 con puppet alla puppet Camp quindi agli albori del ",
+     "match": "devops",
+     "after": " della metodologia devops del tooling devops sai di cosa sto parlando insomma no ha al…"
+    }
+   ]
+  },
+  "48": {
+   "dedicated": false,
+   "mentions": 27,
+   "moments": [
+    {
+     "t": 430,
+     "time": "0:07:10",
+     "chapter": "Presentazioni incrociate degli ospiti",
+     "before": "…know Patrick already um but he had the nickname of The Godfather of ",
+     "match": "devops",
+     "after": " um he's the one who who started devops and and devops days um together with Chris of…"
+    },
+    {
+     "t": 1237,
+     "time": "0:20:37",
+     "chapter": "C'è ancora spazio per i tool classici?",
+     "before": "…having systems administrators like everybody who calls themselves a ",
+     "match": "devops",
+     "after": " engineer and SRE is a systems administrator platform Engineers that's all the I did for…"
+    },
+    {
+     "t": 3460,
+     "time": "0:57:40",
+     "chapter": "AI e operations",
+     "before": "…Lang with models and then now we're kind of looking into gen and ",
+     "match": "devops",
+     "after": " kind of uh with the llms how they can help each other um there's um there's the part…"
+    },
+    {
+     "t": 4041,
+     "time": "1:07:21",
+     "chapter": "Prossima edizione del camp e i 15 anni di DevOpsDays",
+     "before": "…we're talking about we are planning the 15th anniversary party of ",
+     "match": "devops",
+     "after": " days I mean that's it's a pretty P just left but we it's been 15 years since we did the…"
+    },
+    {
+     "t": 4171,
+     "time": "1:09:31",
+     "chapter": "Prossima edizione del camp e i 15 anni di DevOpsDays",
+     "before": "…doing serious computering that is not at least co-opted the word ",
+     "match": "devops",
+     "after": " uh for a huge portion of their titles you know you just have to be under a rock to not…"
+    },
+    {
+     "t": 4365,
+     "time": "1:12:45",
+     "chapter": "DevOps è un job title?",
+     "before": "…and that are capable to do that that is not the default so what is a ",
+     "match": "devops",
+     "after": " engineer when you look for it are you looking for a developer who does the operational…"
+    }
+   ]
+  },
+  "49": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 1448,
+     "time": "0:24:08",
+     "chapter": "Il framework FinOps",
+     "before": "…fra i team di ingegneria Finanza e business Quindi è un po' il ",
+     "match": "devops",
+     "after": " esteso al Finance Eh Cosa si fa ehm vabbè non è che ti ti dai non ti insegna a fare cost…"
+    },
+    {
+     "t": 1661,
+     "time": "0:27:41",
+     "chapter": "Portare il FinOps nei team di sviluppo",
+     "before": "…a implementarle in prima persona quindi quando ero dentro il team ",
+     "match": "devops",
+     "after": " avevo accesso in produzione potevo analizzare le le opportunità di Saving E sì parlarne…"
+    },
+    {
+     "t": 1855,
+     "time": "0:30:55",
+     "chapter": "Portare il FinOps nei team di sviluppo",
+     "before": "…ehm quindi un po' di buon senso no E poi anche le logiche del ",
+     "match": "devops",
+     "after": " applicate al contesto quindi condivisione sharing Immagino anche ehm esposizione delle…"
+    },
+    {
+     "t": 5823,
+     "time": "1:37:03",
+     "chapter": "Istanze, container, lock-in e sconti",
+     "before": "…finops che poi non sarebbe proprio il job title ma ormai anche lì ",
+     "match": "devops",
+     "after": " finops sono diventati job title e state aggiornati Ehm io seguo la newsletter da anni…"
+    }
+   ]
+  },
+  "68": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 7912,
+     "time": "2:11:52",
+     "chapter": "Consigli a chi inizia e mentorship",
+     "before": "…cui tipo Patrick De Bois che è quello che ha inventato il termine ",
+     "match": "devops",
+     "after": " o Rick kenis che è quello che ha fatto puppet o Chris buard che organizza 300.000…"
+    }
+   ]
+  },
+  "70": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 229,
+     "time": "0:03:49",
+     "chapter": "UseCase.Conf: gli organizzatori e lo spirito",
+     "before": "…sono messo a lavorare quasi da subito sull'infrastruttura quindi poi ",
+     "match": "devops",
+     "after": " poi platform come si chiama adesso eh sempre lavorato molto su kubernetes su cloud…"
+    },
+    {
+     "t": 500,
+     "time": "0:08:20",
+     "chapter": "UseCase.Conf: gli organizzatori e lo spirito",
+     "before": "…l'idea che potesse venir fuori una cosa particolarmente centrata sul ",
+     "match": "devops",
+     "after": " sull'infrastruttura perché noi organizzatori veniamo un po' da quel da quel giro lì da…"
+    },
+    {
+     "t": 4462,
+     "time": "1:14:22",
+     "chapter": "Docker e i container come abilitatori",
+     "before": "…farlo arrivare in produzione velocemente che poi sta alla base del ",
+     "match": "devops",
+     "after": " dell'automazione di infrastruttura è pre docker Però secondo me i container sono stati…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 4374,
+     "time": "1:12:54",
+     "chapter": "Cloud, Azure DevOps e il sistemista che non muore",
+     "before": "…podcast quindi J aws o Google Cloud Qual è che usate preferite ",
+     "match": "devops",
+     "after": " è la bomba Secondo me Io ho usato Dev vops mi sono trovato benissimo oggi sono su VS…"
+    },
+    {
+     "t": 4716,
+     "time": "1:18:36",
+     "chapter": "Cloud, Azure DevOps e il sistemista che non muore",
+     "before": "…il dibattito no lo Us case era la necessità di avere un webook su e ",
+     "match": "devops",
+     "after": " che si connetteva a un sistema interno non esposto e non sponibile su internet e quindi…"
+    },
+    {
+     "t": 4932,
+     "time": "1:22:12",
+     "chapter": "Cloud, Azure DevOps e il sistemista che non muore",
+     "before": "…perché sto cambiando lavoro la ricerca adesso non è più su signor ",
+     "match": "devops",
+     "after": " engineer Ma è su Senior platform engineer Esattamente esattamente e dall'altro adesso…"
+    },
+    {
+     "t": 7892,
+     "time": "2:11:32",
+     "chapter": "Basi che mancano, fail fast e post-mortem",
+     "before": "…sistemista sviluppatore Cloud engineer Che cosa fai Io mi ritengo da ",
+     "match": "devops",
+     "after": " la parte Ops della parola devops quindi Windows mi definisco così eh Sei l su sistemi…"
+    },
+    {
+     "t": 10370,
+     "time": "2:52:50",
+     "chapter": "Codemotion, Talos e monoliti contro microservizi",
+     "before": "…Carlo niente Wow siamo solo noi due sì s e poi e poi mi fate fate i ",
+     "match": "devops",
+     "after": " engineer e colui che ha inventato la parola devops Il padrino del mondo devops non si…"
+    },
+    {
+     "t": 10487,
+     "time": "2:54:47",
+     "chapter": "Codemotion, Talos e monoliti contro microservizi",
+     "before": "…o su YouTube Spotify YouTube è quello che vedete adesso abnormal ",
+     "match": "devop",
+     "after": " iterations seguite se propagandate perché no allora son quattro gatti che lo vedono ma…"
+    }
+   ]
+  },
+  "87": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 1055,
+     "time": "0:17:35",
+     "chapter": "On-prem, sistemisti e stipendi dei developer",
+     "before": "…e questa è una cosa che si è perduta il sistemista interno il ",
+     "match": "DevOps",
+     "after": " interno oggi è spesso non c'è più sulle aziende soprattutto medio piccole italiane e…"
+    },
+    {
+     "t": 1832,
+     "time": "0:30:32",
+     "chapter": "Cyber Command, proxy e devops",
+     "before": "…adoro il termine sistemista perché negli anni ci siamo inventati il ",
+     "match": "DevOps",
+     "after": " che non è altro ancora che il povero sistemista a cui abbiamo dovuto aggiungere un…"
+    }
+   ]
+  },
+  "97": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2950,
+     "time": "0:49:10",
+     "chapter": "Velocità, complessità e cultura della sicurezza",
+     "before": "…un grande fan di dare autonomia a sviluppatori, a tutto il mondo ",
+     "match": "DevOps",
+     "after": ". So che molte persone qui dentro anche magari in call non pensano allo stesso modo e…"
+    }
+   ]
+  },
+  "104": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 385,
+     "time": "0:06:25",
+     "chapter": "Intro e presentazioni",
+     "before": "…GT server Linux, probabilmente e al momento mi occupo di consulenza ",
+     "match": "DevOps",
+     "after": ". Ho lavorato molto su Cubernetes, ma sono il primo a tentare di dissuadere le persone…"
+    },
+    {
+     "t": 4489,
+     "time": "1:14:49",
+     "chapter": "Perché i provider abbandonano il bare metal",
+     "before": "…perché il cliente alla fine è uno sviluppatore che assistito da un ",
+     "match": "DevOps",
+     "after": " deve solo andare a fare tutto, a far funzionare il suo pubernetes. Poi c'è il cliente…"
+    },
+    {
+     "t": 4678,
+     "time": "1:17:58",
+     "chapter": "Perché i provider abbandonano il bare metal",
+     "before": "…ma un unico punto uguale per tutti, quindi lato ISP, vendor, ",
+     "match": "devops",
+     "after": ", gestione dell'infrastruttura è un sogno perché tu hai da gestire tante cose ma tutte…"
+    }
+   ]
+  },
+  "110": {
+   "dedicated": true,
+   "mentions": 23,
+   "moments": [
+    {
+     "t": 139,
+     "time": "0:02:19",
+     "chapter": "Sigla della puntata",
+     "before": "…sola. Viper, qualcuno l'ha costruita. Vipin senza reti di sicurezza. ",
+     "match": "Devops",
+     "after": " in Italia, benvenuti al caos. Allora, quante aziende italiane hanno un processo di…"
+    },
+    {
+     "t": 333,
+     "time": "0:05:33",
+     "chapter": "Intro e Incontro DevOps Italia",
+     "before": "…vai, scusami, riprendi pure. Stavo dicendo 14ª edizione. Pare che i ",
+     "match": "Devops",
+     "after": " stiano uscendo un po' dalle targo, perché stanno crescendo un po' di numeri dei…"
+    },
+    {
+     "t": 924,
+     "time": "0:15:24",
+     "chapter": "L'AI nel DevOps: il caso Amazon, IaC e debug",
+     "before": "…scopriremo un nuovo paradigma, i soliti fondamenti, chiamiamoli del ",
+     "match": "DevOps",
+     "after": " nel senso primigio del termine, cioè piccoli batch, continuous delivery, testing,…"
+    },
+    {
+     "t": 1930,
+     "time": "0:32:10",
+     "chapter": "Pro e anti AI, e i limiti dei modelli",
+     "before": "…prima che adesso prima non riuscivo a parlare per quanto riguarda il ",
+     "match": "DevOPS",
+     "after": " e l'AI, eh io tutti i giorni faccio a pugni con Opus e Cloud eccetera, Codex, eh sì,…"
+    },
+    {
+     "t": 2456,
+     "time": "0:40:56",
+     "chapter": "Founder tecnici e agenti in produzione",
+     "before": "…e quindi magari serve una persona più dedicata a a chiamiamolo ",
+     "match": "DevOps",
+     "after": ", chiamiamolo infrastruttura, però vedo più spesso questo pattern in cui un founder…"
+    },
+    {
+     "t": 2996,
+     "time": "0:49:56",
+     "chapter": "DevOps in Italia: dentro e fuori la bolla",
+     "before": "…un show diverso. In realtà in questo grande trasformazione AI native ",
+     "match": "DevOps",
+     "after": ", l'influenza del mondo AI sui mondi professionali de VOOPS valgono per tutti, valgono…"
+    },
+    {
+     "t": 4090,
+     "time": "1:08:10",
+     "chapter": "Hyperscaler, Cloud Act e ML Ops",
+     "before": "…Sì, no, anche esatto. Poi anche l'auto, anche le CICD, premesso che ",
+     "match": "DevOps",
+     "after": " non è CICD, MLOPS non è solo CICD e però anche tutto quello che è l'automazione della…"
+    },
+    {
+     "t": 4512,
+     "time": "1:15:12",
+     "chapter": "FinOps, Green Ops e temi di Incontro DevOps",
+     "before": "…conoscenza competenza nel gran parte delle delle imprese che fanno ",
+     "match": "DevOps",
+     "after": " o che intendono DevOps come sto usando EWS con i suoi tullettini punto e clicca e…"
+    }
+   ]
+  },
+  "115": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 5596,
+     "time": "1:33:16",
+     "chapter": "Container, sicurezza e DevOps",
+     "before": "…Adesso ci siamo inventati questa nuovo ibrito che è il ",
+     "match": "DevOps",
+     "after": " che dovrebbe essere sistemista programmatore, esperto di cyber seccurity e non sa fare…"
+    },
+    {
+     "t": 6064,
+     "time": "1:41:04",
+     "chapter": "Container, sicurezza e DevOps",
+     "before": "…Pum, capocciata. E allora mettiamolo in questo senso. Quanto fare ",
+     "match": "DevOps",
+     "after": " nell'omlab? Giusto? Tantissimo, perché le persone il sistemista vero è pigro di natura,…"
+    },
+    {
+     "t": 6227,
+     "time": "1:43:47",
+     "chapter": "Container, sicurezza e DevOps",
+     "before": "…professionale è di un certo tipo. Andrea Spagnolo è sistemista ",
+     "match": "DevOps",
+     "after": ", se si può usare il job title DevOps e quindi si diverte a fare quelle cose, ognuno ha…"
+    }
+   ]
+  },
+  "116": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 759,
+     "time": "0:12:39",
+     "chapter": "Evoluzione del lavoro IT: l'AI in azienda e debito tecnico",
+     "before": "…diventare un work around che il sistemista, l'infrastructure guy, ",
+     "match": "DevOps",
+     "after": ", ti riesci più o meno a mettere le pezze qui e lì, ma comunque diventa debito tecnico,…"
+    },
+    {
+     "t": 6826,
+     "time": "1:53:46",
+     "chapter": "Inferenza locale: hardware, architetture e consulenza",
+     "before": "…side, trend side. Sì, sì, ma come dire gli MLOs che fanno, come dire ",
+     "match": "devops",
+     "after": " su il il ciclo di creazione, sviluppo e gestione e feedback su modelli machine learning,…"
+    },
+    {
+     "t": 7854,
+     "time": "2:10:54",
+     "chapter": "Prossimi appuntamenti e saluti",
+     "before": "…molto su quei temi là e poi vabbè l'anno prossimo tant'altra volta ",
+     "match": "DevOps",
+     "after": " Days immancabile che apre la primavera come dico da 10 anni. Andrea, i tuoi. 16 ottobre…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Andrea Spagnolo",
+   "count": 6
+  },
+  {
+   "name": "Martino Fornasa",
+   "count": 4
+  },
+  {
+   "name": "Alessandro Vozza",
+   "count": 3
+  },
+  {
+   "name": "Dario Tranchitella",
+   "count": 3
+  },
+  {
+   "name": "Ervis Jace",
+   "count": 3
+  },
+  {
+   "name": "Francesco Belacca",
+   "count": 3
+  },
+  {
+   "name": "Francesco Fullone",
+   "count": 3
+  },
+  {
+   "name": "Lino Telera",
+   "count": 3
+  }
+ ],
+ "related": [
+  {
+   "slug": "kubernetes",
+   "name": "Kubernetes"
+  },
+  {
+   "slug": "container",
+   "name": "Container e Docker"
+  },
+  {
+   "slug": "configuration-management",
+   "name": "Configuration management"
+  },
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  },
+  {
+   "slug": "sre",
+   "name": "SRE e osservabilità"
+  },
+  {
+   "slug": "database",
+   "name": "Database"
+  }
+ ]
+}

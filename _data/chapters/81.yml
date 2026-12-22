@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 135
+  time: "0:02:15"
+  title: "Gli ospiti e cos'è il prompt hacking"
+- t: 600
+  time: "0:10:00"
+  title: "Jailbreak, guardrail e trucchi di offuscamento"
+- t: 1095
+  time: "0:18:15"
+  title: "Red teaming statistico e scanner come garak"
+- t: 1910
+  time: "0:31:50"
+  title: "RAG, assistenti aziendali e best practice dei prompt"
+- t: 2615
+  time: "0:43:35"
+  title: "Guardrail, proxy e WAF per gli LLM"
+- t: 3048
+  time: "0:50:48"
+  title: "Il modello migliore, fine tuning e privacy"
+- t: 3450
+  time: "0:57:30"
+  title: "Backdoor e inquinamento delle fonti"
+- t: 3790
+  time: "1:03:10"
+  title: "Esperimenti dal vivo: Grok e ingegneria sociale"
+- t: 4292
+  time: "1:11:32"
+  title: "AI Act, Nvidia Digits e modelli in casa"
+- t: 5160
+  time: "1:26:00"
+  title: "Pentest di un LLM: dal bug alla statistica"
+- t: 6209
+  time: "1:43:29"
+  title: "Agenti, rischio e fiducia digitale"
+- t: 6836
+  time: "1:53:56"
+  title: "Open source, modelli cinesi e privacy in azienda"
+- t: 7781
+  time: "2:09:41"
+  title: "Codice aziendale, LM Studio, Cline e Continue"
+- t: 8310
+  time: "2:18:30"
+  title: "Saluti"

@@ -1,0 +1,566 @@
+{
+ "name": "Commodore 64",
+ "area": "Storia e cultura geek",
+ "dedicated": 1,
+ "others": 10,
+ "episodes": {
+  "12": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 1873,
+     "time": "0:31:13",
+     "chapter": "Success story: MAME e le ROM",
+     "before": "…essere un chip video di qualche tipo come si quando si faceva su ",
+     "match": "Commodore",
+     "after": " Certo certo indirizzo di memoria e gli dai un valore e registro scelta tutto il video…"
+    },
+    {
+     "t": 1998,
+     "time": "0:33:18",
+     "chapter": "Retrocomputing: rifare i chip del Commodore 64",
+     "before": "…Sud del Condor 64 cioè il famoso seed quello che è il chip audio del ",
+     "match": "Commodore",
+     "after": " 64 c'è stata una sparizione dei Sid perché in tanti dai vecchia dai vecchi Commodore 64…"
+    }
+   ]
+  },
+  "15": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2728,
+     "time": "0:45:28",
+     "chapter": "Come è cambiata la scena demo",
+     "before": "…di margine per capire che cosa possiamo rosicchiare no c'è anche il ",
+     "match": "Commodore",
+     "after": " è una cosa misteriosa che che prima o poi Affronterò anche lì assolutamente c'è tanto…"
+    },
+    {
+     "t": 2886,
+     "time": "0:48:06",
+     "chapter": "Videoclip, tempo reale e limiti creativi",
+     "before": "…si però sfumature di nero si si era una delle grandi proposte della ",
+     "match": "Commodore",
+     "after": " fare dopo il CD di 32 e fare il cd33 che avevamo finito In più questa cosa vabbè Peccato…"
+    },
+    {
+     "t": 5632,
+     "time": "1:33:52",
+     "chapter": "I demo party in Italia",
+     "before": "…di sensible Soccer David peacence che era direttore marketing della ",
+     "match": "Commodore",
+     "after": " Insomma così e mi ci vorrebbe molto poco a me organizzare una demo party perché le porte…"
+    }
+   ]
+  },
+  "19": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1515,
+     "time": "0:25:15",
+     "chapter": "C'è un business dietro il retrocomputing?",
+     "before": "…la prima generazione che ha avuto aveva accesso al noncomputing no ",
+     "match": "Commodore",
+     "after": " Stiamo arrivando al momento in cui Ecco direi si vive di ricordi e di memorie rimpianto…"
+    },
+    {
+     "t": 3092,
+     "time": "0:51:32",
+     "chapter": "Quanto valgono i vecchi computer",
+     "before": "…vista ha più valore storico il team 1 Assolutamente sì ma anche il ",
+     "match": "Commodore",
+     "after": " 64 ma tutti i computer che hanno fatto ma tutti i computer che hanno fatto…"
+    },
+    {
+     "t": 5079,
+     "time": "1:24:39",
+     "chapter": "Solar flare e resilienza di internet",
+     "before": "…o messo giù i pomodori l'insalata cetrioli poi Cervi un fucile di ",
+     "match": "Commodore",
+     "after": " Beh non è che un'idea praticamente originale lo penso l'avevo letto Forse ho letto ma…"
+    },
+    {
+     "t": 7182,
+     "time": "1:59:42",
+     "chapter": "La piaga dei condensatori di Taiwan",
+     "before": "…molti progettisti dell'epoca che nessuno uno degli ultimi cosa della ",
+     "match": "Commodore",
+     "after": " quello che aveva fatto il Ted Com'è che si chiama il progettista aveva proprio…"
+    }
+   ]
+  },
+  "20": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 1975,
+     "time": "0:32:55",
+     "chapter": "Paolo D'Urso e Passione Amiga",
+     "before": "…sono una parentesi non ho capito bene quella del collezionista ",
+     "match": "Comodor",
+     "after": " 64 io sono rimasto un po' No assolutamente tanto per Mi sono collegato in ritardo perché…"
+    },
+    {
+     "t": 7067,
+     "time": "1:57:47",
+     "chapter": "Sale giochi, flipper, musei e saluti",
+     "before": "…si giocava in due ci si sparava i cowboy passavi tu su cassetta del ",
+     "match": "Commodore",
+     "after": " bellissimo eterna gratitudine Comunque comunque erano Erano quasiti analogici quelli…"
+    }
+   ]
+  },
+  "24": {
+   "dedicated": false,
+   "mentions": 20,
+   "moments": [
+    {
+     "t": 910,
+     "time": "0:15:10",
+     "chapter": "Cosimo: l'incontro con l'Amiga",
+     "before": "…che c'era lì che girava burberian 2 che era una credo conversione da ",
+     "match": "Commodore",
+     "after": " 64 io non avevo mai giocato Però lì con me c'erano altre persone che non conoscevo e…"
+    },
+    {
+     "t": 1702,
+     "time": "0:28:22",
+     "chapter": "Condivisione, Aminet e community",
+     "before": "…la comunità amica no questa comunità sviluppatori che quando fa il ",
+     "match": "Commodore",
+     "after": " non gliene frega niente continuare a sviluppare per amica e quello che fanno ancora…"
+    },
+    {
+     "t": 3400,
+     "time": "0:56:40",
+     "chapter": "Stefania: la presentazione e la magia dell'Amiga",
+     "before": "…Harry cantante molto famosa negli anni 80 che erano un giorno la ",
+     "match": "Commodore",
+     "after": " aveva appena rilevata mi vergognosis i mille avevano ancora la scritta Mi viene comodo…"
+    },
+    {
+     "t": 3641,
+     "time": "1:00:41",
+     "chapter": "Stefania: la presentazione e la magia dell'Amiga",
+     "before": "…ai tempi di caricamento per il floppy da 5 in parte sia per il ",
+     "match": "Commodore",
+     "after": " 64 batteria Tari per i grandi ma anche gli Apple non è che fossero delle schegge Già…"
+    },
+    {
+     "t": 3893,
+     "time": "1:04:53",
+     "chapter": "Il declino: CDTV, bancarotta e Walker",
+     "before": "…sono svariate a me piace correlarla a due macro problemi che la ",
+     "match": "Commodore",
+     "after": " non ha saputo Affrontare o ha affrontato in modo sbagliato di tempistica nel 1990 la…"
+    },
+    {
+     "t": 4307,
+     "time": "1:11:47",
+     "chapter": "Il declino: CDTV, bancarotta e Walker",
+     "before": "…pazzesco ma non dava risorse anche durante Gli anni d'oro di avica ",
+     "match": "Comodor",
+     "after": " non dava risorsa agli sviluppatori erano solo in sette gli ingegneri Commodore legati e…"
+    },
+    {
+     "t": 4637,
+     "time": "1:17:17",
+     "chapter": "Il declino: CDTV, bancarotta e Walker",
+     "before": "…non è semplicissimo perché mettiamola così Io ho un prototipo del ",
+     "match": "Commodore",
+     "after": " cd33 e aggiungerò un bit in più con 157 colori però da Commodore ci Saremo potuti…"
+    },
+    {
+     "t": 4771,
+     "time": "1:19:31",
+     "chapter": "Il declino: CDTV, bancarotta e Walker",
+     "before": "…enology della fine del 76 prima che uscissero coi pezzi i primi ",
+     "match": "Commodore",
+     "after": " compiuta perché prima faceva le calcolatrici Tant'è vero che i primi Pet hanno la…"
+    }
+   ]
+  },
+  "31": {
+   "dedicated": false,
+   "mentions": 18,
+   "moments": [
+    {
+     "t": 187,
+     "time": "0:03:07",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…con l'emulazione all'assistenza con il progetto amega Forever e poi ",
+     "match": "c64",
+     "after": " Forever e poi tutto questo continuarsi di contatti e di cose che già c'erano nel 2019…"
+    },
+    {
+     "t": 294,
+     "time": "0:04:54",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…e e me lo consegnò ho gli occhi che mi brillavano io venivo dal ",
+     "match": "Commodor",
+     "after": " 64 poi il salto con amica dopo aver sbavato su decine di riviste l'edicola vedendo di…"
+    },
+    {
+     "t": 724,
+     "time": "0:12:04",
+     "chapter": "La causa legale e il futuro di Amiga secondo Mike",
+     "before": "…l'amiga la startup della Silicon Valley che è stata acquisita da ",
+     "match": "Commodor",
+     "after": " il team della Silicon Valley RJ e altri eh sono stati celebrati e riscoperti Ma noi…"
+    },
+    {
+     "t": 1211,
+     "time": "0:20:11",
+     "chapter": "Da Commodore ad Amiga Corporation: il riassunto",
+     "before": "…insomma Beh allora il grande passaggio è stato prima da da ",
+     "match": "Commodor",
+     "after": " ad escom con la vendita degli asset subito dopo il fallimento del 29 aprile del 1994 poi…"
+    },
+    {
+     "t": 1404,
+     "time": "0:23:24",
+     "chapter": "Da Commodore ad Amiga Corporation: il riassunto",
+     "before": "…che voleva fare una Mea eh per Asia come anche voleva fare un ",
+     "match": "c64",
+     "after": " per mercato cinese e alcuni paesi lì Poi avevano una licenza limitata nel tempo e si…"
+    },
+    {
+     "t": 2537,
+     "time": "0:42:17",
+     "chapter": "Dario Pelella: l'Amiga come sfida e la demoscene",
+     "before": "…Perché senò poi no lo dico però secondo me la cazzata più grossa di ",
+     "match": "Commodor",
+     "after": " era quella di non aver abbracciato la VGA Come come come pezzo di di hardware giusto da…"
+    },
+    {
+     "t": 3876,
+     "time": "1:04:36",
+     "chapter": "Amiga Forever: emulazione e preservazione",
+     "before": "…Ci stiamo lavorando per esempio il S 2 che era usato in Amiga in ",
+     "match": "Commodor",
+     "after": " per come macchina di Build no Quindi dell'emulazione avere l'amiga il Sun l'ambiente di…"
+    },
+    {
+     "t": 6287,
+     "time": "1:44:47",
+     "chapter": "Rassegna dei progetti futuri",
+     "before": "…perché conete premesse C Allora sicuramente io porterò avanti sia il ",
+     "match": "Commodor",
+     "after": " Day che un evento di Commodor Mania il gruppo di cui faccio parte con Faber pixel lo lo…"
+    }
+   ]
+  },
+  "42": {
+   "dedicated": false,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 1143,
+     "time": "0:19:03",
+     "chapter": "Intro e presentazioni",
+     "before": "…negli anni a comprare software originale dello Spectrum del ",
+     "match": "Commodor",
+     "after": " e c'ho una bella collezione adesso sia di macchine che di software e alla fine è venuto…"
+    },
+    {
+     "t": 1305,
+     "time": "0:21:45",
+     "chapter": "Per chi si scrive di retrocomputing?",
+     "before": "…attira ancora anche mio figlio è si diverte di più con i giochi del ",
+     "match": "Commodor",
+     "after": " e dello Spectrum che con la Playstation per esempio quindi credo che ci sia ancora un…"
+    },
+    {
+     "t": 2368,
+     "time": "0:39:28",
+     "chapter": "Retrogaming: un concetto estetico",
+     "before": "…un ripescaggio Non a caso ieri è uscito un plugin nuovo sul seed del ",
+     "match": "Commodor",
+     "after": " 64 ed è un plugin bellissimo che ti dà la possibilità di suonare con tutti i modelli di…"
+    },
+    {
+     "t": 4530,
+     "time": "1:15:30",
+     "chapter": "Commodore 64 contro ZX Spectrum",
+     "before": "…programmazione a superare questi limiti quindi non è Spectrum o ",
+     "match": "Commodor",
+     "after": " è effettivamente un universo di non legato come dicevo prima alla nostalgia perché se…"
+    },
+    {
+     "t": 5203,
+     "time": "1:26:43",
+     "chapter": "Scena demo e retroprogrammazione",
+     "before": "…vive a Londra Però vabbè però è italiano di Genova e programma su ",
+     "match": "Comodor",
+     "after": " 64 e fa dei giochi per il 64 e sono incredibili eh e l'ultimo che è uscito si chiama…"
+    },
+    {
+     "t": 5587,
+     "time": "1:33:07",
+     "chapter": "Scena demo e retroprogrammazione",
+     "before": "…l'assistance editoriale era quella che pubblicava computer ",
+     "match": "Commodor",
+     "after": " computer Club CCC che era quella dove usciva il fumetto di primo gioved che disegnava…"
+    },
+    {
+     "t": 7222,
+     "time": "2:00:22",
+     "chapter": "Generazioni di console e crisi di Atari",
+     "before": "…più moderne con le covision guardavano i computer come il bc20 il ",
+     "match": "Comodor",
+     "after": " 64 eccetera e loro continuando invece a puntare a vendere e a creare videogiochi per il…"
+    },
+    {
+     "t": 7940,
+     "time": "2:12:20",
+     "chapter": "La rivista Retro Computer e domande dalla chat",
+     "before": "…per vic2 e per con 64 furono programmati in Giappone per la ",
+     "match": "Comodor",
+     "after": " jappan perché in realtà il Big 20 era un progetto della Comodor Japan come progetto il…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 641,
+     "time": "0:10:41",
+     "chapter": "Geek code: Vim, Commodore 64, monoliti e Master vs main",
+     "before": "…puntata diceva immediatamente allora Vim come 64 o Amiga o diciamo ",
+     "match": "Commodor",
+     "after": " da quella parte lì ok monoliti assolutamente microservizi sono una tragedia dell'umanità…"
+    },
+    {
+     "t": 779,
+     "time": "0:12:59",
+     "chapter": "Geek code: Vim, Commodore 64, monoliti e Master vs main",
+     "before": "…su cui ho ho iniziato fondamentalmente Eh che altro No questo quindi ",
+     "match": "Comodor",
+     "after": " 64 vi perché vi rimane vi anche avendo Visual studio adesso è tendo ad aprire un…"
+    },
+    {
+     "t": 1107,
+     "time": "0:18:27",
+     "chapter": "Geek code: Vim, Commodore 64, monoliti e Master vs main",
+     "before": "…in live Vai Livio e poi comodo perché io sono nato e cresciuto col ",
+     "match": "Commodor",
+     "after": " e poi gli altri sono io ho scritto anche i linguaggi No addirittura che cosa'è scritto…"
+    },
+    {
+     "t": 9823,
+     "time": "2:43:43",
+     "chapter": "Codemotion, Talos e monoliti contro microservizi",
+     "before": "…finire qui questa lunghissima chiacchierata e Eh quindi vin ha vinto ",
+     "match": "Comodor",
+     "after": " ha vinto c'è qualcuno che difendeva lo Spectrum troppo giovane No no troppo giovane ma…"
+    }
+   ]
+  },
+  "73": {
+   "dedicated": true,
+   "mentions": 14,
+   "moments": [
+    {
+     "t": 1631,
+     "time": "0:27:11",
+     "chapter": "Primi computer: Commodore, Amiga e PC standard",
+     "before": "…a un certo punto decide di scrivere una Novella un po' allargata sul ",
+     "match": "Commodor",
+     "after": " 64 la cassetta del mistero io poi quando dico Commodor c'ho la scivolata sul 65 stavo…"
+    },
+    {
+     "t": 1966,
+     "time": "0:32:46",
+     "chapter": "Primi computer: Commodore, Amiga e PC standard",
+     "before": "…abbastanza chiusi No perché per esempio adesso nello speciale ",
+     "match": "Commodor",
+     "after": " che abbiamo fatto abbiamo tirato in ballo anche i famosi c16 Plus 4 no una critica che…"
+    },
+    {
+     "t": 2524,
+     "time": "0:42:04",
+     "chapter": "Atari, MSX, Sinclair QL e i fallimenti 8 bit",
+     "before": "…in un mercato sostanzialmente già occupato dallo Spectrum e dal ",
+     "match": "Commodor",
+     "after": " quindi non è che c'avevano spazio per potersi espandere in quell'ambiente e poi subito…"
+    },
+    {
+     "t": 2855,
+     "time": "0:47:35",
+     "chapter": "Atari, MSX, Sinclair QL e i fallimenti 8 bit",
+     "before": "…standard bte e che fu utilizzato appunto da tutti dalla Apple dalla ",
+     "match": "Commodor",
+     "after": " dalla Sinclair tutti quanti cominciarono ad usare sto sistema che era Iper affidabile…"
+    },
+    {
+     "t": 3319,
+     "time": "0:55:19",
+     "chapter": "Copie pirata, copyright e riviste con cassetta",
+     "before": "…era Sì sì ma guarda in realtà il sistema cartucce c'era anche sul ",
+     "match": "Commodor",
+     "after": " 64 e sullo Spectrum ehm sul sullo Spectrum era l'interfaccia due sì sì sì sì io c'ho…"
+    },
+    {
+     "t": 3689,
+     "time": "1:01:29",
+     "chapter": "Copie pirata, copyright e riviste con cassetta",
+     "before": "…una Serie N Netflix Ah potrebbe star potari lucià famo una serie su ",
+     "match": "Comodor",
+     "after": " c'è già in realtà Carlo Carlo Guarda che c'è non c'è C'è comunque io andavo nel negozio…"
+    },
+    {
+     "t": 4019,
+     "time": "1:06:59",
+     "chapter": "Cinema: WarGames, Tron e i film cult",
+     "before": "…l'argomento più ho scoperto che è un punto di svolta no e esce il ",
+     "match": "Commodor",
+     "after": " e lo Spectrum nell'82 e entrano fortemente nelle case di tutti quanti Quindi diventano i…"
+    },
+    {
+     "t": 8301,
+     "time": "2:18:21",
+     "chapter": "Televisione e musica dei videogiochi",
+     "before": "…brasato Uno di quelle robe che ha detto Ma sì ma poi poi sul ",
+     "match": "Commodor",
+     "after": " 64 ebbe un successo pazzesco Sì 6 Sì Richard griot lui iniziò con l'Apple 2 e il primo…"
+    }
+   ]
+  },
+  "86": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1207,
+     "time": "0:20:07",
+     "chapter": "Restauro di nastri, DAT e hard disk con Jurij",
+     "before": "…fa in alcuni casi anche quaranta se parliamo dello spectrum del ",
+     "match": "commodore",
+     "after": " nel mezzo c'è stata una quantità mostruosa di supporti perché tutti hanno cercato in…"
+    },
+    {
+     "t": 1677,
+     "time": "0:27:57",
+     "chapter": "Restauro di nastri, DAT e hard disk con Jurij",
+     "before": "…in realtà non è analogica è analogica se pensiamo allo Spectrum e al ",
+     "match": "Commodore",
+     "after": " su iDAT è proprio digitale la codifica quindi perché parliamo di dati registrati però tu…"
+    },
+    {
+     "t": 2711,
+     "time": "0:45:11",
+     "chapter": "Le slide di Marco: obsolescenza e cassette dello Spectrum",
+     "before": "…di modulazione usati sulle registrazioni digitali dei nostri ",
+     "match": "Commodore",
+     "after": ", dello Spectrum, eccetera, lavoravano in banda audio sulle stesse bande che dovevamo…"
+    }
+   ]
+  },
+  "94": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 724,
+     "time": "0:12:04",
+     "chapter": "Cassette in edicola e software piratato",
+     "before": "…i PC, intanto, bisogna ricordare questo. Le cassette erano per il ",
+     "match": "Commodore",
+     "after": " Santa Quattro, il VIC-Venti, l'Atari, l'Apple, eccetera. Lo Spectrum. Lo Spectrum,…"
+    },
+    {
+     "t": 1667,
+     "time": "0:27:47",
+     "chapter": "File, software e modem delle BBS",
+     "before": "…quello non era il modem il primo modem che usai io era quello del ",
+     "match": "Commodore",
+     "after": " che andava a trecento baud che si metteva il cornetone sopra Quello della Commodore già…"
+    },
+    {
+     "t": 4709,
+     "time": "1:18:29",
+     "chapter": "Pirateria in Italia: occasione o danno?",
+     "before": "…E così anche, mi ricordo, il primo T-Rex quando dopo la morte di ",
+     "match": "Commodore",
+     "after": ", Borland... non l'ho preso commerciale, ce l'ho copiato, anche perché non avrei saputo…"
+    },
+    {
+     "t": 5610,
+     "time": "1:33:30",
+     "chapter": "Wargames, libri e demo scene",
+     "before": "…a un amico, avevamo esplorato le tecniche del turbo loader del ",
+     "match": "Commodore",
+     "after": ", che riusciva a caricare ad alta densità i file dalle cassette in molti meno secondi di…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Cosimo Streppone",
+   "count": 4
+  },
+  {
+   "name": "Paolo D'Urso",
+   "count": 4
+  },
+  {
+   "name": "Carlo Santagostino",
+   "count": 3
+  },
+  {
+   "name": "Jurij Gianluca Ricotti",
+   "count": 3
+  },
+  {
+   "name": "Alessandro Pengue",
+   "count": 2
+  },
+  {
+   "name": "Carlo Pastore",
+   "count": 2
+  },
+  {
+   "name": "Dario Pelella",
+   "count": 2
+  },
+  {
+   "name": "Federico Cito",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "amiga",
+   "name": "Amiga"
+  },
+  {
+   "slug": "spectrum",
+   "name": "ZX Spectrum e Sinclair"
+  },
+  {
+   "slug": "collezionismo",
+   "name": "Collezionismo"
+  },
+  {
+   "slug": "videogiochi",
+   "name": "Videogiochi"
+  },
+  {
+   "slug": "retrocomputing",
+   "name": "Retrocomputing"
+  },
+  {
+   "slug": "bbs-fidonet",
+   "name": "BBS, FidoNet e Italian Crackdown"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 255
+  time: "0:04:15"
+  title: "Intro: reverse engineering e AI"
+- t: 365
+  time: "0:06:05"
+  title: "SaaS sempre più cari: rifarselo in casa"
+- t: 780
+  time: "0:13:00"
+  title: "Chi può davvero ricrearsi un SaaS"
+- t: 1095
+  time: "0:18:15"
+  title: "ArtCraft e il software personalizzato"
+- t: 1665
+  time: "0:27:45"
+  title: "Interoperabilità e libertà digitale"
+- t: 1830
+  time: "0:30:30"
+  title: "Copyright, brevetti, abbonamenti e trademark"
+- t: 2700
+  time: "0:45:00"
+  title: "Reverse engineering vero, EULA e clean room"
+- t: 3185
+  time: "0:53:05"
+  title: "L'AI per capire il codice: dal crackme alle demo Amiga"
+- t: 3995
+  time: "1:06:35"
+  title: "Costi dell'AI, token e bolla dei data center"
+- t: 4835
+  time: "1:20:35"
+  title: "Agenti, AI locale, modelli cinesi e hardware"
+- t: 5980
+  time: "1:39:40"
+  title: "Robot umanoidi e AI fisica"
+- t: 6715
+  time: "1:51:55"
+  title: "Lock-in, convertitori, deepfake e censura"
+- t: 7330
+  time: "2:02:10"
+  title: "Software su misura, interfacce al volo e agenti locali"
+- t: 7935
+  time: "2:12:15"
+  title: "Saluti"

@@ -1,0 +1,260 @@
+{
+ "name": "VMware e Broadcom",
+ "area": "Cloud e infrastrutture",
+ "dedicated": 1,
+ "others": 5,
+ "episodes": {
+  "46": {
+   "dedicated": true,
+   "mentions": 69,
+   "moments": [
+    {
+     "t": 251,
+     "time": "0:04:11",
+     "chapter": "Il riassunto dell'acquisizione di VMware da parte di Broadcom",
+     "before": "…ancora più grande ora leader della virtualizzazione in realtà ",
+     "match": "vmware",
+     "after": " aveva già mosso delle Come si dice aveva già dato dei segni di cambiamento segni in cui…"
+    },
+    {
+     "t": 458,
+     "time": "0:07:38",
+     "chapter": "Il punto di vista di un partner",
+     "before": "…del Data Center virtuale e da lì poi ho conosciuto anche grazie a ",
+     "match": "vmware",
+     "after": " grazie al vmware vnw che era un evento era ai tempi la conferenza più di It mettiamola…"
+    },
+    {
+     "t": 819,
+     "time": "0:13:39",
+     "chapter": "Le nuove licenze viste da cliente: subscription e portafoglio",
+     "before": "…magari anche con dei tentativi non così decisi non così netti però ",
+     "match": "vmware",
+     "after": " non ultima Ma come la stragrande maggioranza dei vendor di piattaforme software del…"
+    },
+    {
+     "t": 1373,
+     "time": "0:22:53",
+     "chapter": "Precedenti: Java e la vTax",
+     "before": "…il nostro obiettivo di azienda di fare profitto non è che non è una ",
+     "match": "vmware",
+     "after": " non è mai stata e mai lo sarà e quello che è successo è che le ragioni della community…"
+    },
+    {
+     "t": 2065,
+     "time": "0:34:25",
+     "chapter": "Il canale e i partner",
+     "before": "…se parlato Seletto di azzeramento dei piccoli partner che sceglierà ",
+     "match": "broadcom",
+     "after": " cosa fare coi partner e così via tu che comunque fai parte del canale forse non…"
+    },
+    {
+     "t": 2816,
+     "time": "0:46:56",
+     "chapter": "Le alternative: Proxmox, Nutanix, OpenShift, OpenStack",
+     "before": "…su sulla un po' sull'onda di questo battage pubblicitario anti ",
+     "match": "broadcom",
+     "after": " anti vmware che scappate tutti finché potete e ci sono anche i vendor che dicono Noi…"
+    },
+    {
+     "t": 4624,
+     "time": "1:17:04",
+     "chapter": "La community VMUG dopo l'acquisizione",
+     "before": "…che ci ha spiegato lui in prima persona Qual erano le intenzioni di ",
+     "match": "broadcom",
+     "after": " nella community effettivamente io ho anche un po' di diciamo un rapporto abbastanza…"
+    },
+    {
+     "t": 5056,
+     "time": "1:24:16",
+     "chapter": "La community VMUG dopo l'acquisizione",
+     "before": "…possono dire dell'argomento appunto tirando fuori l'argomento di ",
+     "match": "vmware",
+     "after": " Ma poi c'è anche c'è anche un altro fattore che è ovvio ma comunque va ribadito io mi…"
+    }
+   ]
+  },
+  "50": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 4571,
+     "time": "1:16:11",
+     "chapter": "Codice pubblico e codice interno: ruoli e profili",
+     "before": "…so neanche se la il caseggio giusto perché per esempio per la parte ",
+     "match": "vmware",
+     "after": " mi viene in mente che c'è tutta la parte di gestione vmware che sono tutta una serie di…"
+    },
+    {
+     "t": 10032,
+     "time": "2:47:12",
+     "chapter": "Il flame finale: Puppet contro Ansible",
+     "before": "…perse c'erano i moduli ci sono i moduli Io però ci sono i moduli per ",
+     "match": "vmware",
+     "after": " per crearti Le istanze le macchine vmware ci sono i moduli per crearti le infrastrutture…"
+    }
+   ]
+  },
+  "53": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 176,
+     "time": "0:02:56",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…e poi andiamo avanti vai Gabriele sì Ciao sono Gabriele e lavoro in ",
+     "match": "broadcom",
+     "after": " ex vmware e lavoro nel team di Rabbit mq e come dicevo prima son partito sulla parte di…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4053,
+     "time": "1:07:33",
+     "chapter": "systemd: odio, conversione e centralizzazione",
+     "before": "…quindi dove vai vai ti troverai una distribuzione con System che sia ",
+     "match": "vmware",
+     "after": " che sia redat che sia suse che sia Ubuntu che sia qualsiasi realtà medio grande che sia…"
+    },
+    {
+     "t": 7017,
+     "time": "1:56:57",
+     "chapter": "Observability, Cursor e startup AI fuffa",
+     "before": "…missimo al mondo kubernetes nell specifico la parte kubernetes di ",
+     "match": "vmware",
+     "after": " tu di monitoraggio sono sempre gli stessi quindi mondo kubernetes per me monitoraggio…"
+    }
+   ]
+  },
+  "104": {
+   "dedicated": false,
+   "mentions": 14,
+   "moments": [
+    {
+     "t": 5818,
+     "time": "1:36:58",
+     "chapter": "OpenStack, VMware e Broadcom",
+     "before": "…palla ad Antonio a livello di financials, cioè non più Venware, ma ",
+     "match": "Broadcom",
+     "after": ", anche lì financials assolutamente positivi, quindi avranno ammazzato una community,…"
+    },
+    {
+     "t": 6262,
+     "time": "1:44:22",
+     "chapter": "Licenze open source e il valore della subscription",
+     "before": "…non siano ancora così tanto enterprise come poteva essere un ",
+     "match": "Vware",
+     "after": ", come può essere un DCF, eccetera. Il che vuol dire che c'è un sacco di spazio per…"
+    },
+    {
+     "t": 6606,
+     "time": "1:50:06",
+     "chapter": "Licenze open source e il valore della subscription",
+     "before": "…su questo argomento, io sono uno di quelli a cui non è mai piaciuto ",
+     "match": "VMware",
+     "after": " e non è mai piaciuto Proxport, ma proprio concettualmente. Però noi avevamo, nonostante…"
+    },
+    {
+     "t": 7622,
+     "time": "2:07:02",
+     "chapter": "Domande dalla chat: GPU inutilizzate, GTA 6, bare metal",
+     "before": "…in una banca lì non lo potevi proprio chiedere il B metal, avevi ",
+     "match": "VMware",
+     "after": ", potevi chiedere la VM di del VMware e quello quello ti passa, diciamo, il convento e…"
+    },
+    {
+     "t": 7768,
+     "time": "2:09:28",
+     "chapter": "Considerazioni finali e Cluster API",
+     "before": "…che tra l'altro è stato mantenuto ed è ancora mantenuto in parte da ",
+     "match": "Broadcom",
+     "after": ", da Redat e da vari player e abbiamo anche del cuore italiano in quel progetto. Tra…"
+    }
+   ]
+  },
+  "115": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 4222,
+     "time": "1:10:22",
+     "chapter": "Guida pratica: rete, costi e da dove iniziare",
+     "before": "…fare esperimenti a casa che poi portavo lavoro. Quando lavoravo in ",
+     "match": "Vware",
+     "after": " mi serviva avere tutta la parte per Vpear, tutta la parte per VKS eccetera eccetera.…"
+    },
+    {
+     "t": 5130,
+     "time": "1:25:30",
+     "chapter": "NAS e virtualizzazione: Synology, Proxmox, Hyper-V",
+     "before": "…Eh, lo so. Allora, non è l'unica cosa commerciale alternativa a ",
+     "match": "VMware",
+     "after": ", quindi Proxmox io lo adoro, però se ultimamente ho dovuto andare da un'azienda che…"
+    },
+    {
+     "t": 5253,
+     "time": "1:27:33",
+     "chapter": "NAS e virtualizzazione: Synology, Proxmox, Hyper-V",
+     "before": "…però è rock solid, cioè il per me è l'unica alternativa vera a ",
+     "match": "VMware",
+     "after": " da un punto di vista commerciale. Se devo andare sull'oper ho proximo scenaricabile,…"
+    },
+    {
+     "t": 5357,
+     "time": "1:29:17",
+     "chapter": "NAS e virtualizzazione: Synology, Proxmox, Hyper-V",
+     "before": "…un cliente il supporto per 10 anni, io obiettivamente non andando su ",
+     "match": "VMware",
+     "after": " perché odio broadcommerciali, io sinceramente a parte HyperV non saprei cosa…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Andrea Spagnolo",
+   "count": 4
+  },
+  {
+   "name": "Alessandro Vozza",
+   "count": 3
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "homelab",
+   "name": "Homelab"
+  },
+  {
+   "slug": "on-premises",
+   "name": "Ritorno on premises"
+  },
+  {
+   "slug": "kubernetes",
+   "name": "Kubernetes"
+  },
+  {
+   "slug": "cloud-native",
+   "name": "Cloud native e CNCF"
+  },
+  {
+   "slug": "container",
+   "name": "Container e Docker"
+  },
+  {
+   "slug": "aws",
+   "name": "AWS"
+  }
+ ]
+}

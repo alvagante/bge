@@ -1,0 +1,372 @@
+{
+ "name": "Serverless",
+ "area": "Cloud e infrastrutture",
+ "dedicated": 1,
+ "others": 7,
+ "episodes": {
+  "8": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 3095,
+     "time": "0:51:35",
+     "chapter": "Evoluzione delle architetture software",
+     "before": "…me, ehm, che è quella delle function as a service e, ehm, e del ",
+     "match": "serverless",
+     "after": ". Adesso tutto quello che che, diciamo, ehm, esce, ehm, che viene rilasciato, se non ha…"
+    },
+    {
+     "t": 5063,
+     "time": "1:24:23",
+     "chapter": "No code: nulla di nuovo?",
+     "before": "…che cosa cosa mi dite di sta cosa? Un po' mi ricorda un po' il il ",
+     "match": "serverless",
+     "after": " per noi sistemisti, no? Come dire la l'antitesi della di quello che uno normalmente fa.…"
+    },
+    {
+     "t": 5737,
+     "time": "1:35:37",
+     "chapter": "Il futuro delle architetture",
+     "before": "…si diceva \"Ah, qui si fa tutto in Java\". Eh Adesso deve essere tutto ",
+     "match": "serverless",
+     "after": ", oppure c'è stato il wave dei microservice, quindi tutte le architetture dovevano essere…"
+    }
+   ]
+  },
+  "23": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 4448,
+     "time": "1:14:08",
+     "chapter": "ARM nel cloud",
+     "before": "…al momento sono gli unici ad avere già la pass sono addirittura ",
+     "match": "serverless",
+     "after": " su arm perché se non mi possono persa qualche cosa agevole GSP hanno la IAS su arm…"
+    },
+    {
+     "t": 5470,
+     "time": "1:31:10",
+     "chapter": "AWS fra cinque anni: serverless ed edge",
+     "before": "…mi sembra un pochino più addentro mi aspetto che il computer fronte ",
+     "match": "serverless",
+     "after": " migliori l'offerta sul fronte serverless Perché quella è la vera promessa del del Cloud…"
+    },
+    {
+     "t": 5626,
+     "time": "1:33:46",
+     "chapter": "AWS fra cinque anni: serverless ed edge",
+     "before": "…con l'azienda acquisita da però over emergesse un l'equivalente ",
+     "match": "serverless",
+     "after": " di copernicus mettiamola così che poi di fatto è qualcosa che usa dentro come detto…"
+    }
+   ]
+  },
+  "37": {
+   "dedicated": true,
+   "mentions": 69,
+   "moments": [
+    {
+     "t": 121,
+     "time": "0:02:01",
+     "chapter": "Intro: il tema e gli ospiti",
+     "before": "…37 della Brigata dei gek estinti Dove ci ritroviamo a parlare di ",
+     "match": "serverless",
+     "after": " e cerchiamo anche di capire cosa si intende per serverless e lo facciamo con come sempre…"
+    },
+    {
+     "t": 1117,
+     "time": "0:18:37",
+     "chapter": "Software a eventi e linguaggi",
+     "before": "…startup che devono velocemente arrivare a un prodotto sicuramente il ",
+     "match": "serverless",
+     "after": " è un aiuto in quella direzione in poco tempo hai un'infrastruttura che paghi Ok ma ti fa…"
+    },
+    {
+     "t": 1572,
+     "time": "0:26:12",
+     "chapter": "Microservizi, complessità e tracing",
+     "before": "…code per deploy architetture o comunque applicazioni complesse ",
+     "match": "serverless",
+     "after": " senza un buon strumento di Insomma senza infrastructure ecode veramente ne esci pazzo in…"
+    },
+    {
+     "t": 1729,
+     "time": "0:28:49",
+     "chapter": "Infrastructure as Code e test in locale",
+     "before": "…penso che terraform permetta di andare a costruire infrastrutture ",
+     "match": "serverless",
+     "after": " anche per io associo serverless functions a service a lambda e i vari Google functions e…"
+    },
+    {
+     "t": 3122,
+     "time": "0:52:02",
+     "chapter": "Startup, POC e monolite",
+     "before": "…contro il mio cugino non vincerai mai cioè se c'è mio cugino che fa ",
+     "match": "serverless",
+     "after": " anche no cioè il cugino vince sempre nel senso che lui c'ha c' c'ha la carta della che…"
+    },
+    {
+     "t": 3388,
+     "time": "0:56:28",
+     "chapter": "Come iniziare e il database dal frontend",
+     "before": "…meglio come spiegheresti approcci il discorso mo ti spiego il mondo ",
+     "match": "serverless",
+     "after": " Quali sono i punti chiave da evidenziare magari la sequenza degli argomenti che ha senso…"
+    },
+    {
+     "t": 5938,
+     "time": "1:38:58",
+     "chapter": "Il caso d'uso ideale",
+     "before": "…la domanda è l'applicazione perfetta per la quale un'architettura ",
+     "match": "serverless",
+     "after": " è proprio il suo la morte sua guarda Alessandro Scusa se ti interrompo in realtà Eh dve…"
+    },
+    {
+     "t": 6427,
+     "time": "1:47:07",
+     "chapter": "Consigli finali e saluti",
+     "before": "…facevo una volta devi sfruttare devi farla girare sta macchina che ",
+     "match": "serverless",
+     "after": " architettura even come la roba della Security che ciamo detti prima no cioè usa la…"
+    }
+   ]
+  },
+  "39": {
+   "dedicated": false,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 4359,
+     "time": "1:12:39",
+     "chapter": "Serverless, esperienze reali e costi",
+     "before": "…non avendone titolo merito ma io mi sono appassionato ai tempi di ",
+     "match": "serverless",
+     "after": " per mille motivazioni per cui c'ho tutta l'automatica di casa che gira su lambda Ma…"
+    },
+    {
+     "t": 4602,
+     "time": "1:16:42",
+     "chapter": "Serverless, esperienze reali e costi",
+     "before": "…o nell'altra hanno dato una come dire una botta di vita al ala ",
+     "match": "serverless",
+     "after": " anche su piattaforma Azure e quindi quello mi ha divertito parecchio e mi ha DAT dato…"
+    },
+    {
+     "t": 5109,
+     "time": "1:25:09",
+     "chapter": "WebAssembly, mentorship e blocchi dell'agenda",
+     "before": "…eh Luca Bianchi sul sul sito di improve abbiamo il il suo corso ",
+     "match": "serverless",
+     "after": " su ews e e magari a qualcuno che ci sta a qualcuno che ci sta ascoltando può essere di…"
+    },
+    {
+     "t": 6093,
+     "time": "1:41:33",
+     "chapter": "Evoluzione del cloud e piccole imprese",
+     "before": "…Che roba è figuriamoci pensare di arrivare al paradigma Cloud Native ",
+     "match": "serverless",
+     "after": " e via dicendo quelle sono realtà destinate Marco subito Andrea se devi andare o comunque…"
+    },
+    {
+     "t": 6686,
+     "time": "1:51:26",
+     "chapter": "Dai primi ruoli di Azure a PaaS e serverless",
+     "before": "…prima si è toccato l'argomento e che prima o poi arriverà un ",
+     "match": "serverless",
+     "after": " For the rest of Us cioè perché la grande promessa è quella di poter arrivare a…"
+    },
+    {
+     "t": 6791,
+     "time": "1:53:11",
+     "chapter": "Dai primi ruoli di Azure a PaaS e serverless",
+     "before": "…davvero al momento nel quale eh Cloud Sarà in grado di darci ",
+     "match": "serverless",
+     "after": " anche sul fronte di compute senza i fenomeni di Cold Start oppure su su Aure Sì c'è la…"
+    },
+    {
+     "t": 8210,
+     "time": "2:16:50",
+     "chapter": "I servizi Azure più usati e il Marketplace",
+     "before": "…dentro non tutti i servizi Cloud sono uguali quando li usi e quindi ",
+     "match": "serverless",
+     "after": " o Cluster di aks piuttosto che macchine virtuali eccetera eccetera Dio non voglio le be…"
+    }
+   ]
+  },
+  "48": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 1787,
+     "time": "0:29:47",
+     "chapter": "Nuovi tool: System Initiative, Wing e il serverless",
+     "before": "…is looking at the other one is um Let me give the example I'm I'm a ",
+     "match": "serverless",
+     "after": " developer I need my function to be deployed I can't test everything locally I have this…"
+    },
+    {
+     "t": 1882,
+     "time": "0:31:22",
+     "chapter": "Nuovi tool: System Initiative, Wing e il serverless",
+     "before": "…system that he's programming to so he like like more on the ",
+     "match": "serverless",
+     "after": " end like the idea that you would have to configure a server directly is antithetical…"
+    }
+   ]
+  },
+  "49": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2347,
+     "time": "0:39:07",
+     "chapter": "Consigli pratici per risparmiare su AWS",
+     "before": "…Resistenza ha funzionato benissimo Ehm poi usare dove possibile ",
+     "match": "serverless",
+     "after": " perché riuscire a spendere tanto su lambda o su Dynamo DB cioè devi proprio impegnarti…"
+    },
+    {
+     "t": 3625,
+     "time": "1:00:25",
+     "chapter": "Cloud repatriation, on-prem e costi nascosti",
+     "before": "…che ti mette le ali e questi si si inventano il superfood il ",
+     "match": "serverless",
+     "after": " il e poi cioè bisogna anche stare attenti perché Eh forse è un ristorante ligure che se…"
+    },
+    {
+     "t": 6386,
+     "time": "1:46:26",
+     "chapter": "Prossimi passi in azienda e unit economics",
+     "before": "…cosa vuol dire avere una serie di poi di informazioni veramente col ",
+     "match": "serverless",
+     "after": " e le lambda è anche fattibile per in parte no perché in parte perché poi c'è tutta…"
+    }
+   ]
+  },
+  "61": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 177,
+     "time": "0:02:57",
+     "chapter": "Intro e presentazioni",
+     "before": "…la macchina e oggi ci occupiamo principalmente di architetture ",
+     "match": "serverless",
+     "after": " e sviluppare prodotti SAS oltre che e-commerce e io Alessandro Ci conosciamo da un po'…"
+    },
+    {
+     "t": 838,
+     "time": "0:13:58",
+     "chapter": "Serverless, scelte tecnologiche, formazione e rischio",
+     "before": "…e questo già mi sembra un buon punto E Alessandro tu che intanto fai ",
+     "match": "serverless",
+     "after": " quindi in qualche modo ti se sei anche un po' la contraddizione in sé no perché dici…"
+    },
+    {
+     "t": 3286,
+     "time": "0:54:46",
+     "chapter": "Saper dire di no e rapporti nel team",
+     "before": "…fatto GL ho detto Guarda dato che mi avete fatto domande nell'ambito ",
+     "match": "serverless",
+     "after": " G ho dato due tre dritte io ho detto Guarda queste cose qui se se Ande per quella strada…"
+    },
+    {
+     "t": 5837,
+     "time": "1:37:17",
+     "chapter": "Il valore dell'open source",
+     "before": "…si chiama goiko azic Non so se lo conoscete è uno in gambissima su ",
+     "match": "serverless",
+     "after": " ma in generale proprio anche su testing robe varie e lui fa un software che si chiama…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 3337,
+     "time": "0:55:37",
+     "chapter": "ChatGPT per le Operations e curl pipe bash",
+     "before": "…layer similari per fargli scrivere direttamente codice direttamente ",
+     "match": "serverless",
+     "after": " in questa maniera Quindi tu pensa alla pazzia a cui siamo arrivati no io vedo che i…"
+    },
+    {
+     "t": 7458,
+     "time": "2:04:18",
+     "chapter": "Observability, Cursor e startup AI fuffa",
+     "before": "…anche di Startup italiane nuovissime che vanno in giro a raccontare ",
+     "match": "serverless",
+     "after": " e tutto stanno facendo tanta di quella pubblicità sull ai che praticamente tutta fuffa…"
+    },
+    {
+     "t": 8320,
+     "time": "2:18:40",
+     "chapter": "Basi che mancano, fail fast e post-mortem",
+     "before": "…Va meglio va più veloce o altro Arriverà al punto anche se utilizzi ",
+     "match": "serverless",
+     "after": " se utilizzi Cloud se utilizzi lokin con tutti i servizi crado Facciamo finta che tu…"
+    },
+    {
+     "t": 10194,
+     "time": "2:49:54",
+     "chapter": "Codemotion, Talos e monoliti contro microservizi",
+     "before": "…su questo no c'è già stata una su microservizi o no Alessandro su ",
+     "match": "serverless",
+     "after": " o su architetture software come quella sesso mi ha invitato porca me la son persa porca…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Alessandro Palumbo",
+   "count": 2
+  },
+  {
+   "name": "Andrea Saltarello",
+   "count": 2
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 2
+  },
+  {
+   "name": "Livio Francisconi",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "aws",
+   "name": "AWS"
+  },
+  {
+   "slug": "architetture",
+   "name": "Architetture, monoliti e microservizi"
+  },
+  {
+   "slug": "azure",
+   "name": "Azure"
+  },
+  {
+   "slug": "kubernetes",
+   "name": "Kubernetes"
+  },
+  {
+   "slug": "sre",
+   "name": "SRE e osservabilità"
+  },
+  {
+   "slug": "database",
+   "name": "Database"
+  }
+ ]
+}

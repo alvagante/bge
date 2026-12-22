@@ -1,0 +1,234 @@
+{
+ "name": "Disinformazione e complotti",
+ "area": "Lavoro e società",
+ "dedicated": 1,
+ "others": 4,
+ "episodes": {
+  "27": {
+   "dedicated": false,
+   "mentions": 37,
+   "moments": [
+    {
+     "t": 5730,
+     "time": "1:35:30",
+     "chapter": "UFO, whistleblower e Progetto Blue Beam",
+     "before": "…Bisogna capire sempre ma come come tutte le cose sai quando si va in ",
+     "match": "complotti",
+     "after": " Cioè ma adesso che complotti ci sono e ci sono sempre stati Il punto è capire se i…"
+    },
+    {
+     "t": 6148,
+     "time": "1:42:28",
+     "chapter": "UFO, whistleblower e Progetto Blue Beam",
+     "before": "…di quei dettagli sto vedendo adesso su Wikipedia una campagna di ",
+     "match": "disinformazione",
+     "after": " da decenni molti molti decade disinformation Campbell qui la chiave fatta apposta per…"
+    },
+    {
+     "t": 7311,
+     "time": "2:01:51",
+     "chapter": "Polarizzazione e significato di complotto",
+     "before": "…NATO a favore dell'Ucraina e contro il dittatore Putin la direzione ",
+     "match": "complottista",
+     "after": " non mi interessa quindi se ne va Dov'è che c'è stata in questo film siamo passati su che…"
+    },
+    {
+     "t": 7454,
+     "time": "2:04:14",
+     "chapter": "Polarizzazione e significato di complotto",
+     "before": "…Appunto non si capisce Poi da dove vengono fuori e soprattutto siamo ",
+     "match": "complottisti",
+     "after": " la direzione complotti cioè Siamo diventati gente che sostiene i complotti…"
+    },
+    {
+     "t": 7829,
+     "time": "2:10:29",
+     "chapter": "Polarizzazione e significato di complotto",
+     "before": "…pecore State dormendo Svegliatevi all'interno della popolazione dei ",
+     "match": "complottisti",
+     "after": " Questo è un grande classico quello di la devi svegliarti apri gli occhi se non e quindi…"
+    }
+   ]
+  },
+  "57": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 5144,
+     "time": "1:25:44",
+     "chapter": "L'AI è utile: si può regolare?",
+     "before": "…sta succedendo poi dopo anche perché dall'altra parte c'è tantissima ",
+     "match": "disinformazione",
+     "after": " cioè quando è arrivata virgolette intelligenza artificiale voglio dire crediamo davvero…"
+    },
+    {
+     "t": 6085,
+     "time": "1:41:25",
+     "chapter": "Disinformazione: l'AI che sembra cosciente",
+     "before": "…ti vende questo servizio cioè c'è sempre come diceva Luciano c'è una ",
+     "match": "disinformazione",
+     "after": " sin dall'inizio su cosa sia la I e cosa faccia la I e perché c'è questa disinformazione…"
+    }
+   ]
+  },
+  "84": {
+   "dedicated": true,
+   "mentions": 22,
+   "moments": [
+    {
+     "t": 318,
+     "time": "0:05:18",
+     "chapter": "Claudio Michelizza e bufale.net",
+     "before": "…sono dottore, questo non ditemelo, perché altrimenti mi accusano di ",
+     "match": "fake news",
+     "after": ". di bufale.net, il primo servizio italiano anti-bufala, che risponde proprio come una…"
+    },
+    {
+     "t": 521,
+     "time": "0:08:41",
+     "chapter": "Facebook chiude il fact checking",
+     "before": "…le cambia Facebook le cambiano tutti e ha chiuso questo programma di ",
+     "match": "fact checking",
+     "after": " attraverso cui taggava le fake news come attenzione potrebbe essere finta, vatti a…"
+    },
+    {
+     "t": 862,
+     "time": "0:14:22",
+     "chapter": "Facebook chiude il fact checking",
+     "before": "…perché ha tantissimi utenti. Durante questo programma le bufale e le ",
+     "match": "fake news",
+     "after": " su Facebook e i prodotti meta è diminuito o aumentato? Visto che tu hai proprio il polso…"
+    },
+    {
+     "t": 1431,
+     "time": "0:23:51",
+     "chapter": "Analfabetismo funzionale e come verificare una notizia",
+     "before": "…gli dice se è vera o falsa, per me non ce n'è. Vai su Google, cerchi ",
+     "match": "fake news",
+     "after": ", una cosa così. C'era il nostro tool, noi avevamo realizzato un tool che era una dumper…"
+    },
+    {
+     "t": 1850,
+     "time": "0:30:50",
+     "chapter": "Fake news, clickbait e giornalismo come business",
+     "before": "…che ci stiamo forse un po' troppo in testa ardendo. Parliamo di ",
+     "match": "fake news",
+     "after": " in generale, che il mondo fake news non è la bufala, la balla raccontata, eccetera. è…"
+    },
+    {
+     "t": 2515,
+     "time": "0:41:55",
+     "chapter": "Come informarsi: fonti, domande e IA",
+     "before": "…ti parlo di una consulenza poi. Come fai a informarti se ci sono le ",
+     "match": "fake news",
+     "after": ", le censure, le esagerazioni, una marea di siti che ti dicono ci pensiamo noi, questo è…"
+    },
+    {
+     "t": 3041,
+     "time": "0:50:41",
+     "chapter": "Che cos'è il vero? Musk, scie chimiche e complotti",
+     "before": "…praticamente di tutti quelli che vogliono credere... che ci sia un ",
+     "match": "complotto",
+     "after": " in ogni cosa che facciamo. Vogliono credere di saperlo più degli altri? Ho scoperto…"
+    },
+    {
+     "t": 3734,
+     "time": "1:02:14",
+     "chapter": "Media allineati? Giornali come aziende e USAID",
+     "before": "…questa è la realtà dei fatti quindi quando si parla di mega ",
+     "match": "complotto",
+     "after": " globale internazionale interplanetare no quella cosa funziona io gli vado dietro è come…"
+    }
+   ]
+  },
+  "100": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 295,
+     "time": "0:04:55",
+     "chapter": "IA e disinformazione: deepfake e bot",
+     "before": "…vista come una forma che può contribuire in modo negativo alla ",
+     "match": "disinformazione",
+     "after": ", quindi in una forma malevola, di per automatizzare forme di disinformazione e…"
+    },
+    {
+     "t": 526,
+     "time": "0:08:46",
+     "chapter": "IA e disinformazione: deepfake e bot",
+     "before": "…di di non scontato, nel senso che ok, abbiamo sempre parlato di ",
+     "match": "fake news",
+     "after": " e di questo l'abbiamo sempre sentito. Non è da prendere sotto gamba quello che è…"
+    },
+    {
+     "t": 4346,
+     "time": "1:12:26",
+     "chapter": "Il clima passato in sordina",
+     "before": "…quando quel questo mondo che prima non c'era prima almeno sì la ",
+     "match": "disinformazione",
+     "after": " è un conto, ma adesso si vendo un mondo in cui puoi negare la realtà, puoi crearla, puoi…"
+    }
+   ]
+  },
+  "125": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1002,
+     "time": "0:16:42",
+     "chapter": "AI ovunque, FOMO, diffidenza e informazione",
+     "before": "…artificiale e su tutte le altre tecnologie ho visto chiaramente una ",
+     "match": "disinformazione",
+     "after": ", una TV del dolore, il tizio che perde il lavoro che ormai però è un ritornello che…"
+    },
+    {
+     "t": 2449,
+     "time": "0:40:49",
+     "chapter": "Manipolazione, dipendenza e bolle",
+     "before": "…a lui, a quel modello, è un disegno. Cioè, non è il classico ",
+     "match": "complotto",
+     "after": ", i poteri forti, i massoni, eccetera eccetera. È una cosa che è abbastanza alla luce del…"
+    },
+    {
+     "t": 2767,
+     "time": "0:46:07",
+     "chapter": "Manipolazione, dipendenza e bolle",
+     "before": "…se non ci si vuole vedere dietro una un disegno, per non essere ",
+     "match": "complottisti",
+     "after": ", giusto così, c'è sicuramente banalmente quello che il produttore o il paese del…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Federico Cito",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "ai-art",
+   "name": "Arte generata dall'IA"
+  },
+  {
+   "slug": "llm",
+   "name": "Modelli linguistici (LLM)"
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT e OpenAI"
+  },
+  {
+   "slug": "social-network",
+   "name": "Social network"
+  },
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  }
+ ]
+}

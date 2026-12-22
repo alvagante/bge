@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazioni"
+- t: 353
+  time: "0:05:53"
+  title: "Una cosa da portare a casa dall'evento"
+- t: 798
+  time: "0:13:18"
+  title: "I numeri di IDI negli anni"
+- t: 1322
+  time: "0:22:02"
+  title: "Strumenti, tendenze e idee emerse nell'evento"
+- t: 1950
+  time: "0:32:30"
+  title: "Migrazioni verso il cloud e ritorno, FinOps"
+- t: 2202
+  time: "0:36:42"
+  title: "Il mondo legacy e le sue opportunità"
+- t: 2654
+  time: "0:44:14"
+  title: "Sistemisti e vita in data center"
+- t: 2890
+  time: "0:48:10"
+  title: "Ritorno on premises, grandi provider e pratiche"
+- t: 3295
+  time: "0:54:55"
+  title: "Backup, restore e metodo"
+- t: 3535
+  time: "0:58:55"
+  title: "Cloud: buttare giù e ridisegnare le infrastrutture"
+- t: 4000
+  time: "1:06:40"
+  title: "Hybrid cloud: la domanda dalla chat"
+- t: 4840
+  time: "1:20:40"
+  title: "Le conferenze di GrUSP e altri nel prossimo futuro"
+- t: 5475
+  time: "1:31:15"
+  title: "I prossimi eventi in calendario"
+- t: 6090
+  time: "1:41:30"
+  title: "Considerazioni finali"
+- t: 6745
+  time: "1:52:25"
+  title: "Saluti"

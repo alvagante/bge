@@ -21,6 +21,9 @@ collections:
   geeks:
     output: true
     permalink: /geek/:name/
+  topics:
+    output: true
+    permalink: /temi/:name/
     
 
 # Defaults

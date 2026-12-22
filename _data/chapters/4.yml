@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro"
+- t: 101
+  time: "0:01:41"
+  title: "Presentazioni degli ospiti"
+- t: 263
+  time: "0:04:23"
+  title: "Impressioni a caldo su FOSDEM e Config Management Camp"
+- t: 845
+  time: "0:14:05"
+  title: "Il talk di Adam Jacob: Infrastructure as Model"
+- t: 1325
+  time: "0:22:05"
+  title: "Nuovi trend: OpenStack, SBOM ed eBPF"
+- t: 1780
+  time: "0:29:40"
+  title: "Infrastrutture dinamiche, discovery e limiti di GitOps"
+- t: 2118
+  time: "0:35:18"
+  title: "Puppet, Chef, Terraform e il configuration management"
+- t: 2768
+  time: "0:46:08"
+  title: "Kubernetes: complessità, troubleshooting e osservabilità"
+- t: 3338
+  time: "0:55:38"
+  title: "Domanda dalla chat: Kubernetes, API e upgrade obbligati"
+- t: 4006
+  time: "1:06:46"
+  title: "Compliance, cloud nelle banche ed exit strategy"
+- t: 4228
+  time: "1:10:28"
+  title: "Cosa non è piaciuto delle conferenze"
+- t: 4593
+  time: "1:16:33"
+  title: "The new Nix on the block"
+- t: 4925
+  time: "1:22:05"
+  title: "Tornare dalle conferenze: umiltà e nuovi stimoli"
+- t: 5140
+  time: "1:25:40"
+  title: "Considerazioni finali"
+- t: 5530
+  time: "1:32:10"
+  title: "Prossimi appuntamenti e saluti"

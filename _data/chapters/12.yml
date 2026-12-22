@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro: cosa intendiamo per reverse engineering"
+- t: 215
+  time: "0:03:35"
+  title: "Strumenti e metodi: dal bytecode all'assembly"
+- t: 545
+  time: "0:09:05"
+  title: "La scatola nera e il format.com blindato"
+- t: 1020
+  time: "0:17:00"
+  title: "Cracker, hacker e protezioni"
+- t: 1295
+  time: "0:21:35"
+  title: "Reverse engineering e legalità"
+- t: 1563
+  time: "0:26:03"
+  title: "Success story: MAME e le ROM"
+- t: 1955
+  time: "0:32:35"
+  title: "Retrocomputing: rifare i chip del Commodore 64"
+- t: 2200
+  time: "0:36:40"
+  title: ".NET, Java, decompilatori e offuscamento"
+- t: 2760
+  time: "0:46:00"
+  title: "Firmware, Bluetooth e troubleshooting"
+- t: 3058
+  time: "0:50:58"
+  title: "Un mindset: debugging e comportamento indefinito in C++"
+- t: 3445
+  time: "0:57:25"
+  title: "Strumenti: IDA, Ghidra e i packer"
+- t: 3930
+  time: "1:05:30"
+  title: "Reverse engineering del web e WebAssembly"
+- t: 4435
+  time: "1:13:55"
+  title: "Reverse engineering di reti neurali"
+- t: 5105
+  time: "1:25:05"
+  title: "Futuro e prompt engineering"
+- t: 5360
+  time: "1:29:20"
+  title: "Considerazioni finali e saluti"

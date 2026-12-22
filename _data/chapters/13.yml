@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazioni"
+- t: 175
+  time: "0:02:55"
+  title: "Evoluzione dei database"
+- t: 500
+  time: "0:08:20"
+  title: "Le due figure del DBA"
+- t: 985
+  time: "0:16:25"
+  title: "Stiamo perdendo le competenze di un DBA?"
+- t: 1525
+  time: "0:25:25"
+  title: "Architetture più snelle e database più piccoli"
+- t: 2190
+  time: "0:36:30"
+  title: "Database e Kubernetes"
+- t: 2675
+  time: "0:44:35"
+  title: "Database su macchine virtuali, container e operator"
+- t: 3475
+  time: "0:57:55"
+  title: "Backup, e quando Kubernetes non è la risposta"
+- t: 4435
+  time: "1:13:55"
+  title: "Sul futuro dell'IT"
+- t: 5170
+  time: "1:26:10"
+  title: "Sul futuro dei database"
+- t: 5530
+  time: "1:32:10"
+  title: "Domande dalla chat: CockroachDB, MySQL e MariaDB"
+- t: 5895
+  time: "1:38:15"
+  title: "Ranking dei database più diffusi"
+- t: 6120
+  time: "1:42:00"
+  title: "I costi di Oracle e i vantaggi di Postgres"
+- t: 6585
+  time: "1:49:45"
+  title: "Il futuro della professione del DBA"
+- t: 7275
+  time: "2:01:15"
+  title: "Saluti"

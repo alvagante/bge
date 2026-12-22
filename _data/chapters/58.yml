@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro: ripartenza della live e presentazioni"
+- t: 268
+  time: "0:04:28"
+  title: "Dagli albori al web: la storia del backend"
+- t: 486
+  time: "0:08:06"
+  title: "JavaScript, Ajax e la nascita del frontend"
+- t: 688
+  time: "0:11:28"
+  title: "Cloud, big data e intelligenza artificiale"
+- t: 820
+  time: "0:13:40"
+  title: "Competenze richieste e colloqui di lavoro"
+- t: 1140
+  time: "0:19:00"
+  title: "In Norvegia con Opera: milioni di utenti"
+- t: 1371
+  time: "0:22:51"
+  title: "Database, DBA e sysadmin: fino agli SRE"
+- t: 1649
+  time: "0:27:29"
+  title: "Docker, linguaggi, framework e version control"
+- t: 2136
+  time: "0:35:36"
+  title: "Infrastruttura, costi del cloud e sistemisti"
+- t: 2820
+  time: "0:47:00"
+  title: "Chi fa il deploy? Error budget e Opera Unite"
+- t: 3288
+  time: "0:54:48"
+  title: "Silos, reti complicate e shadow IT"
+- t: 3702
+  time: "1:01:42"
+  title: "DevOps, deploy frequenti e passaggio a Java 17"
+- t: 4212
+  time: "1:10:12"
+  title: "Full stack e microservizi"
+- t: 4820
+  time: "1:20:20"
+  title: "Monoliti, costi, database multipli e ritorni"
+- t: 5359
+  time: "1:29:19"
+  title: "Saluti"

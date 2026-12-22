@@ -1,0 +1,138 @@
+{
+ "name": "Radioamatori",
+ "area": "Storia e cultura geek",
+ "dedicated": 1,
+ "others": 2,
+ "episodes": {
+  "47": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2966,
+     "time": "0:49:26",
+     "chapter": "La promessa di internet: espressione, non visibilità",
+     "before": "…il responsabile della comunicazione di due fiere quasi nazionali dei ",
+     "match": "radioamatori",
+     "after": " che ovviamente ormai fanno 1le cose i radioamatori sono un po' pochi a Pordenone due…"
+    }
+   ]
+  },
+  "54": {
+   "dedicated": true,
+   "mentions": 63,
+   "moments": [
+    {
+     "t": 882,
+     "time": "0:14:42",
+     "chapter": "Satelliti, packet radio, FT8 e radioastronomia",
+     "before": "…corte per intenderci che si chiama ft8 è stato messo a punto da un ",
+     "match": "radioamatore",
+     "after": " americano Premio Nobel un astrofisico che in pratica utilizzando delle tecniche avanzate…"
+    },
+    {
+     "t": 1065,
+     "time": "0:17:45",
+     "chapter": "Gli inizi di Simone, banda CB e differenze",
+     "before": "…essendo io agli inizi io sto studiando per prendere la patente di ",
+     "match": "radioamatore",
+     "after": " una delle cose che volevo fare era crearmi una mia piccola stazione di ascolto ma anche…"
+    },
+    {
+     "t": 1414,
+     "time": "0:23:34",
+     "chapter": "Gli inizi di Simone, banda CB e differenze",
+     "before": "…CB CB totano 2 quanto c'entra il mondo de CB con il mondo del dei ",
+     "match": "radioamatori",
+     "after": " cio Dov'è il punto di contatto a parte il fatto che si parla via etere via radio e quali…"
+    },
+    {
+     "t": 2163,
+     "time": "0:36:03",
+     "chapter": "La stazione di Giorgio: si può partire con poco",
+     "before": "…il microfono in qualche modo in modo che un tecnico Rim vero ",
+     "match": "radioamatore",
+     "after": " smand truppa dentro e il sistema il microfono la connesse Dio anche provare a farlo da…"
+    },
+    {
+     "t": 4966,
+     "time": "1:22:46",
+     "chapter": "Comunità, spirito radioamatoriale e codice Morse",
+     "before": "…andato capisci no ma è quello che dicevi in origine cioè il fatto il ",
+     "match": "radioamatore",
+     "after": " mo m l'esperienze Tu l'hai fatto con persone in ambito cittadin ma il discorso non…"
+    },
+    {
+     "t": 5390,
+     "time": "1:29:50",
+     "chapter": "Ritorni alla radio, nuove generazioni e demografia",
+     "before": "…che poi diciamo si mette in contatto con gli alieni ha il padre che ",
+     "match": "radioamatore",
+     "after": " e lei fa lei collegamenti all'inizio in maniera molto corretta Ma là c'è un motivo…"
+    },
+    {
+     "t": 6485,
+     "time": "1:48:05",
+     "chapter": "Cosa si trasmette: regole, modi digitali e canali",
+     "before": "…ascoltavo attraverso un'antenna una SDR online che sta fuori Roma un ",
+     "match": "radioamatore",
+     "after": " di Pantelleria che parlava con un radioamatore italiano ma alle Isole Samoa quindi a su…"
+    },
+    {
+     "t": 7949,
+     "time": "2:12:29",
+     "chapter": "Linux, SDR, scanner e invito finale",
+     "before": "…tutta una serie di pacchetti che servono per la comunicazione di ",
+     "match": "radioamatore",
+     "after": " Tra l'altro il kel di Linux supportano nativamente alcuni protocolli specifici dei…"
+    }
+   ]
+  },
+  "81": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1460,
+     "time": "0:24:20",
+     "chapter": "Red teaming statistico e scanner come garak",
+     "before": "…esempio una cosa carinissima che ho visto ehm gli fai le domande in ",
+     "match": "codice morse",
+     "after": " e ti risponde codice morse e pooi vaip passare un sacco di di check e questo ovviamente…"
+    },
+    {
+     "t": 3816,
+     "time": "1:03:36",
+     "chapter": "Esperimenti dal vivo: Grok e ingegneria sociale",
+     "before": "…come dire da condividere Beh a parte diciamo la fil strocca il ",
+     "match": "codice morse",
+     "after": " diciamo Queste sono state le cose più più carine Poi diciamo l'altra cosa interessante è…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Simone Bennati",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "privacy",
+   "name": "Privacy e GDPR"
+  },
+  {
+   "slug": "social-network",
+   "name": "Social network"
+  },
+  {
+   "slug": "database",
+   "name": "Database"
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT e OpenAI"
+  }
+ ]
+}

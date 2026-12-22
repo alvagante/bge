@@ -1,0 +1,50 @@
+{
+ "name": "IA e lavoro",
+ "area": "Intelligenza artificiale",
+ "dedicated": 3,
+ "others": 0,
+ "episodes": {
+  "85": {
+   "dedicated": true,
+   "mentions": 0,
+   "moments": []
+  },
+  "116": {
+   "dedicated": true,
+   "mentions": 0,
+   "moments": []
+  },
+  "121": {
+   "dedicated": true,
+   "mentions": 0,
+   "moments": []
+  }
+ },
+ "guests": [],
+ "related": [
+  {
+   "slug": "accessibilita",
+   "name": "Accessibilità e disabilità"
+  },
+  {
+   "slug": "formazione-junior",
+   "name": "Formazione e junior"
+  },
+  {
+   "slug": "java",
+   "name": "Java e JVM"
+  },
+  {
+   "slug": "llm",
+   "name": "Modelli linguistici (LLM)"
+  },
+  {
+   "slug": "apple",
+   "name": "Apple"
+  },
+  {
+   "slug": "frontend",
+   "name": "Frontend e JavaScript"
+  }
+ ]
+}

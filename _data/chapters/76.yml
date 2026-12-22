@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 215
+  time: "0:03:35"
+  title: "Intro: reduci da HackInBo e presentazioni"
+- t: 725
+  time: "0:12:05"
+  title: "I numeri di HackInBo e i Forensic Game"
+- t: 1120
+  time: "0:18:40"
+  title: "NIS2: compliance e confusione normativa"
+- t: 1620
+  time: "0:27:00"
+  title: "Articolo 23, comma 22 e DORA"
+- t: 2330
+  time: "0:38:50"
+  title: "AI e ingegneria sociale"
+- t: 2735
+  time: "0:45:35"
+  title: "Il microfono di Mario e il futuro dei sistemisti"
+- t: 3450
+  time: "0:57:30"
+  title: "Come è cambiato il lavoro di chi fa sicurezza"
+- t: 4080
+  time: "1:08:00"
+  title: "Le vignette di Franco e le infrastrutture di attacco"
+- t: 4530
+  time: "1:15:30"
+  title: "Sicurezza nel codice e code review"
+- t: 5310
+  time: "1:28:30"
+  title: "AI, vendor e cybercrime: le prove con ChatGPT"
+- t: 6000
+  time: "1:40:00"
+  title: "Gemini e il caso \"per favore muori\""
+- t: 6810
+  time: "1:53:30"
+  title: "Allucinazioni, fragilità e chatbot"
+- t: 7380
+  time: "2:03:00"
+  title: "Il futuro della sicurezza e delle community"
+- t: 7630
+  time: "2:07:10"
+  title: "Saluti"

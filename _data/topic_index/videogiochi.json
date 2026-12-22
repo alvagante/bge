@@ -1,0 +1,1114 @@
+{
+ "name": "Videogiochi",
+ "area": "Storia e cultura geek",
+ "dedicated": 3,
+ "others": 18,
+ "episodes": {
+  "1": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 35,
+     "time": "0:00:35",
+     "chapter": "Intro e presentazioni",
+     "before": "…sono tornato nel mio vecchio amore perché lavoravo vent'anni fa nei ",
+     "match": "videogiochi",
+     "after": " Poi avevo lasciato per un po' e poi riprese semplicemente con assetto Certo cosa no Sì…"
+    },
+    {
+     "t": 296,
+     "time": "0:04:56",
+     "chapter": "Intro e presentazioni",
+     "before": "…Sì esatto ovviamente c'è in genere un servizio di weekend anche per ",
+     "match": "videogiochi",
+     "after": " perché conserva le statistiche del giocatore diciamo le connessioni perché ovviamente…"
+    },
+    {
+     "t": 745,
+     "time": "0:12:25",
+     "chapter": "ChatGPT: usi, limiti ed errori",
+     "before": "…bene nell'ambito di aglio e conosco altre persone che lavorano nei ",
+     "match": "videogiochi",
+     "after": " ragazzi un piccolo dettaglio che lo rendeva impossibile però guarda la cosa che la cosa…"
+    },
+    {
+     "t": 2408,
+     "time": "0:40:08",
+     "chapter": "Development nel mondo dei videogiochi",
+     "before": "…e questo anche il framework hanno cambiato molto il mondo dei ",
+     "match": "videogiochi",
+     "after": " perché adesso Magari anche per assurdo un ragazzino può fare un videogioco semplice…"
+    },
+    {
+     "t": 3645,
+     "time": "1:00:45",
+     "chapter": "Arriva Marco Foco: l'IA come strumento",
+     "before": "…di oggetti tridimensionali Guarda che qui abbiamo Alvio che sviluppa ",
+     "match": "videogiochi",
+     "after": " Quindi comunque invidia è tutto quanto mi sa che quando ha visto se prima parlare di…"
+    },
+    {
+     "t": 4935,
+     "time": "1:22:15",
+     "chapter": "Singolarità, fantascienza e presente",
+     "before": "…e dove stanno i fondi per esempio anche le cose che fa lui dei ",
+     "match": "videogiochi",
+     "after": " dei grandi ottimizzazioni poi qualche misura l'evoluzione dei computer come potenza…"
+    }
+   ]
+  },
+  "6": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3923,
+     "time": "1:05:23",
+     "chapter": "Fotorealismo e ricerca dell'imperfezione",
+     "before": "…passaggio incredibile Ti faccio un esempio facilissimo se tu vedi un ",
+     "match": "videogame",
+     "after": " con il re pressing spento e vedi comunque delle dei buoni effetti di riflessioni lo so…"
+    },
+    {
+     "t": 4069,
+     "time": "1:07:49",
+     "chapter": "Fotorealismo e ricerca dell'imperfezione",
+     "before": "…che prendono ad un tavolo Come già se ne vedono in tanti in tanti ",
+     "match": "videogame",
+     "after": " perché insomma sono fantastici e l'intelligenza artificiale si infilerà nel mezzo per…"
+    },
+    {
+     "t": 4774,
+     "time": "1:19:34",
+     "chapter": "Singolarità, IA in medicina e diritto, arriva Marco Foco",
+     "before": "…perché creiamo una intelligenza artificiale capace di sfornarci un ",
+     "match": "videogioco",
+     "after": " che Integra le parti che si svolge nei posti che abbiamo creato noi in fondo Lo script…"
+    }
+   ]
+  },
+  "15": {
+   "dedicated": false,
+   "mentions": 19,
+   "moments": [
+    {
+     "t": 693,
+     "time": "0:11:33",
+     "chapter": "Intro e presentazioni",
+     "before": "…abbastanza produttivo Io ai tempi lavoravo avevo una in 3D facevo ",
+     "match": "videogiochi",
+     "after": " tutti poi facevamo videogiochi fondamentalmente quindi si portava avanti l'engineering…"
+    },
+    {
+     "t": 1516,
+     "time": "0:25:16",
+     "chapter": "Come spiegare che cos'è la scena demo",
+     "before": "…sinceramente il computer veniva usato per quello veniva usato per i ",
+     "match": "videogiochi",
+     "after": " da tutti quanti malgrado questo nelle mani dell'ecker o della persona appunto con questa…"
+    },
+    {
+     "t": 1729,
+     "time": "0:28:49",
+     "chapter": "Come spiegare che cos'è la scena demo",
+     "before": "…a chiedere all'amico che fa musica di farmi e fa musica per i ",
+     "match": "videogiochi",
+     "after": " di farmene una che io possa playare sul durante la mia intro come mi chiedo al mio amico…"
+    },
+    {
+     "t": 3433,
+     "time": "0:57:13",
+     "chapter": "Una demo su floppy disk, swapper e linguaggi",
+     "before": "…cose che avevamo qualità professionalità complessità maggiore dei ",
+     "match": "videogiochi",
+     "after": " che si trovano in giro adesso Beh I videogiochi sono produzioni da milioni di milioni di…"
+    },
+    {
+     "t": 3628,
+     "time": "1:00:28",
+     "chapter": "Una demo su floppy disk, swapper e linguaggi",
+     "before": "…anche a me e ti ho fatto parte di un dualismo no scena demo e ",
+     "match": "videogiochi",
+     "after": " E mi è capitato poi di recente visto che incredibilmente andando avanti con le tasse…"
+    },
+    {
+     "t": 3749,
+     "time": "1:02:29",
+     "chapter": "Una demo su floppy disk, swapper e linguaggi",
+     "before": "…particolarmente come stile Ma guarda un po' come abbiamo fatto un ",
+     "match": "videogioco",
+     "after": " insieme che si chiama va Tales From Heaven ed è stato il primo platform 3D tipo Mario 64…"
+    },
+    {
+     "t": 6582,
+     "time": "1:49:42",
+     "chapter": "Nuove leve nella scena",
+     "before": "…pensavamo faccio le demo perché poi vado a lavorare nel mondo dei ",
+     "match": "videogiochi",
+     "after": " ma adesso già da abbastanza giovane l'idea è faccio una cosa perché voglio arrivare da…"
+    },
+    {
+     "t": 8437,
+     "time": "2:20:37",
+     "chapter": "La scena italiana: ieri, oggi e domani",
+     "before": "…sono mangiati sui semi li ho visti e il benderti devi venire a fare ",
+     "match": "videogiochi",
+     "after": " con me e quindi ci ho lavorato fino a pochi anni fa per me era un idolopan Quel tale Pan…"
+    }
+   ]
+  },
+  "19": {
+   "dedicated": false,
+   "mentions": 31,
+   "moments": [
+    {
+     "t": 398,
+     "time": "0:06:38",
+     "chapter": "Intro e presentazioni",
+     "before": "…di quando i ragazzini nelle nostre eventi giocano con i ",
+     "match": "videogiochi",
+     "after": " sulla niga o si può 64 vederli impazienti di accenderlo e capire anche come si accende…"
+    },
+    {
+     "t": 829,
+     "time": "0:13:49",
+     "chapter": "Intro e presentazioni",
+     "before": "…12 anni Sì 1982 Perché vedo una rivista in edicola che parlava di ",
+     "match": "videogiochi",
+     "after": " che si chiamava videogiochi io da ragazzino degli anni 70 avevo iniziato a video giocare…"
+    },
+    {
+     "t": 999,
+     "time": "0:16:39",
+     "chapter": "Intro e presentazioni",
+     "before": "…lavoro molto velocemente che negli anni 80 poi a 15 anni programmavo ",
+     "match": "videogiochi",
+     "after": " ho iniziato a pubblicarli in Italia sulle famose cassettine che uscivano in edicola…"
+    },
+    {
+     "t": 1368,
+     "time": "0:22:48",
+     "chapter": "C'è un business dietro il retrocomputing?",
+     "before": "…a fare Ecco raccontare la storia dell'informatica la storia del ",
+     "match": "videogioco",
+     "after": " spesso mi chiedono Ma esistono dei libri di testo di riferimento Ma esistono no non…"
+    },
+    {
+     "t": 3333,
+     "time": "0:55:33",
+     "chapter": "Quanto valgono i vecchi computer",
+     "before": "…che non è la logica storica Quanto vale il computer dipende un ",
+     "match": "videogioco",
+     "after": " non è completata è un videogioco ed è vettoriale non so chi quanti degli ascoltatori o…"
+    },
+    {
+     "t": 7622,
+     "time": "2:07:02",
+     "chapter": "Preservare la storia dell'informatica italiana",
+     "before": "…e la storia dell'informatica degli Stati Uniti e la storia del ",
+     "match": "videogioco",
+     "after": " americano e la storia dei videogioco negli Stati Uniti ma non è la storia…"
+    },
+    {
+     "t": 7890,
+     "time": "2:11:30",
+     "chapter": "Preservare la storia dell'informatica italiana",
+     "before": "…soprattutto Guarda esempio semplice se dico il grande Crash del ",
+     "match": "videogioco",
+     "after": " tutti Ah sì sì grande Ecco il grande Crash del videogioco in realtà non c'è mai stato…"
+    },
+    {
+     "t": 9639,
+     "time": "2:40:39",
+     "chapter": "Pensieri finali, associazioni e saluti",
+     "before": "…prova vicino a Torino il giorno 8 la sera per una cena conferenza su ",
+     "match": "videogiochi",
+     "after": " cinema con Marco Mazzaglia che è un videogames maestro eccetera e invece il 10 luglio…"
+    }
+   ]
+  },
+  "20": {
+   "dedicated": false,
+   "mentions": 42,
+   "moments": [
+    {
+     "t": 122,
+     "time": "0:02:02",
+     "chapter": "Intro e presentazioni",
+     "before": "…Quindi da console computer gadget qualsiasi cavolata riguardo i ",
+     "match": "videogiochi",
+     "after": " Io sono entrato a far parte della community Games Collection un po' più tardi Era il…"
+    },
+    {
+     "t": 286,
+     "time": "0:04:46",
+     "chapter": "Intro e presentazioni",
+     "before": "…90 mettere insieme tutto quello che era di Cartagine dei guarda i ",
+     "match": "videogiochi",
+     "after": " prima ancora i miei giocatori Ecco mi piaceva appunto come sono realizzate le riviste…"
+    },
+    {
+     "t": 1212,
+     "time": "0:20:12",
+     "chapter": "Quanto costa collezionare: soldatini e giocattoli",
+     "before": "…usate perché così le posso provare utilizzare fare anche perché il ",
+     "match": "videogioco",
+     "after": " rispetto magari al gioco in sé per sé penso ai soldatini è difficile vedere che a 50…"
+    },
+    {
+     "t": 4594,
+     "time": "1:16:34",
+     "chapter": "Collezionare oggi: edizioni limitate",
+     "before": "…scatole eh E vedere quel VHS di Moana Pozzi nascosto dentro il ",
+     "match": "videogioco",
+     "after": " amigarmi Sì mi riaccende dei ricordi bellissimi ma a livello di quotazione di…"
+    },
+    {
+     "t": 5221,
+     "time": "1:27:01",
+     "chapter": "Speculazione, fisco e vendita online",
+     "before": "…perdi l'agevolazioni perdi una serie di cose uguali Sarà quel ",
+     "match": "videogioco",
+     "after": " perché c'è un Sottobosco di gente che per lo stato non esiste che compra rivende i…"
+    },
+    {
+     "t": 5800,
+     "time": "1:36:40",
+     "chapter": "Riviste buttate, mamme e traslochi",
+     "before": "…ci sono sempre di quotazioni immagino per i diversi settori per i ",
+     "match": "videogiochi",
+     "after": " ci sono qualche sito di riferimento in cui c'è proprio quotazione dell'usato ci sarà…"
+    },
+    {
+     "t": 6227,
+     "time": "1:43:47",
+     "chapter": "Riviste di videogiochi e cartoni di una volta",
+     "before": "…macinta con argomento che abbiamo tutti in comune e le riviste di ",
+     "match": "videogiochi",
+     "after": " anche per voi c'è stato il momento in cui quando è uscita Zappa prima c'era videogiochi…"
+    },
+    {
+     "t": 6940,
+     "time": "1:55:40",
+     "chapter": "Sale giochi, flipper, musei e saluti",
+     "before": "…è stato Hai fatto bene a ricordarmelo Fabio è stata la versione ",
+     "match": "videogioco",
+     "after": " sala giochi di Goldrake quando è arrivato quello però non ci giocavo perché costava di…"
+    }
+   ]
+  },
+  "24": {
+   "dedicated": false,
+   "mentions": 13,
+   "moments": [
+    {
+     "t": 46,
+     "time": "0:00:46",
+     "chapter": "La scoperta dell'Amiga: i ricordi degli ospiti",
+     "before": "…di classe Aveva aveva un computer che consentiva di avere dei ",
+     "match": "videogiochi",
+     "after": " a casa molto simile a quelli delle sale giochi e noi avevamo io e di classe eravamo il…"
+    },
+    {
+     "t": 235,
+     "time": "0:03:55",
+     "chapter": "La scoperta dell'Amiga: i ricordi degli ospiti",
+     "before": "…tutte scritte in percorso e quindi a 18 anni incominciai a fare i ",
+     "match": "videogiochi",
+     "after": " commerciali e software commerciali somiglia fino a che poi cominciamo a fare demo con…"
+    },
+    {
+     "t": 1527,
+     "time": "0:25:27",
+     "chapter": "Audio, video e usi professionali",
+     "before": "…Delux Paint protraker e quantomeno lamos e quindi c'erano caterve di ",
+     "match": "videogiochi",
+     "after": " programmini utility fatte dagli utenti io io stesso mi devi programmare un sacco di…"
+    },
+    {
+     "t": 1693,
+     "time": "0:28:13",
+     "chapter": "Condivisione, Aminet e community",
+     "before": "…sottocategoria schutem up e trovavi illegalmente tutta una serie di ",
+     "match": "videogiochi",
+     "after": " pubblicati da da utenti Ecco perché poi forte fu la comunità amica no questa comunità…"
+    },
+    {
+     "t": 1787,
+     "time": "0:29:47",
+     "chapter": "Condivisione, Aminet e community",
+     "before": "…a questo computer io mi ricordo che quando incominciai a fare ",
+     "match": "videogiochi",
+     "after": " come diceva Cosimo in classe nella mia classe tutti avevano l'amiga e io facevo i…"
+    },
+    {
+     "t": 2349,
+     "time": "0:39:09",
+     "chapter": "Giocare insieme con l'Amiga",
+     "before": "…potenti o comunque a casa di quel gay Bari per giocare insieme ai ",
+     "match": "videogiochi",
+     "after": " e portava il proprio si portava l'amica o con quel joystick a volte bastava certo…"
+    },
+    {
+     "t": 6306,
+     "time": "1:45:06",
+     "chapter": "La scena demo in Italia e i suoi protagonisti",
+     "before": "…che ma anche i musicistite lo fa di professione Ormai nel mondo dei ",
+     "match": "videogiochi",
+     "after": " anche uno dei vertici speranzen e ragazzi si è trasferito negli Stati Uniti adesso Cerca…"
+    }
+   ]
+  },
+  "27": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 2318,
+     "time": "0:38:38",
+     "chapter": "Database, KubeCon, Kubernetes e scena demo",
+     "before": "…di una qualità che ai tempi superava quella di chi faceva ",
+     "match": "videogiochi",
+     "after": " poi le news ai videogiochi nel tempo è evoluta è diventata un'industria come dire di…"
+    },
+    {
+     "t": 2955,
+     "time": "0:49:15",
+     "chapter": "Dalla fotografia al retrocomputing e agli speciali",
+     "before": "…di digitalizzazione delle vecchie riviste informatiche di ",
+     "match": "videogiochi",
+     "after": " E con il ritorno di Roberto Fumagalli e Paolo D'Urso Paolo d'Urso per parlare del suo…"
+    }
+   ]
+  },
+  "31": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 420,
+     "time": "0:07:00",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…possessore solamente un anno dopo ho cominciato a programmare i ",
+     "match": "videogiochi",
+     "after": " che vendevo a scuola ai compagni di classe e poi ho scoperto la scena demo e ho…"
+    },
+    {
+     "t": 2978,
+     "time": "0:49:38",
+     "chapter": "Il futuro dell'Amiga: guardare oltre",
+     "before": "…a mettere sul monitor sul televisore di casa delle cose fatte da me ",
+     "match": "videogiochi",
+     "after": " oppure animazioni ed era una cosa incredibile se pensiamo se tramo questo nel 2023 o…"
+    },
+    {
+     "t": 3210,
+     "time": "0:53:30",
+     "chapter": "Un nuovo gioco per Amiga: motivazioni e vendite",
+     "before": "…questa folle idea che non so come vi venuta a voi due di fare un ",
+     "match": "videogioco",
+     "after": " folle per forse un un nabbo come me di fare un videogioco su Amiga oggi Aga Vabbè che…"
+    },
+    {
+     "t": 4742,
+     "time": "1:19:02",
+     "chapter": "Il Passione Amiga Day",
+     "before": "…nicchia noi stessi produttori no Ad esempio l'attività di fare ",
+     "match": "videogiochi",
+     "after": " su Miga è una cosa che sto facendo anche io ne ho due in canna ad esempio di giochi e e…"
+    },
+    {
+     "t": 4840,
+     "time": "1:20:40",
+     "chapter": "Il Passione Amiga Day",
+     "before": "…ancora più divertente pensare che si possa fare dei soldi facendo un ",
+     "match": "videogioco",
+     "after": " su Amiga 500 o o 100 o quant'altro no E questa addirittura è Non so come dire una sorta…"
+    }
+   ]
+  },
+  "32": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 10122,
+     "time": "2:48:42",
+     "chapter": "Test, ambienti e infrastructure as code",
+     "before": "…dettagli però almeno La leggenda vuole che i migliori vanno a fare i ",
+     "match": "videogiochi",
+     "after": " ma vengono pagati poco Guarda io ti posso dire che quello era uno stipendio da da…"
+    },
+    {
+     "t": 10323,
+     "time": "2:52:03",
+     "chapter": "Da quale linguaggio iniziare: Python, Go, Lua",
+     "before": "…la sua versione però è Lua Lu Lua No è vero comunque questa cosa dei ",
+     "match": "videogiochi",
+     "after": " ma anche non solo Ce ne sono diversi di giochi cioè Lua a parte GX e compagnia bella…"
+    },
+    {
+     "t": 10429,
+     "time": "2:53:49",
+     "chapter": "Da quale linguaggio iniziare: Python, Go, Lua",
+     "before": "…Lua perché lo usano per farsi No ma a questo punto se cioè fare ",
+     "match": "videogiochi",
+     "after": " per Roblox che è una un'attività anche molto ben pagata un pari Lua Eh già E sì ci sta…"
+    }
+   ]
+  },
+  "42": {
+   "dedicated": false,
+   "mentions": 106,
+   "moments": [
+    {
+     "t": 150,
+     "time": "0:02:30",
+     "chapter": "Intro e presentazioni",
+     "before": "…hanno scritto scrivono la storia dei computer e dell'informatica dei ",
+     "match": "videogiochi",
+     "after": " E che invito subito a presentarsi partendo dall'ordine in cui li vedo sul mio schermo…"
+    },
+    {
+     "t": 1453,
+     "time": "0:24:13",
+     "chapter": "Per chi si scrive di retrocomputing?",
+     "before": "…la storia del computer sono molto giovani e e alla fine il ",
+     "match": "videogioco",
+     "after": " come mercato nasce nel 72 quindi ha poco più di 50 anni l'informatica in senso generale…"
+    },
+    {
+     "t": 1754,
+     "time": "0:29:14",
+     "chapter": "Retrogaming: un concetto estetico",
+     "before": "…questo ritorniamo invece al concetto della seconda domanda cioè sui ",
+     "match": "videogiochi",
+     "after": " del passato del futuro il videogioco come media è il videogioco un videogioco rimane un…"
+    },
+    {
+     "t": 3473,
+     "time": "0:57:53",
+     "chapter": "Digitalizzazione e preservazione",
+     "before": "…su cui si dibatte molto soprattutto ne dibattono nella storia del ",
+     "match": "videogioco",
+     "after": " per esempio perché il videogioco è sempre stato siamo sempre stati abituati ad averlo…"
+    },
+    {
+     "t": 3926,
+     "time": "1:05:26",
+     "chapter": "Digitalizzazione e preservazione",
+     "before": "…Shut che è un fumetto che nasce in Inghilterra su una rivista di ",
+     "match": "videogiochi",
+     "after": " dopodiché viene stampato in America e dalla first mi sembra o dalla dalla Epic viene…"
+    },
+    {
+     "t": 5436,
+     "time": "1:30:36",
+     "chapter": "Scena demo e retroprogrammazione",
+     "before": "…e gli ho dato da fare gli ho chiesto di fare le foto ai miei ",
+     "match": "videogiochi",
+     "after": " che facevo all'epoca no su 64 su Spectrum E se lo trovo gli avevo dato anche i i i i…"
+    },
+    {
+     "t": 5916,
+     "time": "1:38:36",
+     "chapter": "La pirateria industriale in Italia",
+     "before": "…10 giochi l'uno quindi stiamo parlando di una media di 7 milioni di ",
+     "match": "videogiochi",
+     "after": " che non sono stati venduti perché sono stati venduti quelli Cioè In realtà sono stati…"
+    },
+    {
+     "t": 6972,
+     "time": "1:56:12",
+     "chapter": "La storia dei videogiochi in cinque volumi",
+     "before": "…io forse posso essere imparziale no che io vedo che la storia del ",
+     "match": "videogioco",
+     "after": " è un giocare a pong sostanzialmente tra gli Stati Uniti e Giappone con ogni tanto il…"
+    }
+   ]
+  },
+  "45": {
+   "dedicated": true,
+   "mentions": 45,
+   "moments": [
+    {
+     "t": 116,
+     "time": "0:01:56",
+     "chapter": "Intro e presentazioni degli ospiti",
+     "before": "…45 della Brigata dei estinti parliamo di Edu gaming educazione ",
+     "match": "videogiochi",
+     "after": " didattica legata all'informatica o l'informatica legata alla didattica e vedremo di…"
+    },
+    {
+     "t": 374,
+     "time": "0:06:14",
+     "chapter": "Edu-gaming: da PLATO ai CoderDojo",
+     "before": "…contato che è stato qui in passato sui suoi libri sulla storia dei ",
+     "match": "videogiochi",
+     "after": " libri spettacolari ed è effettivamente un Un tema che ha affrontato Michele in tempi più…"
+    },
+    {
+     "t": 523,
+     "time": "0:08:43",
+     "chapter": "I videogiochi nei contesti educativi",
+     "before": "…che da qualche anno sto facendo appunto è provare a infilare i ",
+     "match": "videogiochi",
+     "after": " in questi contesti Cioè in contesti di tipo educativo anche riconosciuto voglio dire…"
+    },
+    {
+     "t": 1016,
+     "time": "0:16:56",
+     "chapter": "Quali videogiochi si prestano: da Papers, Please a Minecraft",
+     "before": "…già iniziato a intravedere quello del coder Dojo e quello del dei ",
+     "match": "videogiochi",
+     "after": " applicati alla didattica tornando a questi e Michele tra l'altro vedo che es solitus…"
+    },
+    {
+     "t": 1501,
+     "time": "0:25:01",
+     "chapter": "Quali videogiochi si prestano: da Papers, Please a Minecraft",
+     "before": "…Questi sono i veri elementi di rottura non il fatto che usano i ",
+     "match": "videogiochi",
+     "after": " Secondo me Ma vabbè E E E questi qua gli dicono vabbè c'è il covid non possiamo mica…"
+    },
+    {
+     "t": 1983,
+     "time": "0:33:03",
+     "chapter": "Kerbal, Factorio, FPS e Fortnite",
+     "before": "…di questo tipo e mi hanno tirato in mezzo per fare un corso sui ",
+     "match": "videogiochi",
+     "after": " E ho detto proviamo e quindi per un paio di mesi Ho passato i miei lunedì sera lunedì…"
+    },
+    {
+     "t": 2514,
+     "time": "0:41:54",
+     "chapter": "Genitori e figli: la teoria del Flow e Blender",
+     "before": "…tipo coder Dojo o scuole in casa di fronte ai figli che giocano coi ",
+     "match": "videogiochi",
+     "after": " E sono interessati a fare quello noi genitori cosa possiamo cercare di fare come…"
+    },
+    {
+     "t": 6450,
+     "time": "1:47:30",
+     "chapter": "Videogiochi del passato e gamification",
+     "before": "…accettabile in certi ambiti della società almeno il gioco e il ",
+     "match": "videogioco",
+     "after": " in particolare ancora bisogna impacchettarlo in modo che non si veda quello che è…"
+    }
+   ]
+  },
+  "51": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 678,
+     "time": "0:11:18",
+     "chapter": "Social media e psiche: dati e percezione",
+     "before": "…di persone sfruttate per training di intelligenza artificiale ",
+     "match": "videogame",
+     "after": " per No per per per scambiare criptovalute mining fatti in posti strani facendo le cose…"
+    },
+    {
+     "t": 1559,
+     "time": "0:25:59",
+     "chapter": "Social media: il setting e lo spazio che manca",
+     "before": "…figli restino in casa attaccati al computer se non ai Social ai ",
+     "match": "videogame",
+     "after": " che in questo discorso di solito vanno abbastanza affiancati anche se non alcuni…"
+    },
+    {
+     "t": 3093,
+     "time": "0:51:33",
+     "chapter": "Opacità delle piattaforme, azzardo e dipendenza",
+     "before": "…meccanismi dei social e ahimè anche alcuni meccanismi di alcuni ",
+     "match": "videogiochi",
+     "after": " E no volevo tornare invece su un aspetto che abbiamo citato ma un po' passante Scusa no…"
+    },
+    {
+     "t": 4302,
+     "time": "1:11:42",
+     "chapter": "Il potenziale positivo e le terapie digitali",
+     "before": "…una delle prime terapie digitali approvate dall' FBA è proprio un ",
+     "match": "videogioco",
+     "after": " eh cioè il videogioco che era qualcosa nato con l'ipotesi aprioristica metafisica…"
+    },
+    {
+     "t": 6799,
+     "time": "1:53:19",
+     "chapter": "Sistemi complessi, perdita di controllo, AI e visori",
+     "before": "…e questo secondo me introduce come dire un è un nuovo livello del ",
+     "match": "videogioco",
+     "after": " questo Esatto Ma infatti la logica del futuro distopico in cui vedi in giro per strada…"
+    }
+   ]
+  },
+  "60": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 1988,
+     "time": "0:33:08",
+     "chapter": "D&D, il potere del master e le campagne",
+     "before": "…il Il paradosso Ludo narrativo che è invece molto presente nei ",
+     "match": "videogiochi",
+     "after": " Il paradosso Ludo narrativo avviene quando tu giocatore stai giocando a un videogioco e…"
+    },
+    {
+     "t": 3292,
+     "time": "0:54:52",
+     "chapter": "Cyberpunk, morte dei personaggi e narrazione",
+     "before": "…poi è quello da cui è nato è venuto fuori il gioco no e il gioco il ",
+     "match": "videogioco",
+     "after": " sì sì sì sì sì e quello è un altro Cioè che deve essere una bella me il videogioco mi fa…"
+    },
+    {
+     "t": 3472,
+     "time": "0:57:52",
+     "chapter": "Cyberpunk, morte dei personaggi e narrazione",
+     "before": "…prima magari prendevano spunto da un gioco di ruolo e ci facevano il ",
+     "match": "videogioco",
+     "after": " il fumetto il film adesso prendono spunto dai videogiochi dei fumetti e i film e cercano…"
+    },
+    {
+     "t": 6818,
+     "time": "1:53:38",
+     "chapter": "La quarta edizione di D&D, i dadi e le novità",
+     "before": "…che era poco bilanciata Questa è l'unica cosa che io so era era un ",
+     "match": "videogioco",
+     "after": " era quello che dicevo prima era il tentativo di creare le dinamiche di un videogioco…"
+    }
+   ]
+  },
+  "66": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 2278,
+     "time": "0:37:58",
+     "chapter": "Vision Pro e realtà virtuale",
+     "before": "…però Avete notato che c'è stato un piccolo momento che ha parlato di ",
+     "match": "videogiochi",
+     "after": " ci riprovano tracing sul cellulare io mi ricordo imagin su Amiga quando ci mettevi una…"
+    }
+   ]
+  },
+  "73": {
+   "dedicated": false,
+   "mentions": 43,
+   "moments": [
+    {
+     "t": 195,
+     "time": "0:03:15",
+     "chapter": "Intro: gli anni 80 e i ricordi di Valerio",
+     "before": "…la cosa che facevo di più era computer e chitarra sostanzialmente e ",
+     "match": "videogame",
+     "after": " Ecco computer chitarra videogame e i computer videogame erano quasi un po' sovrapposti…"
+    },
+    {
+     "t": 1324,
+     "time": "0:22:04",
+     "chapter": "Radio, mix tape e primo lettore CD",
+     "before": "…Sabrina Salerno Boys la canzone mitica Che spettacolo mro c'è il ",
+     "match": "videogioco",
+     "after": " di Sabrina Salerno eh es non so se lo conoscete per lo Spectrum e l' Amstrad cioè…"
+    },
+    {
+     "t": 1706,
+     "time": "0:28:26",
+     "chapter": "Primi computer: Commodore, Amiga e PC standard",
+     "before": "…fuori dal tempo Perché chiaramente ora oggi come oggi produrre un ",
+     "match": "videogioco",
+     "after": " per amica anzi sta iniziando ad andare però è comunque una cosa per noi nostalgici…"
+    },
+    {
+     "t": 3954,
+     "time": "1:05:54",
+     "chapter": "Cinema: WarGames, Tron e i film cult",
+     "before": "…l'iniziatore della cultura che non appai Ava necessariamente il ",
+     "match": "videogame",
+     "after": " con il coglionazzo da videogame cioè il il giocatore lì come si chiamava il tipo che…"
+    },
+    {
+     "t": 7093,
+     "time": "1:58:13",
+     "chapter": "Libri, fumetti e anime",
+     "before": "…avevo 16 anni quindi poi non ho più smesso ho iniziato a programmare ",
+     "match": "videogiochi",
+     "after": " nell'86 quindi poi sono andato a scrivere per Z G machine poi sono stato delle editoria…"
+    },
+    {
+     "t": 8026,
+     "time": "2:13:46",
+     "chapter": "Televisione e musica dei videogiochi",
+     "before": "…Colonne sonore Questo è poco molto poco ricordato nella storia del ",
+     "match": "videogioco",
+     "after": " è stato un programmatore che poi in realtà ha creato uno dei videogiochi più fosi in…"
+    },
+    {
+     "t": 8667,
+     "time": "2:24:27",
+     "chapter": "Sale giochi e gioco d'azzardo in Italia",
+     "before": "…negli anni 70-80 Erano metà slot machine e giochi a vincita e metà ",
+     "match": "videogiochi",
+     "after": " No certo C'era sempre questa ambivalenza cioè da loro non c'è mai stato il il…"
+    },
+    {
+     "t": 8948,
+     "time": "2:29:08",
+     "chapter": "Sale giochi e gioco d'azzardo in Italia",
+     "before": "…ovviamente di kilobyte e byte se tu consideri che i primi ",
+     "match": "videogiochi",
+     "after": " a cui giocavo io sulla Tari un videogioco intero occupava 2 KB non so se sai quant sono…"
+    }
+   ]
+  },
+  "75": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4172,
+     "time": "1:09:32",
+     "chapter": "Soglia d'attenzione, motivazioni e microlearning",
+     "before": "…poi ci sono stream di ore e ore di gente che sta a giocare coi ",
+     "match": "videogiochi",
+     "after": " e li guardano oppure appunto video di 30 minuti per dire un concerto che si può scrivere…"
+    },
+    {
+     "t": 6004,
+     "time": "1:40:04",
+     "chapter": "La voce di Joshua, bootcamper di 23 anni",
+     "before": "…codici e diciamo che il mio programma è stato uno scraping per un ",
+     "match": "videogioco",
+     "after": " e il problema però è che appunto io non sapendo come scrivere codici o generalmente non…"
+    },
+    {
+     "t": 6596,
+     "time": "1:49:56",
+     "chapter": "La voce di Joshua, bootcamper di 23 anni",
+     "before": "…tornavo a casa e passavo il pomeriggio a a sviluppare ",
+     "match": "videogiochi",
+     "after": " in C e senza toccare il resto Infatti andavo Malissimo alle altre materie in informatica…"
+    }
+   ]
+  },
+  "94": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 2717,
+     "time": "0:45:17",
+     "chapter": "L'impatto sulle persone e sui sequestri",
+     "before": "…così, quindi la nascita dei primi hacker al MIT, la nascita dei ",
+     "match": "videogiochi",
+     "after": ", la nascita dell'hardware hacking, eccetera, eccetera. Il feedback era un po' per Eker…"
+    },
+    {
+     "t": 4436,
+     "time": "1:13:56",
+     "chapter": "Pirateria in Italia: occasione o danno?",
+     "before": "…Soprattutto quella di consumo personale, soprattutto pirateria di ",
+     "match": "videogiochi",
+     "after": ". Dall'altro, in Italia ha anche azzoppato l'industria informatica. Sì, quello che è…"
+    },
+    {
+     "t": 4820,
+     "time": "1:20:20",
+     "chapter": "Pirateria in Italia: occasione o danno?",
+     "before": "…altro paio di mali che ci sono il tipo di di cose tipo la musica, i ",
+     "match": "videogiochi",
+     "after": " che hanno un uso personalmente personale oggi ci sono talmente tante alternative grazie…"
+    }
+   ]
+  },
+  "96": {
+   "dedicated": true,
+   "mentions": 102,
+   "moments": [
+    {
+     "t": 264,
+     "time": "0:04:24",
+     "chapter": "Intro e presentazioni",
+     "before": "…impegnativo. No, in realtà sono uno sviluppatore. Soprattutto di ",
+     "match": "videogiochi",
+     "after": ", ma non necessariamente. Io dico sempre che se fai fare videogiochi, grosso modo sai…"
+    },
+    {
+     "t": 860,
+     "time": "0:14:20",
+     "chapter": "Pirateria e protezioni negli anni 80 e 90",
+     "before": "…foga di creare giochi, ma vuol dire, io sono arrivato al mondo dei ",
+     "match": "videogiochi",
+     "after": " perché da bambino ero già fanatico, andavo in sala giochi, però ero un pre-nerd, nel…"
+    },
+    {
+     "t": 2450,
+     "time": "0:40:50",
+     "chapter": "Mancata visione: editori, intrattenimento e cinema",
+     "before": "…Halo Uno, scrissi un microeditoriale su, non mi ricordo chi riviste, ",
+     "match": "Videogame",
+     "after": ", perché mi chiese Marco Accordi, che è un altro personaggio leggendario, no? di scrivere…"
+    },
+    {
+     "t": 2911,
+     "time": "0:48:31",
+     "chapter": "Il presente: mercato, mobile e GTA 6",
+     "before": "…prodotti diversi. nella testa del giocatore che si ritiene tale il ",
+     "match": "videogioco",
+     "after": " non è Candy Crush nella sua testa Candy Crush è assolutamente un videogioco come Tetris…"
+    },
+    {
+     "t": 5455,
+     "time": "1:30:55",
+     "chapter": "Engine: Unity, Unreal e Godot",
+     "before": "…azeccarci in maniera definitiva poi nel caso particolare del ",
+     "match": "videogioco",
+     "after": " nella tecnologia più in generale nel videogioco tu hai detto come tutti gli altri…"
+    },
+    {
+     "t": 5907,
+     "time": "1:38:27",
+     "chapter": "È più facile sviluppare videogiochi oggi?",
+     "before": "…al discorso di Livio, quanto è più facile adesso sviluppare ",
+     "match": "videogiochi",
+     "after": "? Io vedo cose che mi sembrano allucinanti, tipo scene intro con modelli, mondi di…"
+    },
+    {
+     "t": 6842,
+     "time": "1:54:02",
+     "chapter": "La vera difficoltà: guadagnarci",
+     "before": "…mare, sono in tre che lo fanno. Non conta se competi nel mondo dei ",
+     "match": "videogiochi",
+     "after": " dove fra dieci anni non sai neanche, questo lo dice Apple, se ci sarà un iPhone. Quindi…"
+    },
+    {
+     "t": 8935,
+     "time": "2:28:55",
+     "chapter": "Il futuro: realtà virtuale e aumentata",
+     "before": "…tempo discorso un po' diverso ma non necessariamente nel mondo dei ",
+     "match": "videogiochi",
+     "after": " per la realtà aumentata quello è diverso perché banalmente dei glasses non hanno la…"
+    }
+   ]
+  },
+  "113": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 1164,
+     "time": "0:19:24",
+     "chapter": "Videogiochi, deploy e tooling di Elixir",
+     "before": "…fare, mi era capitato questo lavoro, dovevo fare un server per un ",
+     "match": "videogioco",
+     "after": ". Erano i primi anni dell'iPhone. Si facevano ancora un bel po' di soldini con…"
+    },
+    {
+     "t": 1354,
+     "time": "0:22:34",
+     "chapter": "Videogiochi, deploy e tooling di Elixir",
+     "before": "…è andata molto molto bene. Ho fatto 2 anni a programmare server di ",
+     "match": "videogame",
+     "after": " da da lì in poi e quindi sempre questo questo pragmatismo della risoluzione di problemi…"
+    },
+    {
+     "t": 3188,
+     "time": "0:53:08",
+     "chapter": "Cambiare mentalità: processi e pattern matching",
+     "before": "…cioè proprio la prima volta che ho scritto il il server per i ",
+     "match": "videogiochi",
+     "after": ", io con il il programmatore del gioco mi ero fatto questo protocollo binario custom…"
+    },
+    {
+     "t": 4361,
+     "time": "1:12:41",
+     "chapter": "Messaggi, mailbox e location transparency",
+     "before": "…i high school, per esempio. Ma allora, per esempio, nei server dei ",
+     "match": "videogiochi",
+     "after": " sicuramente devi avere un processo che gestisce ehm diciamo alcuni dati condivisi del…"
+    },
+    {
+     "t": 5430,
+     "time": "1:30:30",
+     "chapter": "Erlang o Elixir? Chi li usa davvero",
+     "before": "…conosciuti, ma secondo me ad oggi siamo sul 30-40% dei server di ",
+     "match": "videogame",
+     "after": " sono scritti in inlang, cioè comunque girano sulla BIM. e tutta la parte di…"
+    }
+   ]
+  },
+  "123": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 1875,
+     "time": "0:31:15",
+     "chapter": "Lo stack AI e i suoi colli di bottiglia",
+     "before": "…Poi ho detto, sai che c'è? Io arrivo dalle learning, gli faccio un ",
+     "match": "videogioco",
+     "after": " d'apprendimento. Ho ho dato tutti i miei articoli. Ciao Carlo, non conterraneo eh della…"
+    },
+    {
+     "t": 3190,
+     "time": "0:53:10",
+     "chapter": "I libri di Claudio: dall'IA alla tecnocrazia",
+     "before": "…universo chiuso, ma non riusciva. No, ma infatti, cioè il tema del ",
+     "match": "videogioco",
+     "after": " di cui parlavamo prima, no? che era appunto quello di eh di di rendere digeribile un…"
+    },
+    {
+     "t": 3449,
+     "time": "0:57:29",
+     "chapter": "I libri di Claudio: dall'IA alla tecnocrazia",
+     "before": "…e in un certo senso, diciamo, tu quello stai facendo perché eh il ",
+     "match": "videogioco",
+     "after": " in realtà è un saggio. Poi per quello io dico ci deve essere la struttura dietro.…"
+    },
+    {
+     "t": 3591,
+     "time": "0:59:51",
+     "chapter": "Stati Uniti e Cina: i veri colli di bottiglia dell'IA",
+     "before": "…quattro articoli, ho detto ci scrivo una newsletter o ci faccio un ",
+     "match": "videogioco",
+     "after": "? Perché magari col videogioco qualcun altro capisce e invece quello che che magari non…"
+    }
+   ]
+  },
+  "127": {
+   "dedicated": true,
+   "mentions": 100,
+   "moments": [
+    {
+     "t": 200,
+     "time": "0:03:20",
+     "chapter": "Sigla: La Decima Arte",
+     "before": "…tra sogni e perché quando il pad diventa pennello a memoria il ",
+     "match": "videogioco",
+     "after": " si fa vera storia. Oltre lo schermo, dentro l'opera. Puntata 127 B. Puntata 127 della…"
+    },
+    {
+     "t": 612,
+     "time": "0:10:12",
+     "chapter": "Intro: che cos'è l'arte?",
+     "before": "…che è artesa come arte perché mi piace, altre cose no. idem per il ",
+     "match": "videogioco",
+     "after": ". Quindi ci sono videogiochi che possono essere, come ha detto Federico, eh più fruibili…"
+    },
+    {
+     "t": 1076,
+     "time": "0:17:56",
+     "chapter": "Immersione, scelte e gameplay",
+     "before": "…altre le cose che vanno nei se poi vogliamo entrare nel merito dei ",
+     "match": "videogiochi",
+     "after": " nello specifico, visto che tu per primo stai proprio introducendo questa i due mondi, li…"
+    },
+    {
+     "t": 3176,
+     "time": "0:52:56",
+     "chapter": "Quali videogiochi sono arte",
+     "before": "…un po' più fine, secondo me. Spero di essermi spiegato per me quali ",
+     "match": "videogiochi",
+     "after": " sono o non sono arte, appunto. Però se devo definirne uno tra tutti mi Repicant, che è…"
+    },
+    {
+     "t": 3983,
+     "time": "1:06:23",
+     "chapter": "Che cos'è un gioco",
+     "before": "…parlato di che cos'è l'arte tantissimo, ma non di che cos'è un ",
+     "match": "videogioco",
+     "after": ". Ehm eh dobbiamo definire anche quello per me personamente. Beh, anche sì, insomma. Beh,…"
+    },
+    {
+     "t": 4222,
+     "time": "1:10:22",
+     "chapter": "Che cos'è un gioco",
+     "before": "…esempio, io rispetto l'esperienza di qualcuno che ha giocato a un ",
+     "match": "videogioco",
+     "after": " e si è sentito coinvolto e si è sentito, ma appunto come nel caso di come anche nel caso…"
+    },
+    {
+     "t": 5138,
+     "time": "1:25:38",
+     "chapter": "La musica nei videogiochi",
+     "before": "…sicuramente, però ci pensiamo la dinamicità della musica in molti ",
+     "match": "videogiochi",
+     "after": " viene sfruttata perché basta pensare gli spara tutto i platform dove arrivi al guardiano…"
+    },
+    {
+     "t": 6966,
+     "time": "1:56:06",
+     "chapter": "Conclusioni e saluti",
+     "before": "…escapismo sarebbe il termine escapismo. Ecco, esatto. E infatti i ",
+     "match": "videogiochi",
+     "after": ", i videogiochi lo offrono offrono questa cosa. Sono uno sfogo e anche una trappola…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Carlo Santagostino",
+   "count": 4
+  },
+  {
+   "name": "Federico Cito",
+   "count": 4
+  },
+  {
+   "name": "Marco Foco",
+   "count": 4
+  },
+  {
+   "name": "Paolo D'Urso",
+   "count": 4
+  },
+  {
+   "name": "Jurij Gianluca Ricotti",
+   "count": 3
+  },
+  {
+   "name": "Michele di Paola",
+   "count": 3
+  },
+  {
+   "name": "Alessandro Pengue",
+   "count": 2
+  },
+  {
+   "name": "Carlo Pastore",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "amiga",
+   "name": "Amiga"
+  },
+  {
+   "slug": "commodore",
+   "name": "Commodore 64"
+  },
+  {
+   "slug": "collezionismo",
+   "name": "Collezionismo"
+  },
+  {
+   "slug": "demoscene",
+   "name": "Demoscene"
+  },
+  {
+   "slug": "fantascienza",
+   "name": "Fantascienza e cyberpunk"
+  },
+  {
+   "slug": "spectrum",
+   "name": "ZX Spectrum e Sinclair"
+  }
+ ]
+}

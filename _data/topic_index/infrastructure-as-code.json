@@ -1,0 +1,450 @@
+{
+ "name": "Infrastructure as Code",
+ "area": "Cloud e infrastrutture",
+ "dedicated": 1,
+ "others": 12,
+ "episodes": {
+  "4": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 2291,
+     "time": "0:38:11",
+     "chapter": "Puppet, Chef, Terraform e il configuration management",
+     "before": "…quando pubblico è finito i test ed è una roba per esempio che con ",
+     "match": "terra forma",
+     "after": " a me manca moltissimo ci sono Ci c'è possibilità di fare dei test ma non comparabile con…"
+    },
+    {
+     "t": 2429,
+     "time": "0:40:29",
+     "chapter": "Puppet, Chef, Terraform e il configuration management",
+     "before": "…lavoro con rapporti di passione mutabili quindi uso soltanto ",
+     "match": "terra form",
+     "after": " packer per i servizi e alla fine per lo sviluppo locale va grande ed è quello che il…"
+    }
+   ]
+  },
+  "7": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1232,
+     "time": "0:20:32",
+     "chapter": "Le competenze oggi richieste lato operations",
+     "before": "…c'è sopra dal buon Filippo che ci parla di terraformista per se usi ",
+     "match": "terra forma",
+     "after": " o qualsiasi tecnologia usi per automatizzare in loco o su cloud sono tutti strati di…"
+    },
+    {
+     "t": 4234,
+     "time": "1:10:34",
+     "chapter": "Hai bisogno di Kubernetes senza i numeri di Google?",
+     "before": "…se è qualcosa Mission critica avrai il tuo deploit e il callback con ",
+     "match": "terra form",
+     "after": " in una struttura più Come si dice semplice in quel nei servizi di Amazon perché alla…"
+    },
+    {
+     "t": 6370,
+     "time": "1:46:10",
+     "chapter": "Infrastrutture e sistemi fra 10 anni",
+     "before": "…concetto che non sia al montare l'artefatto Perché sì adesso tipo ",
+     "match": "terraformi",
+     "after": " davvero con quattro righe di terrafon puoi montarti il tuo HS o HS l'ocasea sono poche…"
+    }
+   ]
+  },
+  "25": {
+   "dedicated": true,
+   "mentions": 35,
+   "moments": [
+    {
+     "t": 242,
+     "time": "0:04:02",
+     "chapter": "Sigla e presentazioni: gli strumenti di ognuno",
+     "before": "…sicuramente di meno sono partito con puppet e poi sono atterrato su ",
+     "match": "terraform",
+     "after": " barra Cloud formation E vabbè Adesso ci sono un po' di come si dice abbiamo un terrafon…"
+    },
+    {
+     "t": 366,
+     "time": "0:06:06",
+     "chapter": "Terraform, CloudFormation e uno strumento per ogni scopo",
+     "before": "…voi per diciamo gestione infrastrutture quindi più quello che è un ",
+     "match": "terra forma",
+     "after": " un pullum che è un puppet un ensible c'è si può dire c'è terra forme poi il resto è…"
+    },
+    {
+     "t": 667,
+     "time": "0:11:07",
+     "chapter": "Terraform, CloudFormation e uno strumento per ogni scopo",
+     "before": "…come ha detto Lino che io parteggio tantissimo per Ok usiamo non so ",
+     "match": "terra forum",
+     "after": " per tuffare tutta la parte di infrastruttura Quindi tutta la parte di code creiamo tutte…"
+    },
+    {
+     "t": 1093,
+     "time": "0:18:13",
+     "chapter": "Terraform, CloudFormation e uno strumento per ogni scopo",
+     "before": "…eccetera eccetera poi erano partite le discussioni per utilizzare ",
+     "match": "terraform",
+     "after": " solo che poi sono finito la mia rotazione non ho più seguito quindi non so com'è andata…"
+    },
+    {
+     "t": 1346,
+     "time": "0:22:26",
+     "chapter": "Terraform nei team grandi: come dividere gli stack",
+     "before": "…avevo messo proprio paragone le due tecnologie cloud formation e ",
+     "match": "terraform",
+     "after": " E effettivamente ci sono dei punti in comune a livello di Best pratis perché entrambi…"
+    },
+    {
+     "t": 1741,
+     "time": "0:29:01",
+     "chapter": "Sistemisti e sviluppatori davanti al codice",
+     "before": "…hai questi due correnti di pensiero Dove Vedi tante cose fatte con ",
+     "match": "terra forma",
+     "after": " Anzi simbolo altro che è palese che siano state fatte da uno sviluppatore che non…"
+    },
+    {
+     "t": 1997,
+     "time": "0:33:17",
+     "chapter": "Pulumi, CDK e idempotenza",
+     "before": "…mia deviazione e Conta fino a un certo punto e Antonio tu a noi tu ",
+     "match": "pulumi",
+     "after": " ma anche voi altri avete usato pure mi avete esperienza avete opinioni No tu Antonio hai…"
+    },
+    {
+     "t": 2808,
+     "time": "0:46:48",
+     "chapter": "Terraform Enterprise, segreti, state, provider e costi",
+     "before": "…stesso Stack come ben sapete non può farlo Fortunatamente il team di ",
+     "match": "terra Forum",
+     "after": " Ha pensato bene di creare la cosiddetta spostamento dello stato da il proprio disco…"
+    }
+   ]
+  },
+  "32": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 8527,
+     "time": "2:22:07",
+     "chapter": "Infrastruttura, SBOM e supply chain",
+     "before": "…deve conoscere tu mi devi lanciare un servizio sapere cos'è ",
+     "match": "terraform",
+     "after": " e come funzionano devi sapere per forza per esempio o tofu io adesso soo su terraform…"
+    },
+    {
+     "t": 9374,
+     "time": "2:36:14",
+     "chapter": "Test, ambienti e infrastructure as code",
+     "before": "…No è stata una scelta diciamo Sono passato da Cloud formation a ",
+     "match": "terraform",
+     "after": " per per essere più aperto però uso sempre ews alla F quindi non so cosa ho guadagnato…"
+    },
+    {
+     "t": 9486,
+     "time": "2:38:06",
+     "chapter": "Test, ambienti e infrastructure as code",
+     "before": "…Però secondo me adesso non so come hai organizzato il tuo codice ",
+     "match": "terra forma",
+     "after": " però immagino che hai diversi pezzi No che non è che unico Cioè quindi no no no ci sono…"
+    }
+   ]
+  },
+  "37": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 1675,
+     "time": "0:27:55",
+     "chapter": "Infrastructure as Code e test in locale",
+     "before": "…tue funzioni in giro e tutto il mondo che ne deriva che cosa si usa ",
+     "match": "terraform",
+     "after": " o qualcosa di più specifico diverso ho visto usare cose diverse ehm eh C'è terraform c'è…"
+    }
+   ]
+  },
+  "39": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 7775,
+     "time": "2:09:35",
+     "chapter": "Piccole aziende, DevOps e vendor lock-in",
+     "before": "…fatto un Talk bello assieme a Mauro Bonanni che io mi sono goduto ",
+     "match": "terraform",
+     "after": " versus bicep una delle cose che si diceva era proprio ma ti serve terraform veramente…"
+    }
+   ]
+  },
+  "43": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 1703,
+     "time": "0:28:23",
+     "chapter": "Open source, licenze e il caso HashiCorp",
+     "before": "…a pagamento e quindi adesso c'ho la gestione di licens perlomeno ",
+     "match": "terraform",
+     "after": " che è quello che io più conosco un po' per il lavoro che faccio e e questa cosa non è…"
+    },
+    {
+     "t": 1991,
+     "time": "0:33:11",
+     "chapter": "Open source, licenze e il caso HashiCorp",
+     "before": "…limita a questo Eh perché comunque il Poto è ancora Open Source ",
+     "match": "terraform",
+     "after": " puoi ancora usarlo senza pagare e e quant'altro Però non puoi farti il tuo terraform tua…"
+    },
+    {
+     "t": 3155,
+     "time": "0:52:35",
+     "chapter": "Platform engineering e internal developer platform",
+     "before": "…self service Noi tipo abbiamo abbiamo un una un sistema basato su su ",
+     "match": "terraform",
+     "after": " tanto per ritornare sempre su per l'erogazione automatica di di ambienti di environment…"
+    }
+   ]
+  },
+  "48": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 800,
+     "time": "0:13:20",
+     "chapter": "Come è cambiato il config management in dieci anni",
+     "before": "…sort of and and even the provisioning space so infrastructures code ",
+     "match": "terraform",
+     "after": " those things didn't exist yet they probably about to right um like um both chef and…"
+    },
+    {
+     "t": 1850,
+     "time": "0:30:50",
+     "chapter": "Nuovi tool: System Initiative, Wing e il serverless",
+     "before": "…of way of this it in some ways it's Cloud provisioning again like ",
+     "match": "terraform",
+     "after": " but that he bundles in that kind of of I guess it's Wing script typescript esque thing…"
+    },
+    {
+     "t": 2180,
+     "time": "0:36:20",
+     "chapter": "Configurare servizi di terze parti: il problema delle API",
+     "before": "…Enterprise service again I'm I know yeah I've seen some of this in ",
+     "match": "terraform",
+     "after": " you know um and maybe pumi um but I but I don't think it's caught on the way that you're…"
+    },
+    {
+     "t": 4294,
+     "time": "1:11:34",
+     "chapter": "DevOps è un job title?",
+     "before": "…does those things and knows about those things no it automation ",
+     "match": "infrastructure as code",
+     "after": " all these kind of different elements of um let's say the landscape and finally I asked…"
+    }
+   ]
+  },
+  "50": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 3843,
+     "time": "1:04:03",
+     "chapter": "L'esperienza di Andrea: idempotenza, DSL e YAML",
+     "before": "…tutto tramite assb il cliente che automatizza tutto tramite ",
+     "match": "terraform",
+     "after": " il cliente che automatizza tutto tramite Salt o chef o altro e quindi g si aiuta ad…"
+    },
+    {
+     "t": 5958,
+     "time": "1:39:18",
+     "chapter": "Cloud, immagini immutabili e container",
+     "before": "…un ambiente in cui magari il setup di un'infrastruttura Cloud con un ",
+     "match": "terraform",
+     "after": " quali sono tipicamente gli entry Point in cui finisce terraform e inizia ansible o…"
+    },
+    {
+     "t": 6437,
+     "time": "1:47:17",
+     "chapter": "Cloud, immagini immutabili e container",
+     "before": "…Cycle di creazione delle tue immagini poi Di solito il look Qual è ",
+     "match": "terraform",
+     "after": " poi fai partire ansible per installarci le cose sopra packer poi fai partire ansible o…"
+    },
+    {
+     "t": 6701,
+     "time": "1:51:41",
+     "chapter": "Cloud, immagini immutabili e container",
+     "before": "…esistono anche altri configuration Management è stato citato ",
+     "match": "terraform",
+     "after": " che può avere queste funzionalità ma l'idea di andare a creare le le Policy di sicurezza…"
+    },
+    {
+     "t": 10050,
+     "time": "2:47:30",
+     "chapter": "Il flame finale: Puppet contro Ansible",
+     "before": "…Le istanze RDS c'è tutto ma lo userei per fare quelle cose no c'è un ",
+     "match": "terraform",
+     "after": " uso terraform no capito Alla fine oppure magari uso ansible se funziona bene poi è…"
+    },
+    {
+     "t": 10425,
+     "time": "2:53:45",
+     "chapter": "Saluti",
+     "before": "…sette disgraziati sono ancora a seguire Infatti Quest puttata su ",
+     "match": "terra forma",
+     "after": " così almeno copriamo tutto e prendiamo anche le nuove leve terra con un po lumi tutta…"
+    }
+   ]
+  },
+  "53": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1160,
+     "time": "0:19:20",
+     "chapter": "Operatori per le risorse cloud e alternative",
+     "before": "…viene usato c'è gente che lo usa invece di altri strumenti tipo un ",
+     "match": "terraform",
+     "after": " pulumi o affini o non è l'alternativa a Questi strumenti Com'è che chire risorse Cloud…"
+    }
+   ]
+  },
+  "77": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 624,
+     "time": "0:10:24",
+     "chapter": "Come la usiamo: codice, Terraform e abbonamenti",
+     "before": "…Però Python scripting qualcosa sul Web JavaScript cos cos'è che uso ",
+     "match": "terraform",
+     "after": " terraform ho ho creato infrastrutture da zero piano piano dicendo quello che mi serve pa…"
+    },
+    {
+     "t": 724,
+     "time": "0:12:04",
+     "chapter": "Come la usiamo: codice, Terraform e abbonamenti",
+     "before": "…comunque sia un po' di adattamento ci vuole e però è andata così ",
+     "match": "terraform",
+     "after": " lo uso spessissimo sempre cloud e Cat CPT lo uso più per testi CoPilot Più che altro CPT…"
+    }
+   ]
+  },
+  "83": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 917,
+     "time": "0:15:17",
+     "chapter": "Hashiqube, Dev Container e Codespaces",
+     "before": "…permette di interfacciarsi, utile per esempio per lavorare con ",
+     "match": "Terraform",
+     "after": ", quando magari uno vuole testare, ricreare, distruggere cose, senza però fare nulla…"
+    },
+    {
+     "t": 5780,
+     "time": "1:36:20",
+     "chapter": "Linguaggi: Mojo, Wing e Q#",
+     "before": "…in one language, enabling developers to stay, per niente se per fare ",
+     "match": "infrastructure as code",
+     "after": " cloud oriented, se vogliamo la metterà così. e ok non è un tipo un pulumi più più cloud…"
+    }
+   ]
+  },
+  "115": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 3033,
+     "time": "0:50:33",
+     "chapter": "Kubernetes in homelab, GitOps e automazione",
+     "before": "…chiudi questo, chiudi quello, chiudi quell'altro. Non le fai in ",
+     "match": "terraform",
+     "after": " ste cose. Allora, Sni io, cioè, io c'ho anche unifi sotto Terraform. Allora, Sni, più…"
+    },
+    {
+     "t": 5455,
+     "time": "1:30:55",
+     "chapter": "NAS e virtualizzazione: Synology, Proxmox, Hyper-V",
+     "before": "…PN sense qualcosa, c'hai sempre la possibilità di farlo in Proxmox, ",
+     "match": "terraform",
+     "after": " provider, tutto quello. Se invece è solo Kubernetes, cioè sei dentro Kubernetes, hai…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Andrea Spagnolo",
+   "count": 3
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 3
+  },
+  {
+   "name": "Marco Foco",
+   "count": 3
+  },
+  {
+   "name": "Alessandro Vozza",
+   "count": 2
+  },
+  {
+   "name": "Carlo Sacchi",
+   "count": 2
+  },
+  {
+   "name": "Gianni Carabelli",
+   "count": 2
+  },
+  {
+   "name": "Giovanni Toraldo",
+   "count": 2
+  },
+  {
+   "name": "Matteo Baccan",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "container",
+   "name": "Container e Docker"
+  },
+  {
+   "slug": "configuration-management",
+   "name": "Configuration management"
+  },
+  {
+   "slug": "kubernetes",
+   "name": "Kubernetes"
+  },
+  {
+   "slug": "aws",
+   "name": "AWS"
+  },
+  {
+   "slug": "database",
+   "name": "Database"
+  },
+  {
+   "slug": "linux",
+   "name": "Linux"
+  }
+ ]
+}

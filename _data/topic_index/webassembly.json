@@ -1,0 +1,166 @@
+{
+ "name": "WebAssembly",
+ "area": "Software",
+ "dedicated": 0,
+ "others": 5,
+ "episodes": {
+  "12": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 4101,
+     "time": "1:08:21",
+     "chapter": "Reverse engineering del web e WebAssembly",
+     "before": "…non so mai fatto venire in mente che c'è anche un'altra cosa che è ",
+     "match": "web assembly",
+     "after": " barra Team che sono programmi scritti in C compilati e poi eseguiti compilati in un…"
+    },
+    {
+     "t": 4317,
+     "time": "1:11:57",
+     "chapter": "Reverse engineering del web e WebAssembly",
+     "before": "…No tra l'altro da questo Fabrizio era stato lui a farlo e però ",
+     "match": "web assembly",
+     "after": " Sì allora web assembly vuole risolvere lo stesso problema sto leggendo Eh quindi hai…"
+    }
+   ]
+  },
+  "39": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 4878,
+     "time": "1:21:18",
+     "chapter": "WebAssembly, mentorship e blocchi dell'agenda",
+     "before": "…ho ascoltato mete atamel che sicuramente ho pronunciato malissimo eh ",
+     "match": "web assembly",
+     "after": " Beyond the browser perché mi è piaciuto un sacco come dire proprio Vabbè io vengo da un…"
+    }
+   ]
+  },
+  "53": {
+   "dedicated": false,
+   "mentions": 22,
+   "moments": [
+    {
+     "t": 5158,
+     "time": "1:25:58",
+     "chapter": "eBPF contro WebAssembly, e la storia dei container",
+     "before": "…cosa sia cioè vedo che è un pacchetto Python Ma no O meglio eh E per ",
+     "match": "web assembly",
+     "after": " Comunque sì anche lì ci si muove a velocità della luce c'è questa azienda si chiama…"
+    },
+    {
+     "t": 5540,
+     "time": "1:32:20",
+     "chapter": "eBPF contro WebAssembly, e la storia dei container",
+     "before": "…sistema Se vuoi e un mio sogno era fare un sistema plagg abile via ",
+     "match": "web assembly",
+     "after": " con Dopo che ho visto envoy ma i miei proggetti ce ne ho troppi nella testa partono e…"
+    }
+   ]
+  },
+  "56": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 2958,
+     "time": "0:49:18",
+     "chapter": "TypeScript: vantaggi e limiti",
+     "before": "…andata in porto anche perché insomma non c'è già JavaScript c'è già ",
+     "match": "wasm",
+     "after": " ci manca un'altra un'altra roba e così appena Apri il browser ci vogliono 18 Gig solo…"
+    },
+    {
+     "t": 3180,
+     "time": "0:53:00",
+     "chapter": "WebAssembly, WebGL e WebGPU",
+     "before": "…ho Risposte a riguardo ehm Vabbè allora la butto lì subito intanto e ",
+     "match": "web assembly",
+     "after": " Eh è una forte realtà è una tendenza che diventerà la la la realtà del futuro come la…"
+    },
+    {
+     "t": 3383,
+     "time": "0:56:23",
+     "chapter": "WebAssembly, WebGL e WebGPU",
+     "before": "…vi dico un nome su tutti figma probabilmente non esisterebbe senza ",
+     "match": "web assembly",
+     "after": " tutto ciò che è ad elevatissima computazione oramai cioè diciamo d' Altissimo impatto…"
+    },
+    {
+     "t": 3503,
+     "time": "0:58:23",
+     "chapter": "WebAssembly, WebGL e WebGPU",
+     "before": "…fin fine ci capisco molto poco eh Però lì ad esempio V8 porta con sé ",
+     "match": "web assembly",
+     "after": " e tutta la parte di Garbage collector la stanno lavorando cioè avere la possibilità di…"
+    },
+    {
+     "t": 4087,
+     "time": "1:08:07",
+     "chapter": "Cosa studiare e come orientarsi",
+     "before": "…dal campo Eh io non penso che inigma abbiano detto Ma sì Proviamo ",
+     "match": "wasm",
+     "after": " così Avranno fatto dei dei dei ragionamenti per cui han detto forse questa roba qui ci…"
+    }
+   ]
+  },
+  "92": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 1224,
+     "time": "0:20:24",
+     "chapter": "Sai, il nuovo progetto di Alessandro Franceschi",
+     "before": "…a quel punto si hanno i linguaggi con cui fare la cosa. Perché anche ",
+     "match": "Wasm",
+     "after": " era bello presente, ogni anno un po' di più. Allora per l'altro personaggio che è…"
+    },
+    {
+     "t": 2864,
+     "time": "0:47:44",
+     "chapter": "Alternative a Kubernetes: Nomad, Cloud Foundry, Swarm",
+     "before": "…Kubernetes, almeno che non vai su serverless, ma anche lì vediamo il ",
+     "match": "WASM",
+     "after": ", il WebAssembly, certo esiste fuori da Kubernetes, ha un suo use case a sé stante, stand…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Alessandro Vozza",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "azure",
+   "name": "Azure"
+  },
+  {
+   "slug": "kubernetes",
+   "name": "Kubernetes"
+  },
+  {
+   "slug": "gpu",
+   "name": "GPU e NVIDIA"
+  },
+  {
+   "slug": "cloud-native",
+   "name": "Cloud native e CNCF"
+  },
+  {
+   "slug": "infrastructure-as-code",
+   "name": "Infrastructure as Code"
+  },
+  {
+   "slug": "formazione-junior",
+   "name": "Formazione e junior"
+  }
+ ]
+}

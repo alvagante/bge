@@ -1,0 +1,290 @@
+{
+ "name": "BBS, FidoNet e Italian Crackdown",
+ "area": "Storia e cultura geek",
+ "dedicated": 2,
+ "others": 5,
+ "episodes": {
+  "15": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 290,
+     "time": "0:04:50",
+     "chapter": "Intro e presentazioni",
+     "before": "…semplicemente un giorno per loggare su Infinity Dreams che era la ",
+     "match": "BBS",
+     "after": " di Milano e richiedeva un nickname non avevo ancora idea di che cosa significasse e mi…"
+    },
+    {
+     "t": 966,
+     "time": "0:16:06",
+     "chapter": "Intro e presentazioni",
+     "before": "…ho trovato un numero di telefono su una di queste quattro di una ",
+     "match": "BBS",
+     "after": " della mia provincia no Quindi potete Telefonare potevo chiamare senza senza bollette…"
+    },
+    {
+     "t": 3836,
+     "time": "1:03:56",
+     "chapter": "Una demo su floppy disk, swapper e linguaggi",
+     "before": "…un file di testo che avevamo trovato ciascuno nelle sue rispettive ",
+     "match": "BBS",
+     "after": " poi di testo che avrebbe potuto essere sbagliato modificato da qualcuno magari è nato…"
+    }
+   ]
+  },
+  "19": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 647,
+     "time": "0:10:47",
+     "chapter": "Intro e presentazioni",
+     "before": "…su cui avevo imparato su cui avevo sbavato sentendone parlare sulle ",
+     "match": "BBS",
+     "after": " su fidonet per perché mi rendevo conto che è già sta cambiando parlando anche banalmente…"
+    },
+    {
+     "t": 5383,
+     "time": "1:29:43",
+     "chapter": "Solar flare e resilienza di internet",
+     "before": "…parte commerciale l'abbiamo noi siamo parte in casa e avevamo delle ",
+     "match": "BBS",
+     "after": " quello che vogliamo fare la scorsa sulle BPS ve la raccontiamo e da queste BBS Cioè ma…"
+    }
+   ]
+  },
+  "33": {
+   "dedicated": true,
+   "mentions": 87,
+   "moments": [
+    {
+     "t": 15,
+     "time": "0:00:15",
+     "chapter": "Come nasce FidoNet: Tom Jennings e la prima rete",
+     "before": "…questi primi momenti e motivo con cui hai messo insieme la cosa e ma ",
+     "match": "fidonet",
+     "after": " per Allora una cosa è una BBS una cosa È fidonet giustamente come poi è entrato il…"
+    },
+    {
+     "t": 614,
+     "time": "0:10:14",
+     "chapter": "Routing fra i nodi e linee telefoniche affollate",
+     "before": "…poi all'inizio avevate una linea telefonica giustamente quindi la ",
+     "match": "BBS",
+     "after": " uno si collegava e come dire vi racconterò un aneddoto io avevo una linea telefonica…"
+    },
+    {
+     "t": 2541,
+     "time": "0:42:21",
+     "chapter": "Un modem fatto in casa e come ci si collegava",
+     "before": "…molto il successo dell'ar Oppure no un po' come voi i gruppi su ",
+     "match": "fidonet",
+     "after": " pard su Facebook quindi se c'è se c'è un moderatore di un certo genere il gruppo…"
+    },
+    {
+     "t": 3627,
+     "time": "1:00:27",
+     "chapter": "La BBS perduta di Fatal Error",
+     "before": "…andrebbe ricordato che sibero notizia di tian Men prima ancora su ",
+     "match": "fidonet",
+     "after": " prima ancora che apparissero sui TG quindi c'era anche questa logica di scambio di…"
+    },
+    {
+     "t": 4345,
+     "time": "1:12:25",
+     "chapter": "L'Italian Crackdown del 1994",
+     "before": "…l'avevo Ecco quello lo so per certo anche perché poi scusami il le ",
+     "match": "BBS",
+     "after": " pirata che c'erano Comunque non è che erano tutti cioè magari non era neanche dentro…"
+    },
+    {
+     "t": 4605,
+     "time": "1:16:45",
+     "chapter": "L'Italian Crackdown del 1994",
+     "before": "…utenti che aveva allestito una vbs per conto suo ma non era legata a ",
+     "match": "fidonet",
+     "after": " Ma era un mio utente però all'interno di una centrale telefonica perché lui era un…"
+    },
+    {
+     "t": 5232,
+     "time": "1:27:12",
+     "chapter": "Ha senso usare FidoNet oggi? Preservare la storia",
+     "before": "…se vogliono adesso entrare e raccontare la loro esperienza con con ",
+     "match": "fidonet",
+     "after": " o fidonet per dirla all Giorgio liberi tu e anche chi Magari ha contribuito in chat vedo…"
+    },
+    {
+     "t": 6209,
+     "time": "1:43:29",
+     "chapter": "Il sysop e l'architettura di FidoNet",
+     "before": "…un momento di interscambio anche tra messaggi di email internet con ",
+     "match": "fidonet",
+     "after": " giusto Sì sì ci c'erano dei gateway attivi Esatto Per cui tu potevi scrivere un…"
+    }
+   ]
+  },
+  "42": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 5700,
+     "time": "1:35:00",
+     "chapter": "La pirateria industriale in Italia",
+     "before": "…anni 80 Salo può intervenire in modo scomposto quando c'è stato l'",
+     "match": "italian Crackdown",
+     "after": " e questo In realtà fu appunto uno dei risultati proprio di questo modo assurdo di…"
+    }
+   ]
+  },
+  "63": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 403,
+     "time": "0:06:43",
+     "chapter": "Esperienze personali: dalle BBS a internet",
+     "before": "…si ricorderà che quando eravamo ragazzi avevamo iniziato con le ",
+     "match": "BBS",
+     "after": " avevo uno dei nodi di Milano di una delle BBS Ma certamente sì e e la BBS era chiamata…"
+    }
+   ]
+  },
+  "78": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 1454,
+     "time": "0:24:14",
+     "chapter": "Pseudonimi, Timo Salmi e Searchlores",
+     "before": "…scaricavano io avevo un passaggio precedente anche nel mondo delle ",
+     "match": "BBS",
+     "after": " prima che si diffondesse internet in cui ci si collegava via via seriale con modem no E…"
+    },
+    {
+     "t": 9114,
+     "time": "2:31:54",
+     "chapter": "Dead listing, Voyager e computing within limits",
+     "before": "…o gof un server gofer nascosto qualcosa del genere o un telnet una ",
+     "match": "BBS",
+     "after": " su telnet la BBS suora Davide tu sei una miniera di queste sdf.org se volete è uno…"
+    }
+   ]
+  },
+  "94": {
+   "dedicated": true,
+   "mentions": 91,
+   "moments": [
+    {
+     "t": 217,
+     "time": "0:03:37",
+     "chapter": "Intro e presentazioni",
+     "before": "…della Brigata dei Geek Estinti e ci ritroviamo a parlare dell'",
+     "match": "Italian Crackdown",
+     "after": ". Per chi c'era, per chi non c'era, per chi non sa che cosa è stato, sentiremo un po'…"
+    },
+    {
+     "t": 1015,
+     "time": "0:16:55",
+     "chapter": "BBS e Fidonet: com'era fatta la rete",
+     "before": "…ma siamo sicuri che i nostri ascoltatori sappiano cos'è una ",
+     "match": "BBS",
+     "after": ", cosa è Fido? Infatti, forse dobbiamo raccontarlo. Diciamo che abbiamo fatto una puntata…"
+    },
+    {
+     "t": 1963,
+     "time": "0:32:43",
+     "chapter": "Piracy Shield e la fine di Fidonet in Italia",
+     "before": "…ma anche storicamente importante proprio perché una rete come ",
+     "match": "Fidonet",
+     "after": " che era molto particolare, non c'è mai stato dopo qualcosa di simile ma neanche Internet…"
+    },
+    {
+     "t": 2375,
+     "time": "0:39:35",
+     "chapter": "L'impatto sulle persone e sui sequestri",
+     "before": "…interessante per la domanda che fai tu capire quando ha cessato ",
+     "match": "Fidonet",
+     "after": " negli Stati Uniti di essere utilizzata tanto, perché negli Stati Uniti comunque i…"
+    },
+    {
+     "t": 3119,
+     "time": "0:51:59",
+     "chapter": "Cosa è rimasto di Fidonet",
+     "before": "…con affetto era la origin line, vi ricordate? La origin line delle ",
+     "match": "BBS",
+     "after": ". Alla fine di ogni messaggio che proveniva da quella BBS c'era una riga, o dal point,…"
+    },
+    {
+     "t": 3541,
+     "time": "0:59:01",
+     "chapter": "La memoria storica e gli archivi",
+     "before": "…perché lì c'era della roba notevole. Soprattutto anche lì sia sulle ",
+     "match": "BBS",
+     "after": ", poi c'era ovviamente tutta la parte… legata al VARES quindi tutti i cracker che avevano…"
+    },
+    {
+     "t": 4451,
+     "time": "1:14:11",
+     "chapter": "Pirateria in Italia: occasione o danno?",
+     "before": "…ma l'azienda che usa il software pirata non è che lo scarica dalla ",
+     "match": "BBS",
+     "after": ", no, cioè la scarica dalla BBS è quello che poi casomai la rivende a lui, quindi…"
+    },
+    {
+     "t": 5461,
+     "time": "1:31:01",
+     "chapter": "Wargames, libri e demo scene",
+     "before": "…che c'è sul libro, ma quello che uscirà, ci sarà uno speciale sull'",
+     "match": "Italian Crackdown",
+     "after": ". Quindi sembra che le stelle siano lineate sia un argomento che in questo momento è…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Carlo Santagostino",
+   "count": 2
+  },
+  {
+   "name": "Marco Guardigli",
+   "count": 2
+  },
+  {
+   "name": "Sergio Gervasini",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "commodore",
+   "name": "Commodore 64"
+  },
+  {
+   "slug": "demoscene",
+   "name": "Demoscene"
+  },
+  {
+   "slug": "arduino",
+   "name": "Arduino e maker"
+  },
+  {
+   "slug": "amiga",
+   "name": "Amiga"
+  },
+  {
+   "slug": "collezionismo",
+   "name": "Collezionismo"
+  },
+  {
+   "slug": "olivetti",
+   "name": "Olivetti"
+  }
+ ]
+}

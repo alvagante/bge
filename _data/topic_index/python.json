@@ -1,0 +1,906 @@
+{
+ "name": "Python",
+ "area": "Software",
+ "dedicated": 0,
+ "others": 25,
+ "episodes": {
+  "3": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1847,
+     "time": "0:30:47",
+     "chapter": "Risorse di calcolo, training e fine tuning in casa",
+     "before": "…dei linguaggi fondamentali più utilizzati per machine learning è il ",
+     "match": "Python",
+     "after": ", che non è che brilla come efficienza, diciamo. Eh E che cosa si sta facendo a riguardo?…"
+    }
+   ]
+  },
+  "7": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1292,
+     "time": "0:21:32",
+     "chapter": "Le competenze oggi richieste lato operations",
+     "before": "…di adesso non te lo permettono normale corrente almeno programma in ",
+     "match": "Python",
+     "after": " Ok però non sarà mai Bravo programmare in Python come uno sviluppatore però però questa…"
+    },
+    {
+     "t": 2222,
+     "time": "0:37:02",
+     "chapter": "Selezione e ricerca di personale IT",
+     "before": "…a qualsiasi livello nel senso se scrivere proprio quattro righe in ",
+     "match": "Python",
+     "after": " Ma lei si scrive recentemente perché non si crede non si chiude la perfezione Per me…"
+    },
+    {
+     "t": 2415,
+     "time": "0:40:15",
+     "chapter": "Selezione e ricerca di personale IT",
+     "before": "…perché non tutte uguale anche se abbiamo in flextone si scrive molto ",
+     "match": "Python",
+     "after": " Anche lato messa lì però ci sono paletti vi dico l'ultima persona che Si aggiungerà al…"
+    }
+   ]
+  },
+  "8": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 3361,
+     "time": "0:56:01",
+     "chapter": "Java, JVM e linguaggi di scripting",
+     "before": "…typing eh tutt'ora ho una certa avversione. Io posso scrivere ",
+     "match": "Python",
+     "after": " ma se posso evitare preferisco. Eh È una cosa mia. Capisco, cioè Ti ti ti capisco, ti…"
+    },
+    {
+     "t": 4264,
+     "time": "1:11:04",
+     "chapter": "Carriera da programmatore: da dove iniziare",
+     "before": "…a C, a C++, C++ a Java, eh Java ancora dietro a C++, poi C#, eh ",
+     "match": "Python",
+     "after": ", come ho visto l'ho l'ho fatto. Poi a un certo punto m'hanno venduto come esperto di…"
+    }
+   ]
+  },
+  "25": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 2187,
+     "time": "0:36:27",
+     "chapter": "Pulumi, CDK e idempotenza",
+     "before": "…pulmini tutto quello che tu alla fine vai a fare non so importa in ",
+     "match": "Python",
+     "after": " e poi scrivi codice Python per definire l'infrastruttura Alla fine poi sotto abbia avuto…"
+    },
+    {
+     "t": 2448,
+     "time": "0:40:48",
+     "chapter": "Pulumi, CDK e idempotenza",
+     "before": "…fare quello che devi fare eh vabbè tanto lo scrivete quattro comandi ",
+     "match": "Python",
+     "after": " butti lì alla brutto Dio Al massimo li fai fare una exsek Shell e da lì puoi fare tutto…"
+    }
+   ]
+  },
+  "26": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 775,
+     "time": "0:12:55",
+     "chapter": "IA, software engineering e basi di programmazione",
+     "before": "…era imparare a codifica a fare quello e quindi sono partito da R poi ",
+     "match": "Python",
+     "after": " poi un pochino scala poi un pochino Insomma tutte queste belle cose C'è qui e mi sono…"
+    },
+    {
+     "t": 1004,
+     "time": "0:16:44",
+     "chapter": "IA, software engineering e basi di programmazione",
+     "before": "…vista della politica in base di programmazione si limitano un po' di ",
+     "match": "Python",
+     "after": " qua dietro e basta Non c'è la possibilità di costruirsi come modellisti come appunto…"
+    },
+    {
+     "t": 1433,
+     "time": "0:23:53",
+     "chapter": "MLOps: pipeline, tracking ed esperimenti",
+     "before": "…che trasformano in Jupiter notebook in delle vere e proprie file di ",
+     "match": "Python",
+     "after": " dei veri e propri script Python che ci hai sempre reso conto come cosa io personalmente…"
+    },
+    {
+     "t": 2646,
+     "time": "0:44:06",
+     "chapter": "DLSS, GPU NVIDIA e Colab",
+     "before": "…eccetera quindi effettivamente chi si è messo a fare il back-end di ",
+     "match": "Python",
+     "after": " che poi non ci scordiamo che noi di Python Se non vado errato o quello di by torcere…"
+    }
+   ]
+  },
+  "32": {
+   "dedicated": false,
+   "mentions": 51,
+   "moments": [
+    {
+     "t": 379,
+     "time": "0:06:19",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…in tante cose anche per lavoro da freelance ho lavorato tanto in ",
+     "match": "Python",
+     "after": " a livelli non alti però però mi è capitato di lavorare molto con Python e dopodiché ho…"
+    },
+    {
+     "t": 479,
+     "time": "0:07:59",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…invidia nel 2015 e ha messo a fare intelligenza artificiale e quindi ",
+     "match": "Python",
+     "after": " e basta e mollato tutto l'intelligenza artificiale sono ancora in invidia però…"
+    },
+    {
+     "t": 711,
+     "time": "0:11:51",
+     "chapter": "TIOBE Index e popolarità dei linguaggi",
+     "before": "…che che che ci si aspetta un po' meno magari lato mio mi aspetto un ",
+     "match": "Python",
+     "after": " in testa mi aspetto eccetera Magari la sensazione non mi aspetto JavaScript così in…"
+    },
+    {
+     "t": 852,
+     "time": "0:14:12",
+     "chapter": "TIOBE Index e popolarità dei linguaggi",
+     "before": "…di programmazione gli altri Più o meno Insomma ce li si aspetta come ",
+     "match": "Python",
+     "after": " che è assolutamente emergente negli ultimi anni e Insomma è uno dei linguaggi da…"
+    },
+    {
+     "t": 4268,
+     "time": "1:11:08",
+     "chapter": "Un progetto da zero: che cosa scegliereste?",
+     "before": "…quindi è la cosa più semplice da usare in questo caso ma quindi ",
+     "match": "Python",
+     "after": " più di metà di eh cioè perché mi Seo capito male all'inizio hai detto che tu hai de in…"
+    },
+    {
+     "t": 8049,
+     "time": "2:14:09",
+     "chapter": "Linguaggi esotici: Zig, Mojo, Svelte, Flutter",
+     "before": "…in ambito intelligenza artificiale che è mojio m mojio è un ",
+     "match": "Python",
+     "after": " con Python Plus Plus Eh ma ma nel vero senso della parola perché hanno aggiunto la…"
+    },
+    {
+     "t": 9238,
+     "time": "2:33:58",
+     "chapter": "Test, ambienti e infrastructure as code",
+     "before": "…abbiamo sviluppato quindi sì no È tutto in c+ più 100% no no no cppp ",
+     "match": "Python",
+     "after": " Ah cppp Python Vabbè Python è facile il progetto posso anche dirlo è Omniverse perché…"
+    },
+    {
+     "t": 10480,
+     "time": "2:54:40",
+     "chapter": "Da quale linguaggio iniziare: Python, Go, Lua",
+     "before": "…appunto sippa tutto il mondo del gaming del modding e via dicendo ",
+     "match": "Python",
+     "after": " perché per voi che siete esperti è semplice però no ma è semplice per tutti perché io ho…"
+    }
+   ]
+  },
+  "36": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 1804,
+     "time": "0:30:04",
+     "chapter": "Uscire dalla comfort zone",
+     "before": "…completamente nuovo da zero che non mi era mai successo prima con ",
+     "match": "Python",
+     "after": " Anzi no veramente era un sistema che noi potevamo decidere come quello che volevamo ed…"
+    }
+   ]
+  },
+  "37": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 862,
+     "time": "0:14:22",
+     "chapter": "Software a eventi e linguaggi",
+     "before": "…ad agosto e secondo datadog Comunque i linguaggi principali sono ",
+     "match": "Python",
+     "after": " e JavaScript che chiaramente dei vantaggi in termini di startup Time Java ma in realtà…"
+    },
+    {
+     "t": 1027,
+     "time": "0:17:07",
+     "chapter": "Software a eventi e linguaggi",
+     "before": "…proprio super immediato come poteva essere magari un delle funzioni ",
+     "match": "Python",
+     "after": " o qualcosa in JavaScript che andavano un po' più focalizzati su quello che serviva Java…"
+    }
+   ]
+  },
+  "44": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 2022,
+     "time": "0:33:42",
+     "chapter": "Qubit, correzione degli errori ed Europa",
+     "before": "…diciamo la programmazione a livello proprio base quindi SDK di ",
+     "match": "Python",
+     "after": " tutte le grosse società si sono messe a crearsi i loro le loro librerie che stanno…"
+    },
+    {
+     "t": 2213,
+     "time": "0:36:53",
+     "chapter": "Come si programma un computer quantistico",
+     "before": "…gli algoritmi che sono scritti Comunque da quanto ho capito in nk in ",
+     "match": "Python",
+     "after": " poi ci sono le librerie cirk ckit di altre comunque società con grosse tipo aws che ha…"
+    }
+   ]
+  },
+  "50": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 2738,
+     "time": "0:45:38",
+     "chapter": "Testing e validazione del codice",
+     "before": "…il secondo sì ok Poi ovviamente dietro i moduli sono scritti in ",
+     "match": "Python",
+     "after": " Quindi tutti i tool di Python possono essere assolutamente utilizzati Esatto i vari…"
+    },
+    {
+     "t": 4003,
+     "time": "1:06:43",
+     "chapter": "L'esperienza di Andrea: idempotenza, DSL e YAML",
+     "before": "…se il modulo dietro che poi alla fine il modulo dietro è scritto in ",
+     "match": "Python",
+     "after": " è scritto male ci puoi poco fare Devo dire che quando io ho cominciato con ansible 10…"
+    },
+    {
+     "t": 4547,
+     "time": "1:15:47",
+     "chapter": "Codice pubblico e codice interno: ruoli e profili",
+     "before": "…diversi cose diverse Però appunto i moduli che sono la parte in ",
+     "match": "Python",
+     "after": " o in Eh quello powershell o in altro in realtà Difficilmente ti trovi a a modificarli a…"
+    },
+    {
+     "t": 7491,
+     "time": "2:04:51",
+     "chapter": "Quando conviene l'Infrastructure as Code",
+     "before": "…puppet alation Management ma nulla vieta di fare script B script ",
+     "match": "Python",
+     "after": " qualsiasi cosa tu voglia fare per automatizzare le operazioni uno sei meno error pron…"
+    }
+   ]
+  },
+  "58": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1731,
+     "time": "0:28:51",
+     "chapter": "Docker, linguaggi, framework e version control",
+     "before": "…sto bene anche senza mentre Ad esempio se dovessi eh lavorare ",
+     "match": "Python",
+     "after": " Mi viene da dire che non c'è alternativa Perché ti servono esattamente la versione…"
+    }
+   ]
+  },
+  "68": {
+   "dedicated": false,
+   "mentions": 38,
+   "moments": [
+    {
+     "t": 2872,
+     "time": "0:47:52",
+     "chapter": "Compatibilità, desktop e lo stigma nelle startup",
+     "before": "…Java molto molto raro è quasi sempre appunto come dicevo prima Go ",
+     "match": "Python",
+     "after": " Ruby oppure no.js anche sul server e e il motivo Diciamo in generale idea è sempre…"
+    },
+    {
+     "t": 3640,
+     "time": "1:00:40",
+     "chapter": "Programmare in Java: divertimento, tool e diffusione",
+     "before": "…per esempio rispetto a io trovo molto più facile debug Il java che ",
+     "match": "Python",
+     "after": " per esempio se M su questo sono d'accordo eh E se c'hai è credo almeno Insomma io lavoro…"
+    },
+    {
+     "t": 3906,
+     "time": "1:05:06",
+     "chapter": "Programmare in Java: divertimento, tool e diffusione",
+     "before": "…supply chain eh avvelenamenti della supply chain sono successi anche ",
+     "match": "Python",
+     "after": " eh anche recentemente Quindi ogni ogni ogni linguaggio ha le sue debolezze sotto questo…"
+    },
+    {
+     "t": 4124,
+     "time": "1:08:44",
+     "chapter": "Programmare in Java: divertimento, tool e diffusione",
+     "before": "…eh leg gitab sanno il fatto loro Quindi JavaScript regna sovrano ",
+     "match": "Python",
+     "after": " secondo Shell questo finto linguaggio Guarda che Shell puoi F anche unit test hai voglio…"
+    },
+    {
+     "t": 4327,
+     "time": "1:12:07",
+     "chapter": "Programmare in Java: divertimento, tool e diffusione",
+     "before": "…poi mi metto giù e ci lavoro onestamente Se voglio divertirmi apro ",
+     "match": "Python",
+     "after": " e e uso quello devo dirti la verità GO Lo sto imparando lo sto studiando da un po' non…"
+    },
+    {
+     "t": 4437,
+     "time": "1:13:57",
+     "chapter": "Programmare in Java: divertimento, tool e diffusione",
+     "before": "…Java anche Ovviamente questo Dev appli anche linguaggi popolari come ",
+     "match": "Python",
+     "after": " e javascrip però soprattutto per quanto riguarda le librerie che lavorare con linguaggi…"
+    },
+    {
+     "t": 5891,
+     "time": "1:38:11",
+     "chapter": "Efficienza energetica, Java e IA",
+     "before": "…me è rilevante assolutamente è rilevante sì Però tutti che seguono ",
+     "match": "Python",
+     "after": " che è uno dei peggiori sotto quell'aspetto e Python è uno delle delle cose più lente da…"
+    },
+    {
+     "t": 7348,
+     "time": "2:02:28",
+     "chapter": "Consigli a chi inizia e mentorship",
+     "before": "…del ment l'ho visto oggi con un cliente abamo fatto in 448 un scrit ",
+     "match": "Python",
+     "after": " per F interfacciarsi con II ho dato documentazione fatto tutto bellissimo ha spiegato ha…"
+    }
+   ]
+  },
+  "72": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 3098,
+     "time": "0:51:38",
+     "chapter": "Linux sul desktop, gaming e Windows",
+     "before": "…voleva che facessi tutto in powershell no per me no E sempre BH e ",
+     "match": "Python",
+     "after": " fine BH e Python come Come mai voleva Come mai voleva tutto in powershell perché lui a…"
+    },
+    {
+     "t": 4977,
+     "time": "1:22:57",
+     "chapter": "Cloud, Azure DevOps e il sistemista che non muore",
+     "before": "…che appena vedevano anche fosse una linea di codice che fosse ",
+     "match": "Python",
+     "after": " fosse qualsiasi cosa dicevano No io non lo tocco quello è codice Ah che schifo Io sono…"
+    }
+   ]
+  },
+  "75": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1944,
+     "time": "0:32:24",
+     "chapter": "Come cambia la formazione con l'IA",
+     "before": "…stesso modo quando dovessi ritenere che generatori di codice Boh ",
+     "match": "Python",
+     "after": " saranno la cosa migliore da far vedere o una cosa da introdurre mentre spiego agli…"
+    },
+    {
+     "t": 5121,
+     "time": "1:25:21",
+     "chapter": "Se aveste 18 anni: università, bootcamp o autodidatta",
+     "before": "…che riguarda i linguaggi diciamo web quindi quello che può essere ",
+     "match": "Python",
+     "after": " Perl PHP Ruby adesso c'è Go eccetera Eh devo fare una una certa cosa mi cerco la…"
+    }
+   ]
+  },
+  "81": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 5719,
+     "time": "1:35:19",
+     "chapter": "Pentest di un LLM: dal bug alla statistica",
+     "before": "…cioè il chatbot sulla TR intelligence se mi risponde con del codice ",
+     "match": "Python",
+     "after": " perché è la poc di qualcosa lo deve poter fare se il chatbot delle notizie mi risponde…"
+    }
+   ]
+  },
+  "83": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 2213,
+     "time": "0:36:53",
+     "chapter": "Terminali e client SSH",
+     "before": "…di Oh My Posh. A me lo uso particolarmente lavorando molto in ",
+     "match": "Python",
+     "after": " con tanti diversi environment, mi posso portare nella riga di stato anche la versione…"
+    },
+    {
+     "t": 2334,
+     "time": "0:38:54",
+     "chapter": "Terminali e client SSH",
+     "before": "…cinquecento, e io lo trovo comodo perché mi fa vedere l'environment ",
+     "match": "Python",
+     "after": " e questa è una funzione che apprezzo. però si possono mettere tantissimi altri widget,…"
+    },
+    {
+     "t": 5666,
+     "time": "1:34:26",
+     "chapter": "Linguaggi: Mojo, Wing e Q#",
+     "before": "…avete sentito parlare. Si chiama Mojo, M-O-J-O. Ed è un superset di ",
+     "match": "Python",
+     "after": " specifico per l'intelligenza artificiale. ed è un nuovo linguaggio di programmazione che…"
+    }
+   ]
+  },
+  "95": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 851,
+     "time": "0:14:11",
+     "chapter": "Che cos'è MCP e che problema risolve",
+     "before": "…dell'host dove gira il cervello l'LLM, può essere un server con ",
+     "match": "Python",
+     "after": ", Langchain, qualcosa dai server che possono andare a implementare le funzioni di quei…"
+    },
+    {
+     "t": 1421,
+     "time": "0:23:41",
+     "chapter": "MCP o semplici API?",
+     "before": "…che abbiamo fatto fino ad adesso, invece di scrivere una funzione ",
+     "match": "Python",
+     "after": " che poi dopo funge da client per chiamare un server, implemento in Python nel mio host…"
+    },
+    {
+     "t": 1995,
+     "time": "0:33:15",
+     "chapter": "Sicurezza: jailbreak, API esposte e human in the loop",
+     "before": "…potrebbero essere implementate, adesso queste sono implementate in ",
+     "match": "Python",
+     "after": ", però potrebbe essere implementato, ci potrebbe essere un server che mi offre get…"
+    },
+    {
+     "t": 2910,
+     "time": "0:48:30",
+     "chapter": "Costruire un server MCP con LangChain e FastMCP",
+     "before": "…io farei tutto con un long chain React agent e implementerei in ",
+     "match": "Python",
+     "after": " dei mock per quelle due funzioni che voglio esporre. Quindi vedrei che funziona, perché…"
+    },
+    {
+     "t": 3179,
+     "time": "0:52:59",
+     "chapter": "Costruire un server MCP con LangChain e FastMCP",
+     "before": "…comunicazione questo layer diciamo di decoupling Immagino che sia ",
+     "match": "Python",
+     "after": ", conoscendo i miei polli. Adesso capisco perché ce ne sono tanti. È triviale fare un…"
+    },
+    {
+     "t": 6248,
+     "time": "1:44:08",
+     "chapter": "Shell all'LLM, Devin e Manus",
+     "before": "…questa cosa c'è il readme ma non lo capisce, quindi crea un file ",
+     "match": "python",
+     "after": " con degli errori, quindi poi quando cerca di eseguire il suo file Python c'è degli…"
+    }
+   ]
+  },
+  "98": {
+   "dedicated": false,
+   "mentions": 21,
+   "moments": [
+    {
+     "t": 1380,
+     "time": "0:23:00",
+     "chapter": "Revisione del codice e agenti per le pull request",
+     "before": "…Agno che è un, non so se si pronuncia bene è un agentic framework in ",
+     "match": "Python",
+     "after": " che è molto è abbastanza recente, però è ben fatto perché hai proprio il concetto di…"
+    },
+    {
+     "t": 2328,
+     "time": "0:38:48",
+     "chapter": "Vibe o spec-driven: la demo di Kiro",
+     "before": "…voglio profittarne per fare... So in che linguaggio vogliamo farlo. ",
+     "match": "Python",
+     "after": ". A Python Tool. però qua perché in realtà questo qua si dovrebbe fatto in uno scritto…"
+    },
+    {
+     "t": 3013,
+     "time": "0:50:13",
+     "chapter": "Design document, task e hook in Kiro",
+     "before": "…document vediamolo voi che siete esperti e social quote generale ",
+     "match": "python",
+     "after": " project click tool barbara entry point configuration manager pipeline orchestrator quota…"
+    },
+    {
+     "t": 3766,
+     "time": "1:02:46",
+     "chapter": "Design document, task e hook in Kiro",
+     "before": "…parte che faceva tutto in una sottodirettory però c'è un modulo ",
+     "match": "python",
+     "after": " separato non voglio assolutamente che mi vada a scrivere static pages o vediamo tanto…"
+    },
+    {
+     "t": 4193,
+     "time": "1:09:53",
+     "chapter": "Autopilot, commit e documentazione generata",
+     "before": "…ti spiega requirements txt, setup, le cose che chi lavora con ",
+     "match": "python",
+     "after": " sa benissimo però uno che non sa nulla magari può anche capire qualcosa di più sul…"
+    },
+    {
+     "t": 6631,
+     "time": "1:50:31",
+     "chapter": "Programmare con gli LLM e impatto sul lavoro",
+     "before": "…gli ho dato che puoi eseguire automaticamente adesso forse qui c'è ",
+     "match": "python",
+     "after": " esegui python poi quello che ti pare però tipo questo una full command però ho trattato…"
+    },
+    {
+     "t": 6981,
+     "time": "1:56:21",
+     "chapter": "Server MCP, Solveit e nuovi modi di programmare",
+     "before": "…dice qualcosa una specie di è un package manager slash per mcp per ",
+     "match": "python",
+     "after": " sostituisce pip sì ma una sorta di environment lo può usare per un sacco di cose ormai è…"
+    },
+    {
+     "t": 9949,
+     "time": "2:45:49",
+     "chapter": "Demo finale, revisione e prospettive",
+     "before": "…è lo stesso programma quindi semplicemente tu, sono programmi in ",
+     "match": "Python",
+     "after": " dove definisci agente Alessandro, agente Cosimo, agente Luciano e poi c'è uno dei pezzi…"
+    }
+   ]
+  },
+  "99": {
+   "dedicated": false,
+   "mentions": 17,
+   "moments": [
+    {
+     "t": 2167,
+     "time": "0:36:07",
+     "chapter": "Più LLM, costi e modelli più piccoli",
+     "before": "…asincrona, ma completamente locale. Cioè, ho il mio il mio ",
+     "match": "Python",
+     "after": " script, c'ho il mio notebook e si mandano messaggi. No, no, ho diversi agenti rilasci…"
+    },
+    {
+     "t": 2857,
+     "time": "0:47:37",
+     "chapter": "Un caso pratico: generare metadati con agenti",
+     "before": "…la la parte che genera i side data che la parte la command line in ",
+     "match": "Python",
+     "after": " che esegue le cose e e fa un sacco di cose potenzialmente, però come tutte le cose fatte…"
+    },
+    {
+     "t": 3111,
+     "time": "0:51:51",
+     "chapter": "Un caso pratico: generare metadati con agenti",
+     "before": "…Un tool adesso proprio demitizziamolo, un tool è una funzione ",
+     "match": "Python",
+     "after": ", ok? è la funzione Python il più delle volte annotata con add tool in storia dentro…"
+    },
+    {
+     "t": 3751,
+     "time": "1:02:31",
+     "chapter": "Sandbox per eseguire codice: E2B e Firecracker",
+     "before": "…un microot, diciamo, non so come dire. Quindi puoi eseguire codice ",
+     "match": "Python",
+     "after": " senza nessun problema, puoi seguire codice Java, puoi seguire ehm JVM dentro del del a…"
+    },
+    {
+     "t": 4261,
+     "time": "1:11:01",
+     "chapter": "Demo di Agno: agenti, tool e team",
+     "before": "…non era poi essendo non essendo io poi esattamente un programmatore ",
+     "match": "Python",
+     "after": ", diciamo, di primo, lo trovo le astrazioni soprattutto che esponeva le trovava un po'…"
+    },
+    {
+     "t": 4537,
+     "time": "1:15:37",
+     "chapter": "Demo di Agno: agenti, tool e team",
+     "before": "…cioè sono come diceva come diceva Luca, sono delle funzioni in ",
+     "match": "Python",
+     "after": ", cioè niente di che, che possono poi ovviamente internamente chiamare altri agenti…"
+    },
+    {
+     "t": 4653,
+     "time": "1:17:33",
+     "chapter": "MCP, tool e code review multi-agente",
+     "before": "…cosa complicata quando semplicemente potevi creare una funzione in ",
+     "match": "Python",
+     "after": " che ti chiamava ehm vi faccio vedere un'altra un altro un'altra ehm piccola cosa che ho…"
+    },
+    {
+     "t": 5191,
+     "time": "1:26:31",
+     "chapter": "MCP, tool e code review multi-agente",
+     "before": "…Ok. E scusa, Agno, eh c'ha un SDK per diversi linguaggi o no? È solo ",
+     "match": "Python",
+     "after": ". Solo Python. Ok. Sì, scusate. Eh, non ho mai E poi c'è un'altra cosa che uso abbastanza…"
+    }
+   ]
+  },
+  "104": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3534,
+     "time": "0:58:54",
+     "chapter": "Nvidia contro AMD e macchine non deterministiche",
+     "before": "…4090 come posso avere io ti fai girare tutto lo stack di Nvidia con ",
+     "match": "Python",
+     "after": " per tutte le librerie disponibili in Python, tra l'altro, quindi al veramente a portata…"
+    },
+    {
+     "t": 7805,
+     "time": "2:10:05",
+     "chapter": "Considerazioni finali e Cluster API",
+     "before": "…quando tu hai un'interfaccia in Java, in PHP o qualsiasi anche in ",
+     "match": "Python",
+     "after": ", anche se non esistono le interfacce, ehm tu hai semplicemente questo contratto che poi…"
+    }
+   ]
+  },
+  "107": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 1230,
+     "time": "0:20:30",
+     "chapter": "Demo via Telegram: i film dal subreddit",
+     "before": "…è una bestessa. Da lì ha creato l' RSS, poi ha creato uno script ",
+     "match": "Python",
+     "after": " che parsa parsa questo e poi ogni mattina mi manda un un messaggio dice \"Guarda, questi…"
+    },
+    {
+     "t": 2073,
+     "time": "0:34:33",
+     "chapter": "Demo dal vivo: la VPS di Luciano",
+     "before": "…con questi film e lui si è cercato la roba, ha creato lo script in ",
+     "match": "Python",
+     "after": ", eccetera eccetera\". Ehm, poi c'è la parte di memoria che questa la mantiene lui in…"
+    },
+    {
+     "t": 3032,
+     "time": "0:50:32",
+     "chapter": "Use case: standard o fiammata?",
+     "before": "…la persona non è che eh sta lì e pensa come noi, si fa lo script ",
+     "match": "Python",
+     "after": ", fa le cose, c'è il Chron, cioè figuriamoci, no? probabilmente gli dirà, \"Guarda, io…"
+    },
+    {
+     "t": 3279,
+     "time": "0:54:39",
+     "chapter": "Use case: standard o fiammata?",
+     "before": "…quel quel Reddit, quel sub Reddit e poi vabbè scrivere lo script in ",
+     "match": "Python",
+     "after": " insomma non è sorprendente però comunque cioè ha fatto tutto lui. Beh, non è…"
+    }
+   ]
+  },
+  "113": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2483,
+     "time": "0:41:23",
+     "chapter": "Phoenix, Plug, Ecto e 2 milioni di connessioni",
+     "before": "…di routing, quindi il il finatra, rubi della situazione, il Flask ",
+     "match": "Python",
+     "after": " della situazione, cioè un piccolo strappatterello sopra sopra il web server. Questo è…"
+    },
+    {
+     "t": 2956,
+     "time": "0:49:16",
+     "chapter": "Cambiare mentalità: processi e pattern matching",
+     "before": "…vero che non sono io, che magari già sa scrivere in Java, magari ",
+     "match": "Python",
+     "after": ", insomma questi linguaggi, ehm, quali sono, come dire, gli scogli mentali, comunque che…"
+    }
+   ]
+  },
+  "116": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1086,
+     "time": "0:18:06",
+     "chapter": "Evoluzione del lavoro IT: l'AI in azienda e debito tecnico",
+     "before": "…che serve, cioè a me servono una funzione na po venga scritta in ",
+     "match": "Python",
+     "after": ", in Java, in questo questo pattern con questa architettura e io penso che questa sia la…"
+    },
+    {
+     "t": 4952,
+     "time": "1:22:32",
+     "chapter": "Nuove figure professionali e il ruolo del dev",
+     "before": "…Proprio perché chi è da anni ha capito che non è il sapere il C, il ",
+     "match": "Python",
+     "after": " o il Goleng a memoria con tutti gli internals che ti fa il buon lo sviluppatore, quello…"
+    }
+   ]
+  },
+  "119": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 538,
+     "time": "0:08:58",
+     "chapter": "SaaS sempre più cari: rifarselo in casa",
+     "before": "…fatica, mentre con gli standard sono molto più a loro agio. Second ",
+     "match": "Python",
+     "after": " e anche lì è molto semplice, molto molto ben conosciuto dal dalle I e dico 4 ore e forse…"
+    },
+    {
+     "t": 629,
+     "time": "0:10:29",
+     "chapter": "SaaS sempre più cari: rifarselo in casa",
+     "before": "…no? Quindi ancora ancora i classici Spring Boot eccetera, però eh ",
+     "match": "Python",
+     "after": " HTMX, tutta roba abbastanza manutenibile e secondo me mh con una buona ingegnerizzazione…"
+    },
+    {
+     "t": 3409,
+     "time": "0:56:49",
+     "chapter": "L'AI per capire il codice: dal crackme alle demo Amiga",
+     "before": "…commentato tutto quanto, un key generator che si è fatto in ",
+     "match": "Python",
+     "after": " e alcuni commenti sul fatto che il codice stesso per verificare non funzionava bene…"
+    },
+    {
+     "t": 5366,
+     "time": "1:29:26",
+     "chapter": "Agenti, AI locale, modelli cinesi e hardware",
+     "before": "…bene e Meta è meglio dell'aspirina, eh Meta fa anche gli scriptini ",
+     "match": "Python",
+     "after": " e JavaScript nella VM loro e ti dà i risultati, non è, cioè finiscono, ci sono dei…"
+    },
+    {
+     "t": 7603,
+     "time": "2:06:43",
+     "chapter": "Software su misura, interfacce al volo e agenti locali",
+     "before": "…Cloud, il primo che li chiamava Artifact, a crearti degli scriptini ",
+     "match": "Python",
+     "after": " che se li runnava, se li eseguiva da sé e quindi lui poi dopo ti contava le parole lì,…"
+    },
+    {
+     "t": 7715,
+     "time": "2:08:35",
+     "chapter": "Software su misura, interfacce al volo e agenti locali",
+     "before": "…Ma io prima, come avrete fatto voi, mi scrivevo gli scriptini eh in ",
+     "match": "Python",
+     "after": " per fare lo scraping della roba, per tenermi real time, controllarmi quando c'era le…"
+    }
+   ]
+  },
+  "122": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 5048,
+     "time": "1:24:08",
+     "chapter": "Come hanno imparato: curiosità, esperienza e ossessione",
+     "before": "…il baraccone delle dei modelli, della roba, delle estensioni di ",
+     "match": "Python",
+     "after": ", di è corretto, cioè siete è quella la strada che avete percorso, scrivere a mano del…"
+    },
+    {
+     "t": 5236,
+     "time": "1:27:16",
+     "chapter": "Come hanno imparato: curiosità, esperienza e ossessione",
+     "before": "…Sì, sì, tutti i giorni. Tutti i giorni. Non è quasi a livello di di ",
+     "match": "Python",
+     "after": " DC embeded perché lavorate a fare quei sistemi per embedded. Il vostro rzare sistemi di…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Cosimo Streppone",
+   "count": 7
+  },
+  {
+   "name": "Andrea Spagnolo",
+   "count": 5
+  },
+  {
+   "name": "Luciano Fiandesio",
+   "count": 5
+  },
+  {
+   "name": "Marco Foco",
+   "count": 5
+  },
+  {
+   "name": "Alessandro Pengue",
+   "count": 2
+  },
+  {
+   "name": "Andrea Saltarello",
+   "count": 2
+  },
+  {
+   "name": "Carlo Sacchi",
+   "count": 2
+  },
+  {
+   "name": "Fabio Ciucci",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "java",
+   "name": "Java e JVM"
+  },
+  {
+   "slug": "database",
+   "name": "Database"
+  },
+  {
+   "slug": "frontend",
+   "name": "Frontend e JavaScript"
+  },
+  {
+   "slug": "llm",
+   "name": "Modelli linguistici (LLM)"
+  },
+  {
+   "slug": "vibe-coding",
+   "name": "Vibe coding e IA per il codice"
+  },
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  }
+ ]
+}

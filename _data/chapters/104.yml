@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla: Bare Metal"
+- t: 180
+  time: "0:03:00"
+  title: "Intro e presentazioni"
+- t: 577
+  time: "0:09:37"
+  title: "Il mercato dei server per data center"
+- t: 901
+  time: "0:15:01"
+  title: "GPU, raffreddamento a liquido, HBM e server DGX"
+- t: 1681
+  time: "0:28:01"
+  title: "Crucial, TSMC e carenza di chip"
+- t: 1954
+  time: "0:32:34"
+  title: "Speculazione: GPU sul mercato secondario"
+- t: 2676
+  time: "0:44:36"
+  title: "La bolla AI: si sgonfia o scoppia?"
+- t: 3237
+  time: "0:53:57"
+  title: "Nvidia contro AMD e macchine non deterministiche"
+- t: 4143
+  time: "1:09:03"
+  title: "Perché i provider abbandonano il bare metal"
+- t: 4959
+  time: "1:22:39"
+  title: "Kubernetes sul bare metal: DPU e Mistral"
+- t: 5607
+  time: "1:33:27"
+  title: "OpenStack, VMware e Broadcom"
+- t: 6197
+  time: "1:43:17"
+  title: "Licenze open source e il valore della subscription"
+- t: 7206
+  time: "2:00:06"
+  title: "Domande dalla chat: GPU inutilizzate, GTA 6, bare metal"
+- t: 7721
+  time: "2:08:41"
+  title: "Considerazioni finali e Cluster API"
+- t: 7987
+  time: "2:13:07"
+  title: "Saluti"

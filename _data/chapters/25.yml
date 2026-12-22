@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla e presentazioni: gli strumenti di ognuno"
+- t: 347
+  time: "0:05:47"
+  title: "Terraform, CloudFormation e uno strumento per ogni scopo"
+- t: 1128
+  time: "0:18:48"
+  title: "Terraform nei team grandi: come dividere gli stack"
+- t: 1719
+  time: "0:28:39"
+  title: "Sistemisti e sviluppatori davanti al codice"
+- t: 2000
+  time: "0:33:20"
+  title: "Pulumi, CDK e idempotenza"
+- t: 2533
+  time: "0:42:13"
+  title: "Terraform Enterprise, segreti, state, provider e costi"
+- t: 3482
+  time: "0:58:02"
+  title: "VM, Crossplane, dichiarativo e imperativo"
+- t: 3956
+  time: "1:05:56"
+  title: "System Initiative e Promise Theory"
+- t: 4100
+  time: "1:08:20"
+  title: "Blue/green, ambienti e aggiornamenti senza disservizi"
+- t: 4674
+  time: "1:17:54"
+  title: "Pet, cattle, silos e gestione del cambiamento"
+- t: 5525
+  time: "1:32:05"
+  title: "CI/CD, testing e ambienti per l'infrastruttura"
+- t: 6407
+  time: "1:46:47"
+  title: "Patching e vulnerabilità"
+- t: 6870
+  time: "1:54:30"
+  title: "VM, container, multicloud e mainframe"
+- t: 7550
+  time: "2:05:50"
+  title: "La scelta di Red Hat sui sorgenti"
+- t: 7766
+  time: "2:09:26"
+  title: "Saluti"

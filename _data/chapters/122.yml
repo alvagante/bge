@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 272
+  time: "0:04:32"
+  title: "Intro e presentazioni"
+- t: 417
+  time: "0:06:57"
+  title: "Tre mesi dopo: più stelle, più modelli"
+- t: 702
+  time: "0:11:42"
+  title: "Visualizzazione e System One: modelli decisionali"
+- t: 990
+  time: "0:16:30"
+  title: "La nuova interfaccia, i server di test e il grant di Vercel"
+- t: 1320
+  time: "0:22:00"
+  title: "Modelli grandi su una GPU piccola: gerarchia e quantizzazione"
+- t: 1871
+  time: "0:31:11"
+  title: "Agenti, test e gestione delle PR"
+- t: 2189
+  time: "0:36:29"
+  title: "Cosa sono gli esperti (MoE) e la demo su CPU"
+- t: 2865
+  time: "0:47:45"
+  title: "Installazione, uso con gli agenti e come contribuire"
+- t: 3310
+  time: "0:55:10"
+  title: "Curie: un LLM pensato per l'SSD"
+- t: 3614
+  time: "1:00:14"
+  title: "Lumabri, Colibrì in cluster, e l'idea di startup"
+- t: 4170
+  time: "1:09:30"
+  title: "La community, il codice in C e le quantizzazioni"
+- t: 4932
+  time: "1:22:12"
+  title: "Come hanno imparato: curiosità, esperienza e ossessione"
+- t: 5693
+  time: "1:34:53"
+  title: "Domande dal pubblico: modelli, sicurezza e prompt injection"
+- t: 6356
+  time: "1:45:56"
+  title: "Prossimi passi, visione e saluti"

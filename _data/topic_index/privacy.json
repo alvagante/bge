@@ -1,0 +1,786 @@
+{
+ "name": "Privacy e GDPR",
+ "area": "Sicurezza",
+ "dedicated": 1,
+ "others": 20,
+ "episodes": {
+  "10": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2611,
+     "time": "0:43:31",
+     "chapter": "Come spendere il budget per la sicurezza",
+     "before": "…l'altro ha degli obblighi c'è tra i dati personali sei obbligato al ",
+     "match": "gdpr",
+     "after": " se sei in una catena di fornitura coperta da altre leggi se è obbligato anche lì quindi…"
+    },
+    {
+     "t": 5000,
+     "time": "1:23:20",
+     "chapter": "Comunicare l'incidente: GDPR, Garante e DPO",
+     "before": "…validi in Italia Ma ci sono anche molti di più che cioè il dpo e la ",
+     "match": "gdpr",
+     "after": " in generale Se considerati un po' un l'ennesima Cabella che l'imprenditore deve versare…"
+    },
+    {
+     "t": 5265,
+     "time": "1:27:45",
+     "chapter": "Comunicare l'incidente: GDPR, Garante e DPO",
+     "before": "…c'è un problema da altri poi quasi sempre nell'ottica aziendale il ",
+     "match": "gdpr",
+     "after": " qualcosina ha fatto più che altro perché gli hanno detto c'è la multa quindi ho dei dati…"
+    }
+   ]
+  },
+  "28": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 409,
+     "time": "0:06:49",
+     "chapter": "Privacy, tracciamento, GDPR e banner",
+     "before": "…meglio i nostri utenti Sì però secondo me e allora sulla facendo la ",
+     "match": "privacy",
+     "after": " Allora L'Unione Europea ha detto bene facciamo un gdpr per cui facciamo un atto di…"
+    },
+    {
+     "t": 555,
+     "time": "0:09:15",
+     "chapter": "Privacy, tracciamento, GDPR e banner",
+     "before": "…uno entra su internet dovrebbe entrarci con la consapevolezza che la ",
+     "match": "privacy",
+     "after": " se la può scordare Cioè non c'è molto da discutere uno ci può mettere l'Europa può…"
+    }
+   ]
+  },
+  "40": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 592,
+     "time": "0:09:52",
+     "chapter": "Le professioni nel mondo della sicurezza",
+     "before": "…comunque anche una persona che si può occupare semplicemente di ",
+     "match": "privacy",
+     "after": " rientra sempre dentro Poi nell'ambito di tutto quello che riguarda la sicurezza perché…"
+    },
+    {
+     "t": 1830,
+     "time": "0:30:30",
+     "chapter": "Passione, professionalità e improvvisati",
+     "before": "…in questi giorni una un Spa che a parte non avere neanche la ",
+     "match": "gdpr",
+     "after": " Mi è venuto un coccolone io devo andare a farvi una relazione Forense io mi dovrei…"
+    }
+   ]
+  },
+  "47": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 4815,
+     "time": "1:20:15",
+     "chapter": "IA generativa, coerenza e dipendenza dal web",
+     "before": "…ti ha arrecato quale Dolo t'ha recato a parte il principio della ",
+     "match": "privacy",
+     "after": " violata che di non è poco Però praticamente Che ti è successo praticamente è proprio…"
+    },
+    {
+     "t": 5117,
+     "time": "1:25:17",
+     "chapter": "NetChoice, Big Tech e design delle piattaforme",
+     "before": "…lo stesso capacità contrattuale di un continente quindi non esiste ",
+     "match": "gdpr",
+     "after": " quello che ve pare che potrà regolamentare queste cose non c'è niente non c'è niente e…"
+    }
+   ]
+  },
+  "57": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 5889,
+     "time": "1:38:09",
+     "chapter": "L'AI è utile: si può regolare?",
+     "before": "…questo è un problema collegato Comunque stai parlando di problemi di ",
+     "match": "privacy",
+     "after": " quelli è già diversi anni che se ne discute le leggi molti non le hanno neanche capite o…"
+    }
+   ]
+  },
+  "66": {
+   "dedicated": false,
+   "mentions": 22,
+   "moments": [
+    {
+     "t": 1033,
+     "time": "0:17:13",
+     "chapter": "Apple Intelligence per utenti e sviluppatori",
+     "before": "…no sì mandi la tua richiesta a chat GPT e quindi a quel punto la tua ",
+     "match": "privacy",
+     "after": " va a chat GPT non si sa dove ehm e quindi ricevi la risposta ora Parlando poi lascio…"
+    },
+    {
+     "t": 1164,
+     "time": "0:19:24",
+     "chapter": "Privacy, ChatGPT e il ritardo di Apple sull'AI",
+     "before": "…fare è questa è la grande delusione Secondo me me poi che ci sia la ",
+     "match": "privacy",
+     "after": " o meno per me non esiste più è C GPT è il peggio del peggio del peggio della privacy…"
+    },
+    {
+     "t": 1350,
+     "time": "0:22:30",
+     "chapter": "Privacy, ChatGPT e il ritardo di Apple sull'AI",
+     "before": "…questo diciamo è quello che volevo specificare appunto sul discorso ",
+     "match": "privacy",
+     "after": " certo sì ma tra l'altro Scusate se Apple insiste così tanto su questo private Cloud dove…"
+    },
+    {
+     "t": 1639,
+     "time": "0:27:19",
+     "chapter": "Apple Intelligence in Europa, Siri e iOS 18",
+     "before": "…sono delle restrizioni ci sono delle leggi molto restrittive sulla ",
+     "match": "privacy",
+     "after": " eccetera eccetera che effettivamente Apple ancora non ha non è riuscita a regolare con i…"
+    },
+    {
+     "t": 3757,
+     "time": "1:02:37",
+     "chapter": "Ecosistema chiuso, affidabilità e funzioni poco usate",
+     "before": "…ha nessun motivo per tenerlo aperto No per aprirlo per questioni di ",
+     "match": "privacy",
+     "after": " chiaro che non Eh ma l'Europa spinge eh per aprire tuttoa manetta Sì ma si potrà aprire…"
+    },
+    {
+     "t": 5423,
+     "time": "1:30:23",
+     "chapter": "Salute: AirPods, Apple Watch e accessibilità",
+     "before": "…ma con Apple intelligence tu potresti essere costantemente la via la ",
+     "match": "privacy",
+     "after": " non ci frega di parne adesso a livello tecnico abbiamo già oggi delle possibilità…"
+    },
+    {
+     "t": 6027,
+     "time": "1:40:27",
+     "chapter": "Dati biometrici, occhiali Meta e tecnologie assistive",
+     "before": "…i dici che comunque c'è una partnership tra la peggior azienda di ",
+     "match": "privacy",
+     "after": " del mondo conclamata è la miglior azienda di privacy conclamata L'azienda che protegge…"
+    }
+   ]
+  },
+  "69": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 1219,
+     "time": "0:20:19",
+     "chapter": "Cosa c'è nel Dark Web: dati cancellati e leak",
+     "before": "…ipers segretati o comunque dovevano essere gestiti nella forma di ",
+     "match": "privacy",
+     "after": " più importante ma tu quando cancelli un dato cancelli un dato tu non lo vedi più il tuo…"
+    },
+    {
+     "t": 5983,
+     "time": "1:39:43",
+     "chapter": "Sanità, NIS2, fattore umano e password manager",
+     "before": "…anno e mezzo che sto cercando ancora ad oggi di fargli digerire la ",
+     "match": "gdpr",
+     "after": " perché ancora non si sono messi d'accordo con la gdpr e ti sto parlando della gdpr che è…"
+    },
+    {
+     "t": 6281,
+     "time": "1:44:41",
+     "chapter": "Sanità, NIS2, fattore umano e password manager",
+     "before": "…attimo una disgressione direttiva rispetto a regolamento regolamento ",
+     "match": "gdpr",
+     "after": " c'è già tutto dentro per cui tu lo prendi lo traduci in italiano se non è già tradotto e…"
+    }
+   ]
+  },
+  "74": {
+   "dedicated": true,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 119,
+     "time": "0:01:59",
+     "chapter": "Intro: Max Guadagnoli e Domenico Martini",
+     "before": "…qua di cui parleremo e accenneremo ci troviamo a parlare di dati ",
+     "match": "privacy",
+     "after": " sicurezza sotto diversi punti di vista e con varie sfumature e lo facciamo con…"
+    },
+    {
+     "t": 387,
+     "time": "0:06:27",
+     "chapter": "Cosa si trova di noi online",
+     "before": "…cioè tutti pubblicavano tutto ma davvero la qualunque non c'era ",
+     "match": "privacy",
+     "after": " non c'era neanche effettivamente la la coscienza che poteva essere un problema no E…"
+    },
+    {
+     "t": 647,
+     "time": "0:10:47",
+     "chapter": "Il caso Equalize e i dossier OSINT",
+     "before": "…autorizzato Né né a detener Né né a trattarli No per usare termine ",
+     "match": "gdpr",
+     "after": " per cui già eravamo Borderline cosa succede poi avevano vari livelli di abbon e…"
+    },
+    {
+     "t": 3071,
+     "time": "0:51:11",
+     "chapter": "Il portale INPS e i 19 tracker",
+     "before": "…prossimi 30 altra bugia perché non è vero niente poi e esca fuori il ",
+     "match": "gdpr",
+     "after": " il l'act il Digital Act le cose eccetera mi sembrano robe da salotto di Capalbio che…"
+    },
+    {
+     "t": 4762,
+     "time": "1:19:22",
+     "chapter": "Regole, multe alle Big Tech e TikTok",
+     "before": "…non c'è filtro tra pensiero e azione non gli frega un cazzo della ",
+     "match": "privacy",
+     "after": " non gli frega niente di quello che pubblicano non gli frega niente de chi insul non gli…"
+    },
+    {
+     "t": 5684,
+     "time": "1:34:44",
+     "chapter": "Scuole e consapevolezza digitale",
+     "before": "…rispetto a tutte le problematiche che possono essere onl da eh cioè ",
+     "match": "privacy",
+     "after": " Cioè se ne fno io lo vedo a scuola lo fanno almeno le scuole dove vanno le fanno poche…"
+    },
+    {
+     "t": 7023,
+     "time": "1:57:03",
+     "chapter": "Google, licenze universali e Google Foto",
+     "before": "…pure quella eh Sì cioè ce capiamo o non ce capiamo cioè la la famosa ",
+     "match": "privacy",
+     "after": " che abbiamo introdotto all'inizio del ragionamento anche nell'istinto e compagnia bella…"
+    }
+   ]
+  },
+  "76": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 1284,
+     "time": "0:21:24",
+     "chapter": "NIS2: compliance e confusione normativa",
+     "before": "…problema che sia un qualcosa relegato all'it Un po' come è uscito il ",
+     "match": "gdpr",
+     "after": " no sì ah sì vabbè tanto c'è lì che lo fa No non era una questione it cioè sì anche…"
+    },
+    {
+     "t": 1665,
+     "time": "0:27:45",
+     "chapter": "Articolo 23, comma 22 e DORA",
+     "before": "…a parlare con gli amministratori delegati o con i responsabili del ",
+     "match": "gdpr",
+     "after": " E perché molti pensano che sia tecnica ma in realtà l'articolo 23 parla molto bene…"
+    }
+   ]
+  },
+  "80": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 545,
+     "time": "0:09:05",
+     "chapter": "La citazione Transmeta e il tour del sito",
+     "before": "…Un po' improvvisi E vabbè note legali qua devo aggiungere poi la ",
+     "match": "privacy",
+     "after": " Policy e la tutto quello che serve questo è il sito così com'è adesso Voi che dite…"
+    },
+    {
+     "t": 4813,
+     "time": "1:20:13",
+     "chapter": "Il modello Claude, GitHub Pages e Cloudflare",
+     "before": "…su enda qua ho dovuto cacciare €30 di a canone annuo per fare la ",
+     "match": "privacy",
+     "after": " Policy adesso devo finirla in realtà bisogna aprire patreon Allora No no non ti…"
+    }
+   ]
+  },
+  "81": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 2722,
+     "time": "0:45:22",
+     "chapter": "Guardrail, proxy e WAF per gli LLM",
+     "before": "…llm per gli utenti anche per sanitizzare tra virgolette a livello ",
+     "match": "privacy",
+     "after": " determinate informazioni no se lo usi all'interno di un'azienda e tu vuoi Non lo so Hai…"
+    },
+    {
+     "t": 7266,
+     "time": "2:01:06",
+     "chapter": "Open source, modelli cinesi e privacy in azienda",
+     "before": "…proprio rischiare che nulla possa essere compromesso a livello di ",
+     "match": "privacy",
+     "after": " in quel caso devi fare l'inferenza localmente Whisper è uno di quei modelli che può…"
+    },
+    {
+     "t": 7403,
+     "time": "2:03:23",
+     "chapter": "Open source, modelli cinesi e privacy in azienda",
+     "before": "…essere ci dovrebbe essere lo Shield sul fatto sulla a livello di ",
+     "match": "privacy",
+     "after": " proprio quindi loro si impegnano legalmente a non utilizzare quei dati non vorrei dire…"
+    }
+   ]
+  },
+  "82": {
+   "dedicated": false,
+   "mentions": 38,
+   "moments": [
+    {
+     "t": 506,
+     "time": "0:08:26",
+     "chapter": "Intro e presentazioni: Legolas e il Digital Security Festival",
+     "before": "…credo Insomma è successo succede succederà quello che è successo col ",
+     "match": "gdpr",
+     "after": " insomma o Anzi anzi direi con una con una piccola parte del mondo privacy che è il…"
+    },
+    {
+     "t": 703,
+     "time": "0:11:43",
+     "chapter": "Cos'è la NIS2: resilienza, non informatica",
+     "before": "…noi andiamo a recepire di solito le leggi e le abbiamo già visto col ",
+     "match": "gdpr",
+     "after": " uguale identico noi tu io tutt'oggi Io ho fatto fatto la privacy di circa 180 aziende…"
+    },
+    {
+     "t": 1376,
+     "time": "0:22:56",
+     "chapter": "Timbri e burocrazia: il rischio dell'adempimento",
+     "before": "…ma io la vedo un po' così al di là di tutti i discorsi che è il ",
+     "match": "gdpr",
+     "after": " non c'entra con la privacy eccetera eccetera tutti pensano che sia firmare una liberator…"
+    },
+    {
+     "t": 1602,
+     "time": "0:26:42",
+     "chapter": "Timbri e burocrazia: il rischio dell'adempimento",
+     "before": "…automatico e senza il login questo non è un problema di Nis 2 niss 1 ",
+     "match": "gdpr",
+     "after": " Questo è un problema culturale se mi permettete Siamo ancora alla alla cybersicurezza…"
+    },
+    {
+     "t": 1829,
+     "time": "0:30:29",
+     "chapter": "Chi ci rientra: accountability, legge 231 e CdA",
+     "before": "…Ok sei l'amministratore delegato in questo caso mentre nel ",
+     "match": "gdpr",
+     "after": " già noi avevamo un'indicazione bella Chiara della responsabilità diretta di quello che…"
+    },
+    {
+     "t": 3359,
+     "time": "0:55:59",
+     "chapter": "Diritto romano, anglosassone e accountability",
+     "before": "…per esempio in percentuali del fatturato per fare l'esempio del ",
+     "match": "gdpr",
+     "after": " per cui il male che mi fa quella multa è lo stesso che viene fatto a me E lo stesso che…"
+    },
+    {
+     "t": 4108,
+     "time": "1:08:28",
+     "chapter": "Chi è già a posto e il cloud: se il provider brucia",
+     "before": "…Nis 2 perché gli strumenti ce li ha già perché rischio informatico ",
+     "match": "gdpr",
+     "after": " privacy Cioè ha già tutto gli mancano solo le procedure quindi forse ma poi neanche…"
+    },
+    {
+     "t": 6155,
+     "time": "1:42:35",
+     "chapter": "Il rischio non si azzera: la boccia di Zanero",
+     "before": "…viene chiesto di fare signori Mi sapete dire quanto volte il garante ",
+     "match": "privacy",
+     "after": " italiano ha dato delle multe a cazzo per fare cassa ve lo dico io meno di zero il…"
+    }
+   ]
+  },
+  "83": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1621,
+     "time": "0:27:01",
+     "chapter": "VS Code e privacy",
+     "before": "…si usa autenticato c'è il classico compromesso fra funzionalità e ",
+     "match": "privacy",
+     "after": " o riservatezza o sicurezza se vogliamo poi è vero c'è questa miriade di plugin tutto…"
+    },
+    {
+     "t": 4065,
+     "time": "1:07:45",
+     "chapter": "LLM in locale, Continue e LSP",
+     "before": "…andare in internet, ecco. Io sono molto concernedo sulle parti di ",
+     "match": "privacy",
+     "after": " quando scrivi codice. Capisco. Bene, molto bene, interessante, me lo segna anche questo.…"
+    },
+    {
+     "t": 4980,
+     "time": "1:23:00",
+     "chapter": "Veilid, TrueCrypt e Clipperz",
+     "before": "…una specie di PGP se vogliamo, però più social. PGP è il Pretty Good ",
+     "match": "Privacy",
+     "after": " di Philip Zimmerman & Company. Quindi questa è una cosa interessante su cui si…"
+    }
+   ]
+  },
+  "85": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 1631,
+     "time": "0:27:11",
+     "chapter": "L'innovazione non chiede il permesso",
+     "before": "…non ce ne rendiamo conto. Noi siamo lì ancora a dire, eh no, ma la ",
+     "match": "privacy",
+     "after": ", eh no, ma il copyright. È andata. Non c'è più, questa è una discussione di ieri. Come…"
+    },
+    {
+     "t": 3476,
+     "time": "0:57:56",
+     "chapter": "Burocrazia e documenti generati dalle IA",
+     "before": "…lanciare un sito, devo pagare otto mila euro in avvocati per il ",
+     "match": "GDPR",
+     "after": ". È una foglia di fico. È una beata nulla. E non ho ancora gli investitori. Come faccio?…"
+    },
+    {
+     "t": 3674,
+     "time": "1:01:14",
+     "chapter": "Regole europee e concorrenza globale",
+     "before": "…nel senso deve regolamentare la qualsiasi no? Un esempio banale, il ",
+     "match": "GDPR",
+     "after": ", perché è uno dei più recenti, non serve a niente. Non raggiunge gli obiettivi che si…"
+    },
+    {
+     "t": 4067,
+     "time": "1:07:47",
+     "chapter": "Regole europee e concorrenza globale",
+     "before": "…se tu inventi una tecnologia in Cina, dal momento, e vedi, torna il ",
+     "match": "GDPR",
+     "after": ", dal momento che la vuoi far fruire in Europa, devi avere server europei, nel nostro…"
+    }
+   ]
+  },
+  "88": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 617,
+     "time": "0:10:17",
+     "chapter": "Intro, ospiti e cos'è l'EAA",
+     "before": "…di quest'anno è l'inizio della sanzionabilità, un po' come fu per il ",
+     "match": "GDPR",
+     "after": ", esisteva già, era in vigore, ma c'era un tempo di armonizzazione nel quale chi ne…"
+    },
+    {
+     "t": 730,
+     "time": "0:12:10",
+     "chapter": "Intro, ospiti e cos'è l'EAA",
+     "before": "…Sì, no? Guarda, non sei accessibile, sistema. Un po' come per il ",
+     "match": "GDPR",
+     "after": ", poi, alla fine, più o meno. C'è tutto il percorso. E sì, mi sembra che sia dai…"
+    },
+    {
+     "t": 1311,
+     "time": "0:21:51",
+     "chapter": "Numeri OMS, dignità e disabilità temporanee",
+     "before": "…paga eccetera comunque anche banalmente diventa una questione di ",
+     "match": "privacy",
+     "after": " voglio dire devo davvero farmi leggere da qualcuno qualcosa che riguarda un'informazione…"
+    },
+    {
+     "t": 5747,
+     "time": "1:35:47",
+     "chapter": "Disabilità e mercato: milioni di clienti",
+     "before": "…no? Oddio, cosa ho detto? Una persona che diceva, ecco come il ",
+     "match": "GDPR",
+     "after": " ci ingabbiano ancora. Ma guardala diversamente. Pensa che in Italia ci sono, dati largo…"
+    },
+    {
+     "t": 6760,
+     "time": "1:52:40",
+     "chapter": "Sottotitoli, onere sproporzionato e Legge Stanca",
+     "before": "…perché credo che di base sia su segnalazione, esattamente come il ",
+     "match": "GDPR",
+     "after": ", se non sbaglio. Quindi, a parte la pubblica amministrazione che ha un suo controllo a…"
+    }
+   ]
+  },
+  "90": {
+   "dedicated": false,
+   "mentions": 18,
+   "moments": [
+    {
+     "t": 1882,
+     "time": "0:31:22",
+     "chapter": "Pen test, manleve e statuto dei lavoratori",
+     "before": "…di PT puoi entrare in contatto con informazioni portate dal ",
+     "match": "GDPR",
+     "after": " riguardo il lavoratore ad esempio a me è capitato tante volte di finire in luoghi che mi…"
+    },
+    {
+     "t": 2261,
+     "time": "0:37:41",
+     "chapter": "Fonti a pagamento, GDPR e due diligence",
+     "before": "…è che è un mondo parallelo. è un mondo parallelo perché a loro del ",
+     "match": "GDPR",
+     "after": " sostanzialmente il GDPR ha un peso sicuramente diverso se noi dobbiamo andare a…"
+    },
+    {
+     "t": 2558,
+     "time": "0:42:38",
+     "chapter": "Fonti a pagamento, GDPR e due diligence",
+     "before": "…per quella che è la mia opinione, dai vincoli che sono posti dal ",
+     "match": "GDPR",
+     "after": " in particolare. Perché? Perché È chiaro che quando pensiamo all'OSINT e quando parliamo…"
+    },
+    {
+     "t": 3562,
+     "time": "0:59:22",
+     "chapter": "Le briciole: Have I Been Pwned e My Ad Center",
+     "before": "…ad facciamoci ricevere la cosa interessante è nella gestione della ",
+     "match": "privacy",
+     "after": " Qui dentro tu, ovviamente questo è un account che non uso, finto, però lui comunque sa…"
+    },
+    {
+     "t": 4212,
+     "time": "1:10:12",
+     "chapter": "Siamo noi il pericolo: privacy, QR code e tè gratis",
+     "before": "…proprio nel paradosso in cui siamo. Per cui ci riempiamo la bocca di ",
+     "match": "privacy",
+     "after": ", facciamo attenzione ai nostri dati, poi nessuno va a controllare le impostazioni di…"
+    },
+    {
+     "t": 4981,
+     "time": "1:23:01",
+     "chapter": "Login Google, EULA e mail personali",
+     "before": "…ecosistema Apple non è affidabile e basta ma loro tengono la tua ",
+     "match": "privacy",
+     "after": " no no fino a prova contraria hanno dimostrato più di una volta di non cedere salvo il…"
+    },
+    {
+     "t": 6066,
+     "time": "1:41:06",
+     "chapter": "Rubriche, data breach di Facebook e dati in vendita",
+     "before": "…puoi farlo, ma non puoi tenerti l'IC e quant'altro perché per il ",
+     "match": "GDPR",
+     "after": " ti fanno un mazzo, una metà basta. Quindi i fatti dove sono quelli, diciamo, quelli…"
+    },
+    {
+     "t": 6337,
+     "time": "1:45:37",
+     "chapter": "Rubriche, data breach di Facebook e dati in vendita",
+     "before": "…anti-money laundering, che esiste anche in Italia e che viola il ",
+     "match": "GDPR",
+     "after": ", cioè nel senso è sopra il GDPR. Lì hai accesso a tutta un'altra serie di informazioni…"
+    }
+   ]
+  },
+  "91": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 1847,
+     "time": "0:30:47",
+     "chapter": "Figli, social e parental control",
+     "before": "…o di iterazioni che può avere. Allora, avete inserito l'argomento ",
+     "match": "privacy",
+     "after": ", diciamo, e stiamo parlando anche di questo argomento. Quindi, allora, diciamo così,…"
+    },
+    {
+     "t": 2037,
+     "time": "0:33:57",
+     "chapter": "Figli, social e parental control",
+     "before": "…Alessandro prima perché perché dicono ah perché abbiamo diritto alla ",
+     "match": "privacy",
+     "after": " che gli dici guarda tu fino a dieci ott'anni non sai neanche dove stai dedicato alla…"
+    },
+    {
+     "t": 5241,
+     "time": "1:27:21",
+     "chapter": "Domande dalla chat e scelta della VPN",
+     "before": "…ce ne sono molte buone, prendete l'abbagamento e... Esatto. sulla ",
+     "match": "privacy",
+     "after": " e sulla sicurezza che sono due aspetti legati ma non necessariamente la stessa cosa in…"
+    }
+   ]
+  },
+  "97": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 3408,
+     "time": "0:56:48",
+     "chapter": "NIS 2 e DORA",
+     "before": "…a parte. Allora, diciamo che Miss 2 sta vivendo il suo momento ",
+     "match": "GDPR",
+     "after": ", Miss T 2 sta vivendo il suo momento 20145, quindi prima dell'entrata in vigore del…"
+    },
+    {
+     "t": 3986,
+     "time": "1:06:26",
+     "chapter": "Shadow IT, formazione e phishing",
+     "before": "…quali SAS utilizzi, ma poi non vengono problematiche di di ",
+     "match": "privacy",
+     "after": " controllo. la pervasività di questo tipo di tecnologie sulle macchine, perché comunque…"
+    }
+   ]
+  },
+  "101": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 475,
+     "time": "0:07:55",
+     "chapter": "GreenOps e carbon accounting",
+     "before": "…prime cose che vengono tolte a me sono la sicurezza, la gestione, la ",
+     "match": "privacy",
+     "after": ", queste cose qui. Quindi sì, emetto di meno, ma creo dei danni dall'altra parte non non…"
+    },
+    {
+     "t": 784,
+     "time": "0:13:04",
+     "chapter": "Smaltimento, RAEE e terre rare",
+     "before": "…eliminare una serie regolamenti, decare anche tutta la parte di di ",
+     "match": "privacy",
+     "after": ", di legge sulle privacy, però come esempio per fortuna non è passato certo controllo, ma…"
+    }
+   ]
+  },
+  "106": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 1791,
+     "time": "0:29:51",
+     "chapter": "AI Act: fardello o necessità?",
+     "before": "…2024 un mattone di 80 pagine, cioè non non avevamo abbastanza con ",
+     "match": "GDPR",
+     "after": ", abbiamo adesso la AI Act che è pesantissimo, cioè adesso in un certo senso io Ma…"
+    },
+    {
+     "t": 2135,
+     "time": "0:35:35",
+     "chapter": "AI Act: fardello o necessità?",
+     "before": "…tutti gli Stati. Non è che l'Italia si mette a fare una legge sulla ",
+     "match": "privacy",
+     "after": ", non può, deve seguire GDPR e anche per l'intelligenza artificiale i singoli stati no,…"
+    },
+    {
+     "t": 3917,
+     "time": "1:05:17",
+     "chapter": "Chiosa: Trump, Tesla e la regolamentazione europea",
+     "before": "…capito? Cioè, io sono d'accordo, per esempio, sulla questione della ",
+     "match": "privacy",
+     "after": ", capito? Però per esempio, ma come com'è che l'hanno implementata la privacy? Cioè, se…"
+    }
+   ]
+  },
+  "114": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4204,
+     "time": "1:10:04",
+     "chapter": "Supercalcolo, AI locale e uso asincrono",
+     "before": "…da un modello totalmente locale nella quale la gestione anche ",
+     "match": "privacy",
+     "after": " venga anche gestita in una certa maniera. Certo. Certo. Quindi eh la possibilità che ci…"
+    },
+    {
+     "t": 4302,
+     "time": "1:11:42",
+     "chapter": "Supercalcolo, AI locale e uso asincrono",
+     "before": "…anche per altri casi, ma in questi casi comunque cioè abbiamo nei ",
+     "match": "privacy",
+     "after": " act da questo punto di vista e però è sicuramente interessante, cioè noi io da questo…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Domenico Martini",
+   "count": 8
+  },
+  {
+   "name": "Maurizio Siracusa",
+   "count": 5
+  },
+  {
+   "name": "Gabriele Gobbo",
+   "count": 4
+  },
+  {
+   "name": "Max Guadagnoli",
+   "count": 4
+  },
+  {
+   "name": "Andrea Urbani",
+   "count": 3
+  },
+  {
+   "name": "Marco Guardigli",
+   "count": 3
+  },
+  {
+   "name": "Simone Bennati",
+   "count": 3
+  },
+  {
+   "name": "Andrea Saltarello",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "password",
+   "name": "Password e autenticazione"
+  },
+  {
+   "slug": "nis2",
+   "name": "NIS2 e DORA"
+  },
+  {
+   "slug": "web-marketing",
+   "name": "Web marketing"
+  },
+  {
+   "slug": "cybersecurity",
+   "name": "Cybersecurity"
+  },
+  {
+   "slug": "dark-web",
+   "name": "Dark web"
+  },
+  {
+   "slug": "phishing",
+   "name": "Phishing e truffe"
+  }
+ ]
+}

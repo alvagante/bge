@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazioni"
+- t: 269
+  time: "0:04:29"
+  title: "Come è cambiata la formazione IT"
+- t: 870
+  time: "0:14:30"
+  title: "Fare l'istruttore: bellezza e fatica"
+- t: 1423
+  time: "0:23:43"
+  title: "Perché fare divulgazione"
+- t: 1708
+  time: "0:28:28"
+  title: "Nuovi strumenti di formazione e il ruolo della guida"
+- t: 2094
+  time: "0:34:54"
+  title: "Corsi online: la sindrome da seduta spiritica"
+- t: 2666
+  time: "0:44:26"
+  title: "Contenuti generati dall'intelligenza artificiale"
+- t: 3424
+  time: "0:57:04"
+  title: "Competenze in continuo cambiamento"
+- t: 4023
+  time: "1:07:03"
+  title: "Monoliti, microservizi e Kubernetes"
+- t: 4441
+  time: "1:14:01"
+  title: "Puppet, Ansible e gestione dell'hardware"
+- t: 4699
+  time: "1:18:19"
+  title: "L'impatto dell'open source sulla divulgazione"
+- t: 5015
+  time: "1:23:35"
+  title: "Le motivazioni di chi fa divulgazione"
+- t: 5592
+  time: "1:33:12"
+  title: "OpenSkills e la Brigata dei Geek Estinti"
+- t: 6054
+  time: "1:40:54"
+  title: "Servirà ancora formarsi con l'IA?"
+- t: 6633
+  time: "1:50:33"
+  title: "Saluti"

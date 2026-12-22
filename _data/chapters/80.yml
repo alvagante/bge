@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla e intro: due anni di BGE"
+- t: 210
+  time: "0:03:30"
+  title: "La citazione Transmeta e il tour del sito"
+- t: 600
+  time: "0:10:00"
+  title: "GitHub, Jekyll e gli script del sito"
+- t: 1620
+  time: "0:27:00"
+  title: "Bug dei Geek, costi delle API e layout"
+- t: 2490
+  time: "0:41:30"
+  title: "Front matter e debug in diretta"
+- t: 3330
+  time: "0:55:30"
+  title: "Pagina 404, link agli ospiti e arriva Max"
+- t: 4080
+  time: "1:08:00"
+  title: "Bio dei geek, SEO e copywriting"
+- t: 4590
+  time: "1:16:30"
+  title: "Il modello Claude, GitHub Pages e Cloudflare"
+- t: 4860
+  time: "1:21:00"
+  title: "Promuovere BGE: post, clip e LinkedIn"
+- t: 5760
+  time: "1:36:00"
+  title: "Promozione senza budget e il caso Tintoria"
+- t: 6030
+  time: "1:40:30"
+  title: "Se domani sparissimo?"
+- t: 6390
+  time: "1:46:30"
+  title: "Il web sintetico: i bot di Facebook"
+- t: 6990
+  time: "1:56:30"
+  title: "Il fallimento e gli obiettivi di BGE"
+- t: 7620
+  time: "2:07:00"
+  title: "Il web degli altri, l'algoritmo e il target"
+- t: 9000
+  time: "2:30:00"
+  title: "Saluti"

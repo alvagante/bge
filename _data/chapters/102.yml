@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla: Codice Aperto"
+- t: 215
+  time: "0:03:35"
+  title: "Intro: Stefano Maffulli e Ruggero Tonelli"
+- t: 304
+  time: "0:05:04"
+  title: "Dai CD di Linux al 90% del software"
+- t: 513
+  time: "0:08:33"
+  title: "Maturità, rischi e cambi di licenza"
+- t: 721
+  time: "0:12:01"
+  title: "Business model e venture capital"
+- t: 1015
+  time: "0:16:55"
+  title: "Gli archetipi delle licenze"
+- t: 1250
+  time: "0:20:50"
+  title: "Evangelist, Redis e MongoDB"
+- t: 1569
+  time: "0:26:09"
+  title: "L'Open Source Initiative"
+- t: 1846
+  time: "0:30:46"
+  title: "L'IA alla prova della definizione open source"
+- t: 2400
+  time: "0:40:00"
+  title: "Llama, DeepSeek e il copyright del codice generato"
+- t: 2740
+  time: "0:45:40"
+  title: "Open source e modelli IA: chi vincerà?"
+- t: 3150
+  time: "0:52:30"
+  title: "Cyber Resilience Act"
+- t: 3600
+  time: "1:00:00"
+  title: "Give back, pacchetti orfani e codice scritto dall'IA"
+- t: 4132
+  time: "1:08:52"
+  title: "Domande dalla chat: plugin e modelli di business"
+- t: 4290
+  time: "1:11:30"
+  title: "Saluti"

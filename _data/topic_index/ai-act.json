@@ -1,0 +1,80 @@
+{
+ "name": "AI Act e certificazione dell'IA",
+ "area": "Intelligenza artificiale",
+ "dedicated": 1,
+ "others": 0,
+ "episodes": {
+  "106": {
+   "dedicated": true,
+   "mentions": 43,
+   "moments": [
+    {
+     "t": 160,
+     "time": "0:02:40",
+     "chapter": "Sigla: Quis custodiet ipsos custodes",
+     "before": "…potere. Sì, lo sappiamo, ma ora c'è uno standard che lo pretende. ",
+     "match": "ISO 42001",
+     "after": " non fermala e la costringe a parlare. Struttura, consapevolezza, sostenibilità. Parole…"
+    },
+    {
+     "t": 437,
+     "time": "0:07:17",
+     "chapter": "Cos'è la ISO 42001: ISO, IEC e costi",
+     "before": "…comune e a me piace come la cosa che mi mi ha attratto leggendo la ",
+     "match": "ISO 42001",
+     "after": " che hanno uno tono molto conciso, schematico, senza eh diciamo eh parole grosse se…"
+    },
+    {
+     "t": 1431,
+     "time": "0:23:51",
+     "chapter": "Bias e allucinazioni: i casi Amazon e Deloitte",
+     "before": "…avanti. Quindi, allora, cos'è che cosa succede se non utilizziamo ",
+     "match": "42001",
+     "after": "? Ok? Può essere che eh problemi di reputazioni, eh qualcosa che non funziona, ma anche…"
+    },
+    {
+     "t": 1793,
+     "time": "0:29:53",
+     "chapter": "AI Act: fardello o necessità?",
+     "before": "…pagine, cioè non non avevamo abbastanza con GDPR, abbiamo adesso la ",
+     "match": "AI Act",
+     "after": " che è pesantissimo, cioè adesso in un certo senso io Ma secondo te in ottica di…"
+    },
+    {
+     "t": 1969,
+     "time": "0:32:49",
+     "chapter": "AI Act: fardello o necessità?",
+     "before": "…la decisione a questo sistema. Quello è è alto rischio e qui la ",
+     "match": "42001",
+     "after": " e le UI actermo un attimino, devi farti un risk assessment. Ok, capito? Comunque…"
+    },
+    {
+     "t": 2491,
+     "time": "0:41:31",
+     "chapter": "Risk assessment e AI system impact assessment",
+     "before": "…essere documentati, capito? Cioè, se tu vuoi fare una certificazione ",
+     "match": "42001",
+     "after": ", per esempio, le ei hai system Impact Assessment, ce lo devi avere, capito? E non solo…"
+    },
+    {
+     "t": 3337,
+     "time": "0:55:37",
+     "chapter": "Chi dovrebbe certificarsi e quanto costa",
+     "before": "…da una società che è qualificata 9001 sono più tranquillo. Lo stesso ",
+     "match": "42001",
+     "after": ". E tra l'altro, scusami, per capire quanto può costare una certificazione? Dipende anche…"
+    },
+    {
+     "t": 3527,
+     "time": "0:58:47",
+     "chapter": "La parola a ChatGPT",
+     "before": "…di una decina di società che utilizzano o sono certificate con la ",
+     "match": "ISO 42001",
+     "after": ". Ciao. Allora, la ISO 42001 è ancora abbastanza nuova, quindi le aziende certificate non…"
+    }
+   ]
+  }
+ },
+ "guests": [],
+ "related": []
+}

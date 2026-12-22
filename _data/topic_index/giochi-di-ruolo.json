@@ -1,0 +1,232 @@
+{
+ "name": "Giochi di ruolo",
+ "area": "Storia e cultura geek",
+ "dedicated": 2,
+ "others": 2,
+ "episodes": {
+  "52": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 183,
+     "time": "0:03:03",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…di ability Score ability Score è un progetto che vuole utilizzare il ",
+     "match": "gioco di ruolo",
+     "after": " per fare formazione su tematiche di diversità equità e inclusione gioco di ruolo non…"
+    },
+    {
+     "t": 5620,
+     "time": "1:33:40",
+     "chapter": "Dataset, prompt, limiti e trasparenza dei modelli",
+     "before": "…e io da giocatrice di ruolo e da persona che appunto si occupa di ",
+     "match": "gioco di ruolo",
+     "after": " per lavoro Io sono sempre attaccata a MIG giorni ok Quindi e so conosco molto bene…"
+    },
+    {
+     "t": 8528,
+     "time": "2:22:08",
+     "chapter": "Gruppi minorizzati, disabilità e normalità",
+     "before": "…formazione ma quello che io intendevo anche fare con con l'idea del ",
+     "match": "gioco di ruolo",
+     "after": " Era proprio quello nel senso facciamo un un gioco in cui tu puoi provare a sperimentare…"
+    }
+   ]
+  },
+  "60": {
+   "dedicated": true,
+   "mentions": 116,
+   "moments": [
+    {
+     "t": 125,
+     "time": "0:02:05",
+     "chapter": "Intro",
+     "before": "…Brigata dei gek estinti ci ritroviamo con Dora Bugatti a parlare di ",
+     "match": "giochi di ruolo",
+     "after": " e Forse qualcun altro arriverà dopo siamo sempre come sempre aperti a interventi…"
+    },
+    {
+     "t": 385,
+     "time": "0:06:25",
+     "chapter": "Giochi di ruolo in azienda: diversità e inclusione",
+     "before": "…fatte oppure tutto No in realtà No in realtà Reg C Allora il ",
+     "match": "gioco di ruolo",
+     "after": " di per sé quello che faccio io Io porto Cioè ci tengo molto che l'esperienza sia…"
+    },
+    {
+     "t": 1241,
+     "time": "0:20:41",
+     "chapter": "D&D, il potere del master e le campagne",
+     "before": "…da fare gli incarichi esattamente come un party di dnd Ok allora ",
+     "match": "giochi di ruolo",
+     "after": " però nell'immaginario collettivo Appunto dnd e comunque intorno a un tavolo e sì sì sì…"
+    },
+    {
+     "t": 1914,
+     "time": "0:31:54",
+     "chapter": "D&D, il potere del master e le campagne",
+     "before": "…di stranger Things eccetera ero molto Stra ATA perché mi piacevano i ",
+     "match": "giochi di ruolo",
+     "after": " e Mastero E facevo la Game Master Eh perché eh Tu dici cosa fai con i tuoi amici il…"
+    },
+    {
+     "t": 2460,
+     "time": "0:41:00",
+     "chapter": "Arriva Yuri Abietti: il lavoro del master",
+     "before": "…anagraficamente e come stile nel senso che ho cominciato a giocare a ",
+     "match": "Dungeons and Dragons",
+     "after": " quando ho scoperto credo nell'83 84 da quelle parti lì un negozio a Milano che si…"
+    },
+    {
+     "t": 3303,
+     "time": "0:55:03",
+     "chapter": "Cyberpunk, morte dei personaggi e narrazione",
+     "before": "…una bella me il videogioco mi fa impazzire il videogioco immagino ",
+     "match": "gioco di ruolo",
+     "after": " l'ambientazione cyberpunk Sì fighissimo Allora io non ho mai giocato a cyberpunk c'è…"
+    },
+    {
+     "t": 5652,
+     "time": "1:34:12",
+     "chapter": "Effetti sulla vita, LARP, identità e cooperazione",
+     "before": "…lo stesso uno effetti diciamo a lungo termine dell'esperienza di ",
+     "match": "gioco di ruolo",
+     "after": " sulla vita delle persone nel senso che io c'avevo un pare state sentendo forse no sì sì…"
+    },
+    {
+     "t": 5931,
+     "time": "1:38:51",
+     "chapter": "Effetti sulla vita, LARP, identità e cooperazione",
+     "before": "…comunque ha fatto anche lui nel suo piccolo parte della storia del ",
+     "match": "gioco di ruolo",
+     "after": " italiano Eh perché anche lui gioca da Forse da prima di me credo da qualche tempo prima…"
+    }
+   ]
+  },
+  "62": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 382,
+     "time": "0:06:22",
+     "chapter": "Che cos'è la magia: Crowley e le scuole occidentali",
+     "before": "…con cui si può interagire per ottenere dei risultati non è come nei ",
+     "match": "giochi di ruolo",
+     "after": " non è come in ded non c'è la di fuoco Le cose non compaiono per magia diciamo però si…"
+    },
+    {
+     "t": 2546,
+     "time": "0:42:26",
+     "chapter": "Voglio una prova: la Spirit box e i casi di Yuri",
+     "before": "…allora ti chiedi Ma vedi mai effettivamente poi prendiamola come un ",
+     "match": "gioco di ruolo",
+     "after": " da adulti un gioco di ruolo da da grandi ormai ormai da vecchietti e viviam così e…"
+    },
+    {
+     "t": 6434,
+     "time": "1:47:14",
+     "chapter": "Magia nera, magia bianca e demoni",
+     "before": "…no quello del di demorgon quello di quello di str che poi anche di ",
+     "match": "Dungeons and Dragons",
+     "after": " certo Ehm posso però adesso suscitare una discussione su un tema che a me preoccupa…"
+    }
+   ]
+  },
+  "105": {
+   "dedicated": true,
+   "mentions": 25,
+   "moments": [
+    {
+     "t": 1070,
+     "time": "0:17:50",
+     "chapter": "Spin-off, prequel teatrale e il manuale di D&D",
+     "before": "…figata totale, cioè secondo me. Sì. Tipo il sogno che invece era il ",
+     "match": "gioco di ruolo",
+     "after": ", il gioco io lo sto riproducendo adesso. C'è proprio la copertina con player manual e…"
+    },
+    {
+     "t": 1306,
+     "time": "0:21:46",
+     "chapter": "Spin-off, prequel teatrale e il manuale di D&D",
+     "before": "…aspetta. Sì, questo manuale praticamente è il manuale di partenza di ",
+     "match": "Dungeons and Dragons",
+     "after": " riadattato al mondo di Stranger Things. Allora, è tipo un sistema di gioco adattato a…"
+    },
+    {
+     "t": 1825,
+     "time": "0:30:25",
+     "chapter": "La serie è coerente? Il master e la campagna",
+     "before": "…tempo reale. Però ovviamente Stranger Things non è una campagna di ",
+     "match": "D&D",
+     "after": " dove ci giocano dei giocatori, è una è una cosa, è un prodotto, no, televisivo…"
+    },
+    {
+     "t": 2423,
+     "time": "0:40:23",
+     "chapter": "La serie è coerente? Il master e la campagna",
+     "before": "…sempre ragione. Cioè, quella cosa è è perfettamente nello schema di ",
+     "match": "Dungeons and Dragons",
+     "after": ". Sì, cioè quando si crea una campagna e si gioca gli eroi devono vincere, cioè…"
+    },
+    {
+     "t": 3333,
+     "time": "0:55:33",
+     "chapter": "D&D: campagne infinite e accuse di satanismo",
+     "before": "…C'era chi diceva che non era plausibile l'idea che fosse un ",
+     "match": "gioco di ruolo",
+     "after": " perché sarebbe durato troppo, però il buon Emiliano giusto detto giochi di ruolo,…"
+    },
+    {
+     "t": 3589,
+     "time": "0:59:49",
+     "chapter": "D&D: campagne infinite e accuse di satanismo",
+     "before": "…che riassumendo quello che poi è la mia il mio punto di vista, cioè ",
+     "match": "Dungeons and Dragons",
+     "after": " è un gioco così bello e così coinvolgente che il fatto che abbiano costruito una serie…"
+    },
+    {
+     "t": 3719,
+     "time": "1:01:59",
+     "chapter": "D&D: campagne infinite e accuse di satanismo",
+     "before": "…a me non basta mai, quindi alla fine a parte Tolken, parlo proprio i ",
+     "match": "giochi di ruolo",
+     "after": " come dinamica in sé, nel Stranger Things viene mostrato questo elemento che è esistito…"
+    },
+    {
+     "t": 4488,
+     "time": "1:14:48",
+     "chapter": "Spin-off, Londra e l'effetto sul gioco di ruolo",
+     "before": "…nuovo le ludoteche e i punti di socialità offline e quindi anche i ",
+     "match": "giochi di ruolo",
+     "after": ". Ehm io recentemente sono recentemente, insomma, adesso non è proprio tanto recente la…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Dora Bugatti",
+   "count": 2
+  },
+  {
+   "name": "Yuri Abietti",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "social-network",
+   "name": "Social network"
+  },
+  {
+   "slug": "bias-ia",
+   "name": "Bias e limiti delle IA"
+  },
+  {
+   "slug": "fantascienza",
+   "name": "Fantascienza e cyberpunk"
+  }
+ ]
+}

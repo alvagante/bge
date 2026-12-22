@@ -1,0 +1,178 @@
+{
+ "name": "Ransomware",
+ "area": "Sicurezza",
+ "dedicated": 1,
+ "others": 4,
+ "episodes": {
+  "69": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 752,
+     "time": "0:12:32",
+     "chapter": "Bitcoin, Silk Road e l'esperienza di Paolo Duina",
+     "before": "…eh Hanno calcolato che entro il 231 proprio per questioni di ricatti ",
+     "match": "ransomware",
+     "after": " perché purtroppo in Italia siamo ancora tutti presi in questa maniera e abbiamo…"
+    },
+    {
+     "t": 1840,
+     "time": "0:30:40",
+     "chapter": "Ransomware: come funziona e se pagare",
+     "before": "…facendo prima se la sfortuna o la leggerezza essere vittima di un ",
+     "match": "ransomware",
+     "after": " ad esempio per pagare devi andare nel Dark web Allora in automatico quando tu vieni…"
+    },
+    {
+     "t": 2015,
+     "time": "0:33:35",
+     "chapter": "Ransomware: come funziona e se pagare",
+     "before": "…e quindi la situazione iniziale di quando era stato fatto il ",
+     "match": "ransomware",
+     "after": " quindi non era più quella perché alcune Virtual machine erano state tolte eccetera…"
+    },
+    {
+     "t": 2387,
+     "time": "0:39:47",
+     "chapter": "NIS2, decriptazione e anonimato con Tor",
+     "before": "…girarvi D dalla chat e una mia che vi aggiungo qua e senza pagare un ",
+     "match": "ransomware",
+     "after": " senza backup si riesce a decretare in qualche modo oppure no il dati che sono stati…"
+    },
+    {
+     "t": 3352,
+     "time": "0:55:52",
+     "chapter": "Com'è cambiato il Dark Web e come muoversi",
+     "before": "…la la questione perché non è solo ed esclusivamente il fatto del ",
+     "match": "ransomware",
+     "after": " perché come diceva prima la Stefy non è solo ransomware ugale Dark è tutto un sistema…"
+    }
+   ]
+  },
+  "76": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 4050,
+     "time": "1:07:30",
+     "chapter": "Come è cambiato il lavoro di chi fa sicurezza",
+     "before": "…gli script e tutti Io ho un cliente che quest'anno si è beccato un ",
+     "match": "ransomware",
+     "after": " che ha ranser un'altra roba ranser il secondo R sopra un altro r cript ransomware alla…"
+    },
+    {
+     "t": 5773,
+     "time": "1:36:13",
+     "chapter": "AI, vendor e cybercrime: le prove con ChatGPT",
+     "before": "…breve arriviamo in fondo praticamente siamo arrivati a costruire un ",
+     "match": "ransomware",
+     "after": " completo di cifratura con client scritte con filato in Go che lavora in memoria che…"
+    }
+   ]
+  },
+  "87": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 394,
+     "time": "0:06:34",
+     "chapter": "Intro: Cyber Warfare con Orlowski, Guardigli e Serra",
+     "before": "…che avvengono anche di distribuzione a volte di alcuni malware di ",
+     "match": "ransomware",
+     "after": " e poi arrivare alle fonti di che lo sta facendo è una cosa molto complessa e scusate…"
+    },
+    {
+     "t": 1067,
+     "time": "0:17:47",
+     "chapter": "On-prem, sistemisti e stipendi dei developer",
+     "before": "…un problema molto serio guarda noi abbiamo fatto dei lavori per dei ",
+     "match": "ransomware",
+     "after": " che erano entrati in un'azienda tipo di oil and gas e questi qua fattoravano un miliardo…"
+    },
+    {
+     "t": 3169,
+     "time": "0:52:49",
+     "chapter": "Hacker, talenti, budget e gruppi legati agli Stati",
+     "before": "…grandi gruppi criminali, che era legato anche a Conti, quelli dei ",
+     "match": "ransomware",
+     "after": ", Maxime, adesso non mi ricordo il cognome, come si chiama di cognome, lui è sposato con…"
+    }
+   ]
+  },
+  "91": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 5599,
+     "time": "1:33:19",
+     "chapter": "Backup e ransomware",
+     "before": "…istante, sul NAS. Il NAS però è sempre collegato. Se ci fosse un ",
+     "match": "CryptoLocker",
+     "after": ", vai, mi cripta prima quello e poi il mio paciente. Certo. quindi magari non sempre…"
+    }
+   ]
+  },
+  "112": {
+   "dedicated": true,
+   "mentions": 1,
+   "moments": [
+    {
+     "t": 3364,
+     "time": "0:56:04",
+     "chapter": "Voce clonata e parola d'ordine",
+     "before": "…non è più un discorso di malware e o di dover andare a fare eh il ",
+     "match": "ransomware",
+     "after": " del caso, no? È un problema di riuscire ad andare a intaccare la fiducia sintetica.…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Domenico Martini",
+   "count": 3
+  },
+  {
+   "name": "Andrea Urbani",
+   "count": 2
+  },
+  {
+   "name": "Maurizio Siracusa",
+   "count": 2
+  },
+  {
+   "name": "Michaela Odderoli",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "password",
+   "name": "Password e autenticazione"
+  },
+  {
+   "slug": "phishing",
+   "name": "Phishing e truffe"
+  },
+  {
+   "slug": "criptovalute",
+   "name": "Criptovalute e blockchain"
+  },
+  {
+   "slug": "nis2",
+   "name": "NIS2 e DORA"
+  },
+  {
+   "slug": "cybersecurity",
+   "name": "Cybersecurity"
+  },
+  {
+   "slug": "dark-web",
+   "name": "Dark web"
+  }
+ ]
+}

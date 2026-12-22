@@ -1,0 +1,208 @@
+{
+ "name": "Prompt injection e jailbreak",
+ "area": "Intelligenza artificiale",
+ "dedicated": 1,
+ "others": 3,
+ "episodes": {
+  "81": {
+   "dedicated": true,
+   "mentions": 12,
+   "moments": [
+    {
+     "t": 360,
+     "time": "0:06:00",
+     "chapter": "Gli ospiti e cos'è il prompt hacking",
+     "before": "…secondo me è abbastanza dipende da da Cosa hai davanti Ecco fare ",
+     "match": "Jailbreak",
+     "after": " di un modello è diverso da fare un prom teing di un chatbot per esempio o sovvertire il…"
+    },
+    {
+     "t": 633,
+     "time": "0:10:33",
+     "chapter": "Jailbreak, guardrail e trucchi di offuscamento",
+     "before": "…di qualcun altro Secondo me è come lavorare con una matriosca e il ",
+     "match": "jailbreak",
+     "after": " cos'è il jailbreak se lo volessimo super semplificare è un modo di bypassare quelli che…"
+    },
+    {
+     "t": 1471,
+     "time": "0:24:31",
+     "chapter": "Red teaming statistico e scanner come garak",
+     "before": "…un sacco di di check e questo ovviamente poi presuppone che anche i ",
+     "match": "guardrail",
+     "after": " che se tu metti delle contromisure devono essere resistenti tra virgolette a tutte…"
+    },
+    {
+     "t": 2614,
+     "time": "0:43:34",
+     "chapter": "Guardrail, proxy e WAF per gli LLM",
+     "before": "…Esatto Allora c'era una bella domanda di Livio e i vincoli come ",
+     "match": "guardrail",
+     "after": " sono come dire fatti inz tradizionale o anche loro sono frutto di prompt di fatto…"
+    },
+    {
+     "t": 3638,
+     "time": "1:00:38",
+     "chapter": "Backdoor e inquinamento delle fonti",
+     "before": "…un agente che in automatico va su internet gli faccio un un indirect ",
+     "match": "prompt injection",
+     "after": " quindi che ne so prendo il controllo di una certa serp su su Google e gli dico guarda…"
+    },
+    {
+     "t": 4200,
+     "time": "1:10:00",
+     "chapter": "Esperimenti dal vivo: Grok e ingegneria sociale",
+     "before": "…qualcosa mi sembra 1 10.000 Ric 00.000 di di premio sul Hon 2 sul ",
+     "match": "prompt injection",
+     "after": " mi sembra una roba di questo tipo Ecco sono già tanti partecipanti quindi eh anche lì è…"
+    },
+    {
+     "t": 5085,
+     "time": "1:24:45",
+     "chapter": "AI Act, Nvidia Digits e modelli in casa",
+     "before": "…che in realtà il livelli da superare sono devi riuscire a fare ",
+     "match": "prompt injection",
+     "after": " per riuscire ad avere delle risposte per riuscire poi a eh superare sono 5in o sei…"
+    },
+    {
+     "t": 5232,
+     "time": "1:27:12",
+     "chapter": "Pentest di un LLM: dal bug alla statistica",
+     "before": "…di più sul sulla parte di System prompt devi lavorare di più sui sui ",
+     "match": "guardrail",
+     "after": " Considera che ad oggi Normalmente tu non trovi né System Prom N O meglio né System…"
+    }
+   ]
+  },
+  "95": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 462,
+     "time": "0:07:42",
+     "chapter": "Intro: MCP con Donato Capitella",
+     "before": "…ho aperto, diciamo, un'altra playlist dove racconto soprattutto di ",
+     "match": "prompt injection",
+     "after": ", jailbreaking e... E anche della ricerca che facciamo, la ditta per cui lavoro,…"
+    },
+    {
+     "t": 2205,
+     "time": "0:36:45",
+     "chapter": "Sicurezza: jailbreak, API esposte e human in the loop",
+     "before": "…user id è cambiato due c'è stata una migrazione perché in queste ",
+     "match": "jailbreak",
+     "after": " alla fine basta semplicemente scrivere qualcosa di convincente e prima si rifiutava di…"
+    },
+    {
+     "t": 6055,
+     "time": "1:40:55",
+     "chapter": "Shell all'LLM, Devin e Manus",
+     "before": "…è difficile dal punto di vista della sicurezza perché poi se c'è un ",
+     "match": "jailbreak",
+     "after": ", diciamo, gli puoi fare eseguire qualunque comando, quindi di solito io darei all'LLM…"
+    }
+   ]
+  },
+  "99": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1379,
+     "time": "0:22:59",
+     "chapter": "Agenti o workflow: costi, non determinismo, guardrail",
+     "before": "…un agente è è meno del 60%, diciamo. 70% devi metterci un sacco di ",
+     "match": "guardrail",
+     "after": ", un sacco di contro controlli eccetera, per cui sono molto potenti e sono molto potenti…"
+    },
+    {
+     "t": 1628,
+     "time": "0:27:08",
+     "chapter": "Agenti o workflow: costi, non determinismo, guardrail",
+     "before": "…tutto quello che vuoi, un risultato. In alcuni casi le ",
+     "match": "guardrail",
+     "after": " che metti attorno, il system prompt che gli dai, il modo in cui raffini il prom tuning,…"
+    },
+    {
+     "t": 6099,
+     "time": "1:41:39",
+     "chapter": "Guardrail, memoria e knowledge",
+     "before": "…Poi ci sono altri, diciamo, AgNO ha dei a proprio del concetto di ",
+     "match": "guardrail",
+     "after": " come API che sono più cose tipo verificare se c'è un IPI key o se c'è una quello che…"
+    }
+   ]
+  },
+  "118": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 2244,
+     "time": "0:37:24",
+     "chapter": "Igiene personale: agenti, MCP e OpenClaw",
+     "before": "…tua posta, eccetera, eh rischiavi veramente che qualcuno facendo ",
+     "match": "prompt injection",
+     "after": " o facendo comunque connettendosi agli all'MCP di Open Clow che non era adeguatamente…"
+    },
+    {
+     "t": 2353,
+     "time": "0:39:13",
+     "chapter": "Igiene personale: agenti, MCP e OpenClaw",
+     "before": "…ma più allucinazioni dei modelli o errori dei modelli che eh ",
+     "match": "prompt injection",
+     "after": ", come dire, maligne, no? Da quello che ho capito io, quelli che diceva Maurizio, sì,…"
+    },
+    {
+     "t": 2640,
+     "time": "0:44:00",
+     "chapter": "Prompt injection",
+     "before": "…semplice, però non la vedo facilmente sfruttabile una un attacco di ",
+     "match": "prompt injection",
+     "after": " su No, adesso magari un po' meno, anche se non non sempre, perché funziona sempre, ma…"
+    },
+    {
+     "t": 2903,
+     "time": "0:48:23",
+     "chapter": "Prompt injection",
+     "before": "…maniera di di fargli arrivare un link che cliccano e si beccano la ",
+     "match": "prompt injection",
+     "after": ", secondo me uno di fantasia e i criminali spesso ne hanno molta se se la inventano, come…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Maurizio Siracusa",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "mcp",
+   "name": "MCP"
+  },
+  {
+   "slug": "agenti-ai",
+   "name": "Agenti IA"
+  },
+  {
+   "slug": "llm",
+   "name": "Modelli linguistici (LLM)"
+  },
+  {
+   "slug": "python",
+   "name": "Python"
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT e OpenAI"
+  },
+  {
+   "slug": "cybersecurity",
+   "name": "Cybersecurity"
+  }
+ ]
+}

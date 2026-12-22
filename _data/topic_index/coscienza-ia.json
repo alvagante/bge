@@ -1,0 +1,161 @@
+{
+ "name": "Singolarità e coscienza delle macchine",
+ "area": "Intelligenza artificiale",
+ "dedicated": 2,
+ "others": 3,
+ "episodes": {
+  "1": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 4176,
+     "time": "1:09:36",
+     "chapter": "Arriva Marco Foco: l'IA come strumento",
+     "before": "…o sbagliata obsoleta Ma perché così ovvio che è l'inizio della ",
+     "match": "singolarità",
+     "after": " che è un po' questo è dire Alessandro avremmo sentito lui aveva provato a chiedere a noi…"
+    },
+    {
+     "t": 4567,
+     "time": "1:16:07",
+     "chapter": "Singolarità, fantascienza e presente",
+     "before": "…vedere invece riguardo a questo codice Vitale Alessandro Della ",
+     "match": "singolarità",
+     "after": " Io sono uno che non credo in particolare Secondo me è bello pensarlo Però se ci pensate…"
+    }
+   ]
+  },
+  "3": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 3434,
+     "time": "0:57:14",
+     "chapter": "Il futuro dell'IA",
+     "before": "…da totale ignorante quando nella mia immaginario fantascientifico la ",
+     "match": "singolarità",
+     "after": " è quando intelligenza artificiale e quantum computing si mettono insieme tirano fuori…"
+    },
+    {
+     "t": 3729,
+     "time": "1:02:09",
+     "chapter": "Limiti di crescita, embodied AI e cervello umano",
+     "before": "…che stavo pensando, beh, avevo due due domande, il discorso della ",
+     "match": "singolarità",
+     "after": ", avevo già detto l'altra volta, io non sono uno che è convinto di questa cosa della…"
+    },
+    {
+     "t": 3914,
+     "time": "1:05:14",
+     "chapter": "Limiti di crescita, embodied AI e cervello umano",
+     "before": "…ragionamenti e e se vogliamo andare verso la la la parte più di G ",
+     "match": "General AI",
+     "after": ", secondo me è necessario fare quel passo anche a un certo punto. Questo è un argomento…"
+    }
+   ]
+  },
+  "6": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 2553,
+     "time": "0:42:33",
+     "chapter": "Un video in 3D, la tecnologia e la creatività",
+     "before": "…da un momento in cui veramente il computer farà ci sarà proprio la ",
+     "match": "singolarità",
+     "after": " Ok il momento in cui noi pensiamo a una cosa siamo in grado di realizzarla e di farla…"
+    },
+    {
+     "t": 4761,
+     "time": "1:19:21",
+     "chapter": "Singolarità, IA in medicina e diritto, arriva Marco Foco",
+     "before": "…stiamo veramente Qui torna veramente in ballo il discorso della ",
+     "match": "singolarità",
+     "after": " cioè arriviamo veramente a un momento in cui poi tutto questo processo lo faremo noi…"
+    },
+    {
+     "t": 5129,
+     "time": "1:25:29",
+     "chapter": "Singolarità, IA in medicina e diritto, arriva Marco Foco",
+     "before": "…sono andato fuori a novembre quello è proprio un segnale una pseudo ",
+     "match": "singolarità",
+     "after": " di quella roba Lascia perdere che ha le allucinazioni che non capisce niente che…"
+    }
+   ]
+  },
+  "123": {
+   "dedicated": true,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3856,
+     "time": "1:04:16",
+     "chapter": "La coscienza come origine della realtà",
+     "before": "…profonda. Adesso poi dopo uno arriva e tira fuori i concetti di ",
+     "match": "singolarità",
+     "after": " e decoerenza, ma alla fine non hai mai toccato il problema, il problema ultimo, il…"
+    },
+    {
+     "t": 4084,
+     "time": "1:08:04",
+     "chapter": "La coscienza come origine della realtà",
+     "before": "…coscienza come la vedi te? La vedi come una qualche entità forma di ",
+     "match": "autoconsapevolezza",
+     "after": " cosmica, tra virgolette? Quanto ti sei fragilizzato? Insomma, questa è la domanda, no?…"
+    },
+    {
+     "t": 6002,
+     "time": "1:40:02",
+     "chapter": "Le AI hanno autoconsapevolezza?",
+     "before": "…e ci vedete dei barlumi di magari coscienza, no, ma di ",
+     "match": "autoconsapevolezza",
+     "after": " nelle AI di adesso e pensate ci possano essere in futuro? Io a Fagino ho fatto questa…"
+    }
+   ]
+  },
+  "128": {
+   "dedicated": true,
+   "mentions": 0,
+   "moments": []
+  }
+ },
+ "guests": [
+  {
+   "name": "Marco Foco",
+   "count": 3
+  },
+  {
+   "name": "Luca Rodolfi",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "ai-art",
+   "name": "Arte generata dall'IA"
+  },
+  {
+   "slug": "machine-learning",
+   "name": "Machine learning e reti neurali"
+  },
+  {
+   "slug": "videogiochi",
+   "name": "Videogiochi"
+  },
+  {
+   "slug": "container",
+   "name": "Container e Docker"
+  },
+  {
+   "slug": "gpu",
+   "name": "GPU e NVIDIA"
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT e OpenAI"
+  }
+ ]
+}

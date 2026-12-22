@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Intro e presentazioni"
+- t: 253
+  time: "0:04:13"
+  title: "Il valore da consegnare, scalabilità e debito tecnico"
+- t: 473
+  time: "0:07:53"
+  title: "Il valore percepito dai diversi ruoli"
+- t: 843
+  time: "0:14:03"
+  title: "Serverless, scelte tecnologiche, formazione e rischio"
+- t: 1464
+  time: "0:24:24"
+  title: "Torre di Babele, clienti e consulenza sulle tecnologie"
+- t: 2007
+  time: "0:33:27"
+  title: "Relazioni, orticelli e identità tecnica"
+- t: 2329
+  time: "0:38:49"
+  title: "Arriva Livio: regole comuni e interessi contrastanti"
+- t: 2798
+  time: "0:46:38"
+  title: "Saper dire di no e rapporti nel team"
+- t: 3397
+  time: "0:56:37"
+  title: "Valore ed economia: giornate o risultati"
+- t: 3816
+  time: "1:03:36"
+  title: "Comunicare il valore: il caso IoT e i pochi bug"
+- t: 4166
+  time: "1:09:26"
+  title: "Come trasmettere il valore e revenue sharing"
+- t: 4933
+  time: "1:22:13"
+  title: "Il valore dell'open source"
+- t: 5963
+  time: "1:39:23"
+  title: "Cool contro utile, ChatGPT e valore per chi"
+- t: 6272
+  time: "1:44:32"
+  title: "Consulenze a tempo, sprechi e metriche"
+- t: 6812
+  time: "1:53:32"
+  title: "Considerazioni finali e saluti"

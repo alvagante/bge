@@ -1,0 +1,42 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla"
+- t: 254
+  time: "0:04:14"
+  title: "Intro e presentazioni"
+- t: 676
+  time: "0:11:16"
+  title: "Dal vibe coding allo sviluppo con specifiche e test"
+- t: 848
+  time: "0:14:08"
+  title: "Che cos'è un Semantic Code Graph"
+- t: 1177
+  time: "0:19:37"
+  title: "Architettura: database locale, server MCP e agente"
+- t: 1583
+  time: "0:26:23"
+  title: "Paolo da utente: come si fa la domanda giusta"
+- t: 1988
+  time: "0:33:08"
+  title: "Ottimizzazione: quanto si risparmia, Caveman, RTK e troppi tool"
+- t: 2427
+  time: "0:40:27"
+  title: "Benchmark: stime, determinismo e uso dell'harness"
+- t: 3176
+  time: "0:52:56"
+  title: "Domanda dalla chat e la regola TokenSave first di Paolo"
+- t: 3529
+  time: "0:58:49"
+  title: "Demo di TokenSave"
+- t: 3938
+  time: "1:05:38"
+  title: "Perché Rust, statistiche di TokenSave e cambio di branch"
+- t: 4316
+  time: "1:11:56"
+  title: "Demo di KiroGraph"
+- t: 5654
+  time: "1:34:14"
+  title: "Sync, demo di TokenSave su Smack e qualità del codice"
+- t: 6525
+  time: "1:48:45"
+  title: "Saluti, inviti finali e collaboratori open source"

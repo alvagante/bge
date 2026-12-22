@@ -1,0 +1,698 @@
+{
+ "name": "Claude e Anthropic",
+ "area": "Intelligenza artificiale",
+ "dedicated": 1,
+ "others": 16,
+ "episodes": {
+  "80": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 1367,
+     "time": "0:22:47",
+     "chapter": "GitHub, Jekyll e gli script del sito",
+     "before": "…è veramente semplice interfacciarsi con no con l' api di openi o di ",
+     "match": "antropic",
+     "after": " niente In questo caso il contenuto che gli passo è il il summary quindi gli passo invece…"
+    },
+    {
+     "t": 4442,
+     "time": "1:14:02",
+     "chapter": "Bio dei geek, SEO e copywriting",
+     "before": "…di controllarne i movimenti bellissima che l' ha scritta questa ",
+     "match": "Claude",
+     "after": " Ah Ecco appunto bella Bell Bell amico mio aspetta citazione ma non vuol dire che è stata…"
+    },
+    {
+     "t": 4615,
+     "time": "1:16:55",
+     "chapter": "Il modello Claude, GitHub Pages e Cloudflare",
+     "before": "…carino e per Clode hai usato il modello Sonnet e per i commenti di ",
+     "match": "Claude",
+     "after": " Sì sì sì aspetta che te lo dico se troviamo ho usato Sonnet questo qui Ah ok Sonnet…"
+    }
+   ]
+  },
+  "95": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 539,
+     "time": "0:08:59",
+     "chapter": "Che cos'è MCP e che problema risolve",
+     "before": "…solo negli ultimi mesi c'è tutto questo push. Quando mi pare che ",
+     "match": "Anthropic",
+     "after": " ne aveva già iniziato a rilasciare, Per fine anno duemila e ventiquattro. Novembre,…"
+    },
+    {
+     "t": 818,
+     "time": "0:13:38",
+     "chapter": "Che cos'è MCP e che problema risolve",
+     "before": "…in cui l'LLM li sceglie, rimane inalterato. Quindi il problema che ",
+     "match": "Antropic",
+     "after": " voleva risolvere con NCP, non so se esisteva, però il problema che volevano risolvere…"
+    },
+    {
+     "t": 1285,
+     "time": "0:21:25",
+     "chapter": "Server, client e host: sensi e braccia",
+     "before": "…corretta, mi sembra più adeguata dell'OSB interface che dice ",
+     "match": "Anthropic",
+     "after": ". È corretto definirla in qualche modo sensi e braccia? Cioè un modo per percepire un…"
+    },
+    {
+     "t": 3127,
+     "time": "0:52:07",
+     "chapter": "Costruire un server MCP con LangChain e FastMCP",
+     "before": "…non è una cosa ufficiale di... Sì, sì, sì. non so se è ufficiale di ",
+     "match": "Antropic",
+     "after": " però è l'unica che ho visto in tutti in diverse linguaggi immagino ci siano ok quali…"
+    },
+    {
+     "t": 5183,
+     "time": "1:26:23",
+     "chapter": "Come ragiona un LLM: pattern e interpolazione",
+     "before": "…vedere una cosa fighissima anche un po' controversa che ha fatto ",
+     "match": "Antropic",
+     "after": " per farti capire come l'LLM pensa in modo diverso. Cioè loro hanno cercato di guardare…"
+    },
+    {
+     "t": 5950,
+     "time": "1:39:10",
+     "chapter": "Domande dalla chat: RAG, A2A e hype",
+     "before": "…gestire certo ovviamente se usi gemini eh two point five pro se usi ",
+     "match": "antropic",
+     "after": " three point seven e parzialmente anche se usi o one eccetera sì anche se gli dai cento…"
+    },
+    {
+     "t": 6905,
+     "time": "1:55:05",
+     "chapter": "Modelli locali, quantizzazione e hardware",
+     "before": "…ancora al di là degli LLM grossi, al di là di Microsoft, OpenAI, ",
+     "match": "Anthropic",
+     "after": ", eccetera. In realtà stiamo facendo davvero poco con gli LLM piccoli, proprio production…"
+    }
+   ]
+  },
+  "98": {
+   "dedicated": true,
+   "mentions": 20,
+   "moments": [
+    {
+     "t": 929,
+     "time": "0:15:29",
+     "chapter": "Strumenti, modelli e gestione del contesto",
+     "before": "…chat e poi genero questi documenti e poi li do in pasto a cloud o di ",
+     "match": "cloud code",
+     "after": " o cloud normale allora per quanto riguarda le specifiche e diciamo fare rimpallare idee…"
+    },
+    {
+     "t": 1486,
+     "time": "0:24:46",
+     "chapter": "Revisione del codice e agenti per le pull request",
+     "before": "…notevole. Ci sono capitato per caso quando usavo la console di ",
+     "match": "Anthropic",
+     "after": ", che pensavo includesse anche la classica interfaccia chat, ma invece no. La console di…"
+    },
+    {
+     "t": 2559,
+     "time": "0:42:39",
+     "chapter": "Vibe o spec-driven: la demo di Kiro",
+     "before": "…podcast currently as quotes generate ma differente ai modi ed è vero ",
+     "match": "claude",
+     "after": " e ai di psiche lama sono i modelli che uso per generare totalmente le le quota sugli…"
+    },
+    {
+     "t": 4502,
+     "time": "1:15:02",
+     "chapter": "Autopilot, commit e documentazione generata",
+     "before": "…una cosa che mi è successa proprio oggi mentre stavo lavorando con ",
+     "match": "cloud code",
+     "after": " avevo aggiunto va bene c'erano diverse classi avevo aggiunto dei test e E poi ho deciso…"
+    },
+    {
+     "t": 4905,
+     "time": "1:21:45",
+     "chapter": "Gestire il contesto nelle sessioni lunghe",
+     "before": "…Neanche Viso Studio Code te lo fa vedere. Però diciamo che... ",
+     "match": "Cloud Code",
+     "after": " lo vedi. Anche Codex lo dice. l'auto compaction del context lo chiedo perché appunto per…"
+    },
+    {
+     "t": 5417,
+     "time": "1:30:17",
+     "chapter": "Gestire il contesto nelle sessioni lunghe",
+     "before": "…request. io ho provato con questa applicazione che sto scrivendo con ",
+     "match": "Cloud Code",
+     "after": " secondo me un po' tutti gli strumenti di cui stiamo parlando hanno le stesse possibilità…"
+    },
+    {
+     "t": 5711,
+     "time": "1:35:11",
+     "chapter": "Gestire il contesto nelle sessioni lunghe",
+     "before": "…e cosa non passa nel contesto perché in effetti a differenza tra ",
+     "match": "Claude",
+     "after": " e questi tool qui che qui in effetti hai una storia di quello che hai fatto poterle poi…"
+    },
+    {
+     "t": 8298,
+     "time": "2:18:18",
+     "chapter": "Claude Code: l'app di Cosimo in tre ore",
+     "before": "…è un problema rientrare dentro e questa domenica mi sono messo con ",
+     "match": "cloud code",
+     "after": " dopo che adesso è un po' che uso cloud code quindi sono un po' mi sono messo in tre ore…"
+    }
+   ]
+  },
+  "103": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 4513,
+     "time": "1:15:13",
+     "chapter": "Agenti, coding assistito e privacy degli IDE",
+     "before": "…che mettono tutto insieme probabilmente ti potrei permettere di ",
+     "match": "Cloud Code",
+     "after": " funziona così, eh la bravura poi pensano che Cloud Code sia forte perché è bravo a il…"
+    },
+    {
+     "t": 7386,
+     "time": "2:03:06",
+     "chapter": "Coding in locale e demo di Trustable",
+     "before": "…aspetti di usare in futuro tipo? Allora, io uso uso uso principale ",
+     "match": "Cloud Code",
+     "after": ", uso il locale Queencoder che se la cava, ma è un po' lento e va utilizzato e sto…"
+    }
+   ]
+  },
+  "107": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 332,
+     "time": "0:05:32",
+     "chapter": "Cos'è OpenClaw: nomi, stelle e agenti always-on",
+     "before": "…per un tool che tutto sommato, diciamo, per esempio, per me ",
+     "match": "Cloud Code",
+     "after": " è molto più evoluto, cioè molto più interessante, molto più sofisticato di di Open Clow,…"
+    },
+    {
+     "t": 952,
+     "time": "0:15:52",
+     "chapter": "Token bruciati e costi: da Claude a Kimi",
+     "before": "…cappello di da complottista, però diciamo si sa che queste aziende ",
+     "match": "antropic",
+     "after": " open soprattutto hanno bisogno di un sacco di soldi, no? Devono devono devono Eh, sì.…"
+    },
+    {
+     "t": 1650,
+     "time": "0:27:30",
+     "chapter": "Da OpenClaw a Moltbook: skill e prompt injection",
+     "before": "…lo vedo anche alcuni contatti che ho, no, eh hanno iniziato a usare ",
+     "match": "Cloud Code",
+     "after": ", no, per sia per generare codice, ma anche per esempio sostituiscono il deploy, no? si…"
+    },
+    {
+     "t": 3436,
+     "time": "0:57:16",
+     "chapter": "Come si scrive codice oggi: vibe coding e costi",
+     "before": "…anni 70, diciamo, e è un po' 80 e si sono abbastanza aggiornati con ",
+     "match": "Cloud Code",
+     "after": " tutti quanti, diciamo, tutto il Mac, Cloud Code, solito setup e si sono piuttosto…"
+    },
+    {
+     "t": 3653,
+     "time": "1:00:53",
+     "chapter": "Come si scrive codice oggi: vibe coding e costi",
+     "before": "…fuori insieme alla release nuova di Cloud, come dire, vedete con ",
+     "match": "Cloud Code",
+     "after": " nuovo, no? Abbiamo fatto Allora, intanto è fatto in Rust, cioè è un compilatore sì, ma è…"
+    },
+    {
+     "t": 3891,
+     "time": "1:04:51",
+     "chapter": "Come si scrive codice oggi: vibe coding e costi",
+     "before": "…mi costa. Eh sì, guarda, proprio l'altro giorno quando è uscito ",
+     "match": "Cloud Code",
+     "after": " hanno rilasciato questa funzionalità di team di agenti, no? che è interessante perché tu…"
+    }
+   ]
+  },
+  "108": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 803,
+     "time": "0:13:23",
+     "chapter": "Perché Kiro: spec driven e costi",
+     "before": "…ancora meglio adesso che usa e Cloud, lui si è sempre basato su ",
+     "match": "Antropic",
+     "after": ", quindi Cloud e Opus, però recenti hanno aggiunto in realtà supporto a tanti altri…"
+    },
+    {
+     "t": 1506,
+     "time": "0:25:06",
+     "chapter": "Vibe coding: il problema è l'umano, poi la pull request",
+     "before": "…che dice. sistematicamente alla fine di ogni interazione questo ",
+     "match": "Claude",
+     "after": " o Kir per lui ti dirà abbiamo fatto un gran codice e no il branch quello che sto…"
+    }
+   ]
+  },
+  "110": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1328,
+     "time": "0:22:08",
+     "chapter": "Slop: pull request enormi e documentazione fuori sync",
+     "before": "…con Cloud, con qualche Io gioco prevalentemente con Cloud, ",
+     "match": "Cloud Code",
+     "after": ", eh Cloud MD, inizio col Cloud MD e dal diino, mette tutti i paletti, si fa il primo…"
+    },
+    {
+     "t": 2142,
+     "time": "0:35:42",
+     "chapter": "Claude.md, skill e contesto degli agenti",
+     "before": "…furbo che che Ma per la cronaca lui ogni volta che interagisce con ",
+     "match": "Cloud Code",
+     "after": " lui di default nel cloud MD che trova nella diretta di corrente lo va a prendere o…"
+    },
+    {
+     "t": 3982,
+     "time": "1:06:22",
+     "chapter": "Hyperscaler, Cloud Act e ML Ops",
+     "before": "…scrivendo adesso, stanno venendo identificate adesso. Poi magari in ",
+     "match": "Antropic",
+     "after": ", in in Mistral, in così per fare un nome nuovo o in altri le hanno già tirate fuori e e…"
+    }
+   ]
+  },
+  "111": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 6361,
+     "time": "1:46:01",
+     "chapter": "Claudio, green prompting e simulazioni",
+     "before": "…Che cos'è Claudio? Claudio è un una versione conerizzata di ",
+     "match": "Cloud Code",
+     "after": ", cioè quella l'idea che praticamente tu hai il tuo cloud code con tutto il tuo setup, eh…"
+    },
+    {
+     "t": 6686,
+     "time": "1:51:26",
+     "chapter": "Claudio, green prompting e simulazioni",
+     "before": "…mi fa ridere questa cosa che hai detto che leggevo che appunto ",
+     "match": "Cloud code",
+     "after": " adesso se lo insulti, cioè tipo smette di rispondere, dice \"No, io questo non mi devi…"
+    }
+   ]
+  },
+  "112": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 5210,
+     "time": "1:26:50",
+     "chapter": "AI acceleratore, lavoro e regole",
+     "before": "…di farlo, no? Poi poi se lo può permettere il criminale, non l'",
+     "match": "anthropic",
+     "after": " di turno con i suoi modelli che comunque i suoi dire il dark web insegna, cioè voglio…"
+    },
+    {
+     "t": 5919,
+     "time": "1:38:39",
+     "chapter": "KawaiiGPT: il dark web su GitHub",
+     "before": "…è un sistema a punti, cioè non usa non di anche non usare le api di ",
+     "match": "Antropic",
+     "after": " perché Antropic blocca l'organizzazione in modo permanente. Quindi qualcuno che è lì che…"
+    },
+    {
+     "t": 6386,
+     "time": "1:46:26",
+     "chapter": "Difendersi con l'AI, Mythos e AGI",
+     "before": "…e trainato su problematiche di sicurezza? Nuovo modello di ",
+     "match": "Antropic",
+     "after": ", ma è rilasciato solo ad alcuni eletti. Esatto. Per adesso a quanto pare, quindi è un…"
+    },
+    {
+     "t": 6768,
+     "time": "1:52:48",
+     "chapter": "Difendersi con l'AI, Mythos e AGI",
+     "before": "…mi domando se tutti fanno o faranno e saranno così scupolosi come ",
+     "match": "Antropic",
+     "after": " sotto questo punto di vista un EGI non ci sarà mai perché nel momento in cui Perdonami…"
+    }
+   ]
+  },
+  "114": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 3819,
+     "time": "1:03:39",
+     "chapter": "Prospettive, ottimizzazioni ed economia dei token",
+     "before": "…MOE o meno, eh a a Cloud conviene che sia un modello scusa, ad ",
+     "match": "Antropic",
+     "after": " conviene che sia un modello MOE perché può utilizzare infrastrutture molto più…"
+    },
+    {
+     "t": 5147,
+     "time": "1:25:47",
+     "chapter": "Domande dalla chat",
+     "before": "…vabbè, l'avi già risposto in parte, però se hai usato Harness, ",
+     "match": "cloud code",
+     "after": ", Codex per aiutarti di azione o nel codingent, subente. Ma per test. per i test. Esatto.…"
+    },
+    {
+     "t": 5987,
+     "time": "1:39:47",
+     "chapter": "Gestire la community e lo spirito open source",
+     "before": "…a dormire la notte e se ti hanno già contattato i vari Openic, ",
+     "match": "antropic",
+     "after": " e via dicendo. No, potremmo stare tranquilli. Eh, allora sul dormire non sono stato mai…"
+    },
+    {
+     "t": 6105,
+     "time": "1:41:45",
+     "chapter": "Gestire la community e lo spirito open source",
+     "before": "…homepage del repo c'è tra i contributor c'è eh che Cloud, quindi ",
+     "match": "Antropic",
+     "after": " ha committato sul repo nell'ultimo giorno. Poi bisognerebbe vedere cosa guardò, però…"
+    }
+   ]
+  },
+  "117": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1509,
+     "time": "0:25:09",
+     "chapter": "MCP Apps: interfacce per umani dentro gli agent",
+     "before": "…quindi quella UI viene mostrata per esempio dentro chat GBT o dentro ",
+     "match": "cloud code",
+     "after": ", quindi sei, diciamo, tu l'oner della del widget. Un tempo noi li chiamavamo widget,…"
+    },
+    {
+     "t": 3784,
+     "time": "1:03:04",
+     "chapter": "Marketplace, plugin e gatekeeping",
+     "before": "…potrebbe scomparire a meno che di avere degli agenti locali. Perché ",
+     "match": "Antropic",
+     "after": " o Pen dirà eh mi dispiace ragazzo gli MCP per usarli qualsiasi genere, quelli dello…"
+    },
+    {
+     "t": 6002,
+     "time": "1:40:02",
+     "chapter": "Orca, agent orchestrator e modelli locali",
+     "before": "…trovato particolarmente bene e io usando Cloud prevalentemente da eh ",
+     "match": "cloud code",
+     "after": ", non da API, il 90% dei di questi IDE Toolness. No, no, questo va bene. Eh, questo usa…"
+    }
+   ]
+  },
+  "119": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3864,
+     "time": "1:04:24",
+     "chapter": "L'AI per capire il codice: dal crackme alle demo Amiga",
+     "before": "…e ti decompila. E lui a volte mi gira quello che fa e parla con ",
+     "match": "Claude",
+     "after": " e gli mette proprio pezzi di di di disassemblato e gli dice questo registro, questo…"
+    },
+    {
+     "t": 4698,
+     "time": "1:18:18",
+     "chapter": "Costi dell'AI, token e bolla dei data center",
+     "before": "…tutto questo ci sono i gli cioè i finali che sarebbero tipo Open Ai ",
+     "match": "Antropic",
+     "after": " sono in perdita. Cioè, quindi cioè eh tutto sto giro poi te come li rendi sti 20 volte…"
+    },
+    {
+     "t": 5893,
+     "time": "1:38:13",
+     "chapter": "Agenti, AI locale, modelli cinesi e hardware",
+     "before": "…c'è GPT le faceva cloud perché la gente e lo sappiamo noi e si usava ",
+     "match": "Cloud Code",
+     "after": " o si usava Quindi è un certo tipo di applicazioni di un certo tipo di clienti enterprise…"
+    }
+   ]
+  },
+  "120": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 3013,
+     "time": "0:50:13",
+     "chapter": "Modelli cinesi, modelli senza censure e accesso all'IA",
+     "before": "…in più di tutti i modelli, escluso, se non ricordo male Clod, quindi ",
+     "match": "Antropic",
+     "after": " che è stata bannata da, diciamo, dal patto americano, se non ha fatto indietro lì non lo…"
+    },
+    {
+     "t": 5864,
+     "time": "1:37:44",
+     "chapter": "Lavorare con l'IA: siti, programmi, token e sub-agent",
+     "before": "…browser news che ti aprono da cloud che ti aprono il browser da da ",
+     "match": "Cloud Code",
+     "after": ", ma direttamente amente clode nella nel in Chrome che ti legge la pagina di fianco, ti…"
+    },
+    {
+     "t": 6174,
+     "time": "1:42:54",
+     "chapter": "Lavorare con l'IA: siti, programmi, token e sub-agent",
+     "before": "…perdendo, eh, se vogliamo dirla tutta, eh, perché eh dai, Open Ai o ",
+     "match": "Antropic",
+     "after": " stessa non stanno guadagnando, non sono inutile. Adesso non so i loro bilanci perché ma…"
+    }
+   ]
+  },
+  "122": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1883,
+     "time": "0:31:23",
+     "chapter": "Agenti, test e gestione delle PR",
+     "before": "…hai si aggiunta? Certo? 7040 e 110 7040 aspetta, arrivo. 7040 Cloud ",
+     "match": "Cloud Code",
+     "after": " e Codex. Il 40% siamo io ed Alessandro. Ok, spiego come ci dividiamo. In questo momento…"
+    },
+    {
+     "t": 3943,
+     "time": "1:05:43",
+     "chapter": "Lumabri, Colibrì in cluster, e l'idea di startup",
+     "before": "…utilizzare eh tramite un Open AI server o un endp. per il proprio ",
+     "match": "Cloud Code",
+     "after": " P eh Codex o chi che sia e utilizzarlo come se fosse un computer locale, ma in realtà…"
+    }
+   ]
+  },
+  "123": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1366,
+     "time": "0:22:46",
+     "chapter": "Il SaaS di ieri e di oggi, gli agenti AI",
+     "before": "…fatto agenti di recording per i meetings. L'altro ieri è uscito ",
+     "match": "Antropic",
+     "after": " con una roba sua. Gemin ha già il suo cliente all'interno. Dunque, c sono vari temi. Per…"
+    },
+    {
+     "t": 2098,
+     "time": "0:34:58",
+     "chapter": "Il codice scritto con l'IA: l'anno della svolta",
+     "before": "…che ti stavo dicendo io, non so se hai letto l'articolo oggi, che eh ",
+     "match": "Antropic",
+     "after": " ha scritto ha riscritto Ah, no, scusami, parlavo con Antonio Baltassarra che mi diceva…"
+    }
+   ]
+  },
+  "124": {
+   "dedicated": false,
+   "mentions": 8,
+   "moments": [
+    {
+     "t": 358,
+     "time": "0:05:58",
+     "chapter": "Intro e presentazioni",
+     "before": "…ampiamente i Codeggraf. Ok. Uno dei premi nati è stato eh quello su ",
+     "match": "Cloud Code",
+     "after": " eh eh di Colby che che è un ragazzo che lo sviluppa per Cloud. Ehm e vedendolo eh io…"
+    },
+    {
+     "t": 1339,
+     "time": "0:22:19",
+     "chapter": "Architettura: database locale, server MCP e agente",
+     "before": "…altre Arnes, non che mi interessasse particolarmente. Io uso Kiro e ",
+     "match": "Cloud Code",
+     "after": ", quindi su quelle due so che funziona bene. Ehm, però su altre Harness, per esempio,…"
+    },
+    {
+     "t": 2763,
+     "time": "0:46:03",
+     "chapter": "Benchmark: stime, determinismo e uso dell'harness",
+     "before": "…due volte che sbagli e se funzioni come Kiro a crediti o come ",
+     "match": "Cloud Code",
+     "after": " a sessione e te ne mangia di pezzi di sessione soprattutto poi dipende da quanto la lo…"
+    },
+    {
+     "t": 3436,
+     "time": "0:57:16",
+     "chapter": "Domanda dalla chat e la regola TokenSave first di Paolo",
+     "before": "…e delle rules gemelle, quindi salto un po'. Io tendenzialmente uso ",
+     "match": "Cloud Code",
+     "after": " e Google Antigravity e saltello un po' da una parte all'altra e di fatto una buona parte…"
+    },
+    {
+     "t": 3596,
+     "time": "0:59:56",
+     "chapter": "Demo di TokenSave",
+     "before": "…Quindi se tu sulla macchina c'hai eh vedi in questo caso c'ho ",
+     "match": "cloud code",
+     "after": ", Did Sì, eh open code sì, Codex Alice, sì, sì. E questo, scusa se ti interrompo, che…"
+    },
+    {
+     "t": 5309,
+     "time": "1:28:29",
+     "chapter": "Demo di KiroGraph",
+     "before": "…branch allora lancia la sync, ok? e sfrutto look di Kiro o look di ",
+     "match": "Cloud Code",
+     "after": ", eh, in modo che sono sempre aggiornato e e quello che lui fa è semplicemente lanciare…"
+    },
+    {
+     "t": 5802,
+     "time": "1:36:42",
+     "chapter": "Sync, demo di TokenSave su Smack e qualità del codice",
+     "before": "…che si chiama plank. Eh, dicci perché dovremmo usare Plank invece di ",
+     "match": "cloud code",
+     "after": "? Allora, se avete un modello locale, allora, token save vi porta fino a un certo punto,…"
+    }
+   ]
+  },
+  "125": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 2721,
+     "time": "0:45:21",
+     "chapter": "Manipolazione, dipendenza e bolle",
+     "before": "…all'inizio eh che dicevano se c'era da fidarsi di delle aziende come ",
+     "match": "Anthropic",
+     "after": ", io ti dico che potrebbero potrebbe ucciderci. Potenzialmente, se gli diamo la…"
+    },
+    {
+     "t": 3929,
+     "time": "1:05:29",
+     "chapter": "Paura del progresso e discorsi da boomer",
+     "before": "…complemento per colpa dei social, non per colpa di di Gemini o di di ",
+     "match": "Claude",
+     "after": ". Quindi abbiamo questo vantaggio come come generazione, cioè di non avere una barriera…"
+    },
+    {
+     "t": 4602,
+     "time": "1:16:42",
+     "chapter": "Governance, modelli aperti, Stati e big company",
+     "before": "…per fortuna, cioè io potessi scegliere alle elezioni di votare tra ",
+     "match": "Claude",
+     "after": " e uno qualsiasi dei partiti politici che ci rappresentano in parlamento, Claude tutta la…"
+    },
+    {
+     "t": 5985,
+     "time": "1:39:45",
+     "chapter": "Frontier lab, problemi matematici e scrittura",
+     "before": "…modo. È già adesso con Mythos non l'hanno condiviso, per esempio, ",
+     "match": "Anthropic",
+     "after": ", cioè comunque in modo selettivo. queste cose, almeno per me, che quanto ci sia di…"
+    },
+    {
+     "t": 7965,
+     "time": "2:12:45",
+     "chapter": "Saluti",
+     "before": "…le tue Anche perché se ti del modello linguistico Ma io sono fan di ",
+     "match": "Claude",
+     "after": " e sono hater di ChatGPT, quindi Eh, vabbè. Eh, prossima volta lo facciamo entrare Claude…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Cosimo Streppone",
+   "count": 4
+  },
+  {
+   "name": "Michele Sciabarrà",
+   "count": 4
+  },
+  {
+   "name": "Francesco Fullone",
+   "count": 3
+  },
+  {
+   "name": "Fabio Ciucci",
+   "count": 2
+  },
+  {
+   "name": "Federico Feroldi",
+   "count": 2
+  },
+  {
+   "name": "Luciano Fiandesio",
+   "count": 2
+  },
+  {
+   "name": "Marco Guardigli",
+   "count": 2
+  },
+  {
+   "name": "Vincenzo Fornaro",
+   "count": 2
+  }
+ ],
+ "related": [
+  {
+   "slug": "agenti-ai",
+   "name": "Agenti IA"
+  },
+  {
+   "slug": "rust",
+   "name": "Rust"
+  },
+  {
+   "slug": "llm",
+   "name": "Modelli linguistici (LLM)"
+  },
+  {
+   "slug": "vibe-coding",
+   "name": "Vibe coding e IA per il codice"
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT e OpenAI"
+  },
+  {
+   "slug": "open-source",
+   "name": "Open source"
+  }
+ ]
+}

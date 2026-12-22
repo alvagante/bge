@@ -1,0 +1,45 @@
+- t: 0
+  time: "0:00:00"
+  title: "Sigla e introduzione di Fabio Ciucci"
+- t: 249
+  time: "0:04:09"
+  title: "Cos'è OpenClaw: nomi, stelle e agenti always-on"
+- t: 512
+  time: "0:08:32"
+  title: "Perché è esploso: frizione zero e Mac Mini"
+- t: 654
+  time: "0:10:54"
+  title: "Moltbook: API aperta e utenti finti"
+- t: 947
+  time: "0:15:47"
+  title: "Token bruciati e costi: da Claude a Kimi"
+- t: 1187
+  time: "0:19:47"
+  title: "Demo via Telegram: i film dal subreddit"
+- t: 1382
+  time: "0:23:02"
+  title: "Da OpenClaw a Moltbook: skill e prompt injection"
+- t: 1717
+  time: "0:28:37"
+  title: "Demo dal vivo: la VPS di Luciano"
+- t: 2547
+  time: "0:42:27"
+  title: "Sicurezza: account dedicati e Mac Mini"
+- t: 2760
+  time: "0:46:00"
+  title: "Use case: standard o fiammata?"
+- t: 3352
+  time: "0:55:52"
+  title: "Come si scrive codice oggi: vibe coding e costi"
+- t: 4294
+  time: "1:11:34"
+  title: "SaaS Apocalypse e valore del software"
+- t: 4744
+  time: "1:19:04"
+  title: "Bug, manutenzione e vibe review"
+- t: 5310
+  time: "1:28:30"
+  title: "Futuro del codice, Rust e LLM locali"
+- t: 6950
+  time: "1:55:50"
+  title: "Saluti e sigla finale"

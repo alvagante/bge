@@ -1778,6 +1778,54 @@ main {
   margin: 0 auto;
 }
 
+.detail-hero .video-frame {
+  scroll-margin-top: calc(var(--header-h) + 20px);
+}
+
+.chapter-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  columns: 2;
+  column-gap: 2rem;
+}
+
+.chapter-list li {
+  break-inside: avoid;
+}
+
+.chapter-list a {
+  display: grid;
+  grid-template-columns: 4.2rem minmax(0, 1fr);
+  gap: .8rem;
+  padding: .55rem .8rem;
+  border-radius: var(--radius);
+  font-size: .95rem;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.chapter-list a:hover {
+  background: var(--surface-2);
+}
+
+.chapter-list a[aria-current] {
+  background: var(--accent-soft);
+}
+
+.chapter-time {
+  font-family: var(--font-mono);
+  font-size: .82rem;
+  line-height: 1.75;
+  color: var(--accent);
+}
+
+@media (max-width: 767px) {
+  .chapter-list {
+    columns: 1;
+  }
+}
+
 .detail-quotes {
   margin-top: 3.5rem;
 }
@@ -1941,6 +1989,129 @@ main {
     align-items: baseline;
     gap: .8rem;
     font-size: 4rem;
+  }
+}
+
+/* ------------------------------------------------------------
+   Topic detail
+   ------------------------------------------------------------ */
+.topic-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: .7rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.topic-links a {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .8rem;
+  height: 100%;
+  padding: .85rem 1.1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  font-weight: 600;
+  color: var(--text);
+}
+
+.topic-links a:hover {
+  border-color: var(--accent-line);
+  color: var(--accent);
+}
+
+.topic-count {
+  font-family: var(--font-mono);
+  font-size: .8rem;
+  color: var(--accent);
+}
+
+.topic-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 3rem;
+  align-items: start;
+}
+
+.topic-grid .block-title:first-child,
+.topic-grid .meta-card {
+  margin-top: 0;
+}
+
+.topic-detail .meta-row {
+  margin-top: 1.4rem;
+}
+
+.topic-episode {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 1.4rem;
+  padding: 1.4rem 0;
+  align-items: start;
+  border-bottom: 1px solid var(--line);
+}
+
+/* Il titolo delle righe episodio ha un link esteso: qui coprirebbe i momenti */
+.topic-episode .ep-row-title a::after {
+  content: none;
+}
+
+.moment-list {
+  list-style: none;
+  margin: .8rem 0 0 -.8rem;
+  padding: 0;
+}
+
+.moment-list a {
+  display: grid;
+  grid-template-columns: 4.2rem minmax(0, 1fr);
+  gap: .8rem;
+  padding: .55rem .8rem;
+  border-radius: var(--radius);
+  font-size: .92rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.moment-list a:hover {
+  background: var(--surface-2);
+}
+
+.moment-list strong {
+  display: block;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.moment-list q {
+  quotes: none;
+}
+
+.moment-list mark {
+  padding: 0 .15em;
+  border-radius: 3px;
+  background: var(--accent-soft);
+  color: var(--accent-hi);
+}
+
+.topic-note {
+  margin-top: 1.6rem;
+  font-size: .85rem;
+  color: var(--muted);
+}
+
+@media (max-width: 991px) {
+  .topic-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .topic-episode {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 

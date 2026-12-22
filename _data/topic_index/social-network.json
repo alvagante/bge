@@ -1,0 +1,1368 @@
+{
+ "name": "Social network",
+ "area": "Lavoro e società",
+ "dedicated": 2,
+ "others": 32,
+ "episodes": {
+  "10": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 837,
+     "time": "0:13:57",
+     "chapter": "Spirito hacker: curiosità contro lucro",
+     "before": "…sono ci cascano in tantissimo tantissime persone se si è girate su ",
+     "match": "Facebook",
+     "after": " ultimamente No però tutti quei famosi quiz Dimmi il nome del tuo primo animale sono poi…"
+    },
+    {
+     "t": 2423,
+     "time": "0:40:23",
+     "chapter": "Come spendere il budget per la sicurezza",
+     "before": "…proposito di queste queste ragionamenti e sta facendo apposta altro ",
+     "match": "Facebook",
+     "after": " o un attimo di disperazione stavo chiacchierando con delle persone sempre su Facebook…"
+    },
+    {
+     "t": 2901,
+     "time": "0:48:21",
+     "chapter": "Una campagna di informazione sulla sicurezza",
+     "before": "…fanno ragazzini o ragazzi giovani che magari hanno dei buoni profili ",
+     "match": "Tik Tok",
+     "after": " buoni Nel senso che hanno tanti follower migliaia di follower e si fanno gare dalla più…"
+    }
+   ]
+  },
+  "11": {
+   "dedicated": true,
+   "mentions": 93,
+   "moments": [
+    {
+     "t": 596,
+     "time": "0:09:56",
+     "chapter": "Storia dei social media: il 2016 e l'ascesa di Facebook",
+     "before": "…in poi diventa una macchina cronofaga Con le dovute eccezioni No un ",
+     "match": "Tik Tok",
+     "after": " all'inizio per crescere dalla visibilità a tutti condivisione e per far crescere cose…"
+    },
+    {
+     "t": 844,
+     "time": "0:14:04",
+     "chapter": "Storia dei social media: il 2016 e l'ascesa di Facebook",
+     "before": "…tantissime Ma la longevità e la salute diciamo così che ha acquisito ",
+     "match": "Facebook",
+     "after": " e Instagram automaticamente visto che è un suo prodotto non l'ha avuta sinora nessun…"
+    },
+    {
+     "t": 1028,
+     "time": "0:17:08",
+     "chapter": "Storia dei social media: il 2016 e l'ascesa di Facebook",
+     "before": "…prima cosa è Ma vi siete resi conto che solo con l'introduzione di ",
+     "match": "Facebook",
+     "after": " sia iniziato a parlare di social network perché MySpace non è che dicevi metti qualcosa…"
+    },
+    {
+     "t": 1220,
+     "time": "0:20:20",
+     "chapter": "Storia dei social media: il 2016 e l'ascesa di Facebook",
+     "before": "…non vi arriva più e lasciamo perdere gli altri ma c'è gente che su ",
+     "match": "Facebook",
+     "after": " e quindi quando dico Facebook intendo dire eccetera eccetera quindi riverberando su…"
+    },
+    {
+     "t": 1324,
+     "time": "0:22:04",
+     "chapter": "Web3, Mastodon e social decentralizzati",
+     "before": "…fra qualche giorno sarà un anno che sono entrato in questo mondo di ",
+     "match": "mastodon",
+     "after": " che comunque già esisteva da tempo Non ho scoperto Niente di nuovo e quello che mi ha…"
+    },
+    {
+     "t": 3095,
+     "time": "0:51:35",
+     "chapter": "Social, comunità e gruppi: piccoli numeri o massa?",
+     "before": "…uguali Ok Mettiamoci su una linea apriamo tutti un profilo oggi su ",
+     "match": "Facebook",
+     "after": " 4 miliardi di profili e come cazzo fai avere tutti la stessa possibilità di essere visto…"
+    },
+    {
+     "t": 3700,
+     "time": "1:01:40",
+     "chapter": "Pubblicità, algoritmi ed engagement",
+     "before": "…con lo stesso lo stesso principio io applico ai Social nel caso di ",
+     "match": "mastodon",
+     "after": " c'è uno strumentino molto carino nelle impostazioni che ti permette di nascondere dal…"
+    },
+    {
+     "t": 4425,
+     "time": "1:13:45",
+     "chapter": "Il futuro dei social e l'IA generativa",
+     "before": "…abbastanza medesimi un po' reinventati ma sempre quelli avremo ",
+     "match": "Facebook",
+     "after": " la Juve dei social network sarà sempre presente con i suoi Kiss Social non cambierà…"
+    }
+   ]
+  },
+  "15": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 3701,
+     "time": "1:01:41",
+     "chapter": "Una demo su floppy disk, swapper e linguaggi",
+     "before": "…dimostrabili perché mettiamo il caso che chiuda YouTube chiude ",
+     "match": "Facebook",
+     "after": " chiude tutto cambiano no E allora sì papà Tu hai fatto delle demo Fammene un po' vedere…"
+    },
+    {
+     "t": 6493,
+     "time": "1:48:13",
+     "chapter": "Nuove leve nella scena",
+     "before": "…gruppi di ad esempio non so Cito so tipo di gruppi tipo quello di ",
+     "match": "Facebook",
+     "after": " eccetera magari capisci che c'è qualcuno che si avvicina che vorrà Di Maio Non lo so un…"
+    },
+    {
+     "t": 6769,
+     "time": "1:52:49",
+     "chapter": "Nuove leve nella scena",
+     "before": "…questi effetti che stai facendo li pubblicavo dei piccoli Keep su ",
+     "match": "Facebook",
+     "after": " e quindi mi ha fatto se se ti serve un musicista io ci sono dico Ah però molto…"
+    },
+    {
+     "t": 7049,
+     "time": "1:57:29",
+     "chapter": "Come si programma oggi una demo",
+     "before": "…game deve che sto facendo invece a seguito delle attività di gruppi ",
+     "match": "Facebook",
+     "after": " tipo Avete programmi Inside Face one one e quant'altro dove ci sono delle continue game…"
+    }
+   ]
+  },
+  "16": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2129,
+     "time": "0:35:29",
+     "chapter": "Marco Bini: cronaca nera e guerra",
+     "before": "…ti mantenevi ai tempi adesso le rubano da YouTube le rubano da ",
+     "match": "Facebook",
+     "after": " le rubano da Google Maps Addirittura Sì ormai non è più effettivamente la cronaca la fa…"
+    },
+    {
+     "t": 3616,
+     "time": "1:00:16",
+     "chapter": "Fotografia di guerra e grandi fotografi",
+     "before": "…quelli sono veramente mostri ho visto l'ultimo suo lavoro ehm su ",
+     "match": "Instagram",
+     "after": " Scusate su Instagram due giorni fa delle foto che sembrano cioè finte Ma questo ma come…"
+    }
+   ]
+  },
+  "18": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2957,
+     "time": "0:49:17",
+     "chapter": "La scrittura di Salvatore prima di Wohpe",
+     "before": "…almeno da cinque anni Prima facevo degli esperimenti specialmente su ",
+     "match": "Facebook",
+     "after": " l'altro giorno avevo giusto pubblicato un racconto brevissimo e allo scritto su Facebook…"
+    },
+    {
+     "t": 6524,
+     "time": "1:48:44",
+     "chapter": "Cinema, lettori, nuovi progetti e appello finale",
+     "before": "…va avanti e Fino al prossimo disastro tra virgolette del giorno su ",
+     "match": "Facebook",
+     "after": " parlano tutti di quella nuova notizia del giorno dopo 24 ore vecchie si passa alla…"
+    }
+   ]
+  },
+  "20": {
+   "dedicated": false,
+   "mentions": 11,
+   "moments": [
+    {
+     "t": 489,
+     "time": "0:08:09",
+     "chapter": "Roberto e il Micro Museo della Nostalgia",
+     "before": "…che ho raccolto in questi diciamo quindici anni e ho la pagina ",
+     "match": "Facebook",
+     "after": " o la pagina Instagram Ovviamente è un museo aperto solo prenotazione però perché ho un…"
+    },
+    {
+     "t": 5389,
+     "time": "1:29:49",
+     "chapter": "Speculazione, fisco e vendita online",
+     "before": "…nel 2019 parlavo oggi con un'amica comprava uno Star Wars della data ",
+     "match": "Instagram",
+     "after": " a 1800 euro ben messo oggi non lo paghi meno di 4/5 mila euro ed è un flipper bello a…"
+    },
+    {
+     "t": 6500,
+     "time": "1:48:20",
+     "chapter": "Riviste di videogiochi e cartoni di una volta",
+     "before": "…recuperato una fotografia del natale del 72 che è nella mia pagina ",
+     "match": "Instagram",
+     "after": " e nella pagina Instagram del museo Scusate e in quella Facebook siamo io e mio fratello…"
+    },
+    {
+     "t": 7403,
+     "time": "2:03:23",
+     "chapter": "Sale giochi, flipper, musei e saluti",
+     "before": "…di mettere nella chat ho visto qua sotto il link alla pagina ",
+     "match": "Facebook",
+     "after": " del museo che c'è anche su Instagram Se volete seguirmi Sono solo felice allora vado a…"
+    }
+   ]
+  },
+  "26": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 664,
+     "time": "0:11:04",
+     "chapter": "Database, cloud e ottimizzare prima di scalare",
+     "before": "…spararle e torni indietro mi ricorda molto il problema che ha avuto ",
+     "match": "facebook",
+     "after": " agli inizi in questa cosa qua cioè Facebook aveva concepito tutta una sua bella…"
+    },
+    {
+     "t": 2938,
+     "time": "0:48:58",
+     "chapter": "MidJourney, AI art e proprietà intellettuale",
+     "before": "…proposito ho fatto una mia personalissima polemica su un gruppo ",
+     "match": "Facebook",
+     "after": " sul layout in cui ho postato delle immagini generate con Maggiore con un pronta a caso…"
+    },
+    {
+     "t": 4715,
+     "time": "1:18:35",
+     "chapter": "MidJourney in diretta e un cenno alle regole europee",
+     "before": "…Ok dovreste vederlo così stupido allora io ho creato una pagina su ",
+     "match": "Facebook",
+     "after": " che si chiama Hey ai disasters quindi poi quando quando trovi qualcosa di interessante…"
+    }
+   ]
+  },
+  "28": {
+   "dedicated": false,
+   "mentions": 45,
+   "moments": [
+    {
+     "t": 212,
+     "time": "0:03:32",
+     "chapter": "Apertura: cos'è il web marketing, budget e SEO",
+     "before": "…che un'azienda può fare su internet perché c'è chi fa la pagina ",
+     "match": "Facebook",
+     "after": " Se la cura Se la gestisce la fa Magari un po' da solo un po' così o con qualcuno in…"
+    },
+    {
+     "t": 778,
+     "time": "0:12:58",
+     "chapter": "Mitraglia o cecchino: pubblicità, prodotto e recensioni",
+     "before": "…One shot One Kill cioè io faccio ad esempio una sponsorizzata su ",
+     "match": "Facebook",
+     "after": " o sul LinkedIn molto verticale in modo tale che quel poco di budget che ho io vado a…"
+    },
+    {
+     "t": 1769,
+     "time": "0:29:29",
+     "chapter": "Lasciare un buon ricordo: reputazione e valore",
+     "before": "…degli esempi clamorosi che riguardano una piattaforma nuovissima ",
+     "match": "Tik Tok",
+     "after": " dove si dice i balletti le cose La gente che fa vedere il culo le stronzate quella roba…"
+    },
+    {
+     "t": 2713,
+     "time": "0:45:13",
+     "chapter": "Etica, pubblicità su TikTok e influencer",
+     "before": "…le stesse identiche leve ma per la gente le leve sono sempre quelle ",
+     "match": "Facebook",
+     "after": " ha più psicologiche programmatori secondo me passatemi il paragone magari che non…"
+    },
+    {
+     "t": 4968,
+     "time": "1:22:48",
+     "chapter": "Newsletter, personal branding e annunci invadenti",
+     "before": "…pubblicità e alta perché noi non ci abbiamo palle di chiuderla su su ",
+     "match": "Facebook",
+     "after": " e poi a me quando passa una pubblicità di un argomento che non mi piace quelle truffa…"
+    },
+    {
+     "t": 8597,
+     "time": "2:23:17",
+     "chapter": "Fare i conti con la macchina: algoritmi, live e clip",
+     "before": "…non mi metterei sul link Come magari non mi metterei magari tanto su ",
+     "match": "Facebook",
+     "after": " Però chiaramente Mi butterei con un tripode cinese da €15 di sotto in garage tutto…"
+    },
+    {
+     "t": 8853,
+     "time": "2:27:33",
+     "chapter": "Fare i conti con la macchina: algoritmi, live e clip",
+     "before": "…Alessandra anche lì li hai fatti i conti con LinkedIn cioè l'indice ",
+     "match": "Facebook",
+     "after": " non è Instagram non è chiaramente Tik Tok e non è manco quell'altra merda Eh ma la…"
+    },
+    {
+     "t": 9659,
+     "time": "2:40:59",
+     "chapter": "Fare i conti con la macchina: algoritmi, live e clip",
+     "before": "…da commenti short diciamo tipo quelli che se facevano un tempo su ",
+     "match": "Instagram",
+     "after": " oppure su Flick ancora Comunque sì sì stronzate del genere esatto e chiaramente la…"
+    }
+   ]
+  },
+  "30": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 2894,
+     "time": "0:48:14",
+     "chapter": "Freelance, flessibilità e partite IVA",
+     "before": "…così come il content Creator è visto quello che fa i balletti su ",
+     "match": "Tik Tok",
+     "after": " prendiamo atto che sono dei lavori digitali nuovi a meno nuovi ad alto o meno alto…"
+    },
+    {
+     "t": 5876,
+     "time": "1:37:56",
+     "chapter": "Burnout, lavoro nero, consulenza e junior",
+     "before": "…e cercate Ma va bene qual è il problema Cioè a me che fai ",
+     "match": "Tik Tok",
+     "after": " fai only fans o fai ginocchiere a me non me ne frega un cazzo se sei felice e fa i soldi…"
+    }
+   ]
+  },
+  "33": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 1750,
+     "time": "0:29:10",
+     "chapter": "Flame, netiquette e moderazione",
+     "before": "…funzionare perché tu oggi Diciamo su un'area su un'aria su un gruppo ",
+     "match": "Facebook",
+     "after": " non ci perdi niente a fare ping pong di due persone che svigliano a pesci in faccia ma…"
+    },
+    {
+     "t": 2542,
+     "time": "0:42:22",
+     "chapter": "Un modem fatto in casa e come ci si collegava",
+     "before": "…dell'ar Oppure no un po' come voi i gruppi su fidonet pard su ",
+     "match": "Facebook",
+     "after": " quindi se c'è se c'è un moderatore di un certo genere il gruppo funziona e e ha tanti…"
+    },
+    {
+     "t": 2955,
+     "time": "0:49:15",
+     "chapter": "Le BBS riaccese e FidoNet oggi",
+     "before": "…solo un fatto agli inizi quando quando si è cominciato a diffondere ",
+     "match": "Facebook",
+     "after": " quindi parliamo sicuramente parecchi anni fa ci fu un tizio che mi mi mi cercò Cioè mi…"
+    },
+    {
+     "t": 3284,
+     "time": "0:54:44",
+     "chapter": "L'esperienza umana delle BBS",
+     "before": "…volta si collegavano tutte le sere E che ancora adesso mi seguono su ",
+     "match": "Facebook",
+     "after": " tutto sommato è un'esperienza molto piacevole Anche a me è successo di persone che mi…"
+    },
+    {
+     "t": 5429,
+     "time": "1:30:29",
+     "chapter": "BBS a scuola e l'arte di scrivere messaggi",
+     "before": "…il questa cosa qui secondo me si può fare anche su su su internet su ",
+     "match": "Facebook",
+     "after": " piuttosto che su Twitter piuttosto che altri modi però oggettivamente effettivamente…"
+    },
+    {
+     "t": 5567,
+     "time": "1:32:47",
+     "chapter": "BBS a scuola e l'arte di scrivere messaggi",
+     "before": "…diversamente perché a volte spesso volentieri Ecco anche su ",
+     "match": "Facebook",
+     "after": " nascono delle Flame molto forti semplicemente perché uno scritto una cosa e chi l'ha…"
+    }
+   ]
+  },
+  "44": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 3899,
+     "time": "1:04:59",
+     "chapter": "Bot e finti clienti creati dall'IA",
+     "before": "…mondo dei social media Ci sono Allora c'era tutto un progetto di di ",
+     "match": "Facebook",
+     "after": " una Facebook parallela apparentemente isolata tut fatta di interazione però poi ci sono…"
+    },
+    {
+     "t": 4182,
+     "time": "1:09:42",
+     "chapter": "Bot e finti clienti creati dall'IA",
+     "before": "…adesso lo vediamo con le anche banalmente se voi vedete i profili ",
+     "match": "Instagram",
+     "after": " delle modelle virtuali e le persone reali che rispondono quanto se bella quanto sei…"
+    }
+   ]
+  },
+  "47": {
+   "dedicated": false,
+   "mentions": 31,
+   "moments": [
+    {
+     "t": 766,
+     "time": "0:12:46",
+     "chapter": "L'essere umano che mente: social, numeri e pubblicità",
+     "before": "…sei un po' meglio quindi tutti a comprare un po' di advertising da ",
+     "match": "Facebook",
+     "after": " da YouTube da mettere da Google per superare i 1000 e è una menzogna comprare pubblicità…"
+    },
+    {
+     "t": 1062,
+     "time": "0:17:42",
+     "chapter": "Nicchie, visibilità e algoritmi",
+     "before": "…scorso non è così non è per niente così perché l'account mio di ",
+     "match": "Instagram",
+     "after": " oggi in un'ora ha fatto 54 account de Rich con una r chiaro quindi che V di V dire che…"
+    },
+    {
+     "t": 2365,
+     "time": "0:39:25",
+     "chapter": "Emozioni online, macchine non neutre e truffe",
+     "before": "…di moderatori nel mondo 20 milioni 50 milioni Sì se pensi che ",
+     "match": "Facebook",
+     "after": " la ridotti ce ne aveva solo 70.000 la ridotti a un pugno di mosche 50 milioni di giudici…"
+    },
+    {
+     "t": 3038,
+     "time": "0:50:38",
+     "chapter": "La promessa di internet: espressione, non visibilità",
+     "before": "…non finta visibilità lo ripeto perché Seo si può cioè guard su ",
+     "match": "Facebook",
+     "after": " e dico spendo €50 per fai vedere di più questo video faccio il target e non è un…"
+    },
+    {
+     "t": 3240,
+     "time": "0:54:00",
+     "chapter": "La promessa di internet: espressione, non visibilità",
+     "before": "…la tecnologia ma non lo faccio perché voglio che il mio video su ",
+     "match": "Facebook",
+     "after": " lo vedano in 50 milioni sennò facevo tette culi e gattini Cioè io non mi sento tradito…"
+    },
+    {
+     "t": 5873,
+     "time": "1:37:53",
+     "chapter": "IA al lavoro, SERP inquinate e responsabilità",
+     "before": "…e magicamente dopo 5 anni di blog fermo rinati blog post post su ",
+     "match": "Facebook",
+     "after": " per dire leggete il mio articolo sul marketing del mio blog che era fermo da 10 anni e…"
+    },
+    {
+     "t": 6062,
+     "time": "1:41:02",
+     "chapter": "IA al lavoro, SERP inquinate e responsabilità",
+     "before": "…non le grandi lobby sarebbe giusto che tutti sapessero Se vai su ",
+     "match": "Facebook",
+     "after": " ai danni psicologici perché loro combattono ogni giorno per avere la tua attenzione Ma…"
+    },
+    {
+     "t": 8247,
+     "time": "2:17:27",
+     "chapter": "Dark pattern, deepfake e cultura digitale",
+     "before": "…gliene frega un cazzo dei grandi capitali che tu gli spieghi che che ",
+     "match": "Facebook",
+     "after": " è cattivo Perché ci sono i grandi capitali tu a questo gli devi dire su Facebook se…"
+    }
+   ]
+  },
+  "51": {
+   "dedicated": true,
+   "mentions": 23,
+   "moments": [
+    {
+     "t": 728,
+     "time": "0:12:08",
+     "chapter": "Social media e psiche: dati e percezione",
+     "before": "…che sono privati Ehm ma vi faccio un esempio no se decidessimo che ",
+     "match": "Facebook",
+     "after": " può generare in qualche maniera un incremento delle patologie neoplastiche Ok io sono…"
+    },
+    {
+     "t": 1031,
+     "time": "0:17:11",
+     "chapter": "Uso, abuso e dipendenza: il modello a tre lati",
+     "before": "…generare del disagio no poi potremmo fare un paragone con ",
+     "match": "tiktok",
+     "after": " altre situazioni che possono essere a maggior rischio di abuso Ecco l'eroina di per sé è…"
+    },
+    {
+     "t": 1966,
+     "time": "0:32:46",
+     "chapter": "Piattaforme sempre meno social",
+     "before": "…ok E sempre meno persone che producono contenuti se V Se vai su ",
+     "match": "Instagram",
+     "after": " Io ogni tanto guardo le persone che mi seguono c'è una marea di di profili che hanno…"
+    },
+    {
+     "t": 2064,
+     "time": "0:34:24",
+     "chapter": "Piattaforme sempre meno social",
+     "before": "…del Social non so cos ne pensate ma a me pare sia un po' svan Ecco ",
+     "match": "Facebook",
+     "after": " è un bel poker come Facebook se andiamo a vedere io Ecco una cosa che mi diverto sempre…"
+    },
+    {
+     "t": 2691,
+     "time": "0:44:51",
+     "chapter": "Opacità delle piattaforme, azzardo e dipendenza",
+     "before": "…in cui il l'accelerazione massima no Eh è banale parlare di ",
+     "match": "tiktok",
+     "after": " ma in realtà tiktok poi ha dato lo simolo a Instagram perché alla fine Instagram è…"
+    },
+    {
+     "t": 4919,
+     "time": "1:21:59",
+     "chapter": "Cosa possiamo fare noi?",
+     "before": "…è una bella idea Ecco immaginarsi di darsi un Se io decido di avere ",
+     "match": "Instagram",
+     "after": " di decidere che sulla mia Timeline di Instagram qualche cosa Ci metto eh e in qualche…"
+    },
+    {
+     "t": 5071,
+     "time": "1:24:31",
+     "chapter": "Cosa possiamo fare noi?",
+     "before": "…e io ricordo bene che abbiamo fatto molti studi sul l'utilizzo di ",
+     "match": "Facebook",
+     "after": " per il supporto le persona kiv positive lui mi ero occupato io con mia sorella che che…"
+    },
+    {
+     "t": 9059,
+     "time": "2:30:59",
+     "chapter": "Se non è online non esiste? Memoria e amicizia",
+     "before": "…noi non siamo fatti per avere 4.000 immagini no 5000 immagin di ",
+     "match": "Facebook",
+     "after": " a cui non colleghiamo nessun tipo di impatto emotivo R è proprio un altro tipo di…"
+    }
+   ]
+  },
+  "52": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 2705,
+     "time": "0:45:05",
+     "chapter": "Conseguenze: lavoro, deepfake, algoritmi e leggi",
+     "before": "…naturale oltre ogni ragionevole consapevolezza parando algoritmi di ",
+     "match": "Instagram",
+     "after": " ad esempio giusto ad esempio quelli ok quelli non sono etici li Concordo con te con…"
+    },
+    {
+     "t": 2885,
+     "time": "0:48:05",
+     "chapter": "Conseguenze: lavoro, deepfake, algoritmi e leggi",
+     "before": "…anche i bambini che rimangono attaccati allo schermo utilizzando ",
+     "match": "tiktok",
+     "after": " perché l'algoritmo basato su raccomandazione di tiktok è perfetto È un è un Guarda io…"
+    },
+    {
+     "t": 3766,
+     "time": "1:02:46",
+     "chapter": "Cosa può cambiare le cose: educazione, costi e società",
+     "before": "…non deve usare i miei dati sono in mio possesso Ok son proprio di ",
+     "match": "Facebook",
+     "after": " capiamoci pure le persone che non sono usare lo Speed Ancora effettivamente che hanno…"
+    },
+    {
+     "t": 3869,
+     "time": "1:04:29",
+     "chapter": "Cosa può cambiare le cose: educazione, costi e società",
+     "before": "…battaglia basta pensare ad esempio a prendere la multinazionale di ",
+     "match": "tiktok",
+     "after": " Cioè è ovvio che qualsiasi ente con un minimo di quoziente intellettivo e di etica a…"
+    },
+    {
+     "t": 5681,
+     "time": "1:34:41",
+     "chapter": "Dataset, prompt, limiti e trasparenza dei modelli",
+     "before": "…con un viso non stereotipico da modelle di Tumblr che si vedono su ",
+     "match": "Instagram",
+     "after": " piuttosto che dovevo scrivere trattino trattino no makeup quindi per eliminarli…"
+    },
+    {
+     "t": 6639,
+     "time": "1:50:39",
+     "chapter": "Rilasciare in fretta o testare di più?",
+     "before": "…sotto degli ultimi anni diciamo uno è quello che si usava dicono in ",
+     "match": "Facebook",
+     "after": " che è mo Fast and break Things Quindi muoviti velocemente e rompi cose lì è inteso come…"
+    }
+   ]
+  },
+  "54": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 330,
+     "time": "0:05:30",
+     "chapter": "Intro e presentazione degli ospiti",
+     "before": "…social media marketing quindi sono uno di quelli che giocano su ",
+     "match": "Facebook",
+     "after": " come Si suole dire insomma comunemente e niente la mia passione per il mondo della radio…"
+    },
+    {
+     "t": 5618,
+     "time": "1:33:38",
+     "chapter": "Ritorni alla radio, nuove generazioni e demografia",
+     "before": "…degli apparati e delle attrezzature che ad esempio vedo su su ",
+     "match": "Facebook",
+     "after": " mi sono iscritto ad alcuni gruppi Radi amatori e non e anche quelli ovviamente di…"
+    },
+    {
+     "t": 5729,
+     "time": "1:35:29",
+     "chapter": "Ritorni alla radio, nuove generazioni e demografia",
+     "before": "…una cosa interessante Ecco facendo un parallelismo che ad esempio su ",
+     "match": "Instagram",
+     "after": " io seguo un sacco un sacco un sacco di profili che fanno appunto retr computing e…"
+    },
+    {
+     "t": 6230,
+     "time": "1:43:50",
+     "chapter": "Cosa si trasmette: regole, modi digitali e canali",
+     "before": "…sì che sarebbe come dire Sens Pensa se fosse così Nel digitale su ",
+     "match": "Facebook",
+     "after": " si parla di Facebook Mazza che palle Ma no su Facebook si parla di Io sono questo ho…"
+    }
+   ]
+  },
+  "59": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 4136,
+     "time": "1:08:56",
+     "chapter": "Titubanze prima di partire, lavoro e inglese",
+     "before": "…una che è quella che ho preso da invidia dove sono tutt'ora e una da ",
+     "match": "Facebook",
+     "after": " a Londra e la titubanza è stata rimanere andare a Londra o andare in Svizzera Cioè era…"
+    },
+    {
+     "t": 5452,
+     "time": "1:30:52",
+     "chapter": "Famiglia, figli, scuola e lingue",
+     "before": "…quello nostro essere però non esiste non stanno sempre lì attaccate ",
+     "match": "tiktok",
+     "after": " cioè mio figlio non sa cos'è tiktok non esiste proprio quindi lo saprà Sì lo sa cos'è lo…"
+    }
+   ]
+  },
+  "60": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 1032,
+     "time": "0:17:12",
+     "chapter": "Che cos'è un gioco di ruolo, online e dal vivo",
+     "before": "…così molto anche a seguito dell'introduzione no dei social media ",
+     "match": "tiktok",
+     "after": " Instagram è tutto un po' diverso adesso diciamo che la Land di gioco di ruolo appartiene…"
+    },
+    {
+     "t": 1203,
+     "time": "0:20:03",
+     "chapter": "Che cos'è un gioco di ruolo, online e dal vivo",
+     "before": "…del covid o un po' dopo e praticamente vedevo mi apparivano su su ",
+     "match": "Instagram",
+     "after": " i i gli annunci dicevano vieni il giorno tal dei tali paghi il biglietto costosissimo e…"
+    },
+    {
+     "t": 6610,
+     "time": "1:50:10",
+     "chapter": "Effetti sulla vita, LARP, identità e cooperazione",
+     "before": "…che siete tutti su LinkedIn domani posto l'annuncio o siete su ",
+     "match": "Facebook",
+     "after": " su Facebook No vabbè è giovane lei è non c'è su Facebook siamo solo vecchi su l'ho avuto…"
+    }
+   ]
+  },
+  "62": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 572,
+     "time": "0:09:32",
+     "chapter": "Che cos'è la magia: Crowley e le scuole occidentali",
+     "before": "…cioè l'immagine del dell'esoterico diciamo non le le streghe da ",
+     "match": "tiktok",
+     "after": " ecco per in Ma l'immagine dell'esoterico serio È praticamente non è quell di un tizio…"
+    },
+    {
+     "t": 5959,
+     "time": "1:39:19",
+     "chapter": "I numeri della magia: Wicca, neopaganesimo e Italia",
+     "before": "…che ti fanno I rituali per farti tornare il mar a pagamento su ",
+     "match": "Facebook",
+     "after": " o e cose di questo tipo però diciamo come interesse generale nei confronti della Magia…"
+    },
+    {
+     "t": 6668,
+     "time": "1:51:08",
+     "chapter": "Maghi, psicologi, cure ed etica",
+     "before": "…semplicemente quello che fanno è andare dal dall'altro esoterista su ",
+     "match": "Facebook",
+     "after": " che invece gli dice Sì sì tranquillo ti faccio io un rituale sono €500 Beh questo mi fa…"
+    }
+   ]
+  },
+  "64": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 161,
+     "time": "0:02:41",
+     "chapter": "Intro: una puntata straordinaria",
+     "before": "…su tutti cioè mi ricorda un po' se vuoi come dimensioni quello di ",
+     "match": "Facebook",
+     "after": " quando c'era mezza internet ferma Esatto ma forse è peggio Questo Eh anche sei Facebook…"
+    }
+   ]
+  },
+  "69": {
+   "dedicated": false,
+   "mentions": 7,
+   "moments": [
+    {
+     "t": 299,
+     "time": "0:04:59",
+     "chapter": "Navigazione sicura: precauzioni, VPN e mail",
+     "before": "…Ok I nomi non sono o perlomeno fino a poco tempo fa non erano tipo ",
+     "match": "facebook",
+     "after": ".com Ma è una serie di numeri e di lettere pun onion Quando si entra per la prima volta…"
+    },
+    {
+     "t": 1102,
+     "time": "0:18:22",
+     "chapter": "Cosa c'è nel Dark Web: dati cancellati e leak",
+     "before": "…il punto onion con su numeri e lettere Adesso per esempio c'è anche ",
+     "match": "Facebook",
+     "after": " nel Dark e che non è più nemmeno lo stesso Facebook che sta sopra è stato portato anche…"
+    },
+    {
+     "t": 1340,
+     "time": "0:22:20",
+     "chapter": "Cosa c'è nel Dark Web: dati cancellati e leak",
+     "before": "…eccetera che comunque in ogni caso ciò che è Messenger ciò che è ",
+     "match": "Instagram",
+     "after": " quindi le chat addirittura le storie o cose di questo genere vengono recuperate Quindi…"
+    },
+    {
+     "t": 2717,
+     "time": "0:45:17",
+     "chapter": "Non solo ransomware: manuali e attivismo",
+     "before": "…niente di criminale o criminogeno e abbiamo anche detto dei vari ",
+     "match": "Facebook",
+     "after": " o Times che sono sul Dark web Ma come utente io che che sono interessato che ne so alla…"
+    },
+    {
+     "t": 2832,
+     "time": "0:47:12",
+     "chapter": "Non solo ransomware: manuali e attivismo",
+     "before": "…per andare a prendere le persone ma che non lo potevano fare né su ",
+     "match": "Facebook",
+     "after": " né dalle altre parti non tutti hanno il discorso di telegram ma lì sotto sonoo riusciti…"
+    },
+    {
+     "t": 4992,
+     "time": "1:23:12",
+     "chapter": "Aneddoti e dati personali esposti",
+     "before": "…cioè voglio dire come spesso capita magari nei gruppi che ti dico di ",
+     "match": "Facebook",
+     "after": " cose di questo tipo che tu fai una domanda per dover avere una risposta perché magari…"
+    }
+   ]
+  },
+  "74": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 379,
+     "time": "0:06:19",
+     "chapter": "Cosa si trova di noi online",
+     "before": "…facendo cosa quali potevano essere i rischi anche quando è nato ",
+     "match": "Facebook",
+     "after": " All'inizio se ti ricordi cioè tutti pubblicavano tutto ma davvero la qualunque non c'era…"
+    },
+    {
+     "t": 3705,
+     "time": "1:01:45",
+     "chapter": "Regole, multe alle Big Tech e TikTok",
+     "before": "…pare e poi Scappa fuori che byens praticamente che è la proprietar ",
+     "match": "tiktok",
+     "after": " c'ha le sedi legali in America e non si chiamano Max Guadagnoli Corporate no si chiamano…"
+    },
+    {
+     "t": 5814,
+     "time": "1:36:54",
+     "chapter": "Scuole e consapevolezza digitale",
+     "before": "…chiedermi devi le guardiamo insieme vediamo cosa servono non usi ",
+     "match": "tiktok",
+     "after": " perché non lo usi ti ho spiegato Cioè questo processo chiaramente nel senso il mio…"
+    },
+    {
+     "t": 6557,
+     "time": "1:49:17",
+     "chapter": "Google, licenze universali e Google Foto",
+     "before": "…perché ci fu un grandissimo scandalo che riguardava per l'appunto ",
+     "match": "Facebook",
+     "after": " De meta e compagnia ballante dove addirittura erano paesi africani per fare un…"
+    }
+   ]
+  },
+  "79": {
+   "dedicated": false,
+   "mentions": 6,
+   "moments": [
+    {
+     "t": 1977,
+     "time": "0:32:57",
+     "chapter": "Salute, bolle di informazione e shitstorm",
+     "before": "…che ci sono nelle comunicazioni in tutto il mondo non solo su ",
+     "match": "Facebook",
+     "after": " pensiamo a caso di Twitter che voglio dire passato dall'essere un simbolo di più o meno…"
+    },
+    {
+     "t": 4682,
+     "time": "1:18:02",
+     "chapter": "Contante, POS e tasse alle big tech",
+     "before": "…l'Europa e noi subiamo ma la subiamo anche con Google la subiamo con ",
+     "match": "Facebook",
+     "after": " la subiamo con altri grandi ehm operatori tecnologici senza avere una contro una contro…"
+    },
+    {
+     "t": 5323,
+     "time": "1:28:43",
+     "chapter": "Il denaro, tra potere e convenzione",
+     "before": "…dei soldi i binomi che ci sono so le relazioni che ci sono tra ",
+     "match": "Facebook",
+     "after": " e Google per esempio o o o tra Amazon e Facebook e Google e tutti i social che possiamo…"
+    },
+    {
+     "t": 6819,
+     "time": "1:53:39",
+     "chapter": "Selezione naturale, alieni e backup",
+     "before": "…essere idee le idee possono essere comunque è qualche mese che su ",
+     "match": "Facebook",
+     "after": " ogni ogni tanto esce fuori un nuovo War Mall trovato qua intorno Quindi io ci credo sono…"
+    },
+    {
+     "t": 8454,
+     "time": "2:20:54",
+     "chapter": "Come ricorderemo il 2024",
+     "before": "…trovata questa frase Poi ho comprato il disco citazione bukovski ",
+     "match": "Facebook",
+     "after": " a Central Park a New York l'anno scorso ci sono delle panchine e E in queste panchine la…"
+    }
+   ]
+  },
+  "80": {
+   "dedicated": false,
+   "mentions": 14,
+   "moments": [
+    {
+     "t": 4885,
+     "time": "1:21:25",
+     "chapter": "Promuovere BGE: post, clip e LinkedIn",
+     "before": "…so abbastanza interessato all'argomento dei post copia incollati da ",
+     "match": "Facebook",
+     "after": " a LinkedIn perché ho trovato diversa gente che anziché metterci del proprio fa dei…"
+    },
+    {
+     "t": 6187,
+     "time": "1:43:07",
+     "chapter": "Se domani sparissimo?",
+     "before": "…è Ma se domani il mio sito oppure il mio blog oppure la mia pagina ",
+     "match": "Facebook",
+     "after": " o il mio profilo Linkedin spariscono se ne accorgerebbe qualcuno se la risposta che uno…"
+    },
+    {
+     "t": 6482,
+     "time": "1:48:02",
+     "chapter": "Il web sintetico: i bot di Facebook",
+     "before": "…complottista di tutto e di più Ok quando dicevo che per esempio ",
+     "match": "Facebook",
+     "after": " c'aveva un gemello esclusivamente popolato di Bot che ogni tanto comunica con la…"
+    },
+    {
+     "t": 7758,
+     "time": "2:09:18",
+     "chapter": "Il web degli altri, l'algoritmo e il target",
+     "before": "…che il web sia quello quando io scrivevo che in Africa il web ",
+     "match": "Facebook",
+     "after": " fece in maniera tale di convincere la gente che fosse Google e Facebook Siamo arrivati a…"
+    },
+    {
+     "t": 7875,
+     "time": "2:11:15",
+     "chapter": "Il web degli altri, l'algoritmo e il target",
+     "before": "…gruppi cagate varie Ok Google un pochettino di YouTube e tantissimo ",
+     "match": "Instagram",
+     "after": " e tiktok a cannone ok Quindi tutti i nostri ragionamenti li possiamo articolare come ci…"
+    },
+    {
+     "t": 8499,
+     "time": "2:21:39",
+     "chapter": "Il web degli altri, l'algoritmo e il target",
+     "before": "…la volontà di cliccare su quel cazzo di link su Twitter LinkedIn ",
+     "match": "Facebook",
+     "after": " Instagram quello che te pare eccetera e mandarlo su un blog personale non frega un cazzo…"
+    },
+    {
+     "t": 8621,
+     "time": "2:23:41",
+     "chapter": "Il web degli altri, l'algoritmo e il target",
+     "before": "…e basta capisci è come io per dire che mi so concentrato su ",
+     "match": "Instagram",
+     "after": " e tiro giù rill in continuazione quasi ogni giorno perché lo faccio per posizionarmi Ma…"
+    }
+   ]
+  },
+  "84": {
+   "dedicated": false,
+   "mentions": 20,
+   "moments": [
+    {
+     "t": 511,
+     "time": "0:08:31",
+     "chapter": "Facebook chiude il fact checking",
+     "before": "…punto, e non staremo lì tanto a spiegare perché, oppure anche sì, ",
+     "match": "Facebook",
+     "after": " ha completamente cambiato tutte le regole del gioco, una volta che le cambia Facebook le…"
+    },
+    {
+     "t": 854,
+     "time": "0:14:14",
+     "chapter": "Facebook chiude il fact checking",
+     "before": "…cinque, dieci, otto anni di programma adesso parliamo di quello di ",
+     "match": "Facebook",
+     "after": " perché ha fatto clamore, e soprattutto perché ha tantissimi utenti. Durante questo…"
+    },
+    {
+     "t": 1445,
+     "time": "0:24:05",
+     "chapter": "Analfabetismo funzionale e come verificare una notizia",
+     "before": "…se era vero o falso, ma se aveva diviso bufale e funzionava anche su ",
+     "match": "Facebook",
+     "after": ", adesso lo stiamo ripristicando. però per questa cosa qua delle urla lì più che uno…"
+    },
+    {
+     "t": 1612,
+     "time": "0:26:52",
+     "chapter": "Bufale, phishing e truffe",
+     "before": "…tu crei una bufala, la fai circolare nei determinati gruppi ",
+     "match": "Facebook",
+     "after": " e questa comincia a esplodere, eccetera. Perché sai già quali gruppi sono predisposti su…"
+    },
+    {
+     "t": 1711,
+     "time": "0:28:31",
+     "chapter": "Bufale, phishing e truffe",
+     "before": "…chiamata nel mio ambiente. Praticamente... Io faccio una campagna ",
+     "match": "Facebook",
+     "after": " o lancio un post, eccetera, posso crearmi un'audience dedicata a Facebook, ok?…"
+    },
+    {
+     "t": 2369,
+     "time": "0:39:29",
+     "chapter": "Chi decide cosa è vero? Meme e truffe sui social",
+     "before": "…ormai che altro. Però per farti capire, ho trovato l'altro ieri su ",
+     "match": "TikTok",
+     "after": ", uno store che vendeva un prodotto, un doppio monitor, questi a sessanta euro, trenta…"
+    }
+   ]
+  },
+  "85": {
+   "dedicated": false,
+   "mentions": 5,
+   "moments": [
+    {
+     "t": 2869,
+     "time": "0:47:49",
+     "chapter": "Mestieri e competenze trasversali",
+     "before": "…ma del domani. E c'è la Shula Maria che scrive sul suo profilo ",
+     "match": "Facebook",
+     "after": ", Zucker, Burger, non mi puoi prendere i dati, lo scrivo qui e ha valore legale. Capisci…"
+    },
+    {
+     "t": 8581,
+     "time": "2:23:01",
+     "chapter": "Robot umanoidi e lavori manuali",
+     "before": "…contemporanea, sì... non è da tanto che sono venute fuori i profili ",
+     "match": "Instagram",
+     "after": ", perché adesso il trendsetter al di là dei numeri che fa TikTok con i giovanissimi,…"
+    },
+    {
+     "t": 8985,
+     "time": "2:29:45",
+     "chapter": "Robot umanoidi e lavori manuali",
+     "before": "…un caso qua intorno dove le mamme facevano girare questo post di ",
+     "match": "Facebook",
+     "after": " in cui si diceva che un furgone bianco passava e rapinava i bambini. Ma certe persone…"
+    }
+   ]
+  },
+  "87": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 315,
+     "time": "0:05:15",
+     "chapter": "Intro: Cyber Warfare con Orlowski, Guardigli e Serra",
+     "before": "…scrive una cosa in un forum o in un gruppo, mettiamo di un bot, di ",
+     "match": "Facebook",
+     "after": " o di altri social noi riusciamo anche a capire la sua vera identità anche se usa un…"
+    },
+    {
+     "t": 4238,
+     "time": "1:10:38",
+     "chapter": "Paragon, telefoni infettati e bug bounty",
+     "before": "…ai bug bounty. Perché una volta, una vulnerabilità conosciuta di ",
+     "match": "Facebook",
+     "after": ", ho parlato con gente di Facebook e mi hanno detto, ma sì, ti diamo decimila dollari.…"
+    }
+   ]
+  },
+  "90": {
+   "dedicated": false,
+   "mentions": 9,
+   "moments": [
+    {
+     "t": 2592,
+     "time": "0:43:12",
+     "chapter": "Fonti a pagamento, GDPR e due diligence",
+     "before": "…di cadere in errore. Perché? Perché se io apro, ho un profilo ",
+     "match": "Facebook",
+     "after": " e sul mio profilo Facebook, che è anche aperto, decido di postare tutta una serie di…"
+    },
+    {
+     "t": 3474,
+     "time": "0:57:54",
+     "chapter": "Le briciole: Have I Been Pwned e My Ad Center",
+     "before": "…anche tutti i pixel di tracciamento, tutti i cookie. Anche quelli di ",
+     "match": "Facebook",
+     "after": " e gli altri? Nel senso, dove vengono utilizzate comunque la parte di Google, col tuo…"
+    },
+    {
+     "t": 4219,
+     "time": "1:10:19",
+     "chapter": "Siamo noi il pericolo: privacy, QR code e tè gratis",
+     "before": "…ai nostri dati, poi nessuno va a controllare le impostazioni di ",
+     "match": "Facebook",
+     "after": " su quello che pubblica. Quindi poi toolkit come questo, ma ti parlo io dieci anni fa,…"
+    },
+    {
+     "t": 5574,
+     "time": "1:32:54",
+     "chapter": "Rubriche, data breach di Facebook e dati in vendita",
+     "before": "…tornando all'OSINT Alessandro tornando all'OSINT il data breach di ",
+     "match": "Facebook",
+     "after": " di un po' di anni fa penso che sia l'esempio più lampante la grande rubrica italiana…"
+    }
+   ]
+  },
+  "91": {
+   "dedicated": false,
+   "mentions": 14,
+   "moments": [
+    {
+     "t": 1376,
+     "time": "0:22:56",
+     "chapter": "Truffe via SMS e WhatsApp, voice cloning",
+     "before": "…altro tema di cui parleremo adesso, secondo me. Se, per esempio, su ",
+     "match": "Facebook",
+     "after": " o da qualche parte trovo dell'audio di tua figlia. E quindi sarà proprio tua figlia che…"
+    },
+    {
+     "t": 1685,
+     "time": "0:28:05",
+     "chapter": "Truffe via SMS e WhatsApp, voice cloning",
+     "before": "…il link per aprire un'altra cosa di WhatsApp o un qualcosa su ",
+     "match": "Facebook",
+     "after": ", nel momento in cui tu clicchi su quel link e hai Facebook installato, ti si deve aprire…"
+    },
+    {
+     "t": 3306,
+     "time": "0:55:06",
+     "chapter": "Phishing, domini ingannevoli e link sospetti",
+     "before": "…parte appunto il paypal classico, ci sono i grossi istituti, paypal, ",
+     "match": "facebook",
+     "after": ", google, loro scrivono sempre su google, google scrive sempre da google.com, quindi…"
+    },
+    {
+     "t": 4720,
+     "time": "1:18:40",
+     "chapter": "Tempi di cracking e autenticazione a due fattori",
+     "before": "…se ci pensiamo non è poi tantissimo cioè chiunque di noi abbia un ",
+     "match": "Facebook",
+     "after": " anche se non l'avesse fatto appena Facebook è nato probabilmente e non avesse mai…"
+    },
+    {
+     "t": 6034,
+     "time": "1:40:34",
+     "chapter": "Demo: la pagina di login clonata",
+     "before": "…vi rimandano a chiedere la password di Google o la password di ",
+     "match": "Facebook",
+     "after": " e usano questo sistema qua solo che se l'autenticazione è vera vai davvero su Google se…"
+    }
+   ]
+  },
+  "94": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 2505,
+     "time": "0:41:45",
+     "chapter": "L'impatto sulle persone e sui sequestri",
+     "before": "…quando ho dodici anni, insomma, così. Sì, i flame non sono nati con ",
+     "match": "Facebook",
+     "after": ". No, assolutamente no. Anche se porta una certa innocenza e un certo spettro. I flame su…"
+    },
+    {
+     "t": 3073,
+     "time": "0:51:13",
+     "chapter": "Cosa è rimasto di Fidonet",
+     "before": "…se non ti obbligo a comportarti bene basta vedere tutti i gruppi ",
+     "match": "facebook",
+     "after": " nelle regole tutti hanno la regola non devi offendere le persone ti devi comportare bene…"
+    },
+    {
+     "t": 3634,
+     "time": "1:00:34",
+     "chapter": "La memoria storica e gli archivi",
+     "before": "…del tempo c'è un fidunet.org e anche c'è un fidunet d'Italia su ",
+     "match": "Facebook",
+     "after": " anche per avere informazioni su Fido questi due risorse in realtà che almeno finché noi…"
+    }
+   ]
+  },
+  "100": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 101,
+     "time": "0:01:41",
+     "chapter": "Sigla: 100 Puntate (E Nessuno Ci Ascolta)",
+     "before": "…grafico resta una linea piatta. C'è chi fa milioni con video su ",
+     "match": "TikTok",
+     "after": ", mentre noi qui a Citara si muove e spock. Forse serviva un titolo più corto, tipo gente…"
+    },
+    {
+     "t": 3500,
+     "time": "0:58:20",
+     "chapter": "Social media: da bottom-up a top-down",
+     "before": "…ha annunciato pubblicamente dopo, boh, 10 anni e che lui lascia eh ",
+     "match": "Facebook",
+     "after": " per andare su Substech dove stanno andando anche parecchi. Dice perché io sì, ci stanno…"
+    },
+    {
+     "t": 6965,
+     "time": "1:56:05",
+     "chapter": "Dove esiste un LLM? Coscienza e Severino",
+     "before": "…no, ma io, guarda, ti dico che quelli che scrivono sulla pagina di ",
+     "match": "Facebook",
+     "after": " su Severino non so chi possano essere, insomma, però non penso che ci arrivano uno con…"
+    }
+   ]
+  },
+  "105": {
+   "dedicated": false,
+   "mentions": 4,
+   "moments": [
+    {
+     "t": 3400,
+     "time": "0:56:40",
+     "chapter": "D&D: campagne infinite e accuse di satanismo",
+     "before": "…il gioco onine, mi sembra. Vediamo. Eh, c'hanno un loro canale di ",
+     "match": "Instagram",
+     "after": " anche dove fanno le foto perché c'hanno le miniature bellissime, colorate, veramente…"
+    }
+   ]
+  },
+  "120": {
+   "dedicated": false,
+   "mentions": 13,
+   "moments": [
+    {
+     "t": 4019,
+     "time": "1:06:59",
+     "chapter": "Attacchi DDoS e strumenti per monitorare la rete",
+     "before": "…e rallentare in modo sistematico un po' dappertutto è quando ",
+     "match": "Facebook",
+     "after": " si è autoclusa la rete, non so se vi ricordate, non so quando è successo col BGP che è…"
+    },
+    {
+     "t": 4184,
+     "time": "1:09:44",
+     "chapter": "Attacchi DDoS e strumenti per monitorare la rete",
+     "before": "…sit web di un certo livello. Non è che stiamo parlando di del ",
+     "match": "Facebook",
+     "after": " della situazione per intelligente, però per chi usa se per chi usa il sito web come…"
+    },
+    {
+     "t": 5709,
+     "time": "1:35:09",
+     "chapter": "Lavorare con l'IA: siti, programmi, token e sub-agent",
+     "before": "…perché mi metto a metterli su un po' tutti i social, quindi se avete ",
+     "match": "Instagram",
+     "after": ", TikTok, LinkedIn, eh Facebook, nel senso, mi trovate perché tanto è uno solo che fa…"
+    },
+    {
+     "t": 5884,
+     "time": "1:38:04",
+     "chapter": "Lavorare con l'IA: siti, programmi, token e sub-agent",
+     "before": "…per intenderci, per le per le policy di per i termini d'uso di ",
+     "match": "Instagram",
+     "after": ", ok? che però uso solo io, non l'ho mai pubblicizzata, cioè non non l'ho mai data in…"
+    }
+   ]
+  },
+  "125": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 3219,
+     "time": "0:53:39",
+     "chapter": "Scuola, studenti e nuove generazioni",
+     "before": "…che ho visto alcuni della mia generazione diciamo all'albore di ",
+     "match": "Facebook",
+     "after": " finirci dentro con tutte le scarpe, nel senso che non sapevano bene cosa stava…"
+    },
+    {
+     "t": 4690,
+     "time": "1:18:10",
+     "chapter": "Governance, modelli aperti, Stati e big company",
+     "before": "…ma qualche anno fa quando c'è stato lo scandalo di dei dati di ",
+     "match": "Facebook",
+     "after": ", di Cambridge Analytica sto tizio è stato convocato in tutte le sedi istituzionali del…"
+    },
+    {
+     "t": 4803,
+     "time": "1:20:03",
+     "chapter": "Governance, modelli aperti, Stati e big company",
+     "before": "…i social. Cioè tu non puoi regolamentare il social perché il ",
+     "match": "TikTok",
+     "after": " cinese non lo puoi regolamentare, ma puoi impedire alle persone di avere il telefono che…"
+    }
+   ]
+  },
+  "128": {
+   "dedicated": false,
+   "mentions": 3,
+   "moments": [
+    {
+     "t": 1163,
+     "time": "0:19:23",
+     "chapter": "L'AI come venditore perfetto e l'isolamento",
+     "before": "…gli algoritmi di meta, quando io facevo marketing sulle piattaforme ",
+     "match": "Facebook",
+     "after": ", Instagram e cavoli vari, prevedevano perfettamente in base a gli orari, il target,…"
+    },
+    {
+     "t": 3490,
+     "time": "0:58:10",
+     "chapter": "Il bibliotecario, Goffman e il presente",
+     "before": "…e questo è fondamentale. Cioè, quando sono spopolati i vari ",
+     "match": "Facebook",
+     "after": " e così via, si diceva ci stanno studiando le sei facce ed era proprio questa cosa di…"
+    }
+   ]
+  }
+ },
+ "guests": [
+  {
+   "name": "Domenico Martini",
+   "count": 7
+  },
+  {
+   "name": "Marco Guardigli",
+   "count": 6
+  },
+  {
+   "name": "Max Guadagnoli",
+   "count": 6
+  },
+  {
+   "name": "Simone Bennati",
+   "count": 5
+  },
+  {
+   "name": "Cosimo Streppone",
+   "count": 4
+  },
+  {
+   "name": "Maurizio Siracusa",
+   "count": 4
+  },
+  {
+   "name": "Andrea Spagnolo",
+   "count": 3
+  },
+  {
+   "name": "Emiliano Pisu",
+   "count": 3
+  }
+ ],
+ "related": [
+  {
+   "slug": "apple",
+   "name": "Apple"
+  },
+  {
+   "slug": "giochi-di-ruolo",
+   "name": "Giochi di ruolo"
+  },
+  {
+   "slug": "privacy",
+   "name": "Privacy e GDPR"
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT e OpenAI"
+  },
+  {
+   "slug": "phishing",
+   "name": "Phishing e truffe"
+  },
+  {
+   "slug": "deepfake",
+   "name": "Deepfake e voci clonate"
+  }
+ ]
+}
