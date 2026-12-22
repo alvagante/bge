@@ -1,5 +1,5 @@
 #!/bin/sh
-SCRIPT_DIR='/Users/al/Library/CloudStorage/OneDrive-Personal/BGE/bge.github.io/bin'
+SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd) || exit 1
 
 #$SCRIPT_DIR/TrimVideo.sh 61 110 83
 #$SCRIPT_DIR/TrimVideo.sh 63 165 5
