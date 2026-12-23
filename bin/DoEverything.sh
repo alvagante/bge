@@ -52,10 +52,10 @@ bold "Generating OpenAI articles in $GIT_DIR/assets/texts/"
 "$SCRIPT_DIR/GenerateArticlesOpenAI.sh" "$GIT_DIR/assets/texts" || exit "$?"
 
 bold "Generating Claude articles in $GIT_DIR/assets/texts/"
-$SCRIPT_DIR/GenerateArticlesClaude.sh "$GIT_DIR/assets/texts"
+"$SCRIPT_DIR/GenerateArticlesClaude.sh" "$GIT_DIR/assets/texts" || exit "$?"
 
 bold "Generating quotes in $GIT_DIR/assets/texts/"
-$SCRIPT_DIR/GenerateQuotes.sh "$GIT_DIR/assets/texts"
+"$SCRIPT_DIR/GenerateQuotes.sh" "$GIT_DIR/assets/texts" || exit "$?"
 
 bold "Generating frontmatters in $EPISODES_DIR"
 $SCRIPT_DIR/GenerateFrontmatters.sh "$GIT_DIR/assets/texts" "$GIT_DIR/_episodes"

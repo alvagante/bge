@@ -4,4 +4,26 @@
 
 La matematica era l'ultimo bastione. Un romanzo si può bluffare. Un parere legale, un po' meno. Una dimostrazione no: o regge o crolla. Niente supercazzole, niente "dipende dal contesto". Ora le macchine bussano anche a quella porta.
 
-Medaglie d'oro alle Olimpiadi, modelli di ragionamento sempre più affilati, titoli che strillano la caduta dell'Ipotesi di Riemann. Il marketing ha già scritto il necrologio dei matematici. Noi abbiamo invitato **Paolo Caressa**, matematico, sviluppatore e divulgatore, autore di *Ignoranza
+Medaglie d'oro alle Olimpiadi, modelli di ragionamento sempre più affilati, titoli che strillano la caduta dell'Ipotesi di Riemann. Il marketing ha già scritto il necrologio dei matematici. Noi abbiamo invitato **Paolo Caressa**, matematico, sviluppatore e divulgatore, autore di *Ignoranza artificiale*, per chiedergli se il corpo respira ancora.
+
+## Vero, ma chi l'ha capito?
+
+L'arbitro della partita si chiama **Lean**: un linguaggio in cui un teorema si compila come un programma. Se passa, l'iter è corretto. Niente autorità, niente fiducia, niente *si vede facilmente che*. È il sogno di Leibniz, *calculemus*, con i messaggi di errore.
+
+Ma formalizzare è un mestiere da certosini. Perfino dimostrare che uno più uno fa due richiede di stabilire prima che cosa siano uno, due, più e uguale. E quando la macchina consegna una dimostrazione da centinaia di migliaia di pagine, il semaforo verde ci dice *che* è vera. Il *perché* resta lì dentro, sepolto in un testo che nessun umano leggerà mai. L'oracolo di Delfi, almeno, era conciso.
+
+Il rischio non è una matematica falsa. È una matematica vera, sterminata e irrilevante: migliaia di teoremi impeccabili di cui non importa nulla a nessuno.
+
+## Gödel aveva già aperto il ticket
+
+C'è poi un vecchio bug segnalato nel 1931 e mai chiuso, perché non si può chiudere. In un sistema formale coerente, abbastanza ricco da contenere l'aritmetica, ci sono verità che il sistema non riesce a dimostrare. Turing aggiunse una postilla deliziosa: il limite vale per la macchina che non sbaglia mai. Una macchina che sbaglia gioca un'altra partita. Forse le allucinazioni sono il prezzo del biglietto.
+
+E i pappagalli stocastici? Metafora fortunatissima, un po' invecchiata. Dietro l'eco ci sono spazi a migliaia di dimensioni, dove la nostra intuizione geometrica fa la figura di un pesce che discute di alpinismo. Che da lì esca comprensione o soltanto un'ottima compressione, resta la domanda più scomoda della puntata.
+
+## L'isola nella nebbia
+
+Scoperta o invenzione? Chi la matematica la fa racconta di un'isola avvolta dalla nebbia: ci giri intorno in barca, ogni tanto si apre uno squarcio, e l'isola è sempre la stessa. Non hai l'impressione di averla costruita. Per saperlo davvero, suggeriva un vecchio maestro, bisognerebbe veder atterrare degli alieni e confrontare i loro teoremi con i nostri.
+
+Ecco, gli alieni potremmo averli assemblati in casa. Peccato averli cresciuti con i nostri libri: per ora ci restituiscono i compiti, corretti e in bella copia.
+
+Il giorno in cui torneranno con una matematica tutta loro, sapremo finalmente se l'isola esiste. E dovremo chiedere un passaggio in barca.

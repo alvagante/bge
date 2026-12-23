@@ -26,7 +26,8 @@ client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
 
 message = client.messages.create(
     model="claude-sonnet-5-5",
-    max_tokens=1024,
+    # Thinking tokens count against this limit too: too low a value cuts the quote.
+    max_tokens=16000,
     system="Sei un arguto osservatore del mondo, un poeta moderno, profondo, essenziale e un po' punk. Devi scrive una brevissima citazione inventata, sulla base del testo fornito. Qualcosa di memorabile ed ad effetto, non inventarti l'autore, scrivi solo la citazione, senza commentarla.",
     messages=[
         {"role": "user", "content": content}
@@ -36,4 +37,9 @@ message = client.messages.create(
 text_content = ''.join(
     block.text for block in message.content if block.type == "text"
 )
+if message.stop_reason != "end_turn" or not text_content.strip():
+    raise SystemExit(
+        f"Claude returned an incomplete quote for episode {episode} "
+        f"(stop_reason: {message.stop_reason})"
+    )
 print(text_content)

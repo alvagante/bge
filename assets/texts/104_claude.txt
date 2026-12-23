@@ -30,4 +30,8 @@ Qui emerge un pattern ricorrente nel progresso tecnologico: ciò che viene dichi
 
 ## L'Automazione Come Destino Manifesto
 
-La pro
+La promessa finale è un'infrastruttura che si amministra da sola: cloud sempre più integrato, sempre più automatizzato, sempre più invisibile. Il bello è che l'automazione finisce per riportarci al punto di partenza. Con progetti come Cluster API, Kubernetes arriva a gestire anche le macchine fisiche, e il ferro rientra dalla porta di servizio travestito da risorsa dichiarativa.
+
+Nessuno vuole più vedere un server, tutti vogliono che ce ne sia uno. L'astrazione è un atto di fede: funziona finché qualcuno, in un corridoio gelido e rumoroso, continua a crederci con un cacciavite in mano.
+
+Il cloud è il computer di qualcun altro. Il bare metal è il momento in cui scopri di chi.

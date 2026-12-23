@@ -21,13 +21,15 @@ for FILE in "$DIR"/*_points.txt; do
         CLAUDE_TXT_FILE="${FILE%_points.txt}_quote_claude.txt"
         EPISODE=$(basename "$FILE" | grep -oE '[0-9]+')
 
-        # Check if the txt file already exists
-        if [ ! -e "$CLAUDE_TXT_FILE" ]; then
-            # Run the summarise script
+        # A failed request can leave an empty file from an earlier run.
+        if [ ! -s "$CLAUDE_TXT_FILE" ]; then
             echo "Generating a quote for episode $EPISODE to $CLAUDE_TXT_FILE"
-            $SCRIPT_DIR/GenerateQuoteClaude.py "$DIR" "$EPISODE" > "$CLAUDE_TXT_FILE"
-#        else
-#            echo "Skipping, $CLAUDE_TXT_FILE already exists."
+            if ! tmp=$(mktemp "$CLAUDE_TXT_FILE.XXXXXX") ||
+               ! "$SCRIPT_DIR/GenerateQuoteClaude.py" "$DIR" "$EPISODE" > "$tmp" ||
+               ! mv -- "$tmp" "$CLAUDE_TXT_FILE"; then
+                [ -z "$tmp" ] || rm -f -- "$tmp"
+                status=1
+            fi
         fi
 
         ## OPENAI
@@ -35,13 +37,15 @@ for FILE in "$DIR"/*_points.txt; do
         OPENAI_TXT_FILE="${FILE%_points.txt}_quote_openai.txt"
         EPISODE=$(basename "$FILE" | grep -oE '[0-9]+')
 
-        # Check if the txt file already exists
-        if [ ! -e "$OPENAI_TXT_FILE" ]; then
-            # Run the summarise script
+        # A failed request can leave an empty file from an earlier run.
+        if [ ! -s "$OPENAI_TXT_FILE" ]; then
             echo "Generating a quote for episode $EPISODE to $OPENAI_TXT_FILE"
-            $SCRIPT_DIR/GenerateQuoteOpenAI.py "$DIR" "$EPISODE" > "$OPENAI_TXT_FILE"
-#        else
-#            echo "Skipping, $OPENAI_TXT_FILE already exists."
+            if ! tmp=$(mktemp "$OPENAI_TXT_FILE.XXXXXX") ||
+               ! "$SCRIPT_DIR/GenerateQuoteOpenAI.py" "$DIR" "$EPISODE" > "$tmp" ||
+               [ ! -s "$tmp" ] || ! mv -- "$tmp" "$OPENAI_TXT_FILE"; then
+                [ -z "$tmp" ] || rm -f -- "$tmp"
+                status=1
+            fi
         fi
 
         ## DEEPSEEK
@@ -76,13 +80,15 @@ for FILE in "$DIR"/*_points.txt; do
         LLAMA_TXT_FILE="${FILE%_points.txt}_quote_llama.txt"
         EPISODE=$(basename "$FILE" | grep -oE '[0-9]+')
 
-        # Generate when file is missing or empty (e.g. previous failed run)
+        # A failed request can leave an empty file from an earlier run.
         if [ ! -s "$LLAMA_TXT_FILE" ]; then
-            # Run the summarise script
             echo "Generating a quote for episode $EPISODE to $LLAMA_TXT_FILE"
-            $SCRIPT_DIR/GenerateQuoteLLama.py "$DIR" "$EPISODE" > "$LLAMA_TXT_FILE"
-#        else
-#            echo "Skipping, $OPENAI_TXT_FILE already exists."
+            if ! tmp=$(mktemp "$LLAMA_TXT_FILE.XXXXXX") ||
+               ! "$SCRIPT_DIR/GenerateQuoteLLama.py" "$DIR" "$EPISODE" > "$tmp" ||
+               [ ! -s "$tmp" ] || ! mv -- "$tmp" "$LLAMA_TXT_FILE"; then
+                [ -z "$tmp" ] || rm -f -- "$tmp"
+                status=1
+            fi
         fi
 
 

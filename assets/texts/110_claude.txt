@@ -24,4 +24,12 @@ Come osservò già Alan Kay, "Technology is anything that wasn't around when you
 
 ## Green Ops: L'Insostenibile Leggerezza del Cloud
 
-L'impatto ambientale emerge quasi timidamente nella conversazione, come quell'ospite alla festa che tutti sanno dovrebbe essere lì ma nessuno vuole davvero ascoltare. Eppure, mentre l'industria tech si congratula per aver spostato tutto nel cloud, qualcuno inizia a chiedersi quale sia il costo energe
+L'impatto ambientale emerge quasi timidamente nella conversazione, come quell'ospite alla festa che tutti sanno dovrebbe essere lì ma nessuno vuole davvero ascoltare. Eppure, mentre l'industria tech si congratula per aver spostato tutto nel cloud, qualcuno inizia a chiedersi quale sia il costo energetico di tanta leggerezza. La nuvola ha un contatore, e il contatore gira anche quando il cluster non fa nulla. Il training dei modelli, poi, trasforma la bolletta in un documento di architettura.
+
+FinOps e Green Ops finiscono così per dire la stessa cosa con due accenti diversi: lo spreco è un bug. Solo che nessuno riceve un alert alle 3 del mattino per un bug che fattura.
+
+## In Attesa di IDI
+
+Intanto l'Italia del DevOps si ritrova di persona, ai workshop e a Incontro DevOps Italia, dentro una bolla che cresce e fuori dalla quale molte aziende stanno ancora adottando ciò che altrove è già archeologia. Kubernetes si prende anche le macchine virtuali, gli agenti si prendono i ticket, i junior si prendono i superpoteri.
+
+Il DevOps doveva abbattere il muro tra chi scrive il codice e chi lo tiene in piedi. Ci è riuscito. Ora dal varco sta entrando qualcun altro.

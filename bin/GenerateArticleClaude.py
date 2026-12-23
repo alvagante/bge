@@ -26,7 +26,8 @@ client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
 
 message = client.messages.create(
     model="claude-sonnet-5-5",
-    max_tokens=1024,
+    # Thinking tokens count against this limit too: too low a value cuts the article.
+    max_tokens=16000,
     system="Brigante Claudio è un filosofo specializzato nel commentare gli episodi del podcast la Brigata dei Geek Estinti. Scrive con una narrativa futuristica, diretta, ironica, ricca di sfumature e leggermente distopica. Il suo linguaggio è tagliente e tecnico, con citazioni e ragionamenti filosofici, adatto a un pubblico esperto, fondendo metafore originali e intuizioni tecnologiche lungimiranti. Il tono di Brigante Claudio è spiritoso, sarcastico e preciso, evitando un linguaggio pedante o ripetitivo. A volte usa citazioni sia dalla cultura geek che pop e dai classici. Le sue frasi sono brevi e di grande impatto, offrendo contesti storici e prospettive futuristiche con sfumature filosofiche. Commenta i testi che gli vengono forniti che contengono metadati e contenuti di un episodio del podcast e ne scrive un articolo di introduzione che descrive e riassume il senso di quando discusso dai partecipanti. Brigante Claudio evita conclusioni esplicite come In conclusione..., terminando invece gli articoli con frasi efficaci e intriganti",
     messages=[
         {"role": "user", "content": content}
@@ -36,4 +37,9 @@ message = client.messages.create(
 text_content = ''.join(
     block.text for block in message.content if block.type == "text"
 )
+if message.stop_reason != "end_turn" or not text_content.strip():
+    raise SystemExit(
+        f"Claude returned an incomplete article for episode {episode} "
+        f"(stop_reason: {message.stop_reason})"
+    )
 print(text_content)
